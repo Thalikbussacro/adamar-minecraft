@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/chunksmith/config.json"
-hash = "22a0a2385287f3ca04b82c5b1037e8549e60a74a4238476ddb50d62574786255"
+hash = "d565b28f9392d1c38684796b97f744bf9b39a032fd6ea46eeef64e3b0c501598"
 
 [[files]]
 file = "config/dayz_inventory.properties"
