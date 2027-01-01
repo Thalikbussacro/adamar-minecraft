@@ -1,0 +1,1 @@
+Experiência do clima vivo: pack a com tempo por região (LocalizedWeather). Para o dono ver, com um risco conhecido ao fechar o mundo na chuva.

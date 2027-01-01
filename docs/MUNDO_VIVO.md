@@ -28,7 +28,7 @@ Cada afirmação carrega uma marca de origem.
 | Mundo que dá a volta | Funciona com o terreno do pack. Um planeta inteiro de 3.072 blocos foi gerado e medido duas vezes: o chão continua de um lado para o outro da emenda | MEDIDO (rodada 31 e régua 8) |
 | Frio nos polos, calor no meio | O gerador do pack já faz clima por latitude. No planeta fechado saiu uma faixa fria e uma quente por volta, ainda tortas num mundo tão pequeno | MEDIDO |
 | Correntes marítimas | Nenhum mod achado. Fica como trabalho próprio | LIDO NA PÁGINA (busca vazia) |
-| Ver a chuva chegando | O LocalizedWeather passou nos testes e entrou no pack a. Vento visível (Windy) passou num pack à parte | MEDIDO que abre e roda. A frente de chuva em si, NÃO TESTEI |
+| Ver a chuva chegando | O LocalizedWeather abre e roda, mas travou uma vez em cinco ao fechar o mundo na chuva. Fica no pack c, de teste. Vento visível (Windy) passou num pack à parte | MEDIDO que abre e roda. A frente de chuva em si, NÃO TESTEI |
 | Biomas realistas | O gerador já casa relevo e clima. Mod de bioma novo pede régua própria | LIDO NO CÓDIGO, APOSTA |
 | Lista de corte de biomas | Funciona sem mod, pela tabela de biomas do tipo de mundo. Dois biomas cortados sumiram e o resto do mundo ficou igual | MEDIDO (régua 8) |
 | Horizonte desde o início | O pré-gerador do pack já monta o horizonte junto. Mundo finito permite gerar tudo uma vez. Um mod que desenha o horizonte em segundos abriu sem erro com o pack | LIDO NA PÁGINA, MEDIDO em parte |
@@ -127,7 +127,7 @@ Todas as linhas: LIDO NA PÁGINA.
 
 ### Proposta
 
-1. **LocalizedWeather primeiro**. É o que mais se aproxima do pedido com menos peso: a tempestade passa a ter lugar, direção de chegada e direção de saída. O pack c passou, e o mod entra na base na rodada 32. O **Windy**, que põe o vento no ar, é testado ao lado, no pack w, e entra em seguida se passar.
+1. **LocalizedWeather primeiro**. É o que mais se aproxima do pedido com menos peso: a tempestade passa a ter lugar, direção de chegada e direção de saída. Entrou na base na rodada 32 e voltou para o pack c na 33, por um travamento ao fechar o mundo (problema 35). O **Windy**, que põe o vento no ar, passou no pack w.
 2. **Simple Clouds no computador do dono**. A nuvem que se forma antes da chuva é o forte dele, mas o custo é de placa de vídeo, e a máquina de teste não tem uma. O dono precisa ver com e sem shader. NÃO TESTEI.
 3. **Project Atmosphere por último**, e só se os dois anteriores agradarem.
 4. Os dois primeiros disputam o mesmo papel (tempo por lugar). Usar um de cada vez até saber qual fica. APOSTA.
@@ -261,7 +261,7 @@ Gerado e medido inteiro duas vezes: na rodada 31 e na régua 8. Os dois resultad
 
 | Experiência | Resultado |
 | --- | --- |
-| LocalizedWeather (pack c, depois base) | Servidor, cena de chuva e cena de noite passaram na rodada 31. Na rodada 32 o servidor do pack a passou com o mod |
+| LocalizedWeather (pack c) | Servidor, cena de chuva e cena de noite passaram na rodada 31. Na rodada 32, dentro do pack a, servidor, cliente e cena de noite passaram, e a cena de chuva travou ao fechar o mundo. Uma falha em cinco entradas. Voltou para o pack c |
 | Windy (pack w) | O cliente abriu e entrou no mundo |
 | Turbo for Distant Horizons (pack t) | O cliente abriu e entrou no mundo com o Distant Horizons 3.5.0 e o terreno do pack. A parte do chat que a foto mostra não tem o aviso de terreno ilegível. Se o horizonte saiu certo, NÃO TESTEI |
 | Geophilic 3.8 (pack g) | O servidor abriu. A medição da mesma área da régua está rodando |

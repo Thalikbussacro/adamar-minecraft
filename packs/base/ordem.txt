@@ -12,4 +12,3 @@ c10-corpo
 c11-mundo-vivo
 c12-shader
 c13-folhas
-c15-clima-vivo

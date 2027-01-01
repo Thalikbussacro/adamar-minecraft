@@ -1,5 +1,5 @@
 {
-  "onde": "**O pack a está pronto para o primeiro teste do dono dentro do jogo, agora com clima vivo. O trabalho seguinte é o mundo: forma, tamanho, clima e biomas.** Em 01/01/2027 o dono pediu mundo finito que dá a volta, polos frios, clima que se vê chegar, biomas realistas com lista de corte e horizonte desde o início. Três coisas já estão medidas: o mundo em toro fecha na emenda com o terreno do pack, a lista de corte de biomas funciona sem mod, e o clima do pack já segue a latitude. O tempo por região (LocalizedWeather) passou nos testes e entrou no pack a. Vento visível, horizonte em segundos e vegetação refeita estão em packs de teste à parte. Criaturas, armas e estruturas ficam para depois, com o caminho de adaptação ao cenário já proposto. Pesquisa e resultados em `docs/MUNDO_VIVO.md`. Adaptação em `docs/ADAPTACAO.md`. Nada foi jogado ainda.",
+  "onde": "**O pack a está pronto para o primeiro teste do dono dentro do jogo. O trabalho seguinte é o mundo: forma, tamanho, clima e biomas.** Em 01/01/2027 o dono pediu mundo finito que dá a volta, polos frios, clima que se vê chegar, biomas realistas com lista de corte e horizonte desde o início. Três coisas já estão medidas: o mundo em toro fecha na emenda com o terreno do pack, a lista de corte de biomas funciona sem mod, e o clima do pack já segue a latitude. O tempo por região (LocalizedWeather) abre e roda, mas travou uma vez ao fechar o mundo na chuva, e por isso ficou no pack c, de teste. Vento visível, horizonte em segundos e vegetação refeita também estão em packs de teste à parte. Criaturas, armas e estruturas ficam para depois, com o caminho de adaptação ao cenário já proposto. Pesquisa e resultados em `docs/MUNDO_VIVO.md`. Adaptação em `docs/ADAPTACAO.md`. Nada foi jogado ainda.",
   "camadas": [
     [
       "c1-desempenho",
@@ -100,8 +100,8 @@
     [
       "c15-clima-vivo",
       "LocalizedWeather 1.4.3",
-      "base, a, b",
-      "Passou como pack c na rodada 31. Entrou na base na rodada 32: servidor OK, clientes em andamento"
+      "c (experiência)",
+      "Passou na rodada 31. Na rodada 32, dentro do pack a, travou uma vez ao fechar o mundo na chuva. Voltou para o pack c (problema 35)"
     ],
     [
       "c15b-vento",
@@ -134,18 +134,19 @@
       "Cliente abriu na rodada 32. Falta ver no jogo se ele lê o terreno do pack"
     ]
   ],
-  "ultima": "Rodada 32, em andamento: clima vivo na base, e três experiências ao lado (vento, horizonte pelo ruído, vegetação). Servidores e os clientes de teste que já fecharam passaram. Régua 8 fechada: mundo em toro e corte de biomas provados. Instalação do pack a inteiro em Windows: passou.",
+  "ultima": "Rodada 33, em andamento: o clima vivo voltou para o pack c depois de um travamento ao fechar o mundo na rodada 32, e o pack a voltou ao conteúdo de antes. Régua 8 fechada: mundo em toro e corte de biomas provados. Régua 9 em andamento: vegetação refeita. Instalação do pack a inteiro em Windows: passou.",
   "proximos": [
-    "Fechar a rodada 32: clientes do pack a com o clima vivo e a medição do pack g.",
+    "Fechar a rodada 33 (pack a de volta ao conteúdo testado, e o travamento do clima vivo) e a régua 9 (vegetação).",
     "Levar o vento (Windy) para a base, se o dono gostar da ideia, e decidir sobre o horizonte pelo ruído depois de ver no jogo.",
     "Medir um mundo em toro maior (8.192 blocos), para ver clima e rios no tamanho de verdade. Custa cerca de quatro horas de pré-geração.",
     "Pôr de pé o mod de dados do pack, com o tipo de mundo (forma, tamanho e lista de biomas) como primeiro uso.",
-    "Receber o retorno do dono sobre o pack a dentro do jogo, pelo roteiro de 18 minutos do `docs/JOGAR.md`.",
+    "Receber o retorno do dono sobre o pack a dentro do jogo, pelo roteiro de 15 minutos do `docs/JOGAR.md`.",
     "Criaturas, armas, ofícios e estruturas ficam para depois, por pedido do dono."
   ],
   "dono": [
     "Abrir o pack a pelo Prism Launcher, seguindo `docs/JOGAR.md`. É o primeiro teste dentro do jogo.",
-    "Seguir o roteiro de 18 minutos do `docs/JOGAR.md` e mandar as notas. O passo 7 é novo: ver a chuva de fora.",
+    "Seguir o roteiro de 15 minutos do `docs/JOGAR.md` e mandar as notas.",
+    "Se quiser ver o clima vivo: abrir o pack c numa segunda instância, num mundo de teste (`docs/JOGAR.md`, seção \"Pack c\").",
     "Decidir forma e tamanho do mundo, biomas a cortar, nuvens e correntes: `docs/MUNDO_VIVO.md`, seção 6.",
     "Decidir dimensões, estruturas do próprio jogo, aldeões e ruínas: `docs/ADAPTACAO.md`, seção 9.",
     "Responder as cinco perguntas do fim do `docs/AMBIENTACAO.md`: riachos, noite escura, shader, música e regras pequenas de mundo."

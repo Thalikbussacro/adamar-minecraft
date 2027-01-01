@@ -2,6 +2,13 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 33. 01/01/2027 20:10
+
+- **Clima vivo volta para o pack c.** Na rodada 32 a cena de chuva do pack a travou ao fechar o mundo, com o LocalizedWeather dentro. O pack a volta ao conteúdo de antes.
+- **Testes**: pack a em quatro entradas no mundo (servidor, cliente, chuva, noite). Pack c em três (cliente, chuva, neve), para ver se o travamento se repete.
+- **Régua 9**, pedida num fluxo à parte: pack a contra o pack g (Geophilic) em três seeds. A medição do pack g na rodada 32 foi interrompida por esta rodada.
+- **Resultado**: aguardando.
+
 ## Rodada 32. 01/01/2027 19:10
 
 - **Clima vivo na base** (camada `c15-clima-vivo`): LocalizedWeather, já testado como pack c. O pack c deixa de existir. O pack a fica igual ao pack c testado.
@@ -15,6 +22,10 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
   - Pack a com o clima vivo: servidor passou, 32 mods. Clientes em andamento.
   - Pack base: servidor e cliente passaram.
   - Pack w (vento): cliente passou. Pack t (horizonte pelo ruído): cliente passou. Pack g (vegetação): servidor passou, mundo em andamento.
+- **Resultado final**: nove testes passaram e um falhou.
+  - Pack a com o clima vivo: servidor, cliente e cena de noite passaram. **A cena de chuva falhou**: o jogo entrou no mundo, tirou as fotos e, ao fechar, parou em "Saving worlds" até o limite de 22 minutos. Problema 35.
+  - Pack m: o cliente passou, agora com o limite maior e sem os testes embutidos.
+  - A medição do pack g foi interrompida pela rodada 33 e refeita na régua 9.
 
 ## Rodada 31. 01/01/2027 18:25
 

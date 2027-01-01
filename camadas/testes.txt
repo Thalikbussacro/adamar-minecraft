@@ -9,13 +9,7 @@ a cliente
 a cliente-chuva
 a cliente-noite
 base servidor
-base cliente
-# Experiência do mundo redondo: só o cliente, com limite de tempo maior. O planeta inteiro está na régua 8.
-m cliente
-# Experiência da vegetação refeita: servidor e a mesma área da régua na seed 11, para comparar com o pack a.
-g servidor
-g mundo-11
-# Experiência do horizonte pelo ruído: só o cliente, para ler o que o mod diz do terreno do pack.
-t cliente
-# Experiência do vento visível: só o cliente.
-w cliente
+# Experiência do clima vivo: três entradas no mundo, para ver se o travamento ao fechar na chuva se repete.
+c cliente
+c cliente-chuva
+c cliente-neve

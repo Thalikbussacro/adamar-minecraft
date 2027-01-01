@@ -1,0 +1,13 @@
+name = "Footsteps Trail"
+filename = "footsteps-trail 1.5.6 1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/gvzCipui/versions/Pa2DiPOT/footsteps-trail%201.5.6%201.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "40dea2e3ae3e1bb57bb6a52a7ce3d0facda8d14ea0e4f053050cdea6a2ac8c975e7d9aecb27fa958cd50f62947fcceb045f6c34b5b40255179dd100f6f3d1b33"
+
+[update]
+[update.modrinth]
+mod-id = "gvzCipui"
+version = "Pa2DiPOT"

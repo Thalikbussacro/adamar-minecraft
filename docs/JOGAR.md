@@ -22,6 +22,7 @@ Passo a passo para o dono olhar o pack dentro do jogo. Serve para o que o teste 
 | a | O pack do projeto: terreno do UltraTerraForged com o preset "Adamar", riachos do Streams Reflowing, sobrevivência, campo e ambientação | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/a/pack.toml` |
 | base | Mesmos mods, com o terreno do jogo original. Controle | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/base/pack.toml` |
 | b | Terreno de reserva (Tectonic com Dynamic Waters) | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/b/pack.toml` |
+| c | Pack de teste: o pack a com clima vivo (tempo por região). Ver a seção "Pack c" | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/c/pack.toml` |
 
 Cada pack vira uma instância separada no Prism.
 
@@ -77,7 +78,6 @@ Se o instalador reclamar que um arquivo veio diferente do esperado, esperar cinc
 - **Luz e céu**: tocha na mão ilumina, noite escura de verdade, chama que tremula, lanterna e placa que balançam, céu noturno com Via Láctea.
 - **Corpo e bichos**: corpo visível em primeira pessoa, câmera que inclina de leve, comida que some a cada mordida, animais com animação mais viva.
 - **Mundo**: neve debaixo das árvores, sentar em degrau e laje.
-- **Clima vivo**: o tempo deixou de ser um só para o mundo inteiro. Cada região de 256 blocos tem o seu. A tempestade nasce, anda com o vento e some. De fora dá para ver a cortina de chuva e o céu escuro do lado dela. O comando `/localweather` diz o tempo do lugar, de onde vem o vento e onde está a tempestade mais próxima.
 - **Shader**: Complementary Reimagined instalado e desligado. A tecla K liga. Pesa na placa de vídeo.
 
 A lista completa, com o motivo de cada mod e o que ficou de fora, está em `docs/AMBIENTACAO.md`.
@@ -95,7 +95,7 @@ A lista completa, com o motivo de cada mod e o que ficou de fora, está em `docs
 
 As três primeiras valem numa instância nova. Numa instância que já abriu antes, o jogo mantém as teclas antigas.
 
-## Roteiro de teste de 18 minutos
+## Roteiro de teste de 15 minutos
 
 Anotar o que agradou, o que incomodou e o que quebrou. Mandar as notas no chat, do jeito que saírem.
 
@@ -104,13 +104,21 @@ Anotar o que agradou, o que incomodou e o que quebrou. Mandar as notas no chat, 
 3. **Ir até um rio (3 min)**. O rio grande agrada de perto? Os riachos e lagos novos agradam? A água corre? Há paredão demais na margem? Para achar o rio, usar a aba de terreno da criação de mundo ou subir num morro.
 4. **Teclas e itens (2 min)**. Quebrar um bloco: o item fica deitado no chão? Sai com E? Tab abre o inventário em grade? O que acontece com item que não cabe?
 5. **Sobrevivência (1 min)**. A barra de sede aparece acima da fome? O medidor de temperatura aparece?
-6. **Chuva e vidro (2 min)**. Com `/weather rain`: a chuva em partículas agrada? Pôr alguns blocos de vidro e olhar as gotas. O som da chuva muda perto de folha e de pedra? Com o clima vivo, o comando faz chover só na região onde o jogador está.
-7. **Ver a chuva de fora (3 min)**. Com `/weather thunder` e depois andando ou voando uns 400 blocos para fora: a cortina de chuva aparece de longe? O céu escurece para aquele lado? O trovão vem da direção certa? `/localweather` mostra o vento e a tempestade mais próxima. A chuva no vidro, o som e o frio do personagem acompanham a região?
-8. **Noite (2 min)**. Com `/time set midnight`: o escuro agrada ou pesa? A tocha na mão ilumina em volta? O céu com Via Láctea agrada? Pendurar uma lanterna numa cerca e ver se balança.
-9. **Corpo e câmera (1 min)**. Olhar para baixo: o corpo aparece? A inclinação da câmera ao virar incomoda? F6 desliga o corpo.
-10. **Shader (opcional)**. Apertar K: agrada? Quanto cai o FPS? Apertar K de novo desliga.
+6. **Chuva e vidro (2 min)**. Com `/weather rain`: a chuva em partículas agrada? Pôr alguns blocos de vidro e olhar as gotas. O som da chuva muda perto de folha e de pedra?
+7. **Noite (2 min)**. Com `/time set midnight`: o escuro agrada ou pesa? A tocha na mão ilumina em volta? O céu com Via Láctea agrada? Pendurar uma lanterna numa cerca e ver se balança.
+8. **Corpo e câmera (1 min)**. Olhar para baixo: o corpo aparece? A inclinação da câmera ao virar incomoda? F6 desliga o corpo.
+9. **Shader (opcional)**. Apertar K: agrada? Quanto cai o FPS? Apertar K de novo desliga.
 
 Os comandos `/weather` e `/time` precisam de mundo criado com comandos ligados.
+
+## Pack c: clima vivo, para ver
+
+O pack c é o pack a com o LocalizedWeather. O tempo deixa de ser um só para o mundo inteiro: cada região de 256 blocos tem o seu, a tempestade anda com o vento, e de fora dá para ver a cortina de chuva e o céu escuro do lado dela.
+
+- Criar uma segunda instância e usar o endereço do pack c no comando de pré-lançamento.
+- `/weather rain` e `/weather thunder` passam a valer só para a região onde o jogador está. `/localweather` diz o tempo do lugar, de onde vem o vento e onde está a tempestade mais próxima.
+- Para ver a chuva de fora: `/weather thunder`, depois andar ou voar uns 400 blocos e olhar para trás.
+- **Risco conhecido**: num teste automático com chuva, o jogo travou ao fechar o mundo, na etapa "Saving worlds". Aconteceu uma vez em cinco entradas. Usar um mundo de teste, sem nada a perder. Se travar ao sair, fechar o jogo pelo gerenciador de tarefas e avisar.
 
 ## Se algo der errado
 

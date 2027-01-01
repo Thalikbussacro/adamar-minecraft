@@ -2,6 +2,13 @@
 
 Uma entrada por decisão, da mais nova para a mais antiga.
 
+## 01/01/2027. Clima vivo volta para o pack c
+
+- **Decisão**: o LocalizedWeather sai da base e volta a ser experiência, no pack c. O pack a fica como estava antes da rodada 32.
+- **Motivo**: na rodada 32, a cena de chuva do pack a com o mod travou ao fechar o mundo. O log para em "Saving worlds" e o teste só terminou pelo limite de tempo. As outras quatro entradas no mundo com o mod (duas na rodada 31, duas na 32) fecharam bem. Uma em cinco é demais para o pack que o dono vai abrir pela primeira vez.
+- **Causa**: não achada. Pode ser o mod gravando o tempo das regiões na saída, pode ser coincidência. A rodada 33 repete a entrada no mundo três vezes no pack c e quatro no pack a para separar as duas coisas.
+- **Para o dono ver o clima vivo**: abrir o pack c numa segunda instância, num mundo de teste. `docs/JOGAR.md`, seção "Pack c".
+
 ## 01/01/2027. Clima vivo entra na base (camada c15-clima-vivo)
 
 - **Decisão**: o LocalizedWeather 1.4.3 (<https://modrinth.com/mod/localizedweather>, MIT) sai da experiência e entra na base, valendo para os packs a e b. O pack c deixa de existir. O Windy 1.1.1 (<https://modrinth.com/mod/windy>, LGPL-3.0, só no cliente), que põe partículas de vento no ar, é testado ao lado no pack w (camada `c15b-vento`) e entra na base se passar.
