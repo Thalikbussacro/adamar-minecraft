@@ -1,77 +1,35 @@
-# Sonda 5. Mundo vivo: mundo finito que dá a volta, clima, biomas, horizonte e controle do que é gerado.
-# Pedido do dono em 01/01/2027, 17h56.
+# Sonda 6. O que ficou "a sondar" na pesquisa do mundo vivo (docs/MUNDO_VIVO.md e docs/ADAPTACAO.md).
 
-## Mundo que dá a volta e clima por latitude
-busca exotic worlds
-mr exotic-worlds
-busca northbound
-mr northbound
-busca world wrap torus limited
-busca latitude temperature
-busca temperature bands
-mr natural-temperature
-busca world border size
+## Vento que se vê
+busca windy
+mr windy
+busca wind particles limite=8
+busca breezy limite=6
+busca falling leaves wind limite=6
 
-## Clima vivo: nuvem, frente de chuva, vento
-mr simple-clouds
-texto simple-clouds letras=4500
-mr localizedweather
-texto localizedweather letras=2500
-mr protomanlys-weather
-texto protomanlys-weather letras=3500
-mr weather-storms-tornadoes
-texto weather-storms-tornadoes letras=3000
-mr project-atmosphere
-texto project-atmosphere letras=2500
-mr immersive-winds
-texto immersive-winds letras=1800
-texto windy letras=1200
-cf advanced-weather
-busca weather localized clouds limite=10
-busca wind gusts limite=8
-busca storm front limite=6
-busca barometer forecast limite=6
-busca ocean currents tides limite=8
-busca humidity climate limite=8
-busca sky clouds volumetric limite=8
+## Horizonte mais rápido
+mr turbo-for-distant-horizons
+texto turbo-for-distant-horizons letras=2500
+busca bye pregen limite=6
+busca generator accelerator limite=6
+cf bye-pregen
+cf generator-accelerator
+busca chunk generation faster limite=8
 
-## Biomas realistas, corte e transição
-mr terralith
-mr regions-unexplored
-mr biomes-o-plenty
-mr natures-spirit
-mr oh-the-biomes-weve-gone
-mr terrablender
-mr geophilic
-mr dynamictrees
-busca biome blacklist remove limite=8
-busca biome replace disable limite=8
-busca realistic biomes limite=10
-busca steppe prairie grassland limite=8
-busca vegetation overhaul limite=8
+## Mar: corrente, maré, onda
+busca tide limite=6
+busca ocean waves limite=8
+busca boat drift current limite=6
+busca sailing wind boat limite=8
 
-## Horizonte desde o início
-mr distanthorizons
-mr chunksmith
-texto chunksmith letras=5000
-busca distant horizons limite=10
-busca lod pregeneration limite=6
+## Biomas e vegetação
+mr expanded-ecosphere
+texto geophilic letras=2500
+texto regions-unexplored letras=1500
+busca biome transition blend limite=6
 
-## Controle do que é gerado: estruturas, saque, receitas, monstros
-mr structurify
-texto structurify letras=2600
-mr lithostitched
-texto lithostitched letras=2000
-mr open-loader
-mr paxi
-mr global-packs
-mr lootjs
-mr in-control
-mr bad-mobs
-busca structure config disable spacing limite=8
-busca datapack global loader limite=6
-busca mob spawn control limite=6
-
-## Ruínas, só para catálogo (ficam para depois)
-busca ruins limite=12
-busca abandoned ancient structures limite=8
+## Controle por script e por dados
+mr kubejs
+mr yungs-api
+busca datapack loader global limite=6
+texto in-control letras=1500
