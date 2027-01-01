@@ -2,12 +2,22 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 31. 01/01/2027 18:25
+
+- **Direção nova do dono** (17h56): os mods citados eram exemplos. Mobs, armas e estruturas ficam para depois, porque vão precisar ser adaptados ao cenário. Foco em terreno, chunks e horizonte desde o início, biomas realistas com lista de corte, clima vivo e mundo finito que dá a volta, com polos frios e meio quente.
+- **Sonda 5**: mundo que dá a volta, clima, biomas, horizonte e controle do que é gerado. O resultado vai para `docs/MUNDO_VIVO.md`.
+- **Experiência do mundo redondo, pack m**: o pack a com o Exotic Worlds, num toro de 3.072 blocos de lado. O teste gera e mede o mundo inteiro, para ver a emenda e as faixas de clima.
+- **Experiência do clima vivo, pack c**: o pack a com o LocalizedWeather (tempo por zona, tempestade que anda com o vento).
+- **Teste de servidor**: aceita datapack que precisa existir antes da criação do mundo (`packs/<pack>/datapacks-do-mundo/`) e ajustes por pack no teste de mundo (`packs/<pack>/teste-de-mundo.env`).
+- **Resultado**: aguardando.
+
 ## Rodada 30. 01/01/2027 17:44
 
 - **Entrou**: camada `c13-folhas` no pack base (Rustling Leaves): folhas com física, que caem de cada árvore, juntam no chão, boiam na água e voam com a rajada. As folhas do Particular foram desligadas, para não cair folha em dobro.
 - **Fluxo**: mudança em `comum/` e em `presets/` passa a abrir rodada. Antes só abria junto com outra mudança.
 - **Cena nova**: `folhas`, com quatro árvores num tablado. Roda no pack base, que entra no mundo mais rápido.
-- **Resultado**: aguardando.
+- **Resultado**: passou nos testes que fecharam antes da rodada seguinte. Servidor e clientes dos packs a e base abriram com o Rustling Leaves. O pack a está com 31 mods no servidor e 51 arquivos no cliente de teste.
+  - O Rustling Leaves traz testes próprios dentro do arquivo do mod, e o jogo de teste rodou todos: aparecem na foto como estruturas de teste com feixe verde, que é o sinal de teste aprovado.
 
 ## Rodada 29. 01/01/2027 17:32
 

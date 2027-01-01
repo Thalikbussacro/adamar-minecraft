@@ -50,6 +50,12 @@ if [[ "$NOME" == mundo-* ]]; then
   . "$RAIZ/camadas/mundo.env"
   RAIO="${RAIO_PEDIDO:-$RAIO}"
   LIMITE_PREGERACAO_S="${LIMITE_PREGERACAO_PEDIDO:-$LIMITE_PREGERACAO_S}"
+  # Ajustes do pack para o teste de mundo: raio, centro e limite (packs/<pack>/teste-de-mundo.env).
+  CENTRO=""
+  if [ -f "$PASTA_PACK/teste-de-mundo.env" ]; then
+    # shellcheck disable=SC1091
+    . "$PASTA_PACK/teste-de-mundo.env"
+  fi
 fi
 
 mapa_py() {
@@ -85,8 +91,16 @@ else
     grep -v -E '^\s*(#|$)' "$PASTA_PACK/servidor.env" > "$TMP/servidor.env"
     ENV_PACK=(--env-file "$TMP/servidor.env")
   fi
+  # Datapack que precisa estar no mundo antes da criação (forma do mundo, por exemplo):
+  # a imagem copia o que estiver em /datapacks para a pasta datapacks do mundo novo.
+  VOL_DATAPACKS=()
+  if [ -d "$PASTA_PACK/datapacks-do-mundo" ]; then
+    rm -rf "$TMP/datapacks" && cp -r "$PASTA_PACK/datapacks-do-mundo" "$TMP/datapacks" && chmod -R a+rX "$TMP/datapacks"
+    lista="$(cd "$TMP/datapacks" && ls -1 | sed 's#^#/datapacks/#' | paste -sd, -)"
+    VOL_DATAPACKS=(-v "$TMP/datapacks:/datapacks:ro" -e "DATAPACKS=$lista")
+  fi
   docker rm -f adamar >/dev/null 2>&1 || true
-  docker run -d --name adamar --network host "${ENV_PACK[@]}" \
+  docker run -d --name adamar --network host "${ENV_PACK[@]}" "${VOL_DATAPACKS[@]}" \
     -e EULA=TRUE -e TYPE=NEOFORGE -e VERSION="$MC" -e NEOFORGE_VERSION="$NEO" \
     -e PACKWIZ_URL="http://127.0.0.1:8099/pack.toml" \
     -e MEMORY=8G -e MAX_TICK_TIME=-1 -e SERVER_PORT=25565 \
@@ -107,7 +121,12 @@ else
 
   if [ "$estado" = ok ] && [ "$MUNDO" = 1 ]; then
     {
-      echo "> cs spawn";        console cs spawn
+      if [ -n "${CENTRO:-}" ]; then
+        # shellcheck disable=SC2086
+        { echo "> cs center $CENTRO"; console cs center $CENTRO; }
+      else
+        echo "> cs spawn";      console cs spawn
+      fi
       echo "> cs shape square"; console cs shape square
       echo "> cs radius $RAIO"; console cs radius "$RAIO"
       echo "> cs start";        console cs start

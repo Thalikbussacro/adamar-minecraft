@@ -1,0 +1,13 @@
+name = "ItemPhysic"
+filename = "ItemPhysic_NEOFORGE_v1.8.19_mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/aT8BzaOj/versions/abg42dgH/ItemPhysic_NEOFORGE_v1.8.19_mc1.21.1.jar"
+hash-format = "sha512"
+hash = "18fe8296ec1e0f39ea1f04bc3d75d7f9cb7aea2b07a0ec6128bf6a3619f716e2ec4fddb068b2d2ecfc3f1b299967cde4ff452c5c7c8446ad0edc9589c08efaee"
+
+[update]
+[update.modrinth]
+mod-id = "aT8BzaOj"
+version = "abg42dgH"

@@ -6,8 +6,11 @@
 # Com o Streams Reflowing, cada teste do pack a leva de 6 a 10 minutos. Cenas disponíveis: noite, chuva, neve, bichos, corpo, folhas.
 a servidor
 a cliente
-a cliente-noite
-a cliente-chuva
 base servidor
-base cliente
-base cliente-folhas
+# Experiência do mundo redondo: o planeta inteiro de um toro de 3.072 blocos, gerado e medido.
+m mundo-11
+m cliente
+# Experiência do clima vivo.
+c servidor
+c cliente-chuva
+c cliente-noite

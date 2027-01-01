@@ -1,0 +1,5 @@
+# Camada 14, em experiência no pack m: mundo de tamanho fixo que dá a volta (Exotic Worlds).
+# Pedido do dono em 01/01/2027: mundo limitado, em que andar para frente leva ao outro lado, com polos frios.
+# O autor do mod declara suporte ao UltraTerraForged, ao Distant Horizons e, em parte, ao Streams Reflowing.
+# A forma do mundo é escolhida na criação e não pode ser trocada depois.
+mr exotic-worlds

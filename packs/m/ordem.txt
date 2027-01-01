@@ -1,0 +1,3 @@
+# Experiência: o pack a num mundo de tamanho fixo que dá a volta (Exotic Worlds).
+@a
+c14-mundo-redondo

@@ -1,0 +1,13 @@
+name = "Ruínas de Adamar, experiência do clima vivo"
+author = "Thalik"
+version = "0.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b3c01ea4802a98c8b8544255a5092ff96c2b737ac61682c4b18115cc2e22661b"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"

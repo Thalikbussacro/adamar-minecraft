@@ -1,0 +1,5 @@
+# Camada 15, em experiência no pack c: tempo que acontece num lugar (LocalizedWeather).
+# Pedido do dono em 01/01/2027: ver a chuva chegando, a nuvem se formando, o vento.
+# Zonas de 256 blocos com tempo próprio, tempestade que anda com o vento, cortina de chuva vista de longe,
+# céu que escurece para o lado da tempestade, trovão que vem da direção dela.
+mr localizedweather
