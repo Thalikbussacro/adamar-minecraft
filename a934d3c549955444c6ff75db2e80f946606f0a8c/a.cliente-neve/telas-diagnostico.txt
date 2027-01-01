@@ -1,0 +1,32 @@
+== diário
+20:04:43 começo. import: /usr/bin/import
+20:05:01 tela virtual achada na volta 9: tela=:99 auth=/tmp/xvfb-run.d5QBbN/Xauthority | 3406 Xvfb :99 -screen 0 1920x1080x24 +extension GLX +render -noreset -nolisten tcp -auth /tmp/xvfb-run.d5QBbN/Xauthority
+== erros do import (fim)
+convert: geometry does not contain image `-' @ warning/attribute.c/GetImageBoundingBox/554.
+convert: geometry does not contain image `-' @ warning/attribute.c/GetImageBoundingBox/554.
+convert: geometry does not contain image `-' @ warning/attribute.c/GetImageBoundingBox/554.
+convert: geometry does not contain image `-' @ warning/attribute.c/GetImageBoundingBox/554.
+X connection to :99 broken (explicit kill or server shutdown).
+convert: improper image header `/tmp/magick-9blxi2H7WT_Z2GSgdjF6ElEUOI7zOzkC' @ error/png.c/ReadPNGImage/3953.
+convert: no images defined `/home/runner/work/adamar-minecraft/adamar-minecraft/saida/telas/0062.jpg' @ error/deprecate.c/ConvertImageCommand/3366.
+== saída do fotógrafo
+== instalação do ImageMagick (fim)
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+== arquivos na pasta de fotos
+total 636
+drwxr-xr-x 2 runner runner  4096 Jan  1 20:07 .
+drwxr-xr-x 5 runner runner  4096 Jan  1 20:07 ..
+-rw-r--r-- 1 runner runner   160 Jan  1 20:05 0009.jpg
+-rw-r--r-- 1 runner runner   160 Jan  1 20:05 0010.jpg
+-rw-r--r-- 1 runner runner   160 Jan  1 20:05 0011.jpg
+-rw-r--r-- 1 runner runner   160 Jan  1 20:05 0012.jpg
+-rw-r--r-- 1 runner runner 19223 Jan  1 20:05 0013.jpg
+-rw-r--r-- 1 runner runner 16651 Jan  1 20:05 0014.jpg
+-rw-r--r-- 1 runner runner 17540 Jan  1 20:05 0015.jpg
+-rw-r--r-- 1 runner runner 17547 Jan  1 20:05 0016.jpg
+-rw-r--r-- 1 runner runner 22913 Jan  1 20:05 0017.jpg
