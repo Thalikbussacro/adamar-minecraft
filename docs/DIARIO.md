@@ -2,6 +2,13 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Régua 6. 01/01/2027 14:00
+
+- **Ramo**: `main`.
+- **Pedido**: pack a, seeds 11 a 20 de `camadas/seeds-validacao.txt`, raio de 1.536. Dez mundos novos.
+- **Objetivo**: saber se o preset do projeto é bom em seeds que não foram vistas na afinação. É o passo 9 da etapa 2 do plano.
+- **Resultado**: aguardando.
+
 ## Rodada 16. 01/01/2027 13:54
 
 - **Ramo**: `main`.
@@ -9,7 +16,7 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
   - Pré-geração de entrada com raio de 1.024 blocos, para a primeira entrada não demorar.
   - Dez seeds de validação em `camadas/seeds-validacao.txt`.
 - **Teste desta rodada**: servidor e cliente dos três packs.
-- **Resultado**: aguardando.
+- **Resultado**: os seis testes passaram, com 0 erros. O servidor do pack a criou o `server-preset.json` com leito 20, vale 56, corte 80 e nenhum continente pulado.
 
 ## Régua 5. 01/01/2027 13:14
 

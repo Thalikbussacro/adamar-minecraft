@@ -1,7 +1,7 @@
 # Pedido de régua de mundo. Cada mudança neste arquivo, enviada ao ramo main, roda a régua inteira.
-# packs: quais packs comparar. seeds: números de camadas/seeds.txt.
+# packs: quais packs comparar. seeds: números de camadas/seeds*.txt.
 # raio: blocos em volta do ponto de nascimento. A área medida é um quadrado de 2 x raio de lado.
-packs: a a4 a5 a6 a7
-seeds: 1 2 3 4 5 6
+packs: a
+seeds: 11 12 13 14 15 16 17 18 19 20
 raio: 1536
-nota: régua 5, segunda afinação dos rios. a é a fábrica, a4 rio largo com corte raso, a5 rio largo com corte de 64, a6 rio grande com corte de 80, a7 rio largo com corte de fábrica. De a4 em diante, sem continente pulado
+nota: régua 6, validação do preset do projeto (pack a) com dez seeds novas, que não entraram na afinação
