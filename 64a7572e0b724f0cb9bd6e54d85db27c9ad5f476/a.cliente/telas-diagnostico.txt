@@ -1,0 +1,26 @@
+== diário
+19:27:14 começo. import: /usr/bin/import
+19:27:42 tela virtual achada na volta 7: tela=:99 auth=/tmp/xvfb-run.94632g/Xauthority | 3419 Xvfb :99 -screen 0 1920x1080x24 +extension GLX +render -noreset -nolisten tcp -auth /tmp/xvfb-run.94632g/Xauthority
+== erros do import (fim)
+import: unrecognized option `-fuzz' @ error/import.c/ImportImageCommand/822.
+import: unrecognized option `-fuzz' @ error/import.c/ImportImageCommand/822.
+import: unrecognized option `-fuzz' @ error/import.c/ImportImageCommand/822.
+import: unrecognized option `-fuzz' @ error/import.c/ImportImageCommand/822.
+import: unrecognized option `-fuzz' @ error/import.c/ImportImageCommand/822.
+import: unrecognized option `-fuzz' @ error/import.c/ImportImageCommand/822.
+import: unrecognized option `-fuzz' @ error/import.c/ImportImageCommand/822.
+import: unrecognized option `-fuzz' @ error/import.c/ImportImageCommand/822.
+== saída do fotógrafo
+== instalação do ImageMagick (fim)
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+== arquivos na pasta de fotos
+total 16
+drwxr-xr-x 2 runner runner 4096 Jan  1 19:27 .
+drwxr-xr-x 5 runner runner 4096 Jan  1 19:29 ..
+-rw-r--r-- 1 runner runner  252 Jan  1 19:27 diario.txt
+-rw-r--r-- 1 runner runner 2233 Jan  1 19:29 erros.txt
