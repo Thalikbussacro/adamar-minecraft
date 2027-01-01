@@ -1,0 +1,22 @@
+{
+  "pack": "b",
+  "teste": "b.mundo-7",
+  "seed_n": "7",
+  "seed": "3175520986447038219",
+  "raio": 1536,
+  "centro": [
+    96,
+    -528
+  ],
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.269",
+  "pregeracao": "ok",
+  "espera_s": 2833,
+  "regiao_mb": 428,
+  "carga_s": 11.869,
+  "chunks": 37249,
+  "chunks_novos": 37200,
+  "tarefa_s": 2824,
+  "chunks_por_segundo": 13.2,
+  "erros_no_log": 0
+}

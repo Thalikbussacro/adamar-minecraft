@@ -1,0 +1,306 @@
+{
+  "titulo": "Pack a, seed 9",
+  "versao_da_analise": 3,
+  "area_blocos": 9437184,
+  "chunks": 36864,
+  "lado_x": 3072,
+  "lado_z": 3072,
+  "centro": [
+    240,
+    256
+  ],
+  "min_y": -64,
+  "altura_do_mundo": 576,
+  "nivel_do_mar": 62,
+  "agua_pct": 4.4,
+  "mar_pct": 3.1,
+  "agua_doce_pct": 1.04,
+  "agua_acima_do_mar_pct": 0.95,
+  "rio": {
+    "comprimento": 1756,
+    "reta": 1427,
+    "desnivel": 3,
+    "largura_mediana": 16,
+    "no_bioma_de_rio_pct": 80,
+    "continua_fora_da_area": true,
+    "de": [
+      -1295,
+      123
+    ],
+    "ate": [
+      -451,
+      1274
+    ]
+  },
+  "cursos": [
+    {
+      "comprimento": 1756,
+      "reta": 1427,
+      "desnivel": 3,
+      "largura_mediana": 16,
+      "no_bioma_de_rio_pct": 80,
+      "continua_fora_da_area": true,
+      "de": [
+        -1295,
+        123
+      ],
+      "ate": [
+        -451,
+        1274
+      ]
+    },
+    {
+      "comprimento": 1503,
+      "reta": 667,
+      "desnivel": 21,
+      "largura_mediana": 3,
+      "no_bioma_de_rio_pct": 56,
+      "continua_fora_da_area": false,
+      "de": [
+        -4,
+        45
+      ],
+      "ate": [
+        644,
+        -113
+      ]
+    },
+    {
+      "comprimento": 392,
+      "reta": 342,
+      "desnivel": 6,
+      "largura_mediana": 11,
+      "no_bioma_de_rio_pct": 46,
+      "continua_fora_da_area": true,
+      "de": [
+        1536,
+        1004
+      ],
+      "ate": [
+        1774,
+        758
+      ]
+    },
+    {
+      "comprimento": 345,
+      "reta": 311,
+      "desnivel": 0,
+      "largura_mediana": 9,
+      "no_bioma_de_rio_pct": 79,
+      "continua_fora_da_area": true,
+      "de": [
+        -387,
+        1544
+      ],
+      "ate": [
+        -196,
+        1790
+      ]
+    },
+    {
+      "comprimento": 247,
+      "reta": 231,
+      "desnivel": 0,
+      "largura_mediana": 15,
+      "no_bioma_de_rio_pct": 87,
+      "continua_fora_da_area": false,
+      "de": [
+        783,
+        -920
+      ],
+      "ate": [
+        1014,
+        -910
+      ]
+    },
+    {
+      "comprimento": 226,
+      "reta": 207,
+      "desnivel": 0,
+      "largura_mediana": 26,
+      "no_bioma_de_rio_pct": 72,
+      "continua_fora_da_area": false,
+      "de": [
+        202,
+        -883
+      ],
+      "ate": [
+        381,
+        -779
+      ]
+    },
+    {
+      "comprimento": 121,
+      "reta": 108,
+      "desnivel": 0,
+      "largura_mediana": 10,
+      "no_bioma_de_rio_pct": 85,
+      "continua_fora_da_area": false,
+      "de": [
+        92,
+        -921
+      ],
+      "ate": [
+        -12,
+        -893
+      ]
+    },
+    {
+      "comprimento": 117,
+      "reta": 109,
+      "desnivel": 12,
+      "largura_mediana": 3,
+      "no_bioma_de_rio_pct": 32,
+      "continua_fora_da_area": false,
+      "de": [
+        1348,
+        -1070
+      ],
+      "ate": [
+        1250,
+        -1023
+      ]
+    }
+  ],
+  "cursos_acima_de_1000": 2,
+  "cursos_acima_de_3000": 0,
+  "bioma_de_rio_pct": 0.8,
+  "maior_bioma_de_rio_blocos": 2517,
+  "terra_plana_pct": 49.7,
+  "maior_area_plana_blocos": 3314,
+  "campo_pct_da_terra": 36.2,
+  "maior_campo_plano_blocos": 1476,
+  "campos_acima_de_1500": 0,
+  "linha_de_campo": {
+    "pct": 87,
+    "comprimento": 1500,
+    "de": [
+      1535,
+      1440
+    ],
+    "ate": [
+      64,
+      1733
+    ]
+  },
+  "travessia": {
+    "quantas": 96,
+    "comprimento": 2000,
+    "ok_pct": 30,
+    "paredoes_mediana_por_1000": 5.0,
+    "com_muito_paredao_pct": 67,
+    "com_agua_larga_pct": 4
+  },
+  "altura_min": 15,
+  "altura_media": 101.3,
+  "altura_max": 207,
+  "altura_p95": 150,
+  "estruturas": {
+    "contagem": {
+      "mina abandonada": 149,
+      "câmaras de desafio": 25,
+      "portal em ruínas": 25,
+      "vila": 15,
+      "cidade ancestral": 10,
+      "iglu": 10,
+      "pirâmide do deserto": 6,
+      "ruína submersa": 5,
+      "ruínas de trilha": 4,
+      "naufrágio": 3,
+      "posto de saqueadores": 2
+    },
+    "vilas": 15,
+    "casas": 206,
+    "casas_fora_do_chao_pct": 1,
+    "casas_sobre_agua_pct": 0,
+    "desvio_mediano": 1.0,
+    "desvio_p90": 1.0
+  },
+  "metas": {
+    "rio_longo": false,
+    "campo_longo": true,
+    "travessia": false
+  },
+  "biomas": [
+    {
+      "bioma": "minecraft:desert",
+      "pct": 14.4,
+      "cor": "#e6d28c"
+    },
+    {
+      "bioma": "minecraft:snowy_plains",
+      "pct": 12.9,
+      "cor": "#f0f6f6"
+    },
+    {
+      "bioma": "minecraft:savanna",
+      "pct": 12.9,
+      "cor": "#b4aa50"
+    },
+    {
+      "bioma": "minecraft:badlands",
+      "pct": 8.3,
+      "cor": "#c86e32"
+    },
+    {
+      "bioma": "minecraft:forest",
+      "pct": 6.6,
+      "cor": "#3c8232"
+    },
+    {
+      "bioma": "minecraft:snowy_taiga",
+      "pct": 5.8,
+      "cor": "#96b4aa"
+    },
+    {
+      "bioma": "minecraft:wooded_badlands",
+      "pct": 5.4,
+      "cor": "#b48246"
+    },
+    {
+      "bioma": "minecraft:plains",
+      "pct": 5.1,
+      "cor": "#96c85a"
+    },
+    {
+      "bioma": "minecraft:frozen_ocean",
+      "pct": 4.1,
+      "cor": "#96aadc"
+    },
+    {
+      "bioma": "minecraft:taiga",
+      "pct": 3.8,
+      "cor": "#326450"
+    },
+    {
+      "bioma": "minecraft:grove",
+      "pct": 3.2,
+      "cor": "#bed2c8"
+    },
+    {
+      "bioma": "minecraft:old_growth_pine_taiga",
+      "pct": 2.5,
+      "cor": "#3c6046"
+    }
+  ],
+  "blocos_sem_cor": {
+    "minecraft:rail": 186,
+    "minecraft:azalea": 60,
+    "minecraft:flowering_azalea": 30,
+    "minecraft:iron_bars": 9,
+    "minecraft:potted_cactus": 9,
+    "minecraft:gold_block": 3,
+    "minecraft:diorite_wall": 3,
+    "minecraft:jack_o_lantern": 3,
+    "minecraft:crying_obsidian": 2,
+    "minecraft:ladder": 1,
+    "minecraft:suspicious_gravel": 1
+  },
+  "blocos_contados_como_agua": {
+    "minecraft:water": 231994,
+    "minecraft:ice": 182566,
+    "minecraft:tall_seagrass": 1016,
+    "minecraft:seagrass": 1006,
+    "minecraft:bubble_column": 30
+  }
+}
