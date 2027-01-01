@@ -5,9 +5,10 @@
 # A comparação completa de geradores não fica aqui: é a régua, pedida em regua/pedido.txt.
 a servidor
 a cliente
-a cliente-dia
 a cliente-noite
 a cliente-chuva
 a cliente-neve
 a cliente-bichos
+a cliente-corpo
+a8 cliente
 base servidor

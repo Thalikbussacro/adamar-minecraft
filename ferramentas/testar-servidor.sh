@@ -140,6 +140,8 @@ else
     mkdir -p "$SAIDA/anexos/servidor"
     grep -v -E '^\s*(#|$)' "$PASTA_PACK/copiar-do-servidor.txt" | while read -r caminho; do
       if [ "$caminho" = config ]; then
+        # No teste de mundo da régua a pasta não entra: são muitos mundos e a configuração é a mesma.
+        [ "$MUNDO" = 1 ] && continue
         # A pasta inteira entra filtrada: só arquivos de texto pequenos.
         rm -rf "$TMP/config-do-servidor"
         docker cp "adamar:/data/config" "$TMP/config-do-servidor" >/dev/null 2>&1 || true

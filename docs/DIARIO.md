@@ -2,11 +2,21 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 27. 01/01/2027 17:10
+
+- **Cenas**: sai a de dia, entra a do corpo em primeira pessoa, e a dos bichos vai para um tablado.
+- **Teste novo**: cliente do pack a8, para ver se o jogo entra num mundo com o Streams Reflowing e em quanto tempo.
+- **Resultado**: aguardando.
+
 ## Rodada 26. 01/01/2027 17:00
 
 - **Correção**: linha `version:3955` nas opções de fábrica, para as teclas e o pacote de animação valerem.
 - **Entrou**: camada `c12-shader` no pack base (Iris e o shader Complementary Reimagined), com o shader desligado de fábrica. A tecla K liga.
-- **Resultado**: aguardando.
+- **Resultado**: passou. Servidor dos packs a e base e os seis clientes de teste abriram. O pack a está com 29 mods no servidor e 49 arquivos no cliente de teste.
+  - **As opções de fábrica agora carregam**: o erro "Failed to load options" sumiu do log, e o chat escondido pedido nas cenas passou a valer, o que só acontece com o arquivo lido.
+  - **O Iris 1.8.14 aceita o Sodium 0.8.15** do pack. O jogo abre com o shader desligado.
+  - Fotos boas das cenas de noite, chuva e neve. A cena de dia não mostra terreno distante, porque o jogo de teste sai antes de desenhar os chunks de longe: foi retirada. A cena dos bichos ficou dentro de um barranco escuro: passa a usar um tablado no alto.
+  - **Primeiro mundo da régua 7** (pack a8, seed 16): 21,4 chunks por segundo na pré-geração, contra 22,9 do pack a. Água doce sobe de 3,5% para 5,5% da área. O maior curso passa de 4.068 para 4.666 blocos. Relevo, campo e rios grandes ficam iguais.
 
 ## Rodada 25. 01/01/2027 16:56
 

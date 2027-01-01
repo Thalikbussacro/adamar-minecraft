@@ -1,14 +1,12 @@
-# Bichos de perto, de dia: conferir o pacote de animação (Fresh Animations) sobre os modelos do jogo.
-fillbiome ~-24 ~-8 ~-24 ~24 ~24 ~24 minecraft:plains
+# Bichos de perto, de dia, num tablado acima do terreno: conferir o pacote de animação (Fresh Animations).
 time set 3000
 weather clear
-fill ~-7 ~-1 ~-2 ~7 ~-1 ~11 minecraft:grass_block
-fill ~-7 ~ ~-2 ~7 ~8 ~11 minecraft:air
-summon minecraft:cow ~-3 ~ ~5
-summon minecraft:sheep ~-1 ~ ~6
-summon minecraft:pig ~1 ~ ~5
-summon minecraft:chicken ~0 ~ ~4
-summon minecraft:horse ~3 ~ ~6
-summon minecraft:fox ~-2 ~ ~4
-summon minecraft:wolf ~2 ~ ~4
-tp @s ~ ~ ~ 0 6
+fill ~-7 ~40 ~-2 ~7 ~40 ~11 minecraft:grass_block
+summon minecraft:cow ~-3 ~41 ~5
+summon minecraft:sheep ~-1 ~41 ~6
+summon minecraft:pig ~1 ~41 ~5
+summon minecraft:chicken ~0 ~41 ~4
+summon minecraft:horse ~3 ~41 ~7
+summon minecraft:fox ~-2 ~41 ~4
+summon minecraft:wolf ~2 ~41 ~4
+tp @s ~ ~41 ~ 0 8
