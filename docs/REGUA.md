@@ -65,7 +65,8 @@ São escolhas de medição, ajustáveis em `ferramentas/mapa.py`. Mudar uma dela
 | 01/01/2027 | `f65825d` | Régua 1. Dez seeds, três packs, raio de 1.536, geradores na configuração de fábrica | Trinta mundos gerados e medidos. Serviu para achar dois defeitos da medição (mar fora de bioma de oceano, rio que subia por um afluente). Números substituídos pela régua 2 |
 | 01/01/2027 | `2954b0b` | Régua 2. Mesmos mundos, medição corrigida | Medição refeita em 5 minutos com os mundos guardados. Onze relatórios não foram publicados, por disputa no ramo. Substituída pela régua 3 |
 | 01/01/2027 | `645658e` | Régua 3. Mesmos mundos, mesma medição, publicação num envio só | Vale este resultado. Resumo abaixo |
-| 01/01/2027 | a preencher | Régua 4. Afinação dos rios do UltraTerraForged: a (fábrica), a2, a3 e a4, seis seeds | Em andamento |
+| 01/01/2027 | `54042e1` | Régua 4. Afinação dos rios do UltraTerraForged: a (fábrica), a2, a3 e a4, seis seeds | O rio alargou (16, 23, 36 de largura), mas com corte raso a água passou a subir com o terreno, e o maior curso sem subir caiu de 2.287 para 1.340 e 906. Sem continente pulado, o nascimento no oceano sumiu. Detalhe em `presets/LEIAME.md` |
+| 01/01/2027 | a preencher | Régua 5. Segunda afinação: a, a4, a5, a6 e a7, seis seeds | Em andamento |
 
 ## Resultado da régua 3
 

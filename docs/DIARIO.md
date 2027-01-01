@@ -2,6 +2,13 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Régua 5. 01/01/2027 13:14
+
+- **Ramo**: `main`.
+- **Pedido**: packs a, a4, a5, a6 e a7, seeds 1 a 6, raio de 1.536. Os mundos de a e a4 estão guardados. São dezoito mundos novos.
+- **Objetivo**: rio largo sem perder o curso contínuo, com corte fundo e vale largo.
+- **Resultado**: aguardando.
+
 ## Rodada 15. 01/01/2027 13:10
 
 - **Ramo**: `main`.
@@ -10,7 +17,7 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
   - `a6`: leito 20, vale 56, corte de até 80 blocos, o limite do gerador.
   - `a7`: leito 16, vale 44, corte de fábrica (32), para separar o efeito da largura.
 - **Teste desta rodada**: servidor do `a5`.
-- **Resultado**: aguardando.
+- **Resultado**: passou, com 0 erros.
 
 ## Rodada 14. 01/01/2027 12:34
 
