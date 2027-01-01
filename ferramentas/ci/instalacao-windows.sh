@@ -57,7 +57,7 @@ for P in $PACKS; do
 Fim da primeira instalação:
 
 \`\`\`
-$(tail -12 "$SAIDA/instalacao-$P-1.log" | cut -c1-220)
+$(tail -40 "$SAIDA/instalacao-$P-1.log" | cut -c1-260)
 \`\`\`
 
 Segunda abertura:

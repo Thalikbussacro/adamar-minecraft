@@ -30,13 +30,64 @@ jobs:
       run:
         shell: bash
     steps:
-      - uses: actions/checkout@v7
+      - name: baixa o repositório
+        id: baixar
+        continue-on-error: true
+        uses: actions/checkout@v7
+      # Se o repositório não baixar no Windows (nome de arquivo que o sistema recusa, por exemplo),
+      # o motivo vai para o relatório em vez de sumir.
+      - name: diagnóstico se o repositório não baixou
+        if: steps.baixar.outcome != 'success'
+        run: |
+          mkdir -p saida
+          {
+            echo "# Instalação em Windows pelo endereço público"
+            echo
+            echo "- Resultado: FALHA (o repositório não baixou no Windows, etapa terminou como ${{ steps.baixar.outcome }})"
+            echo
+            echo "Saída de uma cópia feita à mão:"
+            echo
+            echo '```'
+            git clone --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" copia-de-teste 2>&1 | tail -40 | cut -c1-300
+            echo '```'
+          } > saida/instalacao.md
       - uses: actions/setup-java@v6
+        if: steps.baixar.outcome == 'success'
         with:
           distribution: temurin
           java-version: "21"
       - name: instala pelo endereço público
+        if: steps.baixar.outcome == 'success'
         run: ferramentas/ci/instalacao-windows.sh
-      - name: publica o relatório
+      - name: entrega o relatório
         if: always()
-        run: ferramentas/publicar-relatorio.sh instalacao saida/instalacao.md
+        uses: actions/upload-artifact@v7
+        with:
+          name: instalacao
+          path: saida
+          if-no-files-found: warn
+          retention-days: 3
+
+  # A publicação sai de um Linux: o ramo de relatórios é grande e não precisa ser baixado no Windows.
+  publicar:
+    needs: instalar
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: recebe o relatório
+        continue-on-error: true
+        uses: actions/download-artifact@v8
+        with:
+          name: instalacao
+          path: saida
+      - name: publica o relatório
+        run: |
+          if [ ! -s saida/instalacao.md ]; then
+            mkdir -p saida
+            printf '# Instalação em Windows pelo endereço público\n\n- Resultado: SEM RELATÓRIO. O trabalho no Windows terminou como %s antes de escrever.\n' "${{ needs.instalar.result }}" > saida/instalacao.md
+          fi
+          mkdir -p saida/anexos
+          cp saida/*.log saida/anexos/ 2>/dev/null || true
+          ferramentas/publicar-relatorio.sh instalacao saida/instalacao.md saida/anexos
+          grep -q "Resultado: OK" saida/instalacao.md
