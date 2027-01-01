@@ -106,6 +106,13 @@
     "quando": "2027-01-01",
     "versao": "3.3.17-neoforge-1.21"
   },
+  "mr exotic-worlds": {
+    "arquivos": [
+      "mods/exotic-worlds.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.7.9+mc1.21.1"
+  },
   "mr farmers-delight": {
     "arquivos": [
       "mods/farmers-delight.pw.toml"

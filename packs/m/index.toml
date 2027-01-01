@@ -107,6 +107,11 @@ hash = "b5407b55aaf6beaa5d999680e6728d3bbcc08243692820b7da69cc3ee6a31af0"
 metafile = true
 
 [[files]]
+file = "mods/exotic-worlds.pw.toml"
+hash = "431ab98ce4b8da0167adcf7c88b963569985300af4494c8f59d9d9a354b64ced"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "e0c0943a6a711cc6877a42961e7280bae20e38f0e52c1dfadca99861265b0e81"
 metafile = true
