@@ -23,6 +23,12 @@ for P in $PACKS; do
   t0=$(date +%s)
   java -jar packwiz-installer-bootstrap.jar -g -s client "$URL" > "$SAIDA/instalacao-$P-1.log" 2>&1
   rc1=$?
+  if grep -q "response code: 403" "$SAIDA/instalacao-$P-1.log"; then
+    # Limite da API do GitHub por endereço, comum nos executores. No computador do dono não acontece.
+    sleep 45
+    java -jar packwiz-installer-bootstrap.jar -g -s client "$URL" > "$SAIDA/instalacao-$P-1.log" 2>&1
+    rc1=$?
+  fi
   t1=$(( $(date +%s) - t0 ))
   t0=$(date +%s)
   java -jar packwiz-installer-bootstrap.jar -g -s client "$URL" > "$SAIDA/instalacao-$P-2.log" 2>&1
