@@ -25,6 +25,12 @@ Lidas no código do gerador (`RiverSettings` e `PresetOptions`).
 | `rivers.winding` | sim | sim ou não | Rio contorna elevação em vez de passar por cima |
 | `rivers.lakes.chance` | 0,3 | 0 a 1 | Chance de lago no curso do rio |
 
+## O que a régua 4 ensinou
+
+- Leito mais largo funciona: a largura mediana do maior rio foi de 16 (fábrica) para 23 (`a2`) e 36 (`a3`).
+- Baixar `gorgeDepth` quebra o rio. O gerador traça o rio sem olhar o relevo e, onde o terreno sobe mais que a profundidade de corte, a água sobe junto, em corredeira. Com corte de 16 ou 12, o maior curso em que a água nunca sobe caiu de 2.287 para 1.340 e 906 blocos. Rio "normal" pede corte fundo e vale largo, e não corte raso.
+- `continentSkipping` em zero tirou o nascimento no meio do oceano: nenhuma das seis seeds ficou com mais da metade da área em mar.
+
 ## Nascimento no meio do oceano
 
 Com `world.continent.continentSkipping` acima de zero, parte dos continentes é pulada e vira oceano. O ponto de nascimento é procurado no centro do continente mais perto da origem, mesmo que esse continente tenha sido pulado. Foi o que aconteceu na seed 3 da régua 3 (problema 10). A variante `a4` testa o valor zero.

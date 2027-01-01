@@ -1,0 +1,8 @@
+name = "ultraterraforged"
+filename = "ultraterraforged-1.0.5+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Pandaismyname1/ultraterraforged/releases/download/1.0.5%2B1.21.1/ultraterraforged-1.0.5%2B1.21.1-neoforge.jar"
+hash-format = "sha256"
+hash = "7ba05ecf1c502fe95751c3ff24f597f5f86689dbb137777cde8e53fb7fe236dd"

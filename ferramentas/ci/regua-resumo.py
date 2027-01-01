@@ -42,6 +42,12 @@ def pedido():
     return r
 
 
+def sem_acento(texto):
+    """A fonte padrão do Pillow não traz letra acentuada: os rótulos das imagens saem sem acento."""
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", texto) if unicodedata.category(c) != "Mn")
+
+
 def descricao(pack):
     arq = RAIZ / "packs" / pack / "descricao.txt"
     return arq.read_text(encoding="utf-8").strip() if arq.exists() else pack
@@ -288,7 +294,7 @@ def main():
     fig = Image.new("RGB", (larg, alt), (24, 24, 28))
     d = ImageDraw.Draw(fig)
     for j, p in enumerate(packs):
-        d.text((60 + j * (lado + margem) + 6, 6), f"{p}: {descricao(p)}"[:34], fill=(255, 255, 255), font=fonte)
+        d.text((60 + j * (lado + margem) + 6, 6), sem_acento(f"{p}: {descricao(p)}")[:34], fill=(255, 255, 255), font=fonte)
     for i, s in enumerate(seeds):
         y = topo + i * (lado + margem)
         d.text((8, y + lado // 2 - 12), f"S{s}", fill=(255, 255, 255), font=fonte)

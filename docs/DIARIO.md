@@ -2,6 +2,16 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 15. 01/01/2027 13:10
+
+- **Ramo**: `main`.
+- **Entrou**: nenhum mod. Três variações novas de rio, todas sem continente pulado.
+  - `a5`: leito 16, vale 44, corte de até 64 blocos.
+  - `a6`: leito 20, vale 56, corte de até 80 blocos, o limite do gerador.
+  - `a7`: leito 16, vale 44, corte de fábrica (32), para separar o efeito da largura.
+- **Teste desta rodada**: servidor do `a5`.
+- **Resultado**: aguardando.
+
 ## Rodada 14. 01/01/2027 12:34
 
 - **Ramo**: `main`. Roda junto com a régua 4.
@@ -28,7 +38,11 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
 - **Ramo**: `main`.
 - **Pedido**: packs a, a2, a3 e a4, seeds 1 a 6, raio de 1.536. Os seis mundos do pack a já estão guardados. São dezoito mundos novos.
 - **Objetivo**: escolher a configuração de rio do UltraTerraForged que dê riacho, rio médio e rio largo, como o dono pediu.
-- **Resultado**: aguardando.
+- **Resultado**: os 24 mundos foram medidos.
+  - A largura mediana do maior rio subiu de 16 (fábrica) para 23 no `a2` e 36 no `a3`.
+  - O maior curso em que a água nunca sobe caiu: 2.287 na fábrica, 1.340 no `a2`, 906 no `a3`. A causa está no código do gerador: com corte raso, onde o terreno sobe a água sobe junto.
+  - No `a4`, sem continente pulado, nenhuma seed nasceu no meio do oceano.
+- **Correção**: régua 5, com corte fundo e vale largo no lugar do corte raso, e sem continente pulado.
 
 ## Rodada 11. 01/01/2027 12:20
 
