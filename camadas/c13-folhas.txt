@@ -1,0 +1,6 @@
+# Camada 13: folhas com física. Ambientação pedida pelo dono em 01/01/2027.
+# Cada árvore solta a própria folha, que cai, junta no chão, boia na água e voa com a rajada.
+# Com o Serene Seasons, flor de cerejeira cai na primavera e folha no outono.
+# Roda no cliente. No servidor é opcional.
+# As folhas do Particular ficam desligadas em comum/config/particular-common.toml, para não cair folha em dobro.
+mr rustling-leaves

@@ -103,6 +103,8 @@ Leitura:
 - Numa seed, a 20, o maior curso contínuo caiu de 4.844 para 3.756 blocos. Segue acima da meta.
 - **O custo é tempo.** A criação do mundo passa de menos de um minuto para 4 a 8 minutos no executor, e a pré-geração fica cerca de 23% mais lenta. Num computador de jogo, NÃO TESTEI.
 
+**Travessia a pé, o critério mais fraco.** No pack a, cinco seeds ficam abaixo da meta (12, 15, 18, 19 e 20). Em quatro delas a causa é paredão: de 19% a 29% das caminhadas cruzam mais de um paredão por minuto, quase sempre a borda do vale fundo que o preset abre para o rio não subir morro. Numa, a 18, a causa é água larga (34% das caminhadas), porque o nascimento fica ao lado de um lago grande. Com o Streams Reflowing a seed 19 passa a atingir a meta. Suavizar a borda do vale pede outra rodada de afinação do preset, que espera o dono ver os rios dentro do jogo.
+
 Decisão: o mod entrou no pack a na rodada 28 (`docs/DECISOES.md`). O pack a8 deixou de existir, por ficar igual ao pack a.
 
 Imagem de comparação entregue ao dono: mapa da seed 16 sem e com o mod.
