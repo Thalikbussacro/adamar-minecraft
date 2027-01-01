@@ -1,7 +1,7 @@
 # Pedido de régua de mundo. Cada mudança neste arquivo, enviada ao ramo main, roda a régua inteira.
 # packs: quais packs comparar. seeds: números de camadas/seeds.txt.
 # raio: blocos em volta do ponto de nascimento. A área medida é um quadrado de 2 x raio de lado.
-packs: base a b
-seeds: 1 2 3 4 5 6 7 8 9 10
+packs: a a2 a3 a4
+seeds: 1 2 3 4 5 6
 raio: 1536
-nota: primeira régua, com os três geradores na configuração de fábrica
+nota: régua 4, afinação dos rios do UltraTerraForged. a é a configuração de fábrica, a2 rio largo, a3 rio grande e menos rios, a4 rio largo sem continente pulado

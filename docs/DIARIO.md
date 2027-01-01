@@ -2,6 +2,13 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Régua 4. 01/01/2027 12:24
+
+- **Ramo**: `main`.
+- **Pedido**: packs a, a2, a3 e a4, seeds 1 a 6, raio de 1.536. Os seis mundos do pack a já estão guardados. São dezoito mundos novos.
+- **Objetivo**: escolher a configuração de rio do UltraTerraForged que dê riacho, rio médio e rio largo, como o dono pediu.
+- **Resultado**: aguardando.
+
 ## Rodada 11. 01/01/2027 12:20
 
 - **Ramo**: `main`.
@@ -11,7 +18,7 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
   - `a4`, igual ao `a2`, sem continente pulado, para ver se o nascimento no meio do oceano some.
   - Ferramenta `ferramentas/preset.py` e pasta `presets/`, com o preset de fábrica e a lista de mudanças de cada variação.
 - **Teste desta rodada**: servidor e cliente do `a2`, para confirmar que o gerador lê o preset do pack.
-- **Resultado**: aguardando.
+- **Resultado**: passou. O servidor criou o `server-preset.json` a partir do preset do pack, com leito 16, vale 36 e cânion 16. O cliente abriu e entrou num mundo com o preset do pack.
 
 ## Rodada 10. 01/01/2027 12:15
 
