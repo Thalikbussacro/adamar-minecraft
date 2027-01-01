@@ -1,0 +1,740 @@
+Montagem de 01/01/2027 22:41 UTC
+
+# Pack a
+
+- Minecraft 1.21.1, NeoForge 21.1.269
+- Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c13-folhas, c15-clima-vivo, c2a-terreno-ultraterraforged, c2d-riachos
+
+## a: c1-desempenho
+
+- 6 linhas já aplicadas em rodada anterior
+
+## a: c3-pregeracao
+
+- 1 linhas já aplicadas em rodada anterior
+
+## a: c4-itens-inventario
+
+- 4 linhas já aplicadas em rodada anterior
+
+## a: c5-sobrevivencia
+
+- BUSCA `survivalist essentials`: 1 candidatos
+  - `survivalist-essentials` | Survivalist Essentials | wendall911 | 272108 downloads | MIT | 2026-10-02
+- BUSCA `realistic torches`: 1 candidatos
+  - `danger-close` | Danger Close | Lupin | 547023 downloads | LicenseRef-All-Rights-Reserved | 2026-11-03
+- 4 linhas já aplicadas em rodada anterior
+
+## a: c6-campo
+
+- BUSCA `agricraft`: 1 candidatos
+  - `agricraft-create-compat-by-kuki` | AgriCraft Create Compat | Kuki2008 | 944 downloads | MIT | 2026-06-09
+- BUSCA `fishing`: 6 candidatos
+  - `fishing-real` | Fishing Real | PricelessKoala | 3646458 downloads | MIT | 2026-05-28
+  - `stardew-fishing` | Stardew Fishing | garflemn | 1254548 downloads | MIT | 2026-11-19
+  - `lavafishing` | Lava Fishing | dsx137 | 381202 downloads | AGPL-3.0-only | 2026-10-15
+  - `enchanted-fishing-line` | Enchanted Fishing Line | PunchyDevGuy | 345408 downloads | LicenseRef-All-Rights-Reserved | 2026-11-14
+  - `fishingoverhaul` | FishingOverhaul | pitbox46 | 191845 downloads | MIT | 2025-03-12
+  - `random-fishing-crates` | Random Fishing Crates | rainzy | 103787 downloads | LicenseRef-All-Rights-Reserved | 2026-12-23
+- 4 linhas já aplicadas em rodada anterior
+
+## a: c7-som
+
+- 4 linhas já aplicadas em rodada anterior
+
+## a: c8-ar
+
+- 6 linhas já aplicadas em rodada anterior
+
+## a: c9-luz
+
+- 5 linhas já aplicadas em rodada anterior
+
+## a: c10-corpo
+
+- 6 linhas já aplicadas em rodada anterior
+
+## a: c11-mundo-vivo
+
+- 2 linhas já aplicadas em rodada anterior
+
+## a: c12-shader
+
+- 2 linhas já aplicadas em rodada anterior
+
+## a: c13-folhas
+
+- 1 linhas já aplicadas em rodada anterior
+
+## a: c15-clima-vivo
+
+- OK `mr localizedweather`: adicionado. titulo LocalizedWeather. versao 1.4.3+1.21.1-neoforge. canal release. licenca MIT. cliente required. servidor required
+  - `mods/localizedweather.pw.toml`
+
+## a: c2a-terreno-ultraterraforged
+
+- 1 linhas já aplicadas em rodada anterior
+
+## a: c2d-riachos
+
+- 1 linhas já aplicadas em rodada anterior
+
+## Ajustes
+
+- OK `lado distanthorizons client`
+
+## a: índice
+
+- `packwiz refresh`: ok
+- Arquivos de metadados: 54
+- Falhas nesta rodada: 0
+
+# Pack b
+
+- Minecraft 1.21.1, NeoForge 21.1.269
+- Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c13-folhas, c15-clima-vivo, c2b-terreno-tectonic
+
+## b: c1-desempenho
+
+- 6 linhas já aplicadas em rodada anterior
+
+## b: c3-pregeracao
+
+- 1 linhas já aplicadas em rodada anterior
+
+## b: c4-itens-inventario
+
+- 4 linhas já aplicadas em rodada anterior
+
+## b: c5-sobrevivencia
+
+- BUSCA `survivalist essentials`: 1 candidatos
+  - `survivalist-essentials` | Survivalist Essentials | wendall911 | 272108 downloads | MIT | 2026-10-02
+- BUSCA `realistic torches`: 1 candidatos
+  - `danger-close` | Danger Close | Lupin | 547023 downloads | LicenseRef-All-Rights-Reserved | 2026-11-03
+- 4 linhas já aplicadas em rodada anterior
+
+## b: c6-campo
+
+- BUSCA `agricraft`: 1 candidatos
+  - `agricraft-create-compat-by-kuki` | AgriCraft Create Compat | Kuki2008 | 944 downloads | MIT | 2026-06-09
+- BUSCA `fishing`: 6 candidatos
+  - `fishing-real` | Fishing Real | PricelessKoala | 3646458 downloads | MIT | 2026-05-28
+  - `stardew-fishing` | Stardew Fishing | garflemn | 1254548 downloads | MIT | 2026-11-19
+  - `lavafishing` | Lava Fishing | dsx137 | 381202 downloads | AGPL-3.0-only | 2026-10-15
+  - `enchanted-fishing-line` | Enchanted Fishing Line | PunchyDevGuy | 345408 downloads | LicenseRef-All-Rights-Reserved | 2026-11-14
+  - `fishingoverhaul` | FishingOverhaul | pitbox46 | 191845 downloads | MIT | 2025-03-12
+  - `random-fishing-crates` | Random Fishing Crates | rainzy | 103787 downloads | LicenseRef-All-Rights-Reserved | 2026-12-23
+- 4 linhas já aplicadas em rodada anterior
+
+## b: c7-som
+
+- 4 linhas já aplicadas em rodada anterior
+
+## b: c8-ar
+
+- 6 linhas já aplicadas em rodada anterior
+
+## b: c9-luz
+
+- 5 linhas já aplicadas em rodada anterior
+
+## b: c10-corpo
+
+- 6 linhas já aplicadas em rodada anterior
+
+## b: c11-mundo-vivo
+
+- 2 linhas já aplicadas em rodada anterior
+
+## b: c12-shader
+
+- 2 linhas já aplicadas em rodada anterior
+
+## b: c13-folhas
+
+- 1 linhas já aplicadas em rodada anterior
+
+## b: c15-clima-vivo
+
+- OK `mr localizedweather`: adicionado. titulo LocalizedWeather. versao 1.4.3+1.21.1-neoforge. canal release. licenca MIT. cliente required. servidor required
+  - `mods/localizedweather.pw.toml`
+
+## b: c2b-terreno-tectonic
+
+- 4 linhas já aplicadas em rodada anterior
+
+## Ajustes
+
+- OK `lado distanthorizons client`
+
+## b: índice
+
+- `packwiz refresh`: ok
+- Arquivos de metadados: 56
+- Falhas nesta rodada: 0
+
+# Pack base
+
+- Minecraft 1.21.1, NeoForge 21.1.269
+- Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c13-folhas, c15-clima-vivo
+
+## base: c1-desempenho
+
+- 6 linhas já aplicadas em rodada anterior
+
+## base: c3-pregeracao
+
+- 1 linhas já aplicadas em rodada anterior
+
+## base: c4-itens-inventario
+
+- 4 linhas já aplicadas em rodada anterior
+
+## base: c5-sobrevivencia
+
+- BUSCA `survivalist essentials`: 1 candidatos
+  - `survivalist-essentials` | Survivalist Essentials | wendall911 | 272108 downloads | MIT | 2026-10-02
+- BUSCA `realistic torches`: 1 candidatos
+  - `danger-close` | Danger Close | Lupin | 547023 downloads | LicenseRef-All-Rights-Reserved | 2026-11-03
+- 4 linhas já aplicadas em rodada anterior
+
+## base: c6-campo
+
+- BUSCA `agricraft`: 1 candidatos
+  - `agricraft-create-compat-by-kuki` | AgriCraft Create Compat | Kuki2008 | 944 downloads | MIT | 2026-06-09
+- BUSCA `fishing`: 6 candidatos
+  - `fishing-real` | Fishing Real | PricelessKoala | 3646458 downloads | MIT | 2026-05-28
+  - `stardew-fishing` | Stardew Fishing | garflemn | 1254548 downloads | MIT | 2026-11-19
+  - `lavafishing` | Lava Fishing | dsx137 | 381202 downloads | AGPL-3.0-only | 2026-10-15
+  - `enchanted-fishing-line` | Enchanted Fishing Line | PunchyDevGuy | 345408 downloads | LicenseRef-All-Rights-Reserved | 2026-11-14
+  - `fishingoverhaul` | FishingOverhaul | pitbox46 | 191845 downloads | MIT | 2025-03-12
+  - `random-fishing-crates` | Random Fishing Crates | rainzy | 103787 downloads | LicenseRef-All-Rights-Reserved | 2026-12-23
+- 4 linhas já aplicadas em rodada anterior
+
+## base: c7-som
+
+- 4 linhas já aplicadas em rodada anterior
+
+## base: c8-ar
+
+- 6 linhas já aplicadas em rodada anterior
+
+## base: c9-luz
+
+- 5 linhas já aplicadas em rodada anterior
+
+## base: c10-corpo
+
+- 6 linhas já aplicadas em rodada anterior
+
+## base: c11-mundo-vivo
+
+- 2 linhas já aplicadas em rodada anterior
+
+## base: c12-shader
+
+- 2 linhas já aplicadas em rodada anterior
+
+## base: c13-folhas
+
+- 1 linhas já aplicadas em rodada anterior
+
+## base: c15-clima-vivo
+
+- OK `mr localizedweather`: adicionado. titulo LocalizedWeather. versao 1.4.3+1.21.1-neoforge. canal release. licenca MIT. cliente required. servidor required
+  - `mods/localizedweather.pw.toml`
+
+## Ajustes
+
+- OK `lado distanthorizons client`
+
+## base: índice
+
+- `packwiz refresh`: ok
+- Arquivos de metadados: 52
+- Falhas nesta rodada: 0
+
+# Pack g
+
+- Minecraft 1.21.1, NeoForge 21.1.269
+- Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c13-folhas, c15-clima-vivo, c2a-terreno-ultraterraforged, c2d-riachos, c16-vegetacao
+
+## g: c1-desempenho
+
+- 6 linhas já aplicadas em rodada anterior
+
+## g: c3-pregeracao
+
+- 1 linhas já aplicadas em rodada anterior
+
+## g: c4-itens-inventario
+
+- 4 linhas já aplicadas em rodada anterior
+
+## g: c5-sobrevivencia
+
+- BUSCA `survivalist essentials`: 1 candidatos
+  - `survivalist-essentials` | Survivalist Essentials | wendall911 | 272108 downloads | MIT | 2026-10-02
+- BUSCA `realistic torches`: 1 candidatos
+  - `danger-close` | Danger Close | Lupin | 547023 downloads | LicenseRef-All-Rights-Reserved | 2026-11-03
+- 4 linhas já aplicadas em rodada anterior
+
+## g: c6-campo
+
+- BUSCA `agricraft`: 1 candidatos
+  - `agricraft-create-compat-by-kuki` | AgriCraft Create Compat | Kuki2008 | 944 downloads | MIT | 2026-06-09
+- BUSCA `fishing`: 6 candidatos
+  - `fishing-real` | Fishing Real | PricelessKoala | 3646458 downloads | MIT | 2026-05-28
+  - `stardew-fishing` | Stardew Fishing | garflemn | 1254548 downloads | MIT | 2026-11-19
+  - `lavafishing` | Lava Fishing | dsx137 | 381202 downloads | AGPL-3.0-only | 2026-10-15
+  - `enchanted-fishing-line` | Enchanted Fishing Line | PunchyDevGuy | 345408 downloads | LicenseRef-All-Rights-Reserved | 2026-11-14
+  - `fishingoverhaul` | FishingOverhaul | pitbox46 | 191845 downloads | MIT | 2025-03-12
+  - `random-fishing-crates` | Random Fishing Crates | rainzy | 103787 downloads | LicenseRef-All-Rights-Reserved | 2026-12-23
+- 4 linhas já aplicadas em rodada anterior
+
+## g: c7-som
+
+- 4 linhas já aplicadas em rodada anterior
+
+## g: c8-ar
+
+- 6 linhas já aplicadas em rodada anterior
+
+## g: c9-luz
+
+- 5 linhas já aplicadas em rodada anterior
+
+## g: c10-corpo
+
+- 6 linhas já aplicadas em rodada anterior
+
+## g: c11-mundo-vivo
+
+- 2 linhas já aplicadas em rodada anterior
+
+## g: c12-shader
+
+- 2 linhas já aplicadas em rodada anterior
+
+## g: c13-folhas
+
+- 1 linhas já aplicadas em rodada anterior
+
+## g: c15-clima-vivo
+
+- OK `mr localizedweather`: adicionado. titulo LocalizedWeather. versao 1.4.3+1.21.1-neoforge. canal release. licenca MIT. cliente required. servidor required
+  - `mods/localizedweather.pw.toml`
+
+## g: c2a-terreno-ultraterraforged
+
+- 1 linhas já aplicadas em rodada anterior
+
+## g: c2d-riachos
+
+- 1 linhas já aplicadas em rodada anterior
+
+## g: c16-vegetacao
+
+- OK `mr geophilic`: adicionado. titulo Geophilic. versao 3.8. canal release. licenca LicenseRef-All-Rights-Reserved. cliente optional. servidor required
+  - `mods/geophilic.pw.toml`
+
+## Ajustes
+
+- OK `lado distanthorizons client`
+
+## g: índice
+
+- `packwiz refresh`: ok
+- Arquivos de metadados: 55
+- Falhas nesta rodada: 0
+
+# Pack k
+
+- Minecraft 1.21.1, NeoForge 21.1.269
+- Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c13-folhas, c15-clima-vivo, c2a-terreno-ultraterraforged, c2d-riachos
+
+## k: c1-desempenho
+
+- 6 linhas já aplicadas em rodada anterior
+
+## k: c3-pregeracao
+
+- 1 linhas já aplicadas em rodada anterior
+
+## k: c4-itens-inventario
+
+- 4 linhas já aplicadas em rodada anterior
+
+## k: c5-sobrevivencia
+
+- BUSCA `survivalist essentials`: 1 candidatos
+  - `survivalist-essentials` | Survivalist Essentials | wendall911 | 272108 downloads | MIT | 2026-10-02
+- BUSCA `realistic torches`: 1 candidatos
+  - `danger-close` | Danger Close | Lupin | 547023 downloads | LicenseRef-All-Rights-Reserved | 2026-11-03
+- 4 linhas já aplicadas em rodada anterior
+
+## k: c6-campo
+
+- BUSCA `agricraft`: 1 candidatos
+  - `agricraft-create-compat-by-kuki` | AgriCraft Create Compat | Kuki2008 | 944 downloads | MIT | 2026-06-09
+- BUSCA `fishing`: 6 candidatos
+  - `fishing-real` | Fishing Real | PricelessKoala | 3646458 downloads | MIT | 2026-05-28
+  - `stardew-fishing` | Stardew Fishing | garflemn | 1254548 downloads | MIT | 2026-11-19
+  - `lavafishing` | Lava Fishing | dsx137 | 381202 downloads | AGPL-3.0-only | 2026-10-15
+  - `enchanted-fishing-line` | Enchanted Fishing Line | PunchyDevGuy | 345408 downloads | LicenseRef-All-Rights-Reserved | 2026-11-14
+  - `fishingoverhaul` | FishingOverhaul | pitbox46 | 191845 downloads | MIT | 2025-03-12
+  - `random-fishing-crates` | Random Fishing Crates | rainzy | 103787 downloads | LicenseRef-All-Rights-Reserved | 2026-12-23
+- 4 linhas já aplicadas em rodada anterior
+
+## k: c7-som
+
+- 4 linhas já aplicadas em rodada anterior
+
+## k: c8-ar
+
+- 6 linhas já aplicadas em rodada anterior
+
+## k: c9-luz
+
+- 5 linhas já aplicadas em rodada anterior
+
+## k: c10-corpo
+
+- 6 linhas já aplicadas em rodada anterior
+
+## k: c11-mundo-vivo
+
+- 2 linhas já aplicadas em rodada anterior
+
+## k: c12-shader
+
+- 2 linhas já aplicadas em rodada anterior
+
+## k: c13-folhas
+
+- 1 linhas já aplicadas em rodada anterior
+
+## k: c15-clima-vivo
+
+- OK `mr localizedweather`: adicionado. titulo LocalizedWeather. versao 1.4.3+1.21.1-neoforge. canal release. licenca MIT. cliente required. servidor required
+  - `mods/localizedweather.pw.toml`
+
+## k: c2a-terreno-ultraterraforged
+
+- 1 linhas já aplicadas em rodada anterior
+
+## k: c2d-riachos
+
+- 1 linhas já aplicadas em rodada anterior
+
+## Ajustes
+
+- OK `lado distanthorizons client`
+
+## k: índice
+
+- `packwiz refresh`: ok
+- Arquivos de metadados: 54
+- Falhas nesta rodada: 0
+
+# Pack m
+
+- Minecraft 1.21.1, NeoForge 21.1.269
+- Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c13-folhas, c15-clima-vivo, c2a-terreno-ultraterraforged, c2d-riachos, c14-mundo-redondo
+
+## m: c1-desempenho
+
+- 6 linhas já aplicadas em rodada anterior
+
+## m: c3-pregeracao
+
+- 1 linhas já aplicadas em rodada anterior
+
+## m: c4-itens-inventario
+
+- 4 linhas já aplicadas em rodada anterior
+
+## m: c5-sobrevivencia
+
+- BUSCA `survivalist essentials`: 1 candidatos
+  - `survivalist-essentials` | Survivalist Essentials | wendall911 | 272108 downloads | MIT | 2026-10-02
+- BUSCA `realistic torches`: 1 candidatos
+  - `danger-close` | Danger Close | Lupin | 547023 downloads | LicenseRef-All-Rights-Reserved | 2026-11-03
+- 4 linhas já aplicadas em rodada anterior
+
+## m: c6-campo
+
+- BUSCA `agricraft`: 1 candidatos
+  - `agricraft-create-compat-by-kuki` | AgriCraft Create Compat | Kuki2008 | 944 downloads | MIT | 2026-06-09
+- BUSCA `fishing`: 6 candidatos
+  - `fishing-real` | Fishing Real | PricelessKoala | 3646458 downloads | MIT | 2026-05-28
+  - `stardew-fishing` | Stardew Fishing | garflemn | 1254548 downloads | MIT | 2026-11-19
+  - `lavafishing` | Lava Fishing | dsx137 | 381202 downloads | AGPL-3.0-only | 2026-10-15
+  - `enchanted-fishing-line` | Enchanted Fishing Line | PunchyDevGuy | 345408 downloads | LicenseRef-All-Rights-Reserved | 2026-11-14
+  - `fishingoverhaul` | FishingOverhaul | pitbox46 | 191845 downloads | MIT | 2025-03-12
+  - `random-fishing-crates` | Random Fishing Crates | rainzy | 103787 downloads | LicenseRef-All-Rights-Reserved | 2026-12-23
+- 4 linhas já aplicadas em rodada anterior
+
+## m: c7-som
+
+- 4 linhas já aplicadas em rodada anterior
+
+## m: c8-ar
+
+- 6 linhas já aplicadas em rodada anterior
+
+## m: c9-luz
+
+- 5 linhas já aplicadas em rodada anterior
+
+## m: c10-corpo
+
+- 6 linhas já aplicadas em rodada anterior
+
+## m: c11-mundo-vivo
+
+- 2 linhas já aplicadas em rodada anterior
+
+## m: c12-shader
+
+- 2 linhas já aplicadas em rodada anterior
+
+## m: c13-folhas
+
+- 1 linhas já aplicadas em rodada anterior
+
+## m: c15-clima-vivo
+
+- OK `mr localizedweather`: adicionado. titulo LocalizedWeather. versao 1.4.3+1.21.1-neoforge. canal release. licenca MIT. cliente required. servidor required
+  - `mods/localizedweather.pw.toml`
+
+## m: c2a-terreno-ultraterraforged
+
+- 1 linhas já aplicadas em rodada anterior
+
+## m: c2d-riachos
+
+- 1 linhas já aplicadas em rodada anterior
+
+## m: c14-mundo-redondo
+
+- 1 linhas já aplicadas em rodada anterior
+
+## Ajustes
+
+- OK `lado distanthorizons client`
+
+## m: índice
+
+- `packwiz refresh`: ok
+- Arquivos de metadados: 55
+- Falhas nesta rodada: 0
+
+# Pack p
+
+- Minecraft 1.21.1, NeoForge 21.1.269
+- Camadas: cx-sonda-curseforge
+
+## p: cx-sonda-curseforge
+
+- 1 linhas já aplicadas em rodada anterior
+
+## Ajustes
+
+- `lado distanthorizons client`: arquivo ainda não está no pack
+
+## p: índice
+
+- `packwiz refresh`: ok
+- Arquivos de metadados: 1
+- Falhas nesta rodada: 0
+
+# Pack t
+
+- Minecraft 1.21.1, NeoForge 21.1.269
+- Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c13-folhas, c15-clima-vivo, c2a-terreno-ultraterraforged, c2d-riachos, c3b-turbo
+
+## t: c1-desempenho
+
+- 6 linhas já aplicadas em rodada anterior
+
+## t: c3-pregeracao
+
+- 1 linhas já aplicadas em rodada anterior
+
+## t: c4-itens-inventario
+
+- 4 linhas já aplicadas em rodada anterior
+
+## t: c5-sobrevivencia
+
+- BUSCA `survivalist essentials`: 1 candidatos
+  - `survivalist-essentials` | Survivalist Essentials | wendall911 | 272108 downloads | MIT | 2026-10-02
+- BUSCA `realistic torches`: 1 candidatos
+  - `danger-close` | Danger Close | Lupin | 547023 downloads | LicenseRef-All-Rights-Reserved | 2026-11-03
+- 4 linhas já aplicadas em rodada anterior
+
+## t: c6-campo
+
+- BUSCA `agricraft`: 1 candidatos
+  - `agricraft-create-compat-by-kuki` | AgriCraft Create Compat | Kuki2008 | 944 downloads | MIT | 2026-06-09
+- BUSCA `fishing`: 6 candidatos
+  - `fishing-real` | Fishing Real | PricelessKoala | 3646458 downloads | MIT | 2026-05-28
+  - `stardew-fishing` | Stardew Fishing | garflemn | 1254548 downloads | MIT | 2026-11-19
+  - `lavafishing` | Lava Fishing | dsx137 | 381202 downloads | AGPL-3.0-only | 2026-10-15
+  - `enchanted-fishing-line` | Enchanted Fishing Line | PunchyDevGuy | 345408 downloads | LicenseRef-All-Rights-Reserved | 2026-11-14
+  - `fishingoverhaul` | FishingOverhaul | pitbox46 | 191845 downloads | MIT | 2025-03-12
+  - `random-fishing-crates` | Random Fishing Crates | rainzy | 103787 downloads | LicenseRef-All-Rights-Reserved | 2026-12-23
+- 4 linhas já aplicadas em rodada anterior
+
+## t: c7-som
+
+- 4 linhas já aplicadas em rodada anterior
+
+## t: c8-ar
+
+- 6 linhas já aplicadas em rodada anterior
+
+## t: c9-luz
+
+- 5 linhas já aplicadas em rodada anterior
+
+## t: c10-corpo
+
+- 6 linhas já aplicadas em rodada anterior
+
+## t: c11-mundo-vivo
+
+- 2 linhas já aplicadas em rodada anterior
+
+## t: c12-shader
+
+- 2 linhas já aplicadas em rodada anterior
+
+## t: c13-folhas
+
+- 1 linhas já aplicadas em rodada anterior
+
+## t: c15-clima-vivo
+
+- OK `mr localizedweather`: adicionado. titulo LocalizedWeather. versao 1.4.3+1.21.1-neoforge. canal release. licenca MIT. cliente required. servidor required
+  - `mods/localizedweather.pw.toml`
+
+## t: c2a-terreno-ultraterraforged
+
+- 1 linhas já aplicadas em rodada anterior
+
+## t: c2d-riachos
+
+- 1 linhas já aplicadas em rodada anterior
+
+## t: c3b-turbo
+
+- OK `mr turbo-for-distant-horizons lado=client`: adicionado. titulo Turbo for Distant Horizons. versao 1.8.0-neoforge. canal release. licenca MIT. cliente required. servidor required
+  - `mods/turbo-for-distant-horizons.pw.toml`
+
+## Ajustes
+
+- OK `lado distanthorizons client`
+
+## t: índice
+
+- `packwiz refresh`: ok
+- Arquivos de metadados: 55
+- Falhas nesta rodada: 0
+
+# Pack w
+
+- Minecraft 1.21.1, NeoForge 21.1.269
+- Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c13-folhas, c15-clima-vivo, c2a-terreno-ultraterraforged, c2d-riachos, c15b-vento
+
+## w: c1-desempenho
+
+- 6 linhas já aplicadas em rodada anterior
+
+## w: c3-pregeracao
+
+- 1 linhas já aplicadas em rodada anterior
+
+## w: c4-itens-inventario
+
+- 4 linhas já aplicadas em rodada anterior
+
+## w: c5-sobrevivencia
+
+- BUSCA `survivalist essentials`: 1 candidatos
+  - `survivalist-essentials` | Survivalist Essentials | wendall911 | 272108 downloads | MIT | 2026-10-02
+- BUSCA `realistic torches`: 1 candidatos
+  - `danger-close` | Danger Close | Lupin | 547023 downloads | LicenseRef-All-Rights-Reserved | 2026-11-03
+- 4 linhas já aplicadas em rodada anterior
+
+## w: c6-campo
+
+- BUSCA `agricraft`: 1 candidatos
+  - `agricraft-create-compat-by-kuki` | AgriCraft Create Compat | Kuki2008 | 944 downloads | MIT | 2026-06-09
+- BUSCA `fishing`: 6 candidatos
+  - `fishing-real` | Fishing Real | PricelessKoala | 3646458 downloads | MIT | 2026-05-28
+  - `stardew-fishing` | Stardew Fishing | garflemn | 1254548 downloads | MIT | 2026-11-19
+  - `lavafishing` | Lava Fishing | dsx137 | 381202 downloads | AGPL-3.0-only | 2026-10-15
+  - `enchanted-fishing-line` | Enchanted Fishing Line | PunchyDevGuy | 345408 downloads | LicenseRef-All-Rights-Reserved | 2026-11-14
+  - `fishingoverhaul` | FishingOverhaul | pitbox46 | 191845 downloads | MIT | 2025-03-12
+  - `random-fishing-crates` | Random Fishing Crates | rainzy | 103787 downloads | LicenseRef-All-Rights-Reserved | 2026-12-23
+- 4 linhas já aplicadas em rodada anterior
+
+## w: c7-som
+
+- 4 linhas já aplicadas em rodada anterior
+
+## w: c8-ar
+
+- 6 linhas já aplicadas em rodada anterior
+
+## w: c9-luz
+
+- 5 linhas já aplicadas em rodada anterior
+
+## w: c10-corpo
+
+- 6 linhas já aplicadas em rodada anterior
+
+## w: c11-mundo-vivo
+
+- 2 linhas já aplicadas em rodada anterior
+
+## w: c12-shader
+
+- 2 linhas já aplicadas em rodada anterior
+
+## w: c13-folhas
+
+- 1 linhas já aplicadas em rodada anterior
+
+## w: c15-clima-vivo
+
+- OK `mr localizedweather`: adicionado. titulo LocalizedWeather. versao 1.4.3+1.21.1-neoforge. canal release. licenca MIT. cliente required. servidor required
+  - `mods/localizedweather.pw.toml`
+
+## w: c2a-terreno-ultraterraforged
+
+- 1 linhas já aplicadas em rodada anterior
+
+## w: c2d-riachos
+
+- 1 linhas já aplicadas em rodada anterior
+
+## w: c15b-vento
+
+- OK `mr windy lado=client`: adicionado. titulo Windy. versao 1.1.1+1.21-neoforge. canal release. licenca LGPL-3.0-only. cliente required. servidor unsupported
+  - `mods/windy.pw.toml`
+
+## Ajustes
+
+- OK `lado distanthorizons client`
+
+## w: índice
+
+- `packwiz refresh`: ok
+- Arquivos de metadados: 55
+- Falhas nesta rodada: 0
+
