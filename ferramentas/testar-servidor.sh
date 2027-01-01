@@ -263,6 +263,16 @@ campo() { python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get(sys
     grep -n -E '/ERROR\]|Exception|Mod loading has failed|Missing or unsupported mandatory dependencies' "$LOG" \
       | grep -v -E "$RUIDO" | head -25 | cut -c1-260
     echo '```'
+    # Contexto da primeira exceção, para saber de quem é sem baixar o log inteiro.
+    primeira="$(grep -n -E 'Exception' "$LOG" | grep -v -E "$RUIDO" | head -1 | cut -d: -f1)"
+    if [ -n "$primeira" ]; then
+      echo
+      echo "## Contexto da primeira exceção"
+      echo
+      echo '```'
+      sed -n "$((primeira > 6 ? primeira - 6 : 1)),$((primeira + 14))p" "$LOG" | cut -c1-240
+      echo '```'
+    fi
   fi
   if [ "$geral" != OK ]; then
     if [ "$reaproveitado" = 0 ]; then

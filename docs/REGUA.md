@@ -68,6 +68,44 @@ São escolhas de medição, ajustáveis em `ferramentas/mapa.py`. Mudar uma dela
 | 01/01/2027 | `54042e1` | Régua 4. Afinação dos rios do UltraTerraForged: a (fábrica), a2, a3 e a4, seis seeds | O rio alargou (16, 23, 36 de largura), mas com corte raso a água passou a subir com o terreno, e o maior curso sem subir caiu de 2.287 para 1.340 e 906. Sem continente pulado, o nascimento no oceano sumiu. Detalhe em `presets/LEIAME.md` |
 | 01/01/2027 | `f1af299` | Régua 5. Segunda afinação: a, a4, a5, a6 e a7, seis seeds | Com corte fundo e vale largo, rio de 29 a 30 de largura e curso contínuo de 2.545 a 2.810, contra 16 e 2.287 na fábrica. Nenhum nascimento no oceano. Escolhida a `a6` como preset do projeto. Tabela em `presets/LEIAME.md` |
 | 01/01/2027 | `dc2bbaa` | Régua 6. Validação do preset do projeto no pack a, com dez seeds novas | Rio longo em 9 de 10, campo longo em 9 de 10, travessia em 5 de 10. 48 pontos de 60. Nenhum nascimento no mar. Resumo abaixo |
+| 01/01/2027 | `3f25fa4` | Régua 7. Pack a contra o pack a8 (pack a com o Streams Reflowing), seeds 11 a 20 | O mod roda sem erro e não mexe no relevo nem nos rios grandes. Água doce sobe de 4,1% para 5,6% da área. 50 pontos de 60, contra 48. Criação do mundo bem mais lenta. Resumo abaixo |
+
+## Resultado da régua 7: Streams Reflowing sobre o pack do projeto
+
+Rodada `3f25fa4`, de 01/01/2027. Pack a (UltraTerraForged com o preset "Adamar") contra o pack a8 (o mesmo, com o Streams Reflowing 2.17.5 de fábrica), nas seeds 11 a 20, 3.072 blocos de lado. O mod foi citado pelo dono.
+
+| Critério | Peso | a | a8, com o Streams Reflowing |
+| --- | --- | --- | --- |
+| 1. Rio longo, seeds que atingem a meta | 25 | 9 de 10 | 9 de 10 |
+| 2. Campo longo, seeds que atingem a meta | 20 | 9 de 10 | 9 de 10 |
+| 4. Travessia, seeds que atingem a meta | 15 | 5 de 10 | 6 de 10 |
+| Pontos das metas automáticas, de 60 | | 48 | 50 |
+| 6. Pré-geração, chunks por segundo no executor | 15 | 22,9 | 17,6 |
+
+| Retrato, mediana entre as seeds | a | a8 |
+| --- | --- | --- |
+| Água doce, em % da área | 4,1 | 5,6 |
+| Maior rio, comprimento pelo leito | 4.096 | 3.939 |
+| Maior rio, largura | 38 | 38 |
+| Terra plana, em % da terra | 53,9 | 53,2 |
+| Bioma de campo, em % da terra | 32,2 | 32,4 |
+| Ponto mais alto | 214 | 214 |
+| Paredões a cada 1.000 blocos de caminhada | 1,8 | 2,0 |
+| Caminhadas que dão em água larga | 8% | 9% |
+| Construções de vila fora do chão | 1% de 1.635 | 0% de 1.618 |
+| Tempo até o servidor abrir o mundo, em segundos | 19 a 52 | 223 a 482 |
+
+Leitura:
+
+- **O mod roda sobre o UltraTerraForged sem erro.** Os vinte servidores criaram e pré-geraram o mundo. Os erros a mais no log do a8 são a mensagem conhecida do Cold Sweat (problema 17), que os mundos do pack a não têm porque foram gerados antes de o Cold Sweat entrar.
+- **O terreno fica igual.** Relevo, campo, rios grandes e encaixe das vilas não mudam. O mod acrescenta: riachos que descem até o rio, lagos em várias alturas, lagoas.
+- **Água doce sobe em todas as seeds**, de 1,0 a 2,1 pontos da área.
+- Numa seed, a 20, o maior curso contínuo caiu de 4.844 para 3.756 blocos. Segue acima da meta.
+- **O custo é tempo.** A criação do mundo passa de menos de um minuto para 4 a 8 minutos no executor, e a pré-geração fica cerca de 23% mais lenta. Num computador de jogo, NÃO TESTEI.
+
+Decisão: o mod entrou no pack a na rodada 28 (`docs/DECISOES.md`). O pack a8 deixou de existir, por ficar igual ao pack a.
+
+Imagem de comparação entregue ao dono: mapa da seed 16 sem e com o mod.
 
 ## Resultado da régua 6: o pack do projeto em dez seeds novas
 

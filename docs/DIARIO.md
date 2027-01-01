@@ -2,13 +2,23 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 29. 01/01/2027 17:32
+
+- **Relatório do servidor**: passa a mostrar o contexto da primeira exceção do log.
+- **Teste de instalação em Windows** pedido de novo, agora com o pack a completo.
+- **Resultado**: aguardando.
+
 ## Rodada 28. 01/01/2027 17:20
 
 - **Decisão**: o Streams Reflowing entra no pack a. Foi citado pelo dono, rodou sem erro em nove seeds e no cliente de teste, e não mexe no relevo nem nos rios grandes.
 - **Saiu**: o pack a8. Ele era o pack a com o Streams Reflowing, e os dois ficaram iguais.
 - **Ajuste**: a pré-geração ao entrar no mundo desce de 1.024 para 768 blocos de raio, para compensar a espera nova na criação do mundo.
 - **Teste novo**: cliente do pack base, que não era testado desde a rodada 9.
-- **Resultado**: aguardando.
+- **Resultado**: passou. Os oito testes abriram.
+  - Pack a, com o Streams Reflowing: 30 mods no servidor e 50 arquivos no cliente de teste. O servidor levou 333 segundos para abrir o mundo. Cada cliente de teste levou cerca de seis minutos até entrar.
+  - Pack base: servidor e cliente abriram. O cliente do pack base entra no mundo em menos de um minuto.
+  - O log do servidor do pack a traz duas linhas de `RejectedExecutionException`, sem nível de erro, depois da carga. A rodada 29 mostra o contexto, para saber de quem são.
+  - **Régua 7 fechada**: 20 mundos de 20. Pack a com 48 pontos de 60, pack a8 com 50. Resumo em `docs/REGUA.md`.
 
 ## Rodada 27. 01/01/2027 17:10
 
