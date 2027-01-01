@@ -1,13 +1,17 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/chunksmith/config.json"
+hash = "22a0a2385287f3ca04b82c5b1037e8549e60a74a4238476ddb50d62574786255"
+
+[[files]]
 file = "mods/chunksmith.pw.toml"
 hash = "79a5d8bfee60ab06bdcfa19cf614c41b7ee8c1315f15ea66488eab17fcc3cfda"
 metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
+hash = "1245f1f432f9fa551447b71851e632e294c6ee30e5df1c946d2d534002f8f513"
 metafile = true
 
 [[files]]
