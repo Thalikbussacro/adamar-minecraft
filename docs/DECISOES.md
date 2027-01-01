@@ -2,6 +2,43 @@
 
 Uma entrada por decisão, da mais nova para a mais antiga.
 
+## 01/01/2027. Ambientação: os pequenos detalhes (camadas c7 a c10)
+
+Pedido do dono: deixar armas e ofícios para depois e pesquisar a fundo mods de ambientação. A pesquisa inteira, com o que ficou de fora e por quê, está em `docs/AMBIENTACAO.md`. Licenças lidas na plataforma pela montagem automática.
+
+| Camada | Mod | Versão | Licença | Para quê | Página |
+| --- | --- | --- | --- | --- | --- |
+| c7-som | AmbientSounds | 6.4.1 | LGPL-3.0 | Som de fundo por bioma, hora e altura | <https://modrinth.com/mod/ambientsounds> |
+| c7-som | Sound Physics Remastered | 1.5.5 (beta) | GPL-3.0 | Eco em caverna e som abafado atrás de parede | <https://modrinth.com/mod/sound-physics-remastered> |
+| c7-som | The Sound of Walking | 2.1.0 | MIT | Passos por tipo de chão | <https://modrinth.com/mod/the-sound-of-walking> |
+| c7-som | Cool Rain Reforged | 1.0.2 | Todos os direitos reservados | Som da chuva conforme o bloco | <https://modrinth.com/mod/cool-rain-reforged> |
+| c8-ar | Weather Glass | 0.6.3 | MIT no Modrinth, "Custom" no CurseForge | Chuva, neve e geada no vidro. Citado pelo dono | <https://www.curseforge.com/minecraft/mc-mods/weather-glass> |
+| c8-ar | Particle Rain | 4.0.5 | MIT | Chuva e neve em partículas, com vento | <https://modrinth.com/mod/particle-rain> |
+| c8-ar | Particular Reforged | 1.6.3 | LGPL-3.0 | Respingo, cascata, vagalume, folha caindo, bafo no frio, brasa, arco-íris | <https://modrinth.com/mod/particular-reforged> |
+| c8-ar | Wakes Reforged | 1.4.2 | GPL-3.0 | Esteira de quem nada ou navega | <https://modrinth.com/mod/wakes-reforged> |
+| c8-ar | Cosy Critters & Creepy Crawlies | 0.3.3 | MIT | Pássaros, mariposas e aranhinhas de enfeite | <https://modrinth.com/mod/cosy-critters> |
+| c8-ar | Footsteps Trail | 1.5.6 | Todos os direitos reservados | Pegadas que somem | <https://modrinth.com/mod/footsteps-trail> |
+| c9-luz | Sodium Dynamic Lights | 2.0.2 | MIT | Tocha e lanterna na mão iluminam em volta | <https://modrinth.com/mod/sodium-dynamic-lights> |
+| c9-luz | True Darkness Biomes | 1.1 | LGPL-3.0 | Noite e caverna escuras de verdade | <https://modrinth.com/mod/true-darkness-biomes> |
+| c9-luz | Firelight | 1.0.4 | MIT | Luz de chama que tremula | <https://modrinth.com/mod/firelight> |
+| c9-luz | Swinging Lanterns & More | 2.3.0 | Todos os direitos reservados | Lanterna, sino, placa e estandarte balançam | <https://modrinth.com/mod/swinging-lanterns> |
+| c9-luz | Stellar View | 0.5.3 | CC BY-NC-SA 4.0 | Céu noturno com Via Láctea e estrela cadente | <https://modrinth.com/mod/stellarview> |
+
+Bibliotecas que vieram junto, por exigência dos mods acima: YetAnotherConfigLib (The Sound of Walking), Sodium Options API e TxniLib (Sodium Dynamic Lights).
+
+- **Origem do Weather Glass**: CurseForge, porque no Modrinth o mod parou na 0.4.0. O pack de conferência `p` mostrou, num Windows limpo, que o instalador baixa o arquivo sozinho.
+- **Licenças fechadas ou não comerciais** (Cool Rain Reforged, Footsteps Trail, Swinging Lanterns, Stellar View): o pack só aponta para a página. Nenhum arquivo nem código deles vai para o repositório ou para mod do projeto.
+- **Subtle Effects ficou de fora**: os termos do autor proíbem que ferramenta de IA leia o projeto. Este pack é montado por agente de IA. Só entra por decisão do dono, e sem ajuste feito pelo agente.
+- **Um mod por efeito**: chuva é do Particle Rain, folha e vagalume são do Particular, passos são do The Sound of Walking. O que sobrepunha ficou de fora, com o motivo, em `docs/AMBIENTACAO.md`.
+
+## 01/01/2027. Ferramentas novas do teste automático
+
+- **Sonda de mods** (`ferramentas/sonda.py`): consulta as plataformas sem mexer no pack. Motivo: o ambiente do agente não alcança Modrinth nem CurseForge, e gastar uma rodada para descobrir que um identificador não existe custa minutos.
+- **Fotos de tela e cenas** (`ferramentas/ci/fotografar.sh`, `ferramentas/ci/cenas/`): o teste de cliente fotografa o jogo. Cenas de dia, noite e chuva são preparadas por um mod só de dados que existe apenas no teste. Motivo: ambientação é visual, e sem foto o teste só dizia que o jogo abriu.
+- **Configuração de fábrica guardada** (`ferramentas/ci/guardar-config.sh`): o relatório traz a pasta `config` que os mods gravam. Motivo: ajustar sem adivinhar nome de opção.
+- **Teste de instalação em Windows** (fluxo `instalação em Windows`): roda o comando do `docs/JOGAR.md` num Windows limpo.
+- **Montagem declarativa**: linha que sai de uma camada leva o mod embora. Motivo: trocar a origem de um mod exigia apagar arquivo à mão.
+
 ## 01/01/2027. Segundo lote da etapa 7: campo e comida (camada c6)
 
 | Mod | Versão | Licença | Para quê | Página |
