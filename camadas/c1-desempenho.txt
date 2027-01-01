@@ -1,6 +1,7 @@
 # Camada C1: desempenho e horizonte, sobre o mundo original.
 # Formato: origem  identificador  [opções]
 #   mr     slug ou id do Modrinth        opções: versao=<id da versão>  lado=client|server|both
+#                                        canal=release|beta|alpha|qualquer (sem a opção, entra a estável mais nova)
 #   cf     slug do CurseForge (mc-mods)
 #   url    nome  endereço direto do arquivo
 #   busca  termos                        só pesquisa no Modrinth e lista candidatos no relatório

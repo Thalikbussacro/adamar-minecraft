@@ -95,6 +95,9 @@ def aplicar_mr(item, mc):
     slug = item["args"][0]
     info = {"id": slug}
     id_projeto = None
+    id_versao = item["opcoes"].get("versao")
+    # Sem pedido em contrario, entra a versao estavel mais nova. canal=beta, canal=alpha ou canal=qualquer mudam isso.
+    canal = item["opcoes"].get("canal", "release")
     if not SEM_REDE:
         st, proj = api(f"https://api.modrinth.com/v2/project/{urllib.parse.quote(slug)}")
         if st == 404:
@@ -112,10 +115,18 @@ def aplicar_mr(item, mc):
                 ult = ", ".join((proj.get("game_versions") or [])[-4:])
                 return False, f"sem versão para {mc} {LOADER}. Loaders: {tem}. Últimas versões do jogo: {ult}", info
             if st == 200:
-                info.update(versao=vers[0].get("version_number"), publicado=vers[0].get("date_published"),
-                            canal=vers[0].get("version_type"))
-    if "versao" in item["opcoes"]:
-        cmd = ["packwiz", "modrinth", "add", "--version-id", item["opcoes"]["versao"], "-y"]
+                escolhida = vers[0] if canal == "qualquer" else next(
+                    (v for v in vers if v.get("version_type") == canal), None)
+                if escolhida is None:
+                    escolhida = vers[0]
+                    info["aviso"] = f"sem versão no canal {canal}, ficou a mais nova"
+                id_versao = escolhida.get("id")
+                info.update(versao=escolhida.get("version_number"), publicado=escolhida.get("date_published"),
+                            canal=escolhida.get("version_type"))
+    if id_versao and id_projeto:
+        cmd = ["packwiz", "modrinth", "add", "--project-id", id_projeto, "--version-id", id_versao, "-y"]
+    elif id_versao:
+        cmd = ["packwiz", "modrinth", "add", "--version-id", id_versao, "-y"]
     else:
         cmd = ["packwiz", "modrinth", "add", slug, "-y"]
     antes = metadados()
@@ -332,7 +343,7 @@ def montar_pack(pack, rel, mods_md):
                 estado[chave] = {"arquivos": info.get("arquivos", []), "versao": info.get("versao"),
                                  "quando": datetime.date.today().isoformat()}
                 extra = []
-                for k in ("titulo", "versao", "canal", "licenca", "cliente", "servidor"):
+                for k in ("titulo", "versao", "canal", "aviso", "licenca", "cliente", "servidor"):
                     if info.get(k):
                         extra.append(f"{k} {info[k]}")
                 rel.append(f"- OK `{chave}`: {msg}. {'. '.join(extra)}")

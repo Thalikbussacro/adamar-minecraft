@@ -1,6 +1,7 @@
 # Camada C5: sobrevivência com mods prontos. Primeiro lote da etapa 7 do plano.
 # Temperatura do corpo, sede, ferimento por parte do corpo e começo de jogo sem soco em árvore.
-mr cold-sweat
+# Cold Sweat: na rodada 17 entrou a beta 2.5, que reclama da versão do mod de sede. Fica a estável.
+mr cold-sweat canal=release
 mr thirst-was-taken
 mr first-aid-new
 mr survivalist-essentials

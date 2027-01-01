@@ -2,12 +2,24 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 18. 01/01/2027 14:19
+
+- **Ramo**: `main`. Roda junto com a régua 6.
+- **Entrou**: nenhum mod novo. Cold Sweat na versão estável, no lugar da beta.
+  - A montagem passa a preferir a versão estável mais nova de cada mod. A opção `canal=` muda isso numa linha.
+  - O teste de cliente fecha sozinho a tela que um mod abrir na primeira entrada no mundo.
+- **Resultado**: aguardando.
+
 ## Rodada 17. 01/01/2027 14:01
 
 - **Ramo**: `main`. Roda junto com a régua 6.
 - **Pedido do dono**: adiantar a entrada de mods enquanto a validação de terreno roda.
 - **Entrou**: camada `c5-sobrevivencia` no pack base, que os packs a e b herdam. Cold Sweat (temperatura do corpo), Thirst Was Taken (sede), First Aid New (ferimento por parte do corpo) e Survivalist Essentials (começo de jogo com pedra lascada e ferramenta improvisada).
-- **Resultado**: aguardando.
+- **Resultado**: os quatro mods entraram e o servidor carregou nos packs a e base. O teste de cliente do pack a falhou por tempo.
+  - Versões: Cold Sweat 2.5-b01a (beta), Thirst Was Taken 2.1.5, First Aid New 1.3.8, Survivalist Essentials 6.3.1.5.
+  - Um erro no log: o Cold Sweat 2.5 beta só liga a integração com o mod de sede a partir da versão 3.0.0 dele, e o pack tem a 2.1.5. O jogo segue sem a integração.
+  - O cliente ficou parado no aviso de tela cheia que o First Aid New mostra na primeira entrada de cada jogador num mundo, explicando a regra de nocaute. O mod não tem opção para desligar o aviso. Não é defeito do jogo: é o teste que espera a tela fechar.
+- **Correção**: na rodada 18, o teste de cliente fecha sozinho qualquer tela que abrir depois da entrada no mundo, e a montagem passa a preferir a versão estável de cada mod. O Cold Sweat volta para a estável.
 
 ## Régua 6. 01/01/2027 14:00
 

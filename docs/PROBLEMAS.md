@@ -15,6 +15,7 @@ Abertos em cima, resolvidos embaixo. Cada linha diz onde apareceu e o que foi fe
 | 13 | No cliente de teste do pack base, o Distant Horizons 3.5.0 registra `LodQuadTree shouldn't be updating renderSections below the expected detail level`. O jogo segue | Rodada 9 | Ver se aparece no computador do dono. O executor do GitHub não tem placa de vídeo |
 | 14 | As teclas entregues pelo YOSBR (inventário em Tab, coleta em E, lista de jogadores em P) não podem ser conferidas no teste automático. NÃO TESTEI | Rodada 13 | Conferir no computador do dono, numa instância nova |
 | 15 | A coleta por tecla do ItemPhysic não consulta o tamanho de item do DayZ Inventory. NÃO TESTEI o que acontece com item que não cabe | Rodada 13 | Conferir no jogo. Saídas previstas na etapa 4 do plano |
+| 16 | O First Aid New mostra um aviso de tela cheia na primeira entrada de cada jogador num mundo, sobre a regra de nocaute, e não tem opção para desligar | Rodada 17 | Decidir com o dono se o aviso fica. No teste automático a tela é fechada sozinha |
 | 6 | A pré-geração ao abrir o mundo segura o jogador até acabar. O raio desceu de 2.048 para 1.024 blocos (cerca de 16.600 chunks) para a espera da primeira entrada ficar em poucos minutos. NÃO TESTEI o tempo num computador de jogo | Rodadas 3 e 16 | Medir no computador do dono e ajustar o raio |
 
 ## Resolvidos

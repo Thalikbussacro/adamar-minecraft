@@ -84,6 +84,9 @@ jobs:
           modloader: neoforge
           regex: .*neoforge.*
           mc-runtime-test: neoforge
+          # Fecha sozinho o aviso de tela cheia que algum mod mostra na primeira entrada no mundo
+          # (First Aid New, por exemplo). Sem isso o teste fica esperando para sempre.
+          headlessmc-command: '--jvm "-Djava.awt.headless=true -DMcRuntimeGameTestCloseAnyScreen=true"'
           java: "21"
       - name: conclui
         if: always()
