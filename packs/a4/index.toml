@@ -5,12 +5,28 @@ file = "config/chunksmith/config.json"
 hash = "22a0a2385287f3ca04b82c5b1037e8549e60a74a4238476ddb50d62574786255"
 
 [[files]]
+file = "config/dayz_inventory.properties"
+hash = "4113e870a27364f9c8f21bb9bd3d84535a662d4d0df16cbefad411e1df827e8a"
+
+[[files]]
+file = "config/itemphysic-client.json"
+hash = "37f3a5baa58c826b5627028bbe06ccab3d470d042b00df0439d963415f14651d"
+
+[[files]]
+file = "config/itemphysic.json"
+hash = "760df516548b0cdbab7b4b2ff491760afed64f664ac749835207d8c2830b040c"
+
+[[files]]
 file = "config/ultraterraforged/modpack-presets/adamar.json"
 hash = "9c05ea5ec98b421cccef007459fccb4f77b0224289f8a4bc4c43e9c8a3c385fc"
 
 [[files]]
 file = "config/ultraterraforged/modpack.json"
 hash = "20ed16a5166d6724583e003cf7d25b7cb9239785deaaaeb102cab4c93dbc06cb"
+
+[[files]]
+file = "config/yosbr/options.txt"
+hash = "bbd4b7f25380bd3e364a67b117dd9691e2be01c05511ce91ce90478891fdbde9"
 
 [[files]]
 file = "mods/chunksmith.pw.toml"
