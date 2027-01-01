@@ -137,6 +137,11 @@ hash = "7f5306d40cf0c7ad65abc309eeb4f7be79c4bd8ca57c11a673e4935620af2bb6"
 metafile = true
 
 [[files]]
+file = "mods/geophilic.pw.toml"
+hash = "b74ecd8f6cf8805aafa3094b657aa6b073502261d84859216beb3d2ab41ef08b"
+metafile = true
+
+[[files]]
 file = "mods/glitchcore.pw.toml"
 hash = "e53646f88aeb6bd54c38db50da972abdac91e83c145a8f974107b0ca103b15bc"
 metafile = true
@@ -154,6 +159,11 @@ metafile = true
 [[files]]
 file = "mods/lithium.pw.toml"
 hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
+metafile = true
+
+[[files]]
+file = "mods/localizedweather.pw.toml"
+hash = "7c5b95807bfa07001ffc1cc36b1ec8cd8eeea54c8c23e856f926877b4cfe6043"
 metafile = true
 
 [[files]]

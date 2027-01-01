@@ -156,6 +156,13 @@
     "quando": "2027-01-01",
     "versao": "1.11.3"
   },
+  "mr geophilic": {
+    "arquivos": [
+      "mods/geophilic.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "3.8"
+  },
   "mr glitchcore": {
     "arquivos": [
       "mods/glitchcore.pw.toml"
@@ -183,6 +190,13 @@
     ],
     "quando": "2027-01-01",
     "versao": "mc1.21.1-0.15.4-neoforge"
+  },
+  "mr localizedweather": {
+    "arquivos": [
+      "mods/localizedweather.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.4.3+1.21.1-neoforge"
   },
   "mr modernfix": {
     "arquivos": [

@@ -162,6 +162,11 @@ hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
 metafile = true
 
 [[files]]
+file = "mods/localizedweather.pw.toml"
+hash = "7c5b95807bfa07001ffc1cc36b1ec8cd8eeea54c8c23e856f926877b4cfe6043"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "6f58d8d46e899edf8825be7debebe72ce0f78eac9c415d886509f6de019078d7"
 metafile = true

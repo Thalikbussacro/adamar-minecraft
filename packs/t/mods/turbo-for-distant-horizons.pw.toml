@@ -1,0 +1,13 @@
+name = "Turbo for Distant Horizons"
+filename = "dhturbo-neoforge-1.21.1-1.8.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/hPK04GEA/versions/Nk4335ci/dhturbo-neoforge-1.21.1-1.8.0.jar"
+hash-format = "sha512"
+hash = "7b91a0d115d3b4733fdddf697faf2b60371ba5b536aaa3bc0e7866054895891708b6666ba322c699c80a8d6a62e2c92e12cd3f1048e4f65105f6b2ec197b1638"
+
+[update]
+[update.modrinth]
+mod-id = "hPK04GEA"
+version = "Nk4335ci"

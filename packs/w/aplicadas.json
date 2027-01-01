@@ -184,6 +184,13 @@
     "quando": "2027-01-01",
     "versao": "mc1.21.1-0.15.4-neoforge"
   },
+  "mr localizedweather": {
+    "arquivos": [
+      "mods/localizedweather.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.4.3+1.21.1-neoforge"
+  },
   "mr modernfix": {
     "arquivos": [
       "mods/modernfix.pw.toml"
@@ -326,6 +333,13 @@
     ],
     "quando": "2027-01-01",
     "versao": "1.4.2"
+  },
+  "mr windy lado=client": {
+    "arquivos": [
+      "mods/windy.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.1.1+1.21-neoforge"
   },
   "mr yosbr-neo": {
     "arquivos": [
