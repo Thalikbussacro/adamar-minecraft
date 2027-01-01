@@ -1,0 +1,112 @@
+{
+  "titulo": "Pack base, seed 1",
+  "area_blocos": 2602240,
+  "chunks": 10165,
+  "lado_x": 2560,
+  "lado_z": 2048,
+  "centro": [
+    256,
+    0
+  ],
+  "min_y": -64,
+  "altura_do_mundo": 384,
+  "nivel_do_mar": 62,
+  "agua_pct": 35.3,
+  "agua_estreita_pct": 3.92,
+  "agua_acima_do_mar_pct": 0.0,
+  "maior_agua_estreita_blocos": 479,
+  "aguas_estreitas_acima_de_500": 0,
+  "bioma_de_rio_pct": 6.63,
+  "maior_bioma_de_rio_blocos": 1126,
+  "biomas_de_rio_acima_de_500": 2,
+  "terra_plana_pct": 57.5,
+  "maior_area_plana_blocos": 865,
+  "maior_area_plana_m2": 107482,
+  "campo_pct_da_terra": 18.8,
+  "maior_campo_plano_blocos": 405,
+  "maior_campo_plano_m2": 26175,
+  "campos_acima_de_1500": 0,
+  "altura_min": -44,
+  "altura_media": 74.8,
+  "altura_max": 148,
+  "altura_p95": 106,
+  "biomas": [
+    {
+      "bioma": "minecraft:old_growth_spruce_taiga",
+      "pct": 13.5,
+      "cor": "#365a4c"
+    },
+    {
+      "bioma": "minecraft:forest",
+      "pct": 13.4,
+      "cor": "#3c8232"
+    },
+    {
+      "bioma": "minecraft:ocean",
+      "pct": 13.2,
+      "cor": "#2846a0"
+    },
+    {
+      "bioma": "minecraft:birch_forest",
+      "pct": 7.0,
+      "cor": "#6ea05a"
+    },
+    {
+      "bioma": "minecraft:taiga",
+      "pct": 6.8,
+      "cor": "#326450"
+    },
+    {
+      "bioma": "minecraft:snowy_plains",
+      "pct": 6.6,
+      "cor": "#f0f6f6"
+    },
+    {
+      "bioma": "minecraft:deep_cold_ocean",
+      "pct": 5.1,
+      "cor": "#28408c"
+    },
+    {
+      "bioma": "minecraft:river",
+      "pct": 4.7,
+      "cor": "#5a96e6"
+    },
+    {
+      "bioma": "minecraft:plains",
+      "pct": 4.2,
+      "cor": "#96c85a"
+    },
+    {
+      "bioma": "minecraft:dark_forest",
+      "pct": 4.2,
+      "cor": "#285424"
+    },
+    {
+      "bioma": "minecraft:old_growth_pine_taiga",
+      "pct": 2.8,
+      "cor": "#3c6046"
+    },
+    {
+      "bioma": "minecraft:cold_ocean",
+      "pct": 2.8,
+      "cor": "#3c5aaa"
+    }
+  ],
+  "blocos_sem_cor": {
+    "minecraft:netherrack": 190,
+    "minecraft:azalea": 42,
+    "minecraft:big_dripleaf": 36,
+    "minecraft:flowering_azalea": 22,
+    "minecraft:wall_torch": 16,
+    "minecraft:small_dripleaf": 11,
+    "minecraft:torch": 10,
+    "minecraft:white_wool": 9,
+    "minecraft:yellow_wool": 9,
+    "minecraft:chest": 3,
+    "minecraft:oak_fence_gate": 3,
+    "minecraft:crying_obsidian": 2,
+    "minecraft:composter": 2,
+    "minecraft:ladder": 2,
+    "minecraft:glow_lichen": 1
+  }
+}
