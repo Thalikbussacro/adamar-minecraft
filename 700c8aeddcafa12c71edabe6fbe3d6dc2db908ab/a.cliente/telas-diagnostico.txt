@@ -1,0 +1,27 @@
+== diário
+19:32:42 começo. import: /usr/bin/import
+19:32:59 tela virtual achada na volta 4: tela=:99 auth=/tmp/xvfb-run.073SpD/Xauthority | 3543 Xvfb :99 -screen 0 1920x1080x24 +extension GLX +render -noreset -nolisten tcp -auth /tmp/xvfb-run.073SpD/Xauthority
+== erros do import (fim)
+convert: geometry does not contain image `-' @ warning/attribute.c/GetImageBoundingBox/554.
+convert: geometry does not contain image `-' @ warning/attribute.c/GetImageBoundingBox/554.
+== saída do fotógrafo
+== instalação do ImageMagick (fim)
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+== arquivos na pasta de fotos
+total 420
+drwxr-xr-x 2 runner runner  4096 Jan  1 19:34 .
+drwxr-xr-x 5 runner runner  4096 Jan  1 19:34 ..
+-rw-r--r-- 1 runner runner   160 Jan  1 19:32 0004.jpg
+-rw-r--r-- 1 runner runner   160 Jan  1 19:33 0005.jpg
+-rw-r--r-- 1 runner runner 17943 Jan  1 19:33 0006.jpg
+-rw-r--r-- 1 runner runner 17347 Jan  1 19:33 0007.jpg
+-rw-r--r-- 1 runner runner 33218 Jan  1 19:33 0008.jpg
+-rw-r--r-- 1 runner runner 26623 Jan  1 19:33 0009.jpg
+-rw-r--r-- 1 runner runner  5849 Jan  1 19:33 0010.jpg
+-rw-r--r-- 1 runner runner   616 Jan  1 19:33 0011.jpg
+-rw-r--r-- 1 runner runner   616 Jan  1 19:33 0012.jpg
