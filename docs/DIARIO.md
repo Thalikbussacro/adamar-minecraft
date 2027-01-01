@@ -16,7 +16,8 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
 - **Entrou**: camada `c13-folhas` no pack base (Rustling Leaves): folhas com física, que caem de cada árvore, juntam no chão, boiam na água e voam com a rajada. As folhas do Particular foram desligadas, para não cair folha em dobro.
 - **Fluxo**: mudança em `comum/` e em `presets/` passa a abrir rodada. Antes só abria junto com outra mudança.
 - **Cena nova**: `folhas`, com quatro árvores num tablado. Roda no pack base, que entra no mundo mais rápido.
-- **Resultado**: passou nos testes que fecharam antes da rodada seguinte. Servidor e clientes dos packs a e base abriram com o Rustling Leaves. O pack a está com 31 mods no servidor e 51 arquivos no cliente de teste.
+- **Resultado**: seis testes passaram e um falhou. Servidor e clientes dos packs a e base abriram com o Rustling Leaves. O pack a está com 31 mods no servidor e 51 arquivos no cliente de teste.
+  - **Falha no `a cliente-chuva`**: o jogo abriu, entrou no mundo e tirou as fotos. O que reprovou foi um teste do próprio Rustling Leaves, que vem dentro do arquivo do mod e que o jogo de teste executa: folha flutuando na água saiu da água. Nas cenas sem chuva o mesmo teste passou. Anotado como problema 29.
   - O Rustling Leaves traz testes próprios dentro do arquivo do mod, e o jogo de teste rodou todos: aparecem na foto como estruturas de teste com feixe verde, que é o sinal de teste aprovado.
 
 ## Rodada 29. 01/01/2027 17:32

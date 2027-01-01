@@ -1,5 +1,7 @@
 # Ambientação: pesquisa e escolha de mods
 
+Atualização de 01/01/2027, 18h: o dono esclareceu que os mods citados eram exemplos e mudou o foco para o mundo. Clima, nuvens, vento, biomas e mundo que dá a volta estão em `docs/MUNDO_VIVO.md`. A adaptação de estruturas, criaturas e itens ao cenário está em `docs/ADAPTACAO.md`.
+
 Pedido do dono em 01/01/2027: pesquisar a fundo mods de ambientação, os pequenos detalhes que somam, e deixar armas e ofícios para depois. Dois mods foram citados por ele: Weather Glass e Streams Reflowing.
 
 Este documento guarda a pesquisa inteira: o que entrou, o que espera teste ou decisão, e o que foi descartado, com o motivo. A situação de cada camada fica em `docs/ESTADO.md`.

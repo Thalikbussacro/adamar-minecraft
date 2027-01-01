@@ -2,6 +2,28 @@
 
 Uma entrada por decisão, da mais nova para a mais antiga.
 
+## 01/01/2027. Direção do dono: primeiro o mundo, depois o conteúdo
+
+- **Decisão do dono** (17h56): os mods citados por ele eram exemplos. O foco passa a ser terreno, chunks e horizonte desde o início, biomas realistas com lista de corte, clima vivo e mundo finito que dá a volta, com polos frios e meio quente. Mods de criaturas, armas e estruturas ficam para depois, porque vão precisar de adaptação ao cenário. Conteúdo não canônico fica por último.
+- **Efeito**: a pesquisa e a proposta estão em `docs/MUNDO_VIVO.md` (mundo, clima, biomas, horizonte) e em `docs/ADAPTACAO.md` (como adaptar mods às regras do cenário). As listas de armas, ofícios e estruturas do `docs/AMBIENTACAO.md` seguem guardadas.
+
+## 01/01/2027. Experiência do mundo redondo: Exotic Worlds no pack m (camada c14-mundo-redondo)
+
+- **Decisão**: abrir o pack m, igual ao pack a mais o Exotic Worlds 1.7.9+mc1.21.1 (<https://modrinth.com/mod/exotic-worlds>), num toro de 3.072 blocos de lado. É experiência. O pack a não muda.
+- **Motivo**: o dono pediu mundo finito em que andar para frente leva ao outro lado. Foi o único mod achado que faz isso, e o autor declara suporte ao UltraTerraForged e ao Distant Horizons, e suporte parcial ao Streams Reflowing.
+- **Licença**: PolyForm Shield 1.0.0, lida na página do Modrinth e no repositório. O pack só aponta para a página.
+- **Como a forma é declarada**: por um datapack de tipo de mundo, em `packs/m/datapacks-do-mundo/`, que repete o tipo de mundo do UltraTerraForged e acrescenta a forma. O teste de servidor põe o datapack no mundo antes da criação.
+- **Risco anotado**: mod novo, com cerca de 5 mil downloads. A forma do mundo não pode ser trocada depois de criado.
+- **Situação**: em teste na rodada 31. Resultado em `docs/MUNDO_VIVO.md`.
+
+## 01/01/2027. Experiência do clima vivo: LocalizedWeather no pack c (camada c15-clima-vivo)
+
+- **Decisão**: abrir o pack c, igual ao pack a mais o LocalizedWeather 1.4.3+1.21.1-neoforge (<https://modrinth.com/mod/localizedweather>). É experiência. O pack a não muda.
+- **Motivo**: o dono pediu ver a chuva chegando, a nuvem se formando e o vento. O mod troca o tempo global por zonas de 256 blocos, com tempestade que anda com o vento e é vista de longe. É o candidato mais leve entre os lidos.
+- **Licença**: MIT, lida na página do Modrinth.
+- **O que observar**: convivência com Weather Glass, Particle Rain, Cool Rain, Serene Seasons e Cold Sweat, que hoje leem o tempo global.
+- **Situação**: em teste na rodada 31.
+
 ## 01/01/2027. Streams Reflowing no pack a (camada c2d-riachos)
 
 - **Decisão**: o pack a passa a ter o Streams Reflowing 2.17.5 (<https://modrinth.com/mod/streams-reflowing>), com a configuração de fábrica.

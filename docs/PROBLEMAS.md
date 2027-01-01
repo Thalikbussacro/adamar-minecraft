@@ -26,6 +26,9 @@ Abertos em cima, resolvidos embaixo. Cada linha diz onde apareceu e o que foi fe
 | 24 | O pacote Fresh Animations vem ligado pelas opções de fábrica, pelo nome do arquivo. Quando a versão do pacote mudar, o nome muda e o pacote desliga sozinho numa instância nova | Rodada 25 | Ao atualizar o pacote, corrigir o nome em `comum/config/yosbr/options.txt` |
 | 25 | As fotos do teste não mostram paisagem: o jogo de teste sai antes de desenhar os chunks de longe, e a renderização é por software. Horizonte, FPS e beleza seguem sem conferência automática | Rodada 26 | Depende do dono olhar. Uma cena mais longa exigiria mod de teste com código |
 | 26 | A cópia da pasta `config` em cada teste faz o ramo de relatórios crescer alguns megabytes por rodada | Rodada 21 | Limpar o ramo `ci-relatorios` de tempos em tempos, guardando as réguas |
+| 29 | O jogo de teste executa os testes que alguns mods trazem dentro do próprio arquivo. Um teste do Rustling Leaves (folha que flutua na água) reprovou na cena de chuva do pack a e derrubou o resultado, com o jogo funcionando | Rodada 30 | Desligar a execução de testes embutidos no cliente de teste (`-DMcRuntimeGameTest=false`) na próxima rodada que mexer em ferramenta. Ver no jogo se folha caída na água some com chuva |
+| 30 | O teste de instalação em Windows do pack inteiro, pedido às 17h30, não publicou relatório. Os dois testes anteriores, com 20 mods e com o pack de sonda, passaram em minutos | Pedido no commit `34a1944` | Pedir de novo depois da rodada 31 e ler o que sair. Até lá a instalação do pack inteiro em Windows é NÃO TESTEI |
+| 31 | O Streams Reflowing tem suporte só parcial no Exotic Worlds, e a tabela do autor não diz o que quebra na emenda do mundo | Leitura da documentação, rodada 31 | Ver no mapa do planeta inteiro se rios e riachos atravessam a emenda |
 
 ## Resolvidos
 

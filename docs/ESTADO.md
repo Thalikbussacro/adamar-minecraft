@@ -1,10 +1,10 @@
 # Painel do projeto
 
-Atualizado em 01/01/2027 17:18, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
+Atualizado em 01/01/2027 18:16, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
 
 ## Onde estamos
 
-**O pack a está pronto para o primeiro teste do dono dentro do jogo, agora com ambientação.** Terreno do UltraTerraForged com o preset "Adamar", validado em dez seeds novas, mais os riachos e lagos do Streams Reflowing, medidos pela régua 7. Coleta manual, inventário com tamanho de item e teclas configurados. Sobrevivência, campo e seis camadas de ambientação dentro: som, ar, luz e céu, corpo e bichos, mundo vivo e shader desligado. O teste automático abre o jogo, entra num mundo e fotografa cenas de noite, chuva e neve. Nada disso foi jogado ainda.
+**O pack a está pronto para o primeiro teste do dono dentro do jogo. O trabalho agora é o mundo: forma, clima, biomas e horizonte.** O dono mudou a direção em 01/01/2027: mundo finito que dá a volta, polos frios, clima que se vê chegar, biomas realistas com lista de corte e horizonte desde o início. Criaturas, armas e estruturas ficam para depois, já com a forma de adaptar ao cenário definida. A pesquisa está em `docs/MUNDO_VIVO.md` e a proposta de adaptação em `docs/ADAPTACAO.md`. Duas experiências estão rodando ao lado do pack a, sem mexer nele: o pack m (mundo em toro, com o Exotic Worlds) e o pack c (tempo por zona, com o LocalizedWeather). O pack a segue com terreno do UltraTerraForged no preset "Adamar", riachos do Streams Reflowing, coleta manual, inventário com tamanho de item, sobrevivência, campo e sete camadas de ambientação. Nada disso foi jogado ainda.
 
 ## Situação das camadas
 
@@ -24,6 +24,9 @@ Atualizado em 01/01/2027 17:18, horário de Brasília. Gerado por `ferramentas/p
 | c11-mundo-vivo | Snow Under Trees 1.7, Sit 1.4 | base, a, b | OK na rodada 25 |
 | c12-shader | Iris 1.8.14-beta.1, shader Complementary Reimagined r5.10.1, desligado de fábrica | base, a, b | OK na rodada 26. NÃO TESTEI com o shader ligado |
 | c2d-riachos | Streams Reflowing 2.17.5 | a | Adotado na rodada 28, depois da régua 7. Servidor e cliente de teste abrem |
+| c13-folhas | Rustling Leaves 2.9.4 | base, a, b | OK na rodada 30. Um teste embutido do mod reprova na cena de chuva (problema 29) |
+| c14-mundo-redondo | Exotic Worlds 1.7.9, toro de 3.072 blocos | m (experiência) | Em teste na rodada 31 |
+| c15-clima-vivo | LocalizedWeather 1.4.3 | c (experiência) | Em teste na rodada 31 |
 | c2c-terreno-reterraforged | Reserva de terreno | a criar | Sem identificador no Modrinth |
 | c3b-turbo | Turbo for Distant Horizons | a criar | A fazer, como teste |
 
@@ -31,19 +34,23 @@ Situações possíveis: A fazer, Na rodada N, OK (abriu em servidor e em cliente
 
 ## Última rodada
 
-Rodada 28: o Streams Reflowing, citado pelo dono, entrou no pack a depois de medido pela régua 7. As seis camadas de ambientação seguem dentro. O teste achou e corrigiu um defeito que fazia o jogo ignorar as teclas do pack.
+Rodada 31: abertas as experiências do mundo redondo (pack m) e do clima vivo (pack c). O teste do pack m gera e mede o planeta inteiro de um toro de 3.072 blocos. A rodada 30 pôs as folhas (Rustling Leaves) no pack a e passou em seis de sete testes. O sétimo reprovou por um teste embutido do próprio mod, com o jogo funcionando.
 
 ## Próximos passos
 
-1. Receber o retorno do dono sobre o pack dentro do jogo, pelo roteiro de 15 minutos do `docs/JOGAR.md`.
-2. Ajustar a ambientação pelo retorno: o que pesa sai, o que falta entra pela lista de espera do `docs/AMBIENTACAO.md`.
-3. Medir no computador do dono a espera da primeira entrada num mundo e ajustar.
-4. Ofícios, armas e armaduras ficam para depois, por pedido do dono.
+1. Ler a rodada 31: mapa do planeta em toro, faixas de clima, emenda, e se o tempo por zona convive com os mods de chuva do pack.
+2. Levar ao dono as decisões de forma, tamanho, biomas a cortar e nuvens (`docs/MUNDO_VIVO.md`, seção 6).
+3. Medir o Geophilic na régua e montar a lista de corte de biomas.
+4. Pôr de pé o mod de dados do pack, com o tipo de mundo como primeiro uso (`docs/ADAPTACAO.md`, seção 4).
+5. Receber o retorno do dono sobre o pack a dentro do jogo, pelo roteiro de 15 minutos do `docs/JOGAR.md`.
+6. Criaturas, armas, ofícios e estruturas ficam para depois, por pedido do dono.
 
 ## Depende do dono
 
 - Instalar o Prism Launcher e abrir o pack a, seguindo `docs/JOGAR.md`. É o primeiro teste dentro do jogo.
 - Seguir o roteiro de 15 minutos do `docs/JOGAR.md` e mandar as notas.
+- Decidir forma e tamanho do mundo, biomas a cortar, nuvens e correntes: `docs/MUNDO_VIVO.md`, seção 6.
+- Decidir dimensões, estruturas do próprio jogo, aldeões e ruínas: `docs/ADAPTACAO.md`, seção 9.
 - Responder as cinco perguntas do fim do `docs/AMBIENTACAO.md`: riachos, noite escura, shader, música e regras pequenas de mundo.
 
 ## Como acompanhar

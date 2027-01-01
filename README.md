@@ -23,6 +23,8 @@ O pack do projeto é o `packs/a`. Os outros ficam para comparação:
 
 Para abrir o pack no jogo, seguir `docs/JOGAR.md`.
 
+A direção atual do trabalho (mundo que dá a volta, clima, biomas e horizonte) está em `docs/MUNDO_VIVO.md`. A forma de adaptar mods às regras do cenário está em `docs/ADAPTACAO.md`.
+
 Cada push que altera uma camada abre uma rodada no GitHub Actions:
 
 1. **montar**: conferir cada mod na origem, chamar o packwiz e gravar os metadados no ramo.

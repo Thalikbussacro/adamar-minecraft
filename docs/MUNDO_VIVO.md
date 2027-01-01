@@ -1,0 +1,208 @@
+# Mundo vivo: mundo redondo, clima, biomas e horizonte
+
+Pesquisa e proposta abertas em 01/01/2027, depois da direção dada pelo dono às 17h56. Este documento cobre a parte de mundo: forma e tamanho, clima por latitude, tempo que se vê chegar, biomas e horizonte. A adaptação dos mods às regras do cenário está em `docs/ADAPTACAO.md`.
+
+## Como ler
+
+Cada afirmação carrega uma marca de origem.
+
+- **LIDO NA PÁGINA**: texto da página do mod, lido pela sonda 5 (`sondas/pedido.txt`, relatório em `ci-relatorios`).
+- **LIDO NO CÓDIGO**: código ou documentação do repositório do mod, lido numa cópia local.
+- **MEDIDO**: saiu de um teste ou de uma régua deste repositório.
+- **APOSTA**: conclusão minha, ainda sem prova.
+- **NÃO TESTEI**: nada rodou.
+
+## O pedido
+
+1. Mundo finito, por maior que seja, em que andar para frente leva ao outro lado. Não precisa ser esfera.
+2. Polos norte e sul mais frios, meio mais quente. Correntes marítimas com efeito.
+3. Clima vivo: ver a chuva chegando, a nuvem se formando, o vento.
+4. Biomas realistas, lista de corte de biomas e transição que faça sentido.
+5. Terreno e chunks prontos para o Distant Horizons funcionar desde o início.
+6. Mobs, armas e estruturas ficam para depois, porque vão precisar de adaptação ao cenário.
+
+## Resumo
+
+| Pedido | Situação | Marca |
+| --- | --- | --- |
+| Mundo que dá a volta | Existe mod pronto, o Exotic Worlds, e o autor declara suporte ao gerador de terreno do pack. Experiência em andamento no pack m | LIDO NO CÓDIGO, teste na rodada 31 |
+| Frio nos polos, calor no meio | O gerador de terreno do pack já calcula a temperatura pela latitude. Falta medir onde as faixas caem num mundo fechado | LIDO NO CÓDIGO, medição na rodada 31 |
+| Correntes marítimas | Nenhum mod achado. Fica como trabalho próprio | LIDO NA PÁGINA (busca vazia) |
+| Ver a chuva chegando | Dois candidatos bons. O mais leve está em teste no pack c | LIDO NA PÁGINA, teste na rodada 31 |
+| Biomas realistas | O gerador já casa relevo e clima. Mod de bioma novo pede régua própria | LIDO NO CÓDIGO, APOSTA |
+| Lista de corte de biomas | Dá para fazer sem mod, pela lista de biomas do tipo de mundo | APOSTA, NÃO TESTEI |
+| Horizonte desde o início | O pré-gerador do pack já monta o horizonte junto. Mundo finito permite gerar tudo uma vez | LIDO NA PÁGINA, MEDIDO em parte |
+
+## 1. Mundo que dá a volta
+
+### O mod
+
+- **Exotic Worlds**, Modrinth `exotic-worlds`, versão 1.7.9+mc1.21.1 (release de 31/12/2026). NeoForge e Fabric. Cliente e servidor obrigatórios. Licença PolyForm Shield 1.0.0. LIDO NA PÁGINA.
+- Mundo de tamanho fixo que se fecha sobre si. Duas formas: **toro**, que dá a volta nos dois sentidos, e **cilindro**, que dá a volta num sentido só. Terreno, estruturas, distâncias e travessia são tratados na emenda. LIDO NO CÓDIGO (documentação do repositório).
+- A forma é escolhida na criação do mundo e não muda depois. LIDO NO CÓDIGO.
+- Tamanhos prontos na tela de criação: de 512 a 8.192 blocos de lado. Tamanho livre por um arquivo de tipo de mundo em datapack, com a forma declarada dentro do gerador de cada dimensão. LIDO NO CÓDIGO.
+- O mod é novo e pequeno: cerca de 5 mil downloads, 15 versões para 1.21.1, duas delas nas duas últimas semanas de dezembro. É risco de manutenção. LIDO NA PÁGINA.
+
+### O que o autor declara sobre os mods do pack
+
+Tabela `docs/supported-mods.md` do repositório do mod. LIDO NO CÓDIGO.
+
+| Mod do pack | Situação declarada |
+| --- | --- |
+| UltraTerraForged | Suportado. Nota: mundos pequenos ganham rios menores |
+| Distant Horizons | Suportado |
+| Sodium, Lithium | Suportados |
+| Iris | Funciona sem ajuste |
+| Lithostitched, TerraBlender | Suportados |
+| Simple Clouds | Suportado em 1.21.1 NeoForge |
+| Xaero's Minimap, Xaero's World Map, JourneyMap | Suportados |
+| Streams Reflowing | Suporte parcial. A tabela não diz o que quebra na emenda |
+| Distant Horizons SeedGen | Não suportado |
+| Pré-geradores (Chunksmith, Chunky) | Não aparecem na tabela |
+
+### Toro ou cilindro
+
+- **Toro**: andar para o norte sem parar leva de volta ao ponto de partida, vindo do sul. O mesmo para leste e oeste. Não existe borda.
+- **Cilindro**: só leste e oeste se fecham. Norte e sul terminam num limite. Os polos viram fim de mundo.
+- Uma esfera de verdade não existe em nenhum dos mods achados. O toro é o que entrega o pedido de andar para frente e aparecer do outro lado.
+
+### Clima por latitude já existe no gerador
+
+- No UltraTerraForged a temperatura é uma onda sobre o eixo norte-sul, com ruído por cima para as faixas não ficarem retas. LIDO NO CÓDIGO (`LegacyTemperature`).
+- Com os valores do preset Adamar (`climate.temperature.scale` 6, `biomeShape.biomeSize` 225), uma onda inteira mede cerca de 8.500 blocos: uma faixa quente e uma faixa fria a cada 8.500 blocos de norte a sul. LIDO NO CÓDIGO, conta minha.
+- Num mundo aberto essa onda se repete para sempre. Num mundo fechado ela precisa caber um número inteiro de vezes na volta. O Exotic Worlds ajusta a escala de clima dos geradores da família TerraForged para isso. LIDO NO CÓDIGO (`RtfClimateCompression`, `LapWave`).
+- **Consequência para os polos**. Num toro com uma onda só por volta, existe uma faixa quente e uma faixa fria, em lados opostos do mundo. A faixa quente é o equador. A faixa fria faz o papel dos dois polos: chega-se a ela indo para o norte ou para o sul. Não é preciso mod novo para isso. Basta pôr o ponto de partida e o centro do mapa na faixa quente. APOSTA, a conferir no mapa da rodada 31.
+- Se a medição mostrar as faixas em lugar ruim, a saída é deslocar a onda. O UltraTerraForged é MIT, o que permite um ajuste pequeno no cálculo da temperatura. NÃO TESTEI.
+
+### Tamanho do mundo
+
+Contas com a velocidade medida na régua 7 para o pack a com riachos: 17,6 chunks por segundo numa máquina de teste de 4 núcleos. Disco medido nos mundos da régua: cerca de 10,5 KB por chunk, sem contar os dados de horizonte. MEDIDO. O computador do dono tem o dobro de núcleos, então o tempo real tende a ser menor. NÃO TESTEI no computador do dono.
+
+| Lado | Chunks | Travessia a pé | Pré-geração inteira | Disco | Observação |
+| --- | --- | --- | --- | --- | --- |
+| 3.072 | 36.864 | 12 min | 35 min | 0,4 GB | Tamanho da experiência da rodada 31 |
+| 8.192 | 262.144 | 32 min | 4 h | 2,8 GB | Maior tamanho pronto na tela. Cabe uma onda de clima de fábrica |
+| 16.384 | 1.048.576 | 63 min | 16 h 30 | 11 GB | Pede datapack de tipo de mundo. Pede dobrar a escala do clima para manter uma faixa quente e uma fria |
+| 32.768 | 4.194.304 | 2 h 06 | 66 h | 44 GB | O mesmo, com escala de clima quatro vezes maior |
+
+Pontos que pesam na escolha:
+
+- **Horizonte e emenda**. Com o Distant Horizons, o alcance de visão precisa ficar abaixo de meia volta. Acima disso o jogador enxerga o próprio lugar repetido no horizonte. Num mundo de 8.192 blocos, meia volta são 4.096 blocos, ou 256 chunks. APOSTA.
+- **Rios**. O autor do Exotic Worlds avisa que mundo pequeno ganha rio menor. Os rios longos do preset Adamar foram afinados num mundo aberto. O tamanho em que eles voltam ao normal não está escrito. A medir.
+- **Continentes**. No preset Adamar a escala de continente é de 3.000 blocos. Num mundo de 8.192 cabem cerca de sete células de continente. Num de 16.384 cabem cerca de trinta. Valor LIDO NO CÓDIGO, conta minha, a conferir no mapa.
+
+### Correntes marítimas
+
+- As buscas por corrente marítima e maré no Modrinth voltaram vazias. LIDO NA PÁGINA.
+- O que existe no pack: o Streams Reflowing dá correnteza com direção nos rios. Nada faz o mesmo no mar.
+- Corrente que esquenta ou esfria a costa é, na prática, um desvio de temperatura ao longo do litoral. No gerador do pack isso seria mais uma camada no cálculo do clima. Corrente que empurra barco é outro trabalho, de mod próprio.
+- Proposta: deixar para a etapa de mods próprios e tratar como regra de jogo a definir com o dono. Qualquer desenho novo entra em `docs/LORE_MINECRAFT.md` marcado NÃO CANÔNICO.
+
+### A experiência em andamento
+
+- **Pack m**: o pack a com o Exotic Worlds, num toro de 3.072 blocos de lado, centrado na origem. O teste `m mundo-11` gera e mede o mundo inteiro. Com o mapa do planeta todo dá para ver a emenda, repetindo o mapa lado a lado, e as faixas de clima.
+- Resultado: ver a seção "Resultado da rodada 31" no fim deste documento.
+
+## 2. Clima vivo
+
+### O que o pack já tem
+
+Chuva no vidro e gotas na tela (Weather Glass), chuva e neve em partícula (Particle Rain), som de chuva por material (Cool Rain), estações (Serene Seasons), temperatura do corpo (Cold Sweat), folhas que balançam e caem (Rustling Leaves). O tempo ainda é o do jogo: chove no mundo inteiro de uma vez.
+
+### Candidatos
+
+| Mod | O que entrega | Versão para 1.21.1 NeoForge | Licença | Peso e risco |
+| --- | --- | --- | --- | --- |
+| **LocalizedWeather** | Tempo por zona de 256 blocos. Tempestade que nasce, anda com o vento e some. Cortina de chuva vista de longe. Céu que escurece para o lado da tempestade. Trovão que vem da direção dela. Granizo. Usa o desenho de nuvem do próprio jogo | 1.4.3, release de 28/10/2026 | MIT | Leve. Mod novo, 5 mil downloads. Em teste no pack c |
+| **Simple Clouds** | Sete tipos de nuvem, em camadas que cobrem mais de 20 mil blocos. Névoa de tempestade. Chuva e neve só debaixo da nuvem carregada. Raio visto de longe. Editor de tipos de nuvem | 0.7.3, beta de 26/08/2025 | PolyForm Perimeter 1.0.1 | Desenha as nuvens na placa de vídeo. Sem versão estável. O Exotic Worlds declara suporte |
+| **Project Atmosphere** | Simulação de pressão, umidade, temperatura e vento. Previsão de sete dias. As nuvens do Simple Clouds passam a nascer do clima | 0.9.1.2 | Todos os direitos reservados | Pede Serene Seasons, que o pack já tem, e o Simple Clouds. Em beta. Pesado |
+| Weather Storms & Tornadoes | Tempo por região, frentes, vento, cata-vento e anemômetro, folhas e partículas no vento | 1.21.0-2.8.7 | Todos os direitos reservados | Tornado destrói construção. Mexe em muita coisa de uma vez |
+| ProtoManly's Weather | Tempestades desenhadas por raymarching | só alfa | Todos os direitos reservados | Não funciona com shader, segundo a própria página. Descartado |
+| Immersive Winds | Vento, plantas e fogo balançando | só Fabric | CC BY-NC-ND 4.0 | Pede camada de compatibilidade no NeoForge. Descartado |
+| Windy | Partículas de vento, só no cliente | a sondar | a sondar | Leve. Fica na lista de espera |
+
+Todas as linhas: LIDO NA PÁGINA.
+
+### Proposta
+
+1. **LocalizedWeather primeiro**. É o que mais se aproxima do pedido com menos peso: a tempestade passa a ter lugar, direção de chegada e direção de saída. Entra no pack a se o pack c passar.
+2. **Simple Clouds no computador do dono**. A nuvem que se forma antes da chuva é o forte dele, mas o custo é de placa de vídeo, e a máquina de teste não tem uma. O dono precisa ver com e sem shader. NÃO TESTEI.
+3. **Project Atmosphere por último**, e só se os dois anteriores agradarem.
+4. Os dois primeiros disputam o mesmo papel (tempo por lugar). Usar um de cada vez até saber qual fica. APOSTA.
+
+### O que conferir nos testes
+
+- Chuva no vidro, partícula de chuva e som de chuva seguem o tempo da zona ou o tempo global.
+- Estações continuam trocando chuva por neve no frio.
+- Cold Sweat continua molhando e esfriando o personagem só onde chove.
+- Nuvens junto com o horizonte do Distant Horizons.
+
+## 3. Biomas
+
+### Como o gerador do pack escolhe bioma
+
+- O UltraTerraForged não sorteia biomas por conta própria. Ele calcula temperatura e umidade de cada ponto, mais continente, erosão e relevo, e entrega esses valores à tabela de biomas do próprio jogo. LIDO NO CÓDIGO (`PresetNoiseRouterData`, tipo de mundo com `multi_noise`).
+- Por isso a transição já segue o clima: deserto encosta em savana, floresta em taiga, taiga em tundra. Neve ao lado de deserto só aparece onde a montanha corta o clima.
+- O relevo também segue o clima. O gerador tem dunas em deserto, vales glaciais no frio, planícies de sal, recifes de coral em mar quente. LIDO NO CÓDIGO (pasta `landform`).
+- Ajustes de borda de bioma no preset: `biomeEdgeShape` (forma da borda), `biomeWarpScale` e `biomeWarpStrength` (quanto a fronteira ondula), `biomeSize` (tamanho das manchas). LIDO NO CÓDIGO.
+
+### Lista de corte
+
+- O tipo de mundo do UltraTerraForged usa a tabela pronta `minecraft:overworld`. LIDO NO CÓDIGO. O formato do jogo aceita, no mesmo lugar, uma lista escrita à mão com cada bioma e sua faixa de clima. Isso vem do formato de datapack do jogo, não de teste feito aqui. NÃO TESTEI.
+- **Proposta**: gerar essa lista a partir do relatório que o próprio jogo emite (`reports/biome_parameters`), trocar cada bioma cortado por um vizinho de clima e entregar o resultado no datapack de tipo de mundo. É o mesmo arquivo que declara a forma do mundo. Não pede mod.
+- O Lithostitched, na versão para 1.21.1, não tem modificador de remover bioma. Tem de trocar clima, efeitos, criaturas e vegetação de um bioma. LIDO NO CÓDIGO.
+- Mods de bioma baseados em TerraBlender montam a tabela por regiões e tendem a fugir desse controle. É motivo para deixá-los por último. APOSTA.
+- **Quais biomas cortar é decisão do dono.** Ver a seção de decisões.
+
+### Mods de bioma
+
+| Mod | O que é | Dependência | Licença | Avaliação |
+| --- | --- | --- | --- | --- |
+| **Geophilic** 3.7 | Refaz a vegetação dos biomas do jogo, sem bioma nem bloco novo | nenhuma | Todos os direitos reservados | Menor risco. Não muda a lista de biomas, então a lista de corte continua simples |
+| Regions Unexplored 0.6.3 | Biomas novos com árvores e blocos próprios | Lithostitched | MIT | Candidato a biomas novos. Pede régua |
+| Nature's Spirit 2.3.2 | Biomas novos com blocos próprios | Lithostitched | licença própria | Candidato. Pede régua |
+| Terralith 2.6.2 | Quase 100 biomas só com blocos do jogo | Lithostitched | Stardust Labs | Refaz também o relevo. Pode brigar com o gerador do pack |
+| Expanded Ecosphere | Quase 200 biomas e todos os do jogo refeitos | a sondar | CC BY-ND 4.0 | É gerador de mundo inteiro. Mesma dúvida |
+| Biomes O' Plenty | Mais de 50 biomas | TerraBlender, GlitchCore | Todos os direitos reservados | Só beta para 1.21.1. TerraBlender |
+| Oh The Biomes We've Gone | Mais de 50 biomas, muitos de fantasia | TerraBlender, CorgiLib, GeckoLib | Todos os direitos reservados | Foge do tom realista |
+| Dynamic Trees 1.7.2 | Árvores que crescem e florestas que se espalham | nenhuma | MIT | Muda jogo e desempenho. Avaliar depois |
+
+Todas as linhas: LIDO NA PÁGINA. O README do UltraTerraForged diz que mods de bioma, inclusive os de TerraBlender, têm seus biomas colocados no terreno dele. LIDO NO CÓDIGO. Nenhum foi medido aqui.
+
+### Proposta
+
+1. Medir o **Geophilic** na régua, no pack a. Ele não cria bioma, então nada muda na escolha de biomas nem no clima.
+2. Depois da decisão do dono sobre a lista de corte, montar a lista de biomas e medir.
+3. Só então medir **um** mod de biomas novos, em régua separada. O Regions Unexplored é o primeiro da fila por ser MIT.
+4. Conforme a regra do repositório, nada disso entra com mundo em uso.
+
+## 4. Horizonte desde o início
+
+- O pack já tem o Distant Horizons 3.5.0 e o Chunksmith 5.2.2.
+- O Chunksmith monta os dados de horizonte na mesma passada da pré-geração. Jogador que entra num servidor recebe o horizonte pronto sem ter andado pelo mundo. LIDO NA PÁGINA.
+- Ele também sabe gerar só o horizonte: dentro de um raio os chunks são guardados, fora dele o chunk é gerado, vira horizonte e é descartado. LIDO NA PÁGINA.
+- Hoje o pack pré-gera um raio de 768 blocos ao abrir um mundo novo. MEDIDO nas rodadas 28 a 30: o mundo abre, a espera no computador do dono não foi medida.
+- **Com mundo finito, a proposta muda**: gerar o planeta inteiro uma vez, antes de jogar, com horizonte junto. Depois disso não existe mais geração de terreno durante o jogo, e o horizonte mostra o mundo todo desde o primeiro minuto. O custo é o da tabela de tamanhos.
+- Candidatos a acelerar, ainda não sondados a fundo: Turbo for Distant Horizons (MIT, atualizado em 01/01/2027; ver o problema 3 em `docs/PROBLEMAS.md` sobre a versão do Distant Horizons que ele pedia), e os dois citados no README do UltraTerraForged, Bye Pregen e Generator Accelerator. APOSTA: todos precisam de prova com o terreno e os riachos do pack, porque geram o horizonte por atalho.
+- O Distant Horizons SeedGen fica fora: o Exotic Worlds o declara não suportado.
+
+## 5. Ordem proposta
+
+1. Fechar a experiência do toro (rodada 31) e decidir forma e tamanho.
+2. Fechar a experiência do tempo por zona (rodada 31) e levar ao pack a.
+3. Régua do Geophilic.
+4. Lista de corte de biomas, depois da decisão do dono.
+5. Mundo final: tipo de mundo próprio com forma, tamanho, clima e lista de biomas num datapack só. Pré-geração inteira com horizonte.
+6. Simple Clouds no computador do dono.
+
+## 6. Decisões do dono
+
+1. **Forma**. Toro (dá a volta nos dois sentidos) ou cilindro (só leste e oeste, com fim de mundo nos polos). Recomendação: toro.
+2. **Tamanho**. 8.192, 16.384 ou 32.768 blocos de lado. Recomendação: 16.384. É uma hora a pé para dar a volta, com espaço para cerca de trinta células de continente, e a pré-geração inteira cabe numa noite. A recomendação depende de a experiência do toro passar.
+3. **Biomas a cortar**. Lista a definir. Sugestão de ponto de partida, para aprovar ou trocar: campo de cogumelos, picos de gelo, bosque de cerejeiras, selva de bambu e ermo erodido.
+4. **Nuvens**. Ficar só com o tempo por zona ou testar também o Simple Clouds no computador do dono. Recomendação: testar, com e sem shader.
+5. **Correntes marítimas**. Só clima de costa ou também empurrar barco. Recomendação: deixar para a etapa de mods próprios.
+
+## Resultado da rodada 31
+
+Aguardando. Esta seção recebe o mapa do planeta, as faixas de clima medidas e o que apareceu na emenda.
