@@ -1,0 +1,11 @@
+version:3955
+key_key.inventory:key.keyboard.tab
+key_key.playerlist:key.keyboard.p
+key_key.pickup.item:key.keyboard.e
+resourcePacks:["vanilla","mod_resources","file/FreshAnimations_v1.11.3_1.20+.zip"]
+incompatibleResourcePacks:["file/FreshAnimations_v1.11.3_1.20+.zip"]
+chatVisibility:2
+overrideWidth:1280
+overrideHeight:720
+onboardAccessibility:false
+pauseOnLostFocus:false
