@@ -10,12 +10,14 @@ Linhas do pedido:
   mr <slug>            ficha do projeto no Modrinth, versões para o jogo e dependências
   busca <termos>       candidatos no Modrinth para o jogo e o carregador do pack.
                        Opções: limite=N, ordem=downloads|follows|newest|updated, tipo=resourcepack|shader|datapack, lado=cliente
+  texto <slug>         texto da página do projeto no Modrinth (opção letras=N)
   gh <dono/repo>       licença e lançamentos de um repositório do GitHub
   cf <slug>            ficha do projeto no CurseForge, pelo serviço cfwidget
 """
 import json
 import os
 import pathlib
+import re
 import sys
 import time
 import urllib.error
@@ -90,6 +92,23 @@ def sonda_mr(slug, pendentes):
                    f"Dependências: {', '.join(deps) if deps else 'nenhuma declarada'}.")
     out.append("")
     return out
+
+
+def sonda_texto(resto):
+    """texto <slug> [letras=N]: o texto da página do projeto no Modrinth, para ler funções e opções."""
+    partes = resto.split()
+    slug = partes[0]
+    letras = next((int(x.split("=", 1)[1]) for x in partes[1:] if x.startswith("letras=")), 2600)
+    st, p = api(f"https://api.modrinth.com/v2/project/{urllib.parse.quote(slug)}")
+    if st != 200:
+        return [f"### `texto {slug}`", "", f"- Modrinth respondeu {st}.", ""]
+    corpo = p.get("body") or ""
+    corpo = re.sub(r"<[^>]+>", " ", corpo)                    # marcas de HTML
+    corpo = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", corpo)        # imagens
+    corpo = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", corpo)    # links viram só o texto
+    corpo = re.sub(r"[ \t]+", " ", corpo)
+    corpo = re.sub(r"\n\s*\n+", "\n", corpo).strip()
+    return [f"### `texto {slug}`: {p.get('title')}", "", "```", corpo[:letras], "```", ""]
 
 
 def sonda_busca(resto):
@@ -192,6 +211,8 @@ def main():
                 linhas += sonda_mr(resto, pendentes)
             elif tipo == "busca":
                 linhas += sonda_busca(resto)
+            elif tipo == "texto":
+                linhas += sonda_texto(resto)
             elif tipo == "gh":
                 linhas += sonda_gh(resto)
             elif tipo == "cf":

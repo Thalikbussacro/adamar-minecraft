@@ -5,10 +5,9 @@
 DEST="${1:?pasta de destino}"
 PASSO="${2:-4}"
 mkdir -p "$DEST"
-if ! command -v import >/dev/null 2>&1; then
-  sudo apt-get update -qq >/dev/null 2>&1 || true
-  sudo apt-get install -y -qq imagemagick >/dev/null 2>&1 || true
-fi
+# O ImageMagick é instalado antes, no preparo do teste. Instalar aqui, em segundo plano,
+# disputa a trava do apt com o passo que abre o jogo e derruba o teste.
+command -v import >/dev/null 2>&1 || { echo "sem o comando import (ImageMagick)"; exit 0; }
 n=0
 while [ "$n" -lt 450 ]; do
   linha="$(pgrep -a Xvfb 2>/dev/null | head -1 || true)"

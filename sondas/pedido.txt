@@ -1,103 +1,56 @@
-# Sonda 3. Ambientação: conferência de versão, lado e dependência dos candidatos achados na sonda 2.
+# Sonda 4. Ambientação: texto das páginas dos escolhidos, para ler funções, opções e avisos de convivência.
+
+## Citados pelo dono
+texto streams-reflowing letras=9000
+texto weather-glass letras=2500
+
+## Ar
+texto particular-reforged letras=3200
+texto subtle-effects letras=3600
+texto particle-rain letras=2600
+texto wakes-reforged letras=1500
+texto cosy-critters letras=1800
+texto footsteps-trail letras=1800
+texto rustling-leaves letras=2400
+texto puddles-floods letras=1500
 
 ## Som
-mr pf-neoforge
-mr the-sound-of-walking
-mr tread-lightly-aspctt
-mr cool-rain-reforged
-mr dynamic-surroundings-rebirth-by-uawiegrfv
-mr hear-the-wind
-cf dynamic-surroundings
-cf dynamicfx
-cf atmosfera-neo
-busca music limite=8
-mr medievalmusic
+texto the-sound-of-walking letras=1800
+texto cool-rain-reforged letras=1400
+texto ambientsounds letras=1400
+texto sound-physics-remastered letras=1400
+mr reactive-music
 
-## Partículas e bichos de enfeite
-mr fallingleavesforge
-mr falling-leaves-plus
-mr rustling-leaves
-mr cosy-critters
-mr cozybirds
-mr flutterflies
-mr breath-sweat
-mr footsteps-trail
-mr visuality
-mr effectual
-mr make_bubbles_pop
-cf firefly-lights
-cf doodles
-busca critters ambient limite=8
-busca ripples splash bubbles limite=8
-busca drip dripping limite=6
+## Luz e céu
+mr swinging-lanterns
+texto swinging-lanterns letras=2000
+texto stellarview letras=2200
+texto true-darkness-biomes letras=2000
+texto sodium-dynamic-lights letras=1500
+mr firelight
+texto firelight letras=1800
+texto better-clouds letras=2000
+texto auroras letras=1200
+mr celestia-sky
+texto atmospherics letras=1800
+texto fog letras=1800
+mr lanterns-bow
+mr beltborne-lanterns
+texto immersive-lanterns letras=1400
 
-## Chuva, neve e tempo
-mr weatherrefind
-mr squall
-mr puddles-floods
-mr rainy-atmosphere
-mr immersive-weather-renewed
-mr immersive-storms
-cf immersive-storms
-mr rainboows
-mr snow-under-trees
-mr immersive-seasons
-mr serene-seasons-plus
-mr serene-seasons-color-addon
-mr rain-should-extinguish-campfires
-mr crops-love-rain
-mr windy
-busca weathering moss icicles limite=8
+## Corpo e bichos
+texto cameraoverhaul letras=1500
+texto first-person-model letras=1400
+texto munch letras=1400
+texto fresh-animations letras=2000
+mr hudless
+mr auto-hide-hud
 
-## Céu e luz
-mr auroras
-mr starlit-sky
-mr better-clouds
-mr atmospherics
-mr fog
-mr more-darkness
-mr lambdynamiclights
-mr immersive-lanterns
-busca lantern limite=8
-busca candle limite=6
-busca shooting stars limite=5
+## Mundo
+texto immersive-seasons letras=2200
+texto snow-real-magic letras=2200
+texto snow-under-trees letras=900
 
-## Corpo, câmera e gesto
-mr cameraoverhaul
-mr real-camera
-mr punchy-fpa
-mr munch
-mr bl4cks-sit
-mr autohud
-busca hud hide limite=8
-busca third person limite=6
-
-## Casa e mundo
-mr continuity-neoforged
-mr connected-glass
-mr moreculling
-mr advanced-chimneys
-mr double-doors
-mr sleep-tight
-mr comforts
-mr atlasbound
-mr map-atlases-forge
-mr pandas-falling-trees
-mr better-trees
-mr leaves-be-gone
-mr enchanted-fishing-line
-mr ambient-environment
-busca sleeping bag hammock limite=6
-
-## Pacotes de recurso e shader
-mr fresh-animations
-mr fresh-animations-extensions
-mr complementary-reimagined
-mr complementary-unbound
-
-## Bibliotecas
-mr fzzy-config
-mr kiwi
-mr moonlight
-mr cloth-config
-mr architectury-api
+## Shader
+texto complementary-reimagined letras=2600
+texto iris letras=1200

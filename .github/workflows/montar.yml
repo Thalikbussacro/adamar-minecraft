@@ -15,6 +15,10 @@ on:
       - "packs/**"
       - "ferramentas/**"
       - ".github/workflows/**"
+      - "!ferramentas/sonda.py"
+      - "!ferramentas/ci/instalacao-windows.sh"
+      - "!.github/workflows/sonda.yml"
+      - "!.github/workflows/instalacao.yml"
   workflow_dispatch:
 
 permissions:
