@@ -1,0 +1,311 @@
+{
+  "titulo": "Pack base, seed 3",
+  "versao_da_analise": 2,
+  "area_blocos": 9437184,
+  "chunks": 36864,
+  "lado_x": 3072,
+  "lado_z": 3072,
+  "centro": [
+    0,
+    0
+  ],
+  "min_y": -64,
+  "altura_do_mundo": 384,
+  "nivel_do_mar": 62,
+  "agua_pct": 20.2,
+  "mar_pct": 3.6,
+  "agua_doce_pct": 15.92,
+  "agua_acima_do_mar_pct": 0.03,
+  "rio": {
+    "comprimento": 3776,
+    "reta": 2712,
+    "desnivel": 0,
+    "corcova": 0,
+    "largura_mediana": 35,
+    "no_bioma_de_rio_pct": 62,
+    "continua_fora_da_area": true,
+    "de": [
+      1468,
+      -504
+    ],
+    "ate": [
+      -331,
+      1525
+    ]
+  },
+  "cursos": [
+    {
+      "comprimento": 3776,
+      "reta": 2712,
+      "desnivel": 0,
+      "corcova": 0,
+      "largura_mediana": 35,
+      "no_bioma_de_rio_pct": 62,
+      "continua_fora_da_area": true,
+      "de": [
+        1468,
+        -504
+      ],
+      "ate": [
+        -331,
+        1525
+      ]
+    },
+    {
+      "comprimento": 2883,
+      "reta": 1587,
+      "desnivel": 0,
+      "corcova": 0,
+      "largura_mediana": 35,
+      "no_bioma_de_rio_pct": 56,
+      "continua_fora_da_area": false,
+      "de": [
+        -157,
+        -1306
+      ],
+      "ate": [
+        516,
+        131
+      ]
+    },
+    {
+      "comprimento": 2099,
+      "reta": 540,
+      "desnivel": 0,
+      "corcova": 0,
+      "largura_mediana": 32,
+      "no_bioma_de_rio_pct": 56,
+      "continua_fora_da_area": false,
+      "de": [
+        180,
+        764
+      ],
+      "ate": [
+        -163,
+        1181
+      ]
+    },
+    {
+      "comprimento": 1676,
+      "reta": 758,
+      "desnivel": 0,
+      "corcova": 0,
+      "largura_mediana": 43,
+      "no_bioma_de_rio_pct": 52,
+      "continua_fora_da_area": false,
+      "de": [
+        681,
+        -1428
+      ],
+      "ate": [
+        1198,
+        -874
+      ]
+    },
+    {
+      "comprimento": 1564,
+      "reta": 952,
+      "desnivel": 0,
+      "corcova": 0,
+      "largura_mediana": 27,
+      "no_bioma_de_rio_pct": 48,
+      "continua_fora_da_area": false,
+      "de": [
+        156,
+        -287
+      ],
+      "ate": [
+        -592,
+        302
+      ]
+    },
+    {
+      "comprimento": 1217,
+      "reta": 109,
+      "desnivel": 0,
+      "corcova": 0,
+      "largura_mediana": 27,
+      "no_bioma_de_rio_pct": 49,
+      "continua_fora_da_area": false,
+      "de": [
+        -1108,
+        -898
+      ],
+      "ate": [
+        -1191,
+        -828
+      ]
+    },
+    {
+      "comprimento": 866,
+      "reta": 668,
+      "desnivel": 0,
+      "corcova": 0,
+      "largura_mediana": 30,
+      "no_bioma_de_rio_pct": 72,
+      "continua_fora_da_area": true,
+      "de": [
+        -1330,
+        1095
+      ],
+      "ate": [
+        -827,
+        1534
+      ]
+    },
+    {
+      "comprimento": 728,
+      "reta": 611,
+      "desnivel": 0,
+      "corcova": 0,
+      "largura_mediana": 36,
+      "no_bioma_de_rio_pct": 65,
+      "continua_fora_da_area": false,
+      "de": [
+        -1193,
+        46
+      ],
+      "ate": [
+        -641,
+        309
+      ]
+    }
+  ],
+  "cursos_acima_de_1000": 6,
+  "cursos_acima_de_3000": 1,
+  "bioma_de_rio_pct": 9.71,
+  "maior_bioma_de_rio_blocos": 2431,
+  "terra_plana_pct": 48.2,
+  "maior_area_plana_blocos": 1100,
+  "campo_pct_da_terra": 18.6,
+  "maior_campo_plano_blocos": 493,
+  "campos_acima_de_1500": 0,
+  "linha_de_campo": {
+    "pct": 71,
+    "comprimento": 1500,
+    "de": [
+      831,
+      -1072
+    ],
+    "ate": [
+      -640,
+      -779
+    ]
+  },
+  "travessia": {
+    "quantas": 96,
+    "comprimento": 2000,
+    "ok_pct": 32,
+    "paredoes_mediana_por_1000": 4.0,
+    "com_muito_paredao_pct": 49,
+    "com_agua_larga_pct": 32
+  },
+  "altura_min": -56,
+  "altura_media": 84.4,
+  "altura_max": 197,
+  "altura_p95": 128,
+  "estruturas": {
+    "contagem": {
+      "mina abandonada": 110,
+      "câmaras de desafio": 26,
+      "portal em ruínas": 23,
+      "vila": 9,
+      "cidade ancestral": 7,
+      "pirâmide do deserto": 3,
+      "tesouro enterrado": 3,
+      "naufrágio": 1,
+      "posto de saqueadores": 1
+    },
+    "vilas": 9,
+    "casas": 112,
+    "casas_fora_do_chao_pct": 1,
+    "casas_sobre_agua_pct": 0,
+    "desvio_mediano": 1.0,
+    "desvio_p90": 0.0
+  },
+  "metas": {
+    "rio_longo": true,
+    "campo_longo": false,
+    "travessia": false
+  },
+  "biomas": [
+    {
+      "bioma": "minecraft:desert",
+      "pct": 19.8,
+      "cor": "#e6d28c"
+    },
+    {
+      "bioma": "minecraft:badlands",
+      "pct": 17.3,
+      "cor": "#c86e32"
+    },
+    {
+      "bioma": "minecraft:wooded_badlands",
+      "pct": 14.7,
+      "cor": "#b48246"
+    },
+    {
+      "bioma": "minecraft:river",
+      "pct": 9.7,
+      "cor": "#5a96e6"
+    },
+    {
+      "bioma": "minecraft:savanna",
+      "pct": 8.4,
+      "cor": "#b4aa50"
+    },
+    {
+      "bioma": "minecraft:forest",
+      "pct": 6.4,
+      "cor": "#3c8232"
+    },
+    {
+      "bioma": "minecraft:plains",
+      "pct": 5.7,
+      "cor": "#96c85a"
+    },
+    {
+      "bioma": "minecraft:eroded_badlands",
+      "pct": 5.2,
+      "cor": "#d2783c"
+    },
+    {
+      "bioma": "minecraft:mangrove_swamp",
+      "pct": 3.1,
+      "cor": "#466e46"
+    },
+    {
+      "bioma": "minecraft:savanna_plateau",
+      "pct": 2.0,
+      "cor": "#aaa05a"
+    },
+    {
+      "bioma": "minecraft:ocean",
+      "pct": 1.1,
+      "cor": "#2846a0"
+    },
+    {
+      "bioma": "minecraft:lukewarm_ocean",
+      "pct": 1.1,
+      "cor": "#3264b4"
+    }
+  ],
+  "blocos_sem_cor": {
+    "minecraft:rail": 689,
+    "minecraft:potted_cactus": 17,
+    "minecraft:iron_bars": 13,
+    "minecraft:crying_obsidian": 12,
+    "minecraft:gold_block": 10,
+    "minecraft:azalea": 6,
+    "minecraft:carved_pumpkin": 6,
+    "minecraft:spawner": 3,
+    "minecraft:flowering_azalea": 1
+  },
+  "blocos_contados_como_agua": {
+    "minecraft:water": 1897749,
+    "minecraft:seagrass": 5905,
+    "minecraft:tall_seagrass": 3869,
+    "minecraft:bubble_column": 89,
+    "minecraft:kelp": 42
+  }
+}
