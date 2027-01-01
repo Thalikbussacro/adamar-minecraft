@@ -1,10 +1,10 @@
 # Painel do projeto
 
-Atualizado em 01/01/2027 11:59, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
+Atualizado em 01/01/2027 12:05, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
 
 ## Onde estamos
 
-**Etapa 2 em andamento: comparação dos geradores de terreno.** As camadas das etapas 1, 3 e 4 estão montadas e abrem em servidor e em cliente de teste nos três packs. Ainda não há versão para jogar.
+**Etapa 2: a régua de mundo está pronta e a escolha do gerador está com o dono.** Trinta mundos foram gerados e medidos, dez seeds em cada gerador. As camadas das etapas 1, 3 e 4 abrem em servidor e em cliente de teste nos três packs. Ainda não há versão jogada pelo dono.
 
 ## Situação das camadas
 
@@ -22,18 +22,18 @@ Situações possíveis: A fazer, Na rodada N, OK (abriu em servidor e em cliente
 
 ## Última rodada
 
-Rodada 6: a medição de mundo passou a cobrir rio, campo, travessia e vilas, e foi testada nos três packs com a seed 1. Em seguida foi pedida a primeira régua: dez seeds, três packs, 3.072 por 3.072 blocos por mundo. O resultado sai em [REGUA.md](https://github.com/Thalikbussacro/adamar-minecraft/blob/ci-relatorios/REGUA.md), no ramo `ci-relatorios`.
+Rodada 9 e régua 3: os seis testes passaram com a contagem de mods conferida, e os trinta mundos foram medidos com a medição final. Pontos das metas automáticas, de 60: base 5, a 26, b 22. Nenhuma vila flutuando. Resultado em `docs/REGUA.md` e, com os mapas, em [REGUA.md](https://github.com/Thalikbussacro/adamar-minecraft/blob/ci-relatorios/REGUA.md) no ramo `ci-relatorios`.
 
 ## Próximos passos
 
-1. Ler a primeira régua e registrar o resultado em `docs/REGUA.md` e `docs/MEDIDAS.md`.
-2. Levar os mapas e as medidas ao dono para a escolha do gerador.
-3. Enquanto isso, montar a camada de sobrevivência e campo no pack base, que vale para qualquer gerador.
+1. Receber do dono a escolha do gerador, ou o pedido de afinar os dois e comparar de novo.
+2. Afinar o gerador escolhido: rios mais largos no a, ou menos mar no b.
+3. Montar a camada de sobrevivência (`c5-sobrevivencia`), que vale para qualquer gerador.
 
 ## Depende do dono
 
-- Olhar os mapas da régua quando ela fechar e dizer qual mundo agrada mais. A nota ajuda, mas a escolha é de gosto.
-- Mais à frente: instalar o Prism Launcher no computador para jogar.
+- Olhar os dois quadros de mapas e escolher o gerador de terreno. A nota orienta, a escolha é de gosto.
+- Se quiser ver dentro do jogo antes: `docs/JOGAR.md` (NÃO TESTEI no Windows).
 
 ## Como acompanhar
 

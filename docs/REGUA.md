@@ -63,4 +63,39 @@ São escolhas de medição, ajustáveis em `ferramentas/mapa.py`. Mudar uma dela
 | Data | Rodada | Pedido | Resultado |
 | --- | --- | --- | --- |
 | 01/01/2027 | `f65825d` | Régua 1. Dez seeds, três packs, raio de 1.536, geradores na configuração de fábrica | Trinta mundos gerados e medidos. Serviu para achar dois defeitos da medição (mar fora de bioma de oceano, rio que subia por um afluente). Números substituídos pela régua 2 |
-| 01/01/2027 | a preencher | Régua 2. Mesmos mundos, medição corrigida | Em andamento |
+| 01/01/2027 | `2954b0b` | Régua 2. Mesmos mundos, medição corrigida | Medição refeita em 5 minutos com os mundos guardados. Onze relatórios não foram publicados, por disputa no ramo. Substituída pela régua 3 |
+| 01/01/2027 | `645658e` | Régua 3. Mesmos mundos, mesma medição, publicação num envio só | Vale este resultado. Resumo abaixo |
+
+## Resultado da régua 3
+
+Dez seeds por pack, 3.072 por 3.072 blocos em volta do ponto de nascimento, geradores na configuração de fábrica. O relatório completo, com os mapas, está em `REGUA.md` no ramo `ci-relatorios`.
+
+| Critério | Peso | base (jogo original) | a (UltraTerraForged) | b (Tectonic com Dynamic Waters) |
+| --- | --- | --- | --- | --- |
+| 1. Rio longo, seeds que atingem a meta | 25 | 2 de 10 | 3 de 10 | 5 de 10 |
+| 2. Campo longo, seeds que atingem a meta | 20 | 0 de 10 | 8 de 10 | 4 de 10 |
+| 4. Travessia, seeds que atingem a meta | 15 | 0 de 10 | 2 de 10 | 1 de 10 |
+| Pontos das metas automáticas, de 60 | | 5 | 26 | 22 |
+| 6. Pré-geração, chunks por segundo no executor | 15 | 13,2 | 21,2 | 12,9 |
+
+| Retrato, mediana entre as seeds | base | a | b |
+| --- | --- | --- | --- |
+| Maior rio, comprimento pelo leito | 2.318 | 2.304 | 2.678 |
+| Maior rio, largura | 31 | 16 | 23 |
+| Maior rio, quanto desce da nascente à foz | 0 | 18 | 74 |
+| Mar, em % da área | 34,8 | 8,9 | 55,7 |
+| Bioma de campo, em % da terra | 23,9 | 33,8 | 26,9 |
+| Ponto mais alto | 183 | 204 | 300 |
+| Paredões a cada 1.000 blocos de caminhada | 2,0 | 2,5 | 1,2 |
+| Caminhadas que dão em água larga | 84% | 18% | 82% |
+| Vilas por mundo | 7 | 10 | 2 |
+| Mundos com mais da metade da área em mar | 1 de 10 | 1 de 10 | 7 de 10 |
+
+Conferências que reprovam: nenhuma reprovou. Os trinta servidores criaram e pré-geraram o mundo sem erro no log. Construções de vila fora do chão: 1% nos três packs, entre 474 e 1.173 construções conferidas por pack. Construções sobre água: 0%.
+
+Leitura:
+
+- O jogo original perde nos três critérios. Os rios dele são canais parados no nível do mar.
+- O pack a tem mais terra, campo aberto em 8 de 10 seeds e gera 1,6 vez mais rápido. Os rios são estreitos e correm em cânion. Um em cada dez mundos nasceu no meio do oceano (problema 10).
+- O pack b tem os rios mais largos e os que mais descem, e serras mais altas. Em 7 de 10 seeds mais da metade da área em volta do nascimento é mar (problema 11), o que derruba campo e travessia.
+- Nenhum dos dois passa da metade das metas com a configuração de fábrica. O plano já previa afinar o gerador escolhido (etapa 2, passo 7).

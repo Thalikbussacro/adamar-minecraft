@@ -13,6 +13,7 @@ Abertos em cima, resolvidos embaixo. Cada linha diz onde apareceu e o que foi fe
 | 9 | No cliente do pack a, o World Preview 1.5.9 dispara uma exceção do NeoForge ao recarregar dados para a prévia (`DataMapLoader`, resultado nulo). O jogo segue e entra no mundo | Rodadas 5 e 6 | Ver se aparece no pack b. Se a prévia do UltraTerraForged bastar, tirar o World Preview do pack a |
 | 10 | No pack a, a seed 3 põe o ponto de nascimento no meio do oceano (99% de água em 3.072 blocos) | Régua 1 | Se o pack a for escolhido, ver se a configuração do gerador ou a busca de nascimento resolve |
 | 11 | No pack b, em 5 de 10 seeds mais da metade da área em volta do nascimento é mar | Régua 1 | Se o pack b for escolhido, ajustar as opções de continente do Tectonic |
+| 13 | No cliente de teste do pack base, o Distant Horizons 3.5.0 registra `LodQuadTree shouldn't be updating renderSections below the expected detail level`. O jogo segue | Rodada 9 | Ver se aparece no computador do dono. O executor do GitHub não tem placa de vídeo |
 | 6 | Os números da pré-geração ao abrir o mundo (raio de 2.048, horizonte a partir de 1.024) são um ponto de partida. NÃO TESTEI o tempo que levam | Rodada 3 | Medir no computador do dono e ajustar |
 
 ## Resolvidos

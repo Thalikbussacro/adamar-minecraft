@@ -6,7 +6,7 @@ As quinze etapas do plano, com a situação de cada uma. O detalhe de cada etapa
 | --- | --- | --- | --- | --- |
 | 0 | Bancada | Não | Repositório criado e teste automático funcionando | Em andamento |
 | 1 | Desempenho e horizonte | Não | Jogo original com horizonte distante | Em andamento |
-| 2 | Mundo | Não | Gerador de terreno escolhido por régua comum | Em andamento. Régua automática rodando (`docs/REGUA.md`) |
+| 2 | Mundo | Não | Gerador de terreno escolhido por régua comum | Em andamento. Régua feita com 30 mundos (`docs/REGUA.md`). Falta a escolha do dono e a afinação do escolhido |
 | 3 | Criação de mundo com prévia e pré-geração | Não | Ver o mapa, criar, entrar com horizonte pronto | A fazer |
 | 4 | Itens no chão, tecla de coleta e inventário | Não | Item deitado no chão, E para pegar, Tab para a vizinhança | A fazer |
 | 5 | Cara nova | Não (arte sim) | Menu, carregamento e HUD com identidade própria | A fazer |

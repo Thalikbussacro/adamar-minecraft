@@ -7,7 +7,12 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
 - **Ramo**: `main`.
 - **Entrou**: nenhum mod. Publicação da régua num envio só, e repetição da rodada 8, que não chegou aos testes.
 - **Régua 3**: mesmos trinta mundos guardados, mesma medição da régua 2.
-- **Resultado**: aguardando.
+- **Resultado**: tudo passou.
+  - Rodada 9: os seis testes deram OK, agora com a contagem de mods conferida (servidor 9, 10 e 12. Cliente 12, 14 e 16).
+  - Régua 3: os trinta mundos foram medidos de novo e publicados num envio só, em menos de 2 minutos.
+  - Metas atingidas, de 10 seeds. Rio longo: base 2, a 3, b 5. Campo longo: base 0, a 8, b 4. Travessia: base 0, a 2, b 1. Pontos automáticos, de 60: base 5, a 26, b 22.
+  - Erro novo no cliente do pack base: o Distant Horizons reclama do nível de detalhe ao montar o horizonte. O jogo segue. Pode ser efeito do executor sem placa de vídeo. Registrado em `docs/PROBLEMAS.md`.
+- **Correção**: nenhuma. O próximo passo é a escolha do gerador pelo dono, com os mapas em mãos.
 
 ## Rodada 8 e régua 2. 01/01/2027 11:53
 
