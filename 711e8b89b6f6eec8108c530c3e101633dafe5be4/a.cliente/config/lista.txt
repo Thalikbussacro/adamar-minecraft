@@ -1,0 +1,7 @@
+32	./chunksmith/config.json
+362	./dayz_inventory.properties
+62	./itemphysic-client.json
+47	./itemphysic.json
+8247	./ultraterraforged/modpack-presets/adamar.json
+95	./ultraterraforged/modpack.json
+104	./yosbr/options.txt
