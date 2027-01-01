@@ -14,6 +14,10 @@ case "$TESTE:$FASE" in
     ;;
   cliente*:preparar)
     "$RAIZ/ferramentas/instalar-pack.sh" "$RAIZ/run" client
+    # Sobreposição do teste: desliga o que prende o jogo numa tela.
+    mkdir -p "$RAIZ/run/config"
+    cp -r "$RAIZ/ferramentas/ci/config-teste/." "$RAIZ/run/config/"
+    rm -f "$RAIZ/run/config/LEIAME.md"
     ;;
   cliente*:concluir)
     RESULTADO="${RESULTADO_JOGO:-}" "$RAIZ/ferramentas/resumo-cliente.sh"

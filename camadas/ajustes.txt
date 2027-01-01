@@ -1,0 +1,6 @@
+# Ajustes aplicados em toda rodada, depois das camadas.
+# Formato: lado <arquivo do mod, sem .pw.toml> <client|server|both>
+
+# O Chunksmith monta os dados de horizonte no servidor e entrega ao cliente.
+# Com ele, o Distant Horizons fica só no cliente (aviso do próprio Chunksmith, rodada 2).
+lado distanthorizons client

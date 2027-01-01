@@ -2,11 +2,20 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 3. 01/01/2027 08:55
+
+- **Ramo**: `main`.
+- **Entrou**: correções da rodada 2, sem mod novo. Distant Horizons só no cliente. Configuração do Chunksmith no pack (pré-geração ao abrir o mundo com raio de 2.048 blocos e horizonte a partir de 1.024). Sobreposição de teste que desliga essa pré-geração no cliente de teste. Limite de 15 minutos para o passo que abre o jogo. Rodada nova passa a cancelar a anterior do mesmo ramo.
+- **Resultado**: aguardando.
+
 ## Rodada 2. 01/01/2027 08:41
 
 - **Ramo**: `main`.
-- **Entrou**: camada `c3-pregeracao` (Chunksmith). Relatórios mais curtos, sem o ruído esperado de um executor sem conta e sem som.
-- **Resultado**: aguardando.
+- **Entrou**: camada `c3-pregeracao` (Chunksmith 5.2.2). Relatórios mais curtos, sem o ruído esperado de um executor sem conta e sem som.
+- **Resultado**: montagem OK, servidor OK, cliente preso.
+  - Servidor: carregou em 9,8 segundos. O Chunksmith escreveu um aviso grande no log: com ele, o Distant Horizons não deve ficar no servidor dedicado.
+  - Cliente: não terminou em 12 minutos. Causa lida no código do Chunksmith: a pré-geração ao abrir o mundo vem ligada, com raio de 4.096 blocos, cerca de 205 mil chunks, e segura a entrada atrás de uma tela de progresso.
+- **Correção**: rodada 3.
 
 ## Rodada 1. 01/01/2027 08:35
 

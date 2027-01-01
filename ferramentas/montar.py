@@ -173,6 +173,30 @@ def buscar(item, mc):
 APLICAR = {"mr": aplicar_mr, "cf": aplicar_cf, "url": aplicar_url}
 
 
+def aplicar_ajustes():
+    """Aplica camadas/ajustes.txt. Formato: lado <arquivo sem extensão> <client|server|both>."""
+    arq = CAMADAS / "ajustes.txt"
+    if not arq.exists():
+        return []
+    rel = ["## Ajustes", ""]
+    for bruto in arq.read_text(encoding="utf-8").splitlines():
+        linha = bruto.split("#", 1)[0].strip()
+        if not linha:
+            continue
+        partes = linha.split()
+        if len(partes) != 3 or partes[0] != "lado" or partes[2] not in ("client", "server", "both"):
+            rel.append(f"- FALHA `{linha}`: formato desconhecido")
+            continue
+        alvos = [m for m in metadados() if pathlib.Path(m).name == f"{partes[1]}.pw.toml"]
+        if not alvos:
+            rel.append(f"- `{linha}`: arquivo ainda não está no pack")
+            continue
+        ajustar_lado(alvos, partes[2])
+        rel.append(f"- OK `{linha}`")
+    rel.append("")
+    return rel
+
+
 def gerar_mods_md():
     linhas = ["# Mods do pack", "",
               "Gerado por `ferramentas/montar.py` a partir de `pack/`. Não editar à mão.", "",
@@ -254,6 +278,7 @@ def main():
                     rel += ["  " + l for l in info["saida"].splitlines()[-8:]]
                     rel.append("  ```")
         rel.append("")
+    rel += aplicar_ajustes()
     rc, out = rodar(["packwiz", "refresh"])
     rel.append("## Índice")
     rel.append("")

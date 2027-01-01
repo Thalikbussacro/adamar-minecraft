@@ -1,6 +1,6 @@
 # Painel do projeto
 
-Atualizado em 01/01/2027 08:41, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
+Atualizado em 01/01/2027 08:55, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
 
 ## Onde estamos
 
@@ -11,7 +11,7 @@ Atualizado em 01/01/2027 08:41, horário de Brasília. Gerado por `ferramentas/p
 | Camada | Conteúdo | Ramo | Situação |
 | --- | --- | --- | --- |
 | c1-desempenho | Sodium 0.8.15, Lithium 0.15.4, FerriteCore, ModernFix, spark, Distant Horizons 3.5.0 | main | OK na rodada 1 |
-| c3-pregeracao | Chunksmith | main | Na rodada 2 |
+| c3-pregeracao | Chunksmith 5.2.2 | main | Servidor OK. Cliente em correção na rodada 3 |
 | c4-itens-inventario | CreativeCore, ItemPhysic, DayZ Inventory, YOSBR | main | A fazer |
 | c2a-terreno-ultraterraforged | Finalista A: UltraTerraForged, World Preview | variante-a | A fazer |
 | c2b-terreno-tectonic | Finalista B: Lithostitched, Tectonic, Dynamic Waters, World Preview | variante-b | A fazer |
@@ -22,7 +22,7 @@ Situações possíveis: A fazer, Na rodada N, OK (abriu em servidor e em cliente
 
 ## Última rodada
 
-Rodada 2, em andamento: Chunksmith sobre a base da rodada 1. A rodada 1 passou nas quatro etapas em cerca de 2 minutos e meio.
+Rodada 3, em andamento: correções da rodada 2. Na rodada 2 o servidor passou e o cliente ficou preso na pré-geração que o Chunksmith faz ao abrir um mundo novo.
 
 ## Próximos passos
 
