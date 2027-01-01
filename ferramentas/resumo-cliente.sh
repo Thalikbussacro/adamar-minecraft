@@ -12,7 +12,7 @@ RUIDO='Failed to fetch user properties|InvalidCredentialsException|MinecraftClie
 OBSERVAR="$RAIZ/packs/${PACK:-base}/observar.txt"
 # Mods que o pack manda instalar no cliente, e quantos chegaram à pasta.
 ESPERADOS="$(grep -L -E '^side *= *"server"' "$RAIZ/packs/${PACK:-base}"/mods/*.pw.toml 2>/dev/null | wc -l)"
-INSTALADOS="$(ls -1 "$RAIZ/run/mods" 2>/dev/null | grep -c '\.jar$' || true)"
+INSTALADOS="$(ls -1 "$RAIZ/run/mods" 2>/dev/null | grep -v '^adamar-cena-de-teste' | grep -c '\.jar$' || true)"
 RETIRADOS="$(grep -c . "$SAIDA/retirados.txt" 2>/dev/null || true)"
 ESPERADOS=$((ESPERADOS - ${RETIRADOS:-0}))
 GERAL="OK"
@@ -31,7 +31,7 @@ fi
 cp -r "$RAIZ/run/crash-reports" "$SAIDA/cliente-crash-reports" 2>/dev/null || true
 # Fotos de tela tiradas durante o teste e configuração gravada pelos mods.
 pkill -f ferramentas/ci/fotografar.sh 2>/dev/null || true
-TELAS="$(python3 "$RAIZ/ferramentas/ci/escolher-telas.py" "$SAIDA/telas" "$SAIDA/anexos/telas" 10 2>/dev/null || echo "sem fotos")"
+TELAS="$(python3 "$RAIZ/ferramentas/ci/escolher-telas.py" "$SAIDA/telas" "$SAIDA/anexos/telas" 10 2 2>/dev/null || echo "sem fotos")"
 mkdir -p "$SAIDA/anexos"
 # Diagnóstico das fotos: o que o fotógrafo viu, para o caso de não sair foto nenhuma.
 {

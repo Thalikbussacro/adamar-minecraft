@@ -1,0 +1,15 @@
+# Camada 10: corpo, câmera e bichos animados. Ambientação pedida pelo dono em 01/01/2027.
+# Tudo roda no cliente. A pesquisa e o motivo de cada escolha estão em docs/AMBIENTACAO.md.
+
+# O corpo do personagem aparece em primeira pessoa. Traz junto o Not Enough Animations. F6 volta ao modo original.
+mr first-person-model
+# A câmera inclina de leve ao virar, correr e cair.
+mr cameraoverhaul
+# Camada externa da skin em relevo.
+mr 3dskinlayers
+# Cada mordida tira um pedaço da comida. A bebida esvazia.
+mr munch
+# Base para o pacote de animação dos bichos. Traz junto o Entity Texture Features.
+mr entity-model-features
+# Pacote de recursos: animais e criaturas com animação mais viva.
+mr fresh-animations

@@ -2,13 +2,33 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 24. 01/01/2027 16:42
+
+- **Entrou**: camada `c10-corpo` no pack base (First-person Model, Camera Overhaul, 3D Skin Layers, Munch, Entity Model Features e o pacote de recursos Fresh Animations).
+- **Cenas para as fotos**: o teste de cliente ganhou três cenas (`dia`, `noite`, `chuva`), preparadas por um mod só de dados que existe apenas no teste. Cada cena é um teste próprio, em paralelo. O método está em `ferramentas/ci/cenas/LEIAME.md`.
+- **Resultado**: aguardando.
+
+## Rodada 23. 01/01/2027 16:30
+
+- **Entrou**: camada `c9-luz` no pack base (Sodium Dynamic Lights, True Darkness Biomes, Firelight, Swinging Lanterns, Stellar View).
+- **Trocou**: Weather Glass passa da 0.4.0 do Modrinth para a 0.6.3 do CurseForge.
+- **Montagem**: linha que sai de uma camada agora leva o mod embora sozinha. Antes era preciso apagar o arquivo à mão.
+- **Resultado**: passou. Servidor dos packs a e base e cliente do pack a abriram com os cinco mods de luz e com o Weather Glass 0.6.3. O pack a está com 26 mods no servidor e 38 arquivos no cliente de teste.
+  - **As fotos de tela saíram**: 25 fotos, 8 diferentes. Pela primeira vez dá para ver o jogo do teste. Na foto de dentro do mundo aparecem a barra de sede acima da fome, o medidor de temperatura e os avisos de primeira entrada.
+  - Avisos vistos na foto: o Weather Glass escreve no chat uma nota sobre o Particle Rain, e o Distant Horizons recomenda trocar o coletor de lixo do Java (G1) pelo ZGC, para não engasgar. A troca entra no `docs/JOGAR.md`.
+  - O True Darkness Biomes registra um erro na primeira abertura, por procurar um arquivo que ele mesmo cria depois. Não derruba o jogo.
+
 ## Rodada 22. 01/01/2027 16:22
 
 - **Entrou**: camada `c8-ar` no pack base (Weather Glass 0.4.0, Particle Rain, Particular Reforged, Wakes Reforged, Cosy Critters, Footsteps Trail).
 - **Pack de conferência, p**: só para ver se o Weather Glass 0.6.3 do CurseForge baixa sozinho pelo instalador. No Modrinth o mod parou na 0.4.0.
 - **Régua 7 pedida**: pack a contra pack a8, nas seeds 11 a 20.
 - **Saiu da rodada comum**: os testes do pack a8, que levam mais de seis minutos cada. O pack a8 segue montado, para a régua.
-- **Resultado**: aguardando.
+- **Resultado**: passou na segunda tentativa.
+  - Primeira tentativa: a instalação do pack no cliente de teste parou com erro 403. O instalador do packwiz pergunta a versão à API do GitHub sem conta, e os executores do GitHub às vezes estouram o limite por endereço. Correção: o teste baixa o instalador como arquivo comum e roda sem procurar atualização. No computador do dono a pergunta é uma só por abertura e não estoura.
+  - Segunda tentativa: servidor dos packs a e base e cliente do pack a abriram com os seis mods. O pack a está com 24 mods no servidor e 31 arquivos no cliente de teste.
+  - **Weather Glass do CurseForge**: o pack p mostrou, num Windows limpo, que a versão 0.6.3 baixa sozinha pelo instalador. A camada `c8-ar` troca a origem na rodada 23.
+  - **Fotos de tela**: o fotógrafo achou a tela do jogo, mas o comando de captura recusou a opção de recorte. Correção na rodada 23.
 
 ## Rodada 21. 01/01/2027 16:20
 

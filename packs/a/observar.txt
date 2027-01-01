@@ -18,3 +18,7 @@ true.?darkness
 firelight
 swinging
 stellar
+first.?person
+camera.?overhaul
+munch
+entity.?model

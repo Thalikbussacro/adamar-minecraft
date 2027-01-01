@@ -1,7 +1,11 @@
 # Testes da rodada comum. Formato: <pack> <teste>
 # servidor: sobe o servidor dedicado. cliente: abre o jogo e entra num mundo.
+# cliente-<cena>: o mesmo, com uma cena preparada para as fotos de tela (ferramentas/ci/cenas/).
 # mundo-N: sobe o servidor com a seed N de camadas/seeds*.txt, pré-gera a área de camadas/mundo.env e mede o mundo.
 # A comparação completa de geradores não fica aqui: é a régua, pedida em regua/pedido.txt.
 a servidor
 a cliente
+a cliente-dia
+a cliente-noite
+a cliente-chuva
 base servidor
