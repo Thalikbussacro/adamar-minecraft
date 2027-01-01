@@ -19,10 +19,9 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c2a-terreno-ultrater
 | Sodium | `sodium-neoforge-0.8.15+mc1.21.1.jar` | client | Modrinth `AANobbMI`, versão `npJ9iftz` |
 | spark | `spark-1.10.124-neoforge.jar` | both | Modrinth `l6YH9Als`, versão `v5qtqRQi` |
 | ultraterraforged | `ultraterraforged-1.0.5+1.21.1-neoforge.jar` | both | endereço direto |
-| World Preview (Unofficial Port) | `world_preview-1.5.9.jar` | client | Modrinth `UzHQGpqb`, versão `F5fmWxl7` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
 
-Total: 13 arquivos.
+Total: 12 arquivos.
 
 ## Pack a2
 
@@ -41,10 +40,9 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c2a-terreno-ultrater
 | Sodium | `sodium-neoforge-0.8.15+mc1.21.1.jar` | client | Modrinth `AANobbMI`, versão `npJ9iftz` |
 | spark | `spark-1.10.124-neoforge.jar` | both | Modrinth `l6YH9Als`, versão `v5qtqRQi` |
 | ultraterraforged | `ultraterraforged-1.0.5+1.21.1-neoforge.jar` | both | endereço direto |
-| World Preview (Unofficial Port) | `world_preview-1.5.9.jar` | client | Modrinth `UzHQGpqb`, versão `F5fmWxl7` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
 
-Total: 13 arquivos.
+Total: 12 arquivos.
 
 ## Pack a3
 
@@ -63,10 +61,9 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c2a-terreno-ultrater
 | Sodium | `sodium-neoforge-0.8.15+mc1.21.1.jar` | client | Modrinth `AANobbMI`, versão `npJ9iftz` |
 | spark | `spark-1.10.124-neoforge.jar` | both | Modrinth `l6YH9Als`, versão `v5qtqRQi` |
 | ultraterraforged | `ultraterraforged-1.0.5+1.21.1-neoforge.jar` | both | endereço direto |
-| World Preview (Unofficial Port) | `world_preview-1.5.9.jar` | client | Modrinth `UzHQGpqb`, versão `F5fmWxl7` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
 
-Total: 13 arquivos.
+Total: 12 arquivos.
 
 ## Pack a4
 
@@ -85,10 +82,9 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c2a-terreno-ultrater
 | Sodium | `sodium-neoforge-0.8.15+mc1.21.1.jar` | client | Modrinth `AANobbMI`, versão `npJ9iftz` |
 | spark | `spark-1.10.124-neoforge.jar` | both | Modrinth `l6YH9Als`, versão `v5qtqRQi` |
 | ultraterraforged | `ultraterraforged-1.0.5+1.21.1-neoforge.jar` | both | endereço direto |
-| World Preview (Unofficial Port) | `world_preview-1.5.9.jar` | client | Modrinth `UzHQGpqb`, versão `F5fmWxl7` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
 
-Total: 13 arquivos.
+Total: 12 arquivos.
 
 ## Pack b
 
