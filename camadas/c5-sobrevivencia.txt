@@ -1,0 +1,9 @@
+# Camada C5: sobrevivência com mods prontos. Primeiro lote da etapa 7 do plano.
+# Temperatura do corpo, sede, ferimento por parte do corpo e começo de jogo sem soco em árvore.
+mr cold-sweat
+mr thirst-was-taken
+mr first-aid-new
+mr survivalist-essentials
+# Tocha que apaga: ainda sem mod escolhido. A busca só lista candidatos no relatório.
+busca realistic torches
+busca torch burnout
