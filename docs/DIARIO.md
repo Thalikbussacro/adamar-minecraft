@@ -6,7 +6,7 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
 
 - **Ramo**: `main`. Roda junto com a régua 4.
 - **Saiu**: World Preview dos packs a, a2, a3 e a4. O UltraTerraForged já tem prévia própria, e os dois juntos davam erro no cliente.
-- **Resultado**: aguardando.
+- **Resultado**: passou. O cliente do `a2` abriu e entrou no mundo com 0 erros no log. Problema 9 resolvido.
 
 ## Rodada 13. 01/01/2027 12:29
 
