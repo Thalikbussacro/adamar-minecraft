@@ -26,6 +26,11 @@ hash = "79a5d8bfee60ab06bdcfa19cf614c41b7ee8c1315f15ea66488eab17fcc3cfda"
 metafile = true
 
 [[files]]
+file = "mods/cold-sweat.pw.toml"
+hash = "c2efccd00d392a2415b4d70655977bd5aa75e29a0e0c4d930c7ead298d89f356"
+metafile = true
+
+[[files]]
 file = "mods/creativecore.pw.toml"
 hash = "928ff43562ac66871ebfbf2085c2bbd6a81a4c7d80a8a5ce69f3529f3efb6911"
 metafile = true
@@ -48,6 +53,11 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
+metafile = true
+
+[[files]]
+file = "mods/first-aid-new.pw.toml"
+hash = "433b2cf6086926897f81d3a9530e6aace1ca6cbbdc6273ef83d9ab89852fa5de"
 metafile = true
 
 [[files]]
@@ -81,8 +91,18 @@ hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
 
 [[files]]
+file = "mods/survivalist-essentials.pw.toml"
+hash = "45ced18b59033c6ea381575b349cf70b3357c95906216515fc71c636c070d165"
+metafile = true
+
+[[files]]
 file = "mods/tectonic.pw.toml"
 hash = "dd46fad79cf33a00123be0a74c73581da72cd98503ef23822a624a08f4b10ff2"
+metafile = true
+
+[[files]]
+file = "mods/thirst-was-taken.pw.toml"
+hash = "7186d80f0afd569ac8ec64d0f78382fe03b092de01d72f722f79b77c1cad4412"
 metafile = true
 
 [[files]]
