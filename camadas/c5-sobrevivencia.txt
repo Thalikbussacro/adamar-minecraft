@@ -4,6 +4,6 @@ mr cold-sweat
 mr thirst-was-taken
 mr first-aid-new
 mr survivalist-essentials
-# Tocha que apaga: ainda sem mod escolhido. A busca só lista candidatos no relatório.
+# Buscas: só listam candidatos no relatório, para conferir identificador e achar o que falta.
+busca survivalist essentials
 busca realistic torches
-busca torch burnout

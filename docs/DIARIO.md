@@ -2,6 +2,13 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 17. 01/01/2027 14:01
+
+- **Ramo**: `main`. Roda junto com a régua 6.
+- **Pedido do dono**: adiantar a entrada de mods enquanto a validação de terreno roda.
+- **Entrou**: camada `c5-sobrevivencia` no pack base, que os packs a e b herdam. Cold Sweat (temperatura do corpo), Thirst Was Taken (sede), First Aid New (ferimento por parte do corpo) e Survivalist Essentials (começo de jogo com pedra lascada e ferramenta improvisada).
+- **Resultado**: aguardando.
+
 ## Régua 6. 01/01/2027 14:00
 
 - **Ramo**: `main`.
