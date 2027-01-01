@@ -5,7 +5,10 @@
 #
 # Variáveis: PACK (nome do pack) e TESTE ("<pack>.<teste>").
 # Com um teste "mundo-N": usa a seed N de camadas/seeds.txt, pré-gera a área de
-# camadas/mundo.env com o Chunksmith e desenha o mapa com ferramentas/mapa.py.
+# camadas/mundo.env com o Chunksmith, grava o resumo do mundo (mundo.npz) e mede com
+# ferramentas/mapa.py. RAIO_PEDIDO troca o raio de camadas/mundo.env.
+# Se saida/guardado/mundo.npz já existir (mundo guardado de uma execução anterior), o
+# servidor não sobe e só a medição é refeita.
 set -uo pipefail
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 SAIDA="$RAIZ/saida"
@@ -16,6 +19,7 @@ NOME="${TESTE#*.}"
 PASTA_PACK="$RAIZ/packs/$PACK"
 REL="$SAIDA/$TESTE.md"
 LIMITE_S="${LIMITE_S:-1200}"
+GUARDADO="$SAIDA/guardado"
 TMP="${RUNNER_TEMP:-/tmp}/adamar-$$"
 mkdir -p "$TMP"
 
@@ -30,6 +34,7 @@ NEO="$(python3 -c "import tomllib;print(tomllib.load(open('$PASTA_PACK/pack.toml
 
 MUNDO=0
 SEED=""
+N=""
 RAIO=768
 LIMITE_PREGERACAO_S=2400
 if [[ "$NOME" == mundo-* ]]; then
@@ -43,94 +48,153 @@ if [[ "$NOME" == mundo-* ]]; then
   fi
   # shellcheck disable=SC1091
   . "$RAIZ/camadas/mundo.env"
+  RAIO="${RAIO_PEDIDO:-$RAIO}"
+  LIMITE_PREGERACAO_S="${LIMITE_PREGERACAO_PEDIDO:-$LIMITE_PREGERACAO_S}"
 fi
 
-# O pack é servido por HTTP local, porque a imagem espera um endereço de pack.toml.
-( cd "$PASTA_PACK" && exec python3 -m http.server 8099 --bind 127.0.0.1 ) >/dev/null 2>&1 &
-HTTP_PID=$!
-sleep 1
+mapa_py() {
+  if [ ! -x "$TMP/venv/bin/python" ]; then
+    python3 -m venv "$TMP/venv" >/dev/null 2>&1
+    "$TMP/venv/bin/pip" -q install numpy scipy pillow > "$SAIDA/pip.log" 2>&1
+  fi
+  "$TMP/venv/bin/python" "$RAIZ/ferramentas/mapa.py" "$@"
+}
 
-ENV_PACK=()
-if [ -f "$PASTA_PACK/servidor.env" ]; then
-  grep -v -E '^\s*(#|$)' "$PASTA_PACK/servidor.env" > "$TMP/servidor.env"
-  ENV_PACK=(--env-file "$TMP/servidor.env")
-fi
-docker rm -f adamar >/dev/null 2>&1 || true
-docker run -d --name adamar --network host "${ENV_PACK[@]}" \
-  -e EULA=TRUE -e TYPE=NEOFORGE -e VERSION="$MC" -e NEOFORGE_VERSION="$NEO" \
-  -e PACKWIZ_URL="http://127.0.0.1:8099/pack.toml" \
-  -e MEMORY=8G -e MAX_TICK_TIME=-1 -e SERVER_PORT=25565 \
-  -e SEED="$SEED" -e VIEW_DISTANCE=8 \
-  itzg/minecraft-server:java21 >/dev/null
-
-console() { docker exec adamar rcon-cli "$@" 2>&1 | sed 's/\x1b\[[0-9;]*m//g'; }
-
-inicio=$SECONDS
-estado="tempo esgotado"
-while [ $((SECONDS - inicio)) -lt "$LIMITE_S" ]; do
-  docker logs adamar > "$SAIDA/servidor.log" 2>&1 || true
-  if grep -qE 'Done \([0-9.,]+s\)!' "$SAIDA/servidor.log"; then estado="ok"; break; fi
-  if [ -z "$(docker ps -q --filter name=adamar)" ]; then estado="caiu"; break; fi
-  sleep 10
-done
-duracao=$((SECONDS - inicio))
-
+estado="ok"
+duracao=0
 pregeracao="não pedida"
 dur_p=0
-if [ "$estado" = ok ] && [ "$MUNDO" = 1 ]; then
-  {
-    echo "> cs spawn";        console cs spawn
-    echo "> cs shape square"; console cs shape square
-    echo "> cs radius $RAIO"; console cs radius "$RAIO"
-    echo "> cs start";        console cs start
-    echo "> cs confirm";      console cs confirm
-  } >> "$SAIDA/servidor-comandos.txt"
-  ini_p=$SECONDS
-  pregeracao="tempo esgotado"
-  while [ $((SECONDS - ini_p)) -lt "$LIMITE_PREGERACAO_S" ]; do
-    docker logs adamar > "$SAIDA/servidor.log" 2>&1 || true
-    if grep -q 'Task finished for' "$SAIDA/servidor.log"; then pregeracao="ok"; break; fi
-    if [ -z "$(docker ps -q --filter name=adamar)" ]; then pregeracao="servidor caiu"; break; fi
-    sleep 15
-  done
-  dur_p=$((SECONDS - ini_p))
-  console save-all flush >> "$SAIDA/servidor-comandos.txt"
-  sleep 8
-fi
+reaproveitado=0
+LOG="$SAIDA/servidor.log"
 
-if [ "$estado" = ok ]; then
-  for c in "list" "neoforge tps"; do
-    echo "> $c" >> "$SAIDA/servidor-comandos.txt"
-    console "$c" >> "$SAIDA/servidor-comandos.txt"
+if [ "$MUNDO" = 1 ] && [ -s "$GUARDADO/mundo.npz" ] && [ -s "$GUARDADO/execucao.json" ]; then
+  # Mundo guardado: só a medição é refeita.
+  reaproveitado=1
+  pregeracao="ok"
+  cp "$GUARDADO/mundo.npz" "$SAIDA/mundo.npz"
+  mkdir -p "$SAIDA/anexos"
+  cp "$GUARDADO/execucao.json" "$SAIDA/anexos/execucao.json"
+else
+  # O pack é servido por HTTP local, porque a imagem espera um endereço de pack.toml.
+  ( cd "$PASTA_PACK" && exec python3 -m http.server 8099 --bind 127.0.0.1 ) >/dev/null 2>&1 &
+  HTTP_PID=$!
+  sleep 1
+
+  ENV_PACK=()
+  if [ -f "$PASTA_PACK/servidor.env" ]; then
+    grep -v -E '^\s*(#|$)' "$PASTA_PACK/servidor.env" > "$TMP/servidor.env"
+    ENV_PACK=(--env-file "$TMP/servidor.env")
+  fi
+  docker rm -f adamar >/dev/null 2>&1 || true
+  docker run -d --name adamar --network host "${ENV_PACK[@]}" \
+    -e EULA=TRUE -e TYPE=NEOFORGE -e VERSION="$MC" -e NEOFORGE_VERSION="$NEO" \
+    -e PACKWIZ_URL="http://127.0.0.1:8099/pack.toml" \
+    -e MEMORY=8G -e MAX_TICK_TIME=-1 -e SERVER_PORT=25565 \
+    -e SEED="$SEED" -e VIEW_DISTANCE=8 \
+    itzg/minecraft-server:java21 >/dev/null
+
+  console() { docker exec adamar rcon-cli "$@" 2>&1 | sed 's/\x1b\[[0-9;]*m//g'; }
+
+  inicio=$SECONDS
+  estado="tempo esgotado"
+  while [ $((SECONDS - inicio)) -lt "$LIMITE_S" ]; do
+    docker logs adamar > "$SAIDA/servidor.log" 2>&1 || true
+    if grep -qE 'Done \([0-9.,]+s\)!' "$SAIDA/servidor.log"; then estado="ok"; break; fi
+    if [ -z "$(docker ps -q --filter name=adamar)" ]; then estado="caiu"; break; fi
+    sleep 10
   done
-  console stop >/dev/null
-  sleep 15
+  duracao=$((SECONDS - inicio))
+
+  if [ "$estado" = ok ] && [ "$MUNDO" = 1 ]; then
+    {
+      echo "> cs spawn";        console cs spawn
+      echo "> cs shape square"; console cs shape square
+      echo "> cs radius $RAIO"; console cs radius "$RAIO"
+      echo "> cs start";        console cs start
+    } >> "$SAIDA/servidor-comandos.txt"
+    ini_p=$SECONDS
+    pregeracao="tempo esgotado"
+    while [ $((SECONDS - ini_p)) -lt "$LIMITE_PREGERACAO_S" ]; do
+      docker logs adamar > "$SAIDA/servidor.log" 2>&1 || true
+      if grep -q 'Task finished for' "$SAIDA/servidor.log"; then pregeracao="ok"; break; fi
+      if [ -z "$(docker ps -q --filter name=adamar)" ]; then pregeracao="servidor caiu"; break; fi
+      sleep 15
+    done
+    dur_p=$((SECONDS - ini_p))
+    console save-all flush >> "$SAIDA/servidor-comandos.txt"
+    sleep 8
+  fi
+
+  if [ "$estado" = ok ]; then
+    for c in "list" "neoforge tps"; do
+      echo "> $c" >> "$SAIDA/servidor-comandos.txt"
+      console "$c" >> "$SAIDA/servidor-comandos.txt"
+    done
+    console stop >/dev/null
+    sleep 15
+  fi
+  docker logs adamar > "$SAIDA/servidor.log" 2>&1 || true
+  docker cp adamar:/data/logs/latest.log "$SAIDA/servidor-latest.log" >/dev/null 2>&1 || true
+  docker cp adamar:/data/crash-reports "$SAIDA/servidor-crash-reports" >/dev/null 2>&1 || true
+  [ -s "$SAIDA/servidor-latest.log" ] && LOG="$SAIDA/servidor-latest.log"
+
+  if [ "$MUNDO" = 1 ] && [ "$estado" = ok ]; then
+    docker cp adamar:/data/world/region "$TMP/region" >/dev/null 2>&1 || true
+    docker cp adamar:/data/server.properties "$SAIDA/server.properties" >/dev/null 2>&1 || true
+    CENTRO="$(grep -o -E 'Center changed to -?[0-9]+, -?[0-9]+' "$SAIDA/servidor-comandos.txt" | head -1 | grep -o -E -- '-?[0-9]+' | tr '\n' ' ')"
+    if ls "$TMP/region"/*.mca >/dev/null 2>&1 && [ -n "$CENTRO" ]; then
+      du -sm "$TMP/region" | cut -f1 > "$SAIDA/tamanho-regiao.txt"
+      # shellcheck disable=SC2086
+      mapa_py ler "$TMP/region" "$SAIDA/mundo.npz" --centro $CENTRO --raio "$RAIO" > "$SAIDA/leitura.log" 2>&1 || true
+    fi
+    mkdir -p "$SAIDA/anexos"
+    PACK="$PACK" TESTE="$TESTE" N="$N" SEED="$SEED" RAIO="$RAIO" CENTRO="$CENTRO" MC="$MC" NEO="$NEO" \
+    DUR_P="$dur_p" PREGERACAO="$pregeracao" REGIAO_MB="$(cat "$SAIDA/tamanho-regiao.txt" 2>/dev/null || echo 0)" \
+    python3 - "$LOG" "$SAIDA/anexos/execucao.json" <<'PY'
+import json, os, re, sys
+log = open(sys.argv[1], encoding="utf-8", errors="replace").read()
+r = {"pack": os.environ["PACK"], "teste": os.environ["TESTE"], "seed_n": os.environ["N"],
+     "seed": os.environ["SEED"], "raio": int(os.environ["RAIO"]),
+     "centro": [int(v) for v in os.environ["CENTRO"].split()] or None,
+     "minecraft": os.environ["MC"], "neoforge": os.environ["NEO"],
+     "pregeracao": os.environ["PREGERACAO"], "espera_s": int(os.environ["DUR_P"]),
+     "regiao_mb": int(os.environ["REGIAO_MB"] or 0)}
+m = re.search(r"Done \(([0-9.,]+)s\)!", log)
+r["carga_s"] = float(m.group(1).replace(",", ".")) if m else None
+m = re.findall(r"Task finished for \S+ Processed: (\d+) chunks .*?Total time: (\d+):(\d+):(\d+) -- "
+               r"(\d+) already generated \(skipped\), (\d+) newly generated", log)
+if m:
+    tot, h, mi, s, pulados, novos = m[-1]
+    seg = int(h) * 3600 + int(mi) * 60 + int(s)
+    r.update(chunks=int(tot), chunks_novos=int(novos), tarefa_s=seg,
+             chunks_por_segundo=round(int(novos) / seg, 1) if seg else None)
+r["erros_no_log"] = len(re.findall(r"/ERROR\]", log))
+json.dump(r, open(sys.argv[2], "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+PY
+    if [ "$pregeracao" = ok ] && [ -s "$SAIDA/mundo.npz" ]; then
+      # Guarda o mundo lido para a medição poder ser refeita sem gerar de novo.
+      mkdir -p "$GUARDADO"
+      cp "$SAIDA/mundo.npz" "$GUARDADO/mundo.npz"
+      cp "$SAIDA/anexos/execucao.json" "$GUARDADO/execucao.json"
+    fi
+  fi
+  docker rm -f adamar >/dev/null 2>&1 || true
+  kill "$HTTP_PID" >/dev/null 2>&1 || true
 fi
-docker logs adamar > "$SAIDA/servidor.log" 2>&1 || true
-docker cp adamar:/data/logs/latest.log "$SAIDA/servidor-latest.log" >/dev/null 2>&1 || true
-docker cp adamar:/data/crash-reports "$SAIDA/servidor-crash-reports" >/dev/null 2>&1 || true
 
 mapa="não pedido"
 if [ "$MUNDO" = 1 ] && [ "$estado" = ok ]; then
   mapa="falhou"
-  docker cp adamar:/data/world/region "$TMP/region" >/dev/null 2>&1 || true
-  docker cp adamar:/data/server.properties "$SAIDA/server.properties" >/dev/null 2>&1 || true
-  if ls "$TMP/region"/*.mca >/dev/null 2>&1; then
-    python3 -m venv "$TMP/venv" >/dev/null 2>&1 && "$TMP/venv/bin/pip" -q install numpy scipy pillow > "$SAIDA/pip.log" 2>&1
+  if [ -s "$SAIDA/mundo.npz" ]; then
     mkdir -p "$SAIDA/anexos"
-    if "$TMP/venv/bin/python" "$RAIZ/ferramentas/mapa.py" "$TMP/region" "$SAIDA/anexos" \
-         --titulo "Pack $PACK, seed $N" > "$SAIDA/mapa.log" 2>&1; then
+    if mapa_py analisar "$SAIDA/mundo.npz" "$SAIDA/anexos" --titulo "Pack $PACK, seed $N" > "$SAIDA/mapa.log" 2>&1; then
       mapa="ok"
     fi
-    du -sh "$TMP/region" | cut -f1 > "$SAIDA/tamanho-regiao.txt"
+    [ -f "$RAIZ/camadas/publicar-resumo" ] && cp "$SAIDA/mundo.npz" "$SAIDA/anexos/mundo.npz"
   fi
 fi
-docker rm -f adamar >/dev/null 2>&1 || true
-kill "$HTTP_PID" >/dev/null 2>&1 || true
 rm -rf "$TMP"
 
-LOG="$SAIDA/servidor-latest.log"
-[ -s "$LOG" ] || LOG="$SAIDA/servidor.log"
 RUIDO='Error loading class'
 geral="OK"
 [ "$estado" = ok ] || geral="FALHA ($estado)"
@@ -138,21 +202,25 @@ if [ "$MUNDO" = 1 ] && [ "$estado" = ok ]; then
   [ "$pregeracao" = ok ] || geral="FALHA (pré-geração: $pregeracao)"
   [ "$mapa" = ok ] || [ "$geral" != OK ] || geral="FALHA (mapa: $mapa)"
 fi
+campo() { python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get(sys.argv[2],'?'))" "$SAIDA/anexos/execucao.json" "$1" 2>/dev/null || echo '?'; }
 {
   if [ "$MUNDO" = 1 ]; then echo "# Teste de mundo"; else echo "# Servidor de teste"; fi
   echo
   echo "- Resultado: $geral"
   echo "- Pack $PACK, Minecraft $MC, NeoForge $NEO"
-  echo "- Tempo até a carga: ${duracao}s"
-  echo "- Linha de carga: $(grep -m1 -o -E 'Done \([0-9.,]+s\)!' "$LOG" || true)"
-  echo "- Erros no log: $(grep -c -E '/ERROR\]' "$LOG" || true)"
-  echo "- Avisos no log: $(grep -c -E '/WARN\]' "$LOG" || true)"
+  if [ "$reaproveitado" = 1 ]; then
+    echo "- Mundo guardado de uma execução anterior. O servidor não subiu nesta. Só a medição foi refeita."
+  else
+    echo "- Tempo até a carga: ${duracao}s"
+    echo "- Linha de carga: $(grep -m1 -o -E 'Done \([0-9.,]+s\)!' "$LOG" || true)"
+    echo "- Erros no log: $(grep -c -E '/ERROR\]' "$LOG" || true)"
+    echo "- Avisos no log: $(grep -c -E '/WARN\]' "$LOG" || true)"
+  fi
   if [ "$MUNDO" = 1 ]; then
     echo "- Seed $N: \"$SEED\""
-    echo "- Pré-geração: $pregeracao, raio de $RAIO blocos a partir do ponto de nascimento, ${dur_p}s"
-    echo "- Fim da tarefa: $(grep -o 'Task finished for.*' "$LOG" | tail -1 | cut -c1-200)"
-    echo "- Último ritmo informado: $(grep -o 'Rate: [0-9.,]* cps' "$LOG" | tail -1)"
-    echo "- Tamanho da pasta de regiões: $(cat "$SAIDA/tamanho-regiao.txt" 2>/dev/null || echo '?')"
+    echo "- Pré-geração: $pregeracao. Raio de $RAIO blocos em volta de $(campo centro)"
+    echo "- Chunks novos: $(campo chunks_novos), em $(campo tarefa_s)s. Ritmo: $(campo chunks_por_segundo) chunks por segundo"
+    echo "- Tamanho da pasta de regiões: $(campo regiao_mb) MB"
     echo "- Mapa: $mapa"
   fi
   if ls "$SAIDA"/servidor-crash-reports/* >/dev/null 2>&1; then
@@ -163,30 +231,36 @@ fi
     head -60 "$(ls -t "$SAIDA"/servidor-crash-reports/* | head -1)"
     echo '```'
   fi
-  echo
-  echo "## Primeiros erros"
-  echo
-  echo '```'
-  grep -n -E '/ERROR\]|Exception|Mod loading has failed|Missing or unsupported mandatory dependencies' "$LOG" \
-    | grep -v -E "$RUIDO" | head -25 | cut -c1-260
-  echo '```'
+  if [ "$reaproveitado" = 0 ]; then
+    echo
+    echo "## Primeiros erros"
+    echo
+    echo '```'
+    grep -n -E '/ERROR\]|Exception|Mod loading has failed|Missing or unsupported mandatory dependencies' "$LOG" \
+      | grep -v -E "$RUIDO" | head -25 | cut -c1-260
+    echo '```'
+  fi
   if [ "$geral" != OK ]; then
-    echo
-    echo "## Fim do log"
-    echo
-    echo '```'
-    tail -30 "$LOG" | cut -c1-260
-    echo '```'
-    if [ -s "$SAIDA/mapa.log" ]; then
+    if [ "$reaproveitado" = 0 ]; then
       echo
-      echo "## Saída do desenho do mapa"
+      echo "## Fim do log"
       echo
       echo '```'
-      tail -20 "$SAIDA/mapa.log" | cut -c1-260
+      tail -30 "$LOG" | cut -c1-260
       echo '```'
     fi
+    for f in leitura.log mapa.log; do
+      if [ -s "$SAIDA/$f" ]; then
+        echo
+        echo "## Saída de $f"
+        echo
+        echo '```'
+        tail -25 "$SAIDA/$f" | cut -c1-260
+        echo '```'
+      fi
+    done
   fi
-  if [ -s "$PASTA_PACK/observar.txt" ]; then
+  if [ "$reaproveitado" = 0 ] && [ -s "$PASTA_PACK/observar.txt" ]; then
     echo
     echo "## Linhas observadas"
     echo
@@ -206,7 +280,9 @@ fi
   fi
   if [ -s "$SAIDA/anexos/metricas.md" ]; then
     echo
-    sed -e 's/^# /## Medidas: /' -e "s#](mapa.jpg)#]($TESTE/mapa.jpg)#" -e "s#](biomas.png)#]($TESTE/biomas.png)#" "$SAIDA/anexos/metricas.md"
+    sed -e 's/^## /### /' -e 's/^# /## Medidas: /' \
+        -e "s#](mapa.jpg)#]($TESTE/mapa.jpg)#" -e "s#](analise.jpg)#]($TESTE/analise.jpg)#" \
+        -e "s#](biomas.png)#]($TESTE/biomas.png)#" "$SAIDA/anexos/metricas.md"
   fi
 } > "$REL"
 cat "$REL"

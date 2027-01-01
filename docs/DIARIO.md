@@ -2,6 +2,17 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 6. 01/01/2027 09:37
+
+- **Ramo**: `main`.
+- **Entrou**: nenhum mod. Rodada de acerto da medição de mundo.
+  - `ferramentas/mapa.py` passa a ter duas etapas. `ler` grava um resumo compacto do mundo (`mundo.npz`). `analisar` mede e desenha a partir do resumo, sem precisar gerar o mundo de novo.
+  - Medidas novas, ligadas à régua da etapa 2: maior curso de água doce seguido pelo leito, melhor reta de 1.500 blocos sobre campo plano, caminhadas retas sorteadas, contagem de estruturas e encaixe das casas de vila no terreno.
+  - Imagem nova `analise.jpg`, que mostra por cima do mapa o que foi medido.
+  - O mapa agora cobre só a área pré-gerada, com escala, e a grama ganha o tom do bioma.
+  - O relatório do cliente mostra as linhas seguintes ao primeiro erro.
+- **Resultado**: aguardando.
+
 ## Rodada 5. 01/01/2027 09:09
 
 - **Ramo**: `main`.

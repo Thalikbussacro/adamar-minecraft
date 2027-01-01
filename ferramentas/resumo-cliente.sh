@@ -28,6 +28,15 @@ cp -r "$RAIZ/run/crash-reports" "$SAIDA/cliente-crash-reports" 2>/dev/null || tr
     grep -n -E '/ERROR\]|Exception|Mod loading has failed|Missing or unsupported mandatory dependencies|Mixin apply failed' "$LOG" | grep -v -E "$RUIDO" | head -25 | cut -c1-260
     echo '```'
     echo
+    primeiro="$(grep -n -E '/ERROR\]' "$LOG" | grep -v -E "$RUIDO" | head -1 | cut -d: -f1)"
+    if [ -n "$primeiro" ]; then
+      echo "## Contexto do primeiro erro"
+      echo
+      echo '```'
+      sed -n "${primeiro},$((primeiro + 16))p" "$LOG" | cut -c1-240
+      echo '```'
+      echo
+    fi
     if [ "${RESULTADO:-}" != success ]; then
       echo "## Fim do log"
       echo

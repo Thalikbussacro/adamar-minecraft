@@ -24,11 +24,15 @@ fi
 cd "$TMP"
 git config user.name "adamar-ci"
 git config user.email "adamar-ci@users.noreply.github.com"
-for tentativa in 1 2 3 4 5 6; do
+for tentativa in 1 2 3 4 5 6 7 8 9 10 11 12; do
   mkdir -p "$SHA"
   cp "$ARQ_ABS" "$SHA/$NOME.md"
   if [ -n "$ANEXOS" ]; then mkdir -p "$SHA/$NOME"; cp -r "$ANEXOS/." "$SHA/$NOME/"; fi
   if [ "$NOME" = "fim" ]; then cp "$SHA/fim.md" ULTIMO.md; fi
+  # A régua também fica na raiz do ramo, com os endereços apontando para a pasta da rodada.
+  if [ "$NOME" = "regua" ]; then
+    sed -E "s#\]\(([^)h#][^)]*)\)#](${SHA}/\1)#g" "$SHA/regua.md" > REGUA.md
+  fi
   git add -A
   git commit --quiet -m "relatório $NOME de ${SHA:0:7}" || true
   if git push --quiet origin ci-relatorios 2>/dev/null; then
@@ -38,7 +42,7 @@ for tentativa in 1 2 3 4 5 6; do
   # Outra etapa publicou antes: alinhar com o ramo e tentar de novo.
   git fetch --quiet origin ci-relatorios
   git reset --quiet --hard origin/ci-relatorios
-  sleep $((tentativa * 3))
+  sleep $((tentativa * 2 + RANDOM % 7))
 done
 echo "não foi possível publicar o relatório $NOME" >&2
 exit 1
