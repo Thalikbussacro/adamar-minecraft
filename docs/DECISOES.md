@@ -2,6 +2,17 @@
 
 Uma entrada por decisão, da mais nova para a mais antiga.
 
+## 01/01/2027. Streams Reflowing no pack a (camada c2d-riachos)
+
+- **Decisão**: o pack a passa a ter o Streams Reflowing 2.17.5 (<https://modrinth.com/mod/streams-reflowing>), com a configuração de fábrica.
+- **Motivo**: o dono citou o mod, e já tinha pedido riachos além dos rios grandes quando escolheu o gerador. O UltraTerraForged faz os rios grandes. O Streams Reflowing acrescenta riachos que descem o relevo até o rio, lagos em várias alturas e correnteza.
+- **O que foi medido** (régua 7, pack a contra pack a com o mod, seeds 11 a 20, 3.072 blocos de lado): nenhum erro do mod. Relevo, campo e rios grandes iguais. Água doce sobe de 1,0 a 2,1 pontos da área. O cliente de teste entra no mundo.
+- **Custo**: a criação do mundo passa de menos de um minuto para 4 a 8 minutos no executor do teste. A pré-geração cai de cerca de 22 para 18 chunks por segundo. Num computador de jogo, NÃO TESTEI.
+- **Licença**: todos os direitos reservados. O autor autoriza o uso em qualquer modpack. O pack só aponta para a página.
+- **Regra que vale daqui em diante**: o mod mexe no terreno de chunk novo. Tirar ou atualizar com mundo em uso deixa emenda entre a parte antiga e a nova.
+- **Como desfazer**: tirar a linha `c2d-riachos` de `packs/a/ordem.txt`. Vale para mundo novo.
+- **Pré-geração inicial**: raio de 768 blocos, no lugar de 1.024, para a primeira entrada não ficar longa demais.
+
 ## 01/01/2027. Ambientação: os pequenos detalhes (camadas c7 a c10)
 
 Pedido do dono: deixar armas e ofícios para depois e pesquisar a fundo mods de ambientação. A pesquisa inteira, com o que ficou de fora e por quê, está em `docs/AMBIENTACAO.md`. Licenças lidas na plataforma pela montagem automática.

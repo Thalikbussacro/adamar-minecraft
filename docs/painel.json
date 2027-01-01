@@ -1,5 +1,5 @@
 {
-  "onde": "**O pack a está pronto para o primeiro teste do dono dentro do jogo, agora com ambientação.** Terreno do UltraTerraForged com o preset \"Adamar\", validado em dez seeds novas. Coleta manual, inventário com tamanho de item e teclas configurados. Sobrevivência, campo e seis camadas de ambientação dentro: som, ar, luz e céu, corpo e bichos, mundo vivo e shader desligado. O teste automático abre o jogo, entra num mundo e fotografa cenas de noite, chuva e neve. Nada disso foi jogado ainda.",
+  "onde": "**O pack a está pronto para o primeiro teste do dono dentro do jogo, agora com ambientação.** Terreno do UltraTerraForged com o preset \"Adamar\", validado em dez seeds novas, mais os riachos e lagos do Streams Reflowing, medidos pela régua 7. Coleta manual, inventário com tamanho de item e teclas configurados. Sobrevivência, campo e seis camadas de ambientação dentro: som, ar, luz e céu, corpo e bichos, mundo vivo e shader desligado. O teste automático abre o jogo, entra num mundo e fotografa cenas de noite, chuva e neve. Nada disso foi jogado ainda.",
   "camadas": [
     [
       "c1-desempenho",
@@ -46,44 +46,44 @@
     [
       "c7-som",
       "AmbientSounds 6.4.1, Sound Physics Remastered 1.5.5, The Sound of Walking 2.1.0, Cool Rain Reforged 1.0.2",
-      "base, a, a8, b",
+      "base, a, b",
       "OK na rodada 21"
     ],
     [
       "c8-ar",
       "Weather Glass 0.6.3, Particle Rain 4.0.5, Particular Reforged 1.6.3, Wakes Reforged 1.4.2, Cosy Critters 0.3.3, Footsteps Trail 1.5.6",
-      "base, a, a8, b",
+      "base, a, b",
       "OK nas rodadas 22 e 23. Gotas no vidro vistas na foto"
     ],
     [
       "c9-luz",
       "Sodium Dynamic Lights 2.0.2, True Darkness Biomes 1.1, Firelight 1.0.4, Swinging Lanterns 2.3.0, Stellar View 0.5.3",
-      "base, a, a8, b",
+      "base, a, b",
       "OK na rodada 23. Céu e escuro vistos na foto"
     ],
     [
       "c10-corpo",
       "First-person Model 2.8.0, Camera Overhaul 2.1.2, 3D Skin Layers 1.12.0, Munch 1.0.6, Entity Model Features 3.3.17, pacote Fresh Animations 1.11.3",
-      "base, a, a8, b",
+      "base, a, b",
       "OK nas rodadas 24 e 25"
     ],
     [
       "c11-mundo-vivo",
       "Snow Under Trees 1.7, Sit 1.4",
-      "base, a, a8, b",
+      "base, a, b",
       "OK na rodada 25"
     ],
     [
       "c12-shader",
       "Iris 1.8.14-beta.1, shader Complementary Reimagined r5.10.1, desligado de fábrica",
-      "base, a, a8, b",
+      "base, a, b",
       "OK na rodada 26. NÃO TESTEI com o shader ligado"
     ],
     [
       "c2d-riachos",
       "Streams Reflowing 2.17.5",
-      "a8",
-      "Servidor OK na rodada 21. Régua 7 em andamento"
+      "a",
+      "Adotado na rodada 28, depois da régua 7. Servidor e cliente de teste abrem"
     ],
     [
       "c2c-terreno-reterraforged",
@@ -98,11 +98,11 @@
       "A fazer, como teste"
     ]
   ],
-  "ultima": "Rodada 26: as seis camadas de ambientação estão no pack a, que abre em servidor (29 mods) e em cliente de teste (49 arquivos). O teste achou e corrigiu um defeito que fazia o jogo ignorar as teclas do pack. O Streams Reflowing, citado pelo dono, roda sobre o terreno do pack no pack a8 e está sendo medido pela régua 7.",
+  "ultima": "Rodada 28: o Streams Reflowing, citado pelo dono, entrou no pack a depois de medido pela régua 7. As seis camadas de ambientação seguem dentro. O teste achou e corrigiu um defeito que fazia o jogo ignorar as teclas do pack.",
   "proximos": [
-    "Fechar a régua 7 e decidir com o dono se o Streams Reflowing entra no pack a.",
     "Receber o retorno do dono sobre o pack dentro do jogo, pelo roteiro de 15 minutos do `docs/JOGAR.md`.",
     "Ajustar a ambientação pelo retorno: o que pesa sai, o que falta entra pela lista de espera do `docs/AMBIENTACAO.md`.",
+    "Medir no computador do dono a espera da primeira entrada num mundo e ajustar.",
     "Ofícios, armas e armaduras ficam para depois, por pedido do dono."
   ],
   "dono": [

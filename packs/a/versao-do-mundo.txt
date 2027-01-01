@@ -1,1 +1,1 @@
-2: preset Adamar. Rio grande (leito 20, vale 56), corte de até 80, sem continente pulado
+3: preset Adamar com o Streams Reflowing 2.17.5 de fábrica (riachos e lagos). É o pack a8 da régua 7

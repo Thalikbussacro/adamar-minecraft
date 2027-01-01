@@ -9,6 +9,5 @@ a cliente-noite
 a cliente-chuva
 a cliente-neve
 a cliente-bichos
-a cliente-corpo
-a8 cliente
 base servidor
+base cliente

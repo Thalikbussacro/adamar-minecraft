@@ -2,11 +2,23 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 28. 01/01/2027 17:20
+
+- **Decisão**: o Streams Reflowing entra no pack a. Foi citado pelo dono, rodou sem erro em nove seeds e no cliente de teste, e não mexe no relevo nem nos rios grandes.
+- **Saiu**: o pack a8. Ele era o pack a com o Streams Reflowing, e os dois ficaram iguais.
+- **Ajuste**: a pré-geração ao entrar no mundo desce de 1.024 para 768 blocos de raio, para compensar a espera nova na criação do mundo.
+- **Teste novo**: cliente do pack base, que não era testado desde a rodada 9.
+- **Resultado**: aguardando.
+
 ## Rodada 27. 01/01/2027 17:10
 
 - **Cenas**: sai a de dia, entra a do corpo em primeira pessoa, e a dos bichos vai para um tablado.
 - **Teste novo**: cliente do pack a8, para ver se o jogo entra num mundo com o Streams Reflowing e em quanto tempo.
-- **Resultado**: aguardando.
+- **Resultado**: passou. Os nove testes abriram.
+  - **Cliente do pack a8**: entrou no mundo. A tela de carregamento mostra o progresso do Streams Reflowing ("has woven your waterways"). Levou cerca de cinco minutos no executor, contra menos de dois do pack a.
+  - **Cena dos bichos**: vaca, ovelha, porco, galinha, cavalo, raposa e lobo aparecem com as poses do Fresh Animations, sem modelo quebrado.
+  - **Cena do corpo**: a sombra do personagem aparece no chão em primeira pessoa, sinal de que o corpo está sendo desenhado. O corpo em si fica atrás da barra de itens na foto.
+  - **Régua 7, nove seeds de dez**: nenhum erro do Streams Reflowing. Água doce sobe de 1,0 a 2,1 pontos da área em todas as seeds. Rio longo, campo e travessia ficam praticamente iguais. Criação do mundo: de 223 a 482 segundos, contra 19 a 52. Pré-geração: cerca de 18 chunks por segundo, contra 22.
 
 ## Rodada 26. 01/01/2027 17:00
 

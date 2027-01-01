@@ -19,8 +19,7 @@ Passo a passo para o dono olhar o pack dentro do jogo. Serve para o que o teste 
 
 | Pack | O que é | Endereço do pack |
 | --- | --- | --- |
-| a | O pack do projeto: terreno do UltraTerraForged com o preset "Adamar", sobrevivência, campo e ambientação | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/a/pack.toml` |
-| a8 | O pack a com os riachos do Streams Reflowing. Em teste | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/a8/pack.toml` |
+| a | O pack do projeto: terreno do UltraTerraForged com o preset "Adamar", riachos do Streams Reflowing, sobrevivência, campo e ambientação | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/a/pack.toml` |
 | base | Mesmos mods, com o terreno do jogo original. Controle | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/base/pack.toml` |
 | b | Terreno de reserva (Tectonic com Dynamic Waters) | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/b/pack.toml` |
 
@@ -57,13 +56,18 @@ Se o instalador reclamar que um arquivo veio diferente do esperado, esperar cinc
 ## Primeira entrada num mundo
 
 - Na tela "Criar Mundo", o tipo de mundo deve vir como UltraTerraForged, com o preset "Adamar", e com uma aba de terreno que mostra o mapa do mundo antes de criar. Isso foi lido no código do mod e configurado no pack. NÃO TESTEI na tela.
-- O pack pré-gera o terreno em volta do ponto de nascimento ao entrar num mundo novo (Chunksmith). Com o raio atual, de 1.024 blocos, a estimativa é de poucos minutos num processador de oito núcleos. O jogo só solta o jogador quando a pré-geração acaba. O número é um ponto de partida e ainda vai ser ajustado (problema 6).
+- **A primeira entrada num mundo novo demora alguns minutos. É esperado.** São duas esperas seguidas:
+  1. O Streams Reflowing planeja os riachos da região antes de o mundo abrir. A tela mostra o progresso dele. No executor do teste automático, bem mais fraco que um computador de jogo, isso levou de 4 a 8 minutos.
+  2. O Chunksmith pré-gera 768 blocos em volta do ponto de nascimento e só então solta o jogador.
+  
+  NÃO TESTEI o tempo num computador de jogo. Anotar quanto levou (problemas 6 e 20).
 - O First Aid New mostra um aviso de tela cheia na primeira entrada, explicando a regra de nocaute. Fecha com o botão de confirmar.
 - O Weather Glass escreve uma nota no chat na primeira entrada, sobre o Particle Rain. É só informação.
 
 ## O que vem no pack a
 
 - **Terreno**: UltraTerraForged com o preset "Adamar": rio principal largo, afluentes e campo longo.
+- **Riachos e lagos**: Streams Reflowing. Riachos que seguem o relevo até o rio, lagos em várias alturas, correnteza que leva barco e folha rio abaixo, espuma em queda d'água.
 - **Itens e inventário**: item fica deitado no chão e só sai com tecla. Inventário em grade, com tamanho de item.
 - **Sobrevivência**: temperatura do corpo, sede, vida por parte do corpo, começo de jogo com pedra lascada.
 - **Campo e comida**: estações do ano, cozinha e colheita, comida que estraga.
@@ -93,9 +97,9 @@ As três primeiras valem numa instância nova. Numa instância que já abriu ant
 
 Anotar o que agradou, o que incomodou e o que quebrou. Mandar as notas no chat, do jeito que saírem.
 
-1. **Criar o mundo (2 min)**. A prévia do terreno aparece na tela "Criar Mundo"? Quanto tempo leva a pré-geração até o jogo soltar o jogador?
+1. **Criar o mundo**. A prévia do terreno aparece na tela "Criar Mundo"? Quanto tempo leva até o jogo soltar o jogador? Vale marcar no relógio.
 2. **Olhar em volta (2 min)**. O horizonte distante aparece sem degrau na emenda com o terreno perto? FPS parado e andando.
-3. **Ir até um rio (3 min)**. O rio grande agrada de perto? Tem riacho, rio médio e rio largo? Há paredão demais na margem? Para achar o rio, usar a aba de terreno da criação de mundo ou subir num morro.
+3. **Ir até um rio (3 min)**. O rio grande agrada de perto? Os riachos e lagos novos agradam? A água corre? Há paredão demais na margem? Para achar o rio, usar a aba de terreno da criação de mundo ou subir num morro.
 4. **Teclas e itens (2 min)**. Quebrar um bloco: o item fica deitado no chão? Sai com E? Tab abre o inventário em grade? O que acontece com item que não cabe?
 5. **Sobrevivência (1 min)**. A barra de sede aparece acima da fome? O medidor de temperatura aparece?
 6. **Chuva e vidro (2 min)**. Com `/weather rain`: a chuva em partículas agrada? Pôr alguns blocos de vidro e olhar as gotas. O som da chuva muda perto de folha e de pedra?

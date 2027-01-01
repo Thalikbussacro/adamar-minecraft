@@ -24,7 +24,7 @@ Este documento guarda a pesquisa inteira: o que entrou, o que espera teste ou de
 | Mod | O que faz | Onde está | Licença | Situação |
 | --- | --- | --- | --- | --- |
 | **Weather Glass** | Chuva, neve e geada nas janelas: gota que escorre no vidro, floco que gruda, geada que cresce das bordas, bafo no vidro gelado. Pixel art. Só cliente | CurseForge (0.6.3, de 25/12/2026) e Modrinth (0.4.0, de 24/10/2026) | MIT no Modrinth, "Custom" no CurseForge | No pack a, camada `c8-ar`, versão 0.6.3. As gotas e a geada no vidro aparecem nas fotos do teste |
-| **Streams Reflowing** | Riachos que seguem o relevo, descem, formam lagos e chegam ao rio ou ao mar, sobre qualquer gerador de terreno. Faz a água continuar correndo por cima de bloco de água parada, o que dá corredeira e queda | Modrinth, 2.17.5 estável (há 3.0.0 em pré-lançamento) | Todos os direitos reservados | Em teste no pack a8, pela régua, contra o pack a |
+| **Streams Reflowing** | Riachos que seguem o relevo, descem, formam lagos e chegam ao rio ou ao mar, sobre qualquer gerador de terreno. Faz a água continuar correndo por cima de bloco de água parada, o que dá corredeira e queda | Modrinth, 2.17.5 estável (há 3.0.0 em pré-lançamento) | Todos os direitos reservados | No pack a, camada `c2d-riachos`. Medido pela régua 7 antes de entrar |
 
 Notas lidas nas páginas:
 
@@ -157,7 +157,7 @@ O que as fotos não mostram: som, movimento (balanço, tremor da chama, folha ca
 
 ## Perguntas para o dono
 
-1. Streams Reflowing: entra no pack a, depois de ver os mapas da régua?
+1. Streams Reflowing: entrou no pack a. Os riachos e lagos agradam? A espera a mais na criação do mundo incomoda?
 2. Noite escura de verdade agrada, ou fica pesada?
 3. Shader: já vem instalado e desligado. Ligado (tecla K), agrada e o FPS aguenta?
 4. Música medieval: quer trilha nova ou fica a do jogo?

@@ -1,4 +1,0 @@
-# Variante a8: mesmas camadas do pack a, mais riachos e lagos do Streams Reflowing.
-# Serve para medir, pela régua, o que o mod faz sobre o terreno do UltraTerraForged.
-@a
-c2d-riachos
