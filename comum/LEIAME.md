@@ -5,3 +5,14 @@ Tudo que está nesta pasta é copiado para dentro de cada pack de `packs/` na mo
 - A fonte é esta pasta. As cópias dentro de `packs/<pack>/` são geradas. Não editar a cópia.
 - Configuração que só vale para um pack fica direto em `packs/<pack>/`, num arquivo que não exista aqui.
 - Configuração que só vale no cliente de teste fica em `ferramentas/ci/config-teste/`.
+
+## O que está aqui
+
+| Arquivo | Para quê |
+| --- | --- |
+| `config/chunksmith/config.json` | Pré-geração ao entrar num mundo novo: raio de 2.048 blocos, horizonte a partir de 1.024. Números de partida, ainda não medidos num computador de jogo |
+| `config/itemphysic.json` | Liga a coleta manual do ItemPhysic (`pickup.customPickup`). Andar por cima do item não coleta. O resto fica no padrão do mod |
+| `config/itemphysic-client.json` | Mostra a tecla na dica de coleta |
+| `config/dayz_inventory.properties` | Liga o tamanho de item (`itemSizes`). O resto é o padrão do mod |
+| `config/yosbr/options.txt` | Só as teclas que o projeto muda: inventário em Tab, coleta em E, lista de jogadores em P. O YOSBR copia para o `options.txt` na primeira abertura e não mexe depois |
+

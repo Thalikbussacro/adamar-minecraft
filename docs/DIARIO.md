@@ -2,11 +2,20 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 13. 01/01/2027 12:29
+
+- **Ramo**: `main`. Roda junto com a régua 4.
+- **Entrou**: nenhum mod. Configuração da etapa 4, pela pasta `comum/`, para todos os packs.
+  - ItemPhysic com coleta manual: andar por cima não coleta, a tecla de coleta pega o item sob a mira.
+  - DayZ Inventory com tamanho de item ligado.
+  - Teclas pelo YOSBR: inventário em Tab, coleta em E, lista de jogadores em P.
+- **Resultado**: aguardando.
+
 ## Rodada 12. 01/01/2027 12:25
 
 - **Ramo**: `main`. Roda junto com a régua 4.
 - **Entrou**: nenhum mod. O teste de cliente passa a trazer de volta os arquivos que o pack pedir. No pack base, a pasta `config` do servidor e do cliente e o `options.txt`, para escrever a configuração da etapa 4 (coleta por tecla, inventário, teclas) a partir do que os mods gravam.
-- **Resultado**: aguardando.
+- **Resultado**: passou. Vieram os arquivos padrão do ItemPhysic, do DayZ Inventory e do YOSBR. O `options.txt` do cliente de teste vem quase vazio, então os nomes das teclas foram lidos no código dos mods.
 
 ## Régua 4. 01/01/2027 12:24
 

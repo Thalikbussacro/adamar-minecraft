@@ -2,6 +2,13 @@
 
 Uma entrada por decisão, da mais nova para a mais antiga.
 
+## 01/01/2027. Configuração da etapa 4: coleta, inventário e teclas
+
+- **Decisão**: entregar pela pasta `comum/` a coleta manual do ItemPhysic, o tamanho de item do DayZ Inventory e três teclas pelo YOSBR: inventário em Tab, coleta em E, lista de jogadores em P.
+- **Motivo**: é o contrato de teclas do plano (Tab abre o inventário com a vizinhança, E coleta o item sob a mira). A lista de jogadores sai de Tab. P estava livre. Qualquer uma das três pode ser trocada pelo dono.
+- **Lido no código**: o DayZ Inventory já desliga a coleta ao andar por cima (`autoPickup=false` é o padrão) e troca a tela de inventário. A tecla de coleta do ItemPhysic se chama `key.pickup.item` e vem sem tecla. O CreativeCore aceita arquivo de configuração parcial: o que não está no arquivo fica no padrão.
+- **Ponto frágil conhecido**: a coleta por tecla do ItemPhysic põe o item direto no inventário, sem consultar o tamanho de item do DayZ Inventory. O DayZ Inventory devolve ao chão o item que não cabe. NÃO TESTEI dentro do jogo.
+
 ## 01/01/2027. Gerador de terreno: UltraTerraForged
 
 - **Decisão do dono**: o pack a (UltraTerraForged) vira a base do terreno. O pack b (Tectonic com Dynamic Waters) fica de reserva. O pack base continua como controle.
