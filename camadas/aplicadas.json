@@ -1,0 +1,44 @@
+{
+  "mr distanthorizons": {
+    "arquivos": [
+      "mods/distanthorizons.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "3.5.0-1.21.1"
+  },
+  "mr ferrite-core": {
+    "arquivos": [
+      "mods/ferrite-core.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "7.0.3-neoforge"
+  },
+  "mr lithium": {
+    "arquivos": [
+      "mods/lithium.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "mc1.21.1-0.15.4-neoforge"
+  },
+  "mr modernfix": {
+    "arquivos": [
+      "mods/modernfix.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "5.29.2+mc1.21.1"
+  },
+  "mr sodium": {
+    "arquivos": [
+      "mods/sodium.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "mc1.21.1-0.8.15-neoforge"
+  },
+  "mr spark": {
+    "arquivos": [
+      "mods/spark.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.10.124-neoforge"
+  }
+}
