@@ -1,8 +1,8 @@
 # Testes da rodada. Formato: <pack> <teste>
 # servidor: sobe o servidor dedicado. cliente: abre o jogo e entra num mundo.
-base servidor
-base cliente
+# mundo-N: sobe o servidor com a seed N de camadas/seeds.txt, pré-gera a área de camadas/mundo.env e desenha o mapa.
 a servidor
 a cliente
-b servidor
-b cliente
+base mundo-1
+a mundo-1
+b mundo-1

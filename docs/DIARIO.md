@@ -2,6 +2,16 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 5. 01/01/2027 09:09
+
+- **Ramo**: `main`.
+- **Entrou**:
+  - UltraTerraForged 1.0.5 no pack a, pela release `1.0.5+1.21.1` do GitHub. O roteiro de montagem ganhou a origem `gh`, que escolhe o arquivo da release por tag.
+  - Primeiro teste de mundo (`mundo-1`) nos três packs: servidor com a seed 1, pré-geração de 768 blocos de raio pelo Chunksmith e mapa visto de cima.
+  - Leitor de mapas `ferramentas/mapa.py`: lê os arquivos de região sem abrir o jogo, desenha o terreno e os biomas e mede água, rios, área plana e campo. Testado nas amostras da rodada 4.
+  - Dez seeds fixas em `camadas/seeds.txt`.
+- **Resultado**: aguardando.
+
 ## Rodada 4. 01/01/2027 09:01
 
 - **Ramo**: `main`.
@@ -11,7 +21,12 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
   - Pack a: UltraTerraForged e World Preview. Servidor com `level-type=ultraterraforged:ultraterraforged`.
   - Pack b: Lithostitched, Tectonic, Dynamic Waters e World Preview.
   - Amostra pequena do mundo gerado pelo servidor, para desenvolver o leitor de mapas.
-- **Resultado**: aguardando.
+- **Resultado**: os seis testes passaram em cerca de 2 minutos, com uma falha de montagem.
+  - Base: CreativeCore 2.13.59, ItemPhysic 1.8.19, DayZ Inventory 2.1.0 e YOSBR 0.1.2.1 entraram. Servidor e cliente sem erro.
+  - Pack b: Lithostitched, Tectonic, Dynamic Waters e World Preview 1.5.9 entraram. Servidor e cliente sem erro. Os avisos de classe não encontrada são pontos de integração com mods que não estão no pack.
+  - Pack a: **o UltraTerraForged não entrou.** O projeto não existe no Modrinth com o identificador esperado. O README dele dizia que a página aguardava moderação. Os testes do pack a passaram sem o gerador, então não valem para o terreno.
+  - Licença do ItemPhysic: o Modrinth informa LGPL-2.1-only. O arquivo de licença do repositório, lido na pesquisa, é LGPL versão 3. Fica registrado.
+- **Correção**: rodada 5 traz o UltraTerraForged da release do GitHub.
 
 ## Rodada 3. 01/01/2027 08:55
 

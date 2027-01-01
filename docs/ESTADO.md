@@ -1,10 +1,10 @@
 # Painel do projeto
 
-Atualizado em 01/01/2027 09:01, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
+Atualizado em 01/01/2027 09:09, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
 
 ## Onde estamos
 
-**Etapas 1 a 4 em montagem.** O teste automático funciona do começo ao fim. O pack base abre em servidor e em cliente de teste com desempenho, horizonte e pré-geração. Ainda não há versão para jogar.
+**Etapas 1 a 4 montadas nos packs base e b. Pack a em correção.** Os packs abrem em servidor e em cliente de teste com desempenho, horizonte, pré-geração, itens no chão e inventário em grade. Ainda não há versão para jogar.
 
 ## Situação das camadas
 
@@ -12,9 +12,9 @@ Atualizado em 01/01/2027 09:01, horário de Brasília. Gerado por `ferramentas/p
 | --- | --- | --- | --- |
 | c1-desempenho | Sodium 0.8.15, Lithium 0.15.4, FerriteCore, ModernFix, spark, Distant Horizons 3.5.0 | base, a, b | OK na rodada 1 |
 | c3-pregeracao | Chunksmith 5.2.2 | base, a, b | OK na rodada 3 |
-| c4-itens-inventario | CreativeCore, ItemPhysic, DayZ Inventory, YOSBR | base, a, b | Na rodada 4 |
-| c2a-terreno-ultraterraforged | UltraTerraForged, World Preview | a | Na rodada 4 |
-| c2b-terreno-tectonic | Lithostitched, Tectonic, Dynamic Waters, World Preview | b | Na rodada 4 |
+| c4-itens-inventario | CreativeCore 2.13.59, ItemPhysic 1.8.19, DayZ Inventory 2.1.0, YOSBR 0.1.2.1 | base, a, b | OK na rodada 4 |
+| c2a-terreno-ultraterraforged | UltraTerraForged 1.0.5, World Preview 1.5.9 | a | Na rodada 5. Na rodada 4 o gerador não entrou: não está publicado no Modrinth |
+| c2b-terreno-tectonic | Lithostitched, Tectonic, Dynamic Waters, World Preview 1.5.9 | b | OK na rodada 4 |
 | c2c-terreno-reterraforged | Reserva de terreno | a criar | Sem identificador no Modrinth |
 | c3b-turbo | Turbo for Distant Horizons | a criar | A fazer, como teste |
 
@@ -22,13 +22,13 @@ Situações possíveis: A fazer, Na rodada N, OK (abriu em servidor e em cliente
 
 ## Última rodada
 
-Rodada 4, em andamento: itens no chão e inventário no pack base, e os dois geradores de terreno nos packs a e b. A rodada 3 passou inteira.
+Rodada 5, em andamento: UltraTerraForged vindo da release do GitHub e o primeiro teste de mundo, que pré-gera 1.536 por 1.536 blocos com a seed 1 em cada pack e desenha o mapa. Na rodada 4 os três packs passaram, mas o pack a estava sem o gerador.
 
 ## Próximos passos
 
-1. Ler a rodada 4 e corrigir o que falhar.
-2. Teste de mundo: pré-gerar uma área por seed em cada pack e publicar o mapa visto de cima.
-3. Comparar os geradores com a régua da etapa 2 e levar os mapas ao dono.
+1. Ler os mapas da rodada 5 e acertar o leitor de mapas.
+2. Rodar as dez seeds nos três packs com área maior.
+3. Levar os mapas e as medidas ao dono para a escolha do gerador.
 
 ## Depende do dono
 

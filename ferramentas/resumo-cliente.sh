@@ -8,7 +8,8 @@ TESTE="${TESTE:-${PACK:-base}.cliente}"
 mkdir -p "$SAIDA"
 LOG="$RAIZ/run/logs/latest.log"
 # Erros esperados num executor sem conta, sem som e sem Realms.
-RUIDO='Failed to fetch user properties|InvalidCredentialsException|MinecraftClientHttpException|OpenAL|SoundSystem|[Rr]ealms|Invalid session'
+RUIDO='Failed to fetch user properties|InvalidCredentialsException|MinecraftClientHttpException|OpenAL|SoundSystem|[Rr]ealms|Invalid session|Error loading class'
+OBSERVAR="$RAIZ/packs/${PACK:-base}/observar.txt"
 cp "$LOG" "$SAIDA/cliente-latest.log" 2>/dev/null || true
 cp -r "$RAIZ/run/crash-reports" "$SAIDA/cliente-crash-reports" 2>/dev/null || true
 {
@@ -36,6 +37,16 @@ cp -r "$RAIZ/run/crash-reports" "$SAIDA/cliente-crash-reports" 2>/dev/null || tr
     fi
   else
     echo "- Sem latest.log. O jogo não chegou a abrir."
+  fi
+  if [ -s "$OBSERVAR" ] && [ -s "$LOG" ]; then
+    echo
+    echo "## Linhas observadas"
+    echo
+    echo "Total: $(grep -c -i -E -f "$OBSERVAR" "$LOG" || true)"
+    echo
+    echo '```'
+    grep -i -E -f "$OBSERVAR" "$LOG" | head -8 | cut -c1-240
+    echo '```'
   fi
   if ls "$RAIZ"/run/crash-reports/* >/dev/null 2>&1; then
     echo

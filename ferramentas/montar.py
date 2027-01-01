@@ -37,9 +37,12 @@ def ler_pack():
         return tomllib.load(f)
 
 
-def api(url):
+def api(url, token=None):
     """GET com JSON. Devolve (status, dados). Status 0 significa falha de rede."""
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+    cab = {"User-Agent": UA, "Accept": "application/json"}
+    if token:
+        cab["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=cab)
     try:
         with urllib.request.urlopen(req, timeout=40) as r:
             return r.status, json.loads(r.read().decode("utf-8"))
@@ -170,7 +173,40 @@ def buscar(item, mc):
     return True, f"{len(achados)} candidatos", {"id": termos, "candidatos": achados}
 
 
-APLICAR = {"mr": aplicar_mr, "cf": aplicar_cf, "url": aplicar_url}
+def aplicar_gh(item, mc):
+    """Release do GitHub por tag. Formato: gh <dono/repo> tag=<tag> padrao=<expressão> [nome=<nome>]."""
+    repo = item["args"][0]
+    tag = item["opcoes"].get("tag")
+    padrao = item["opcoes"].get("padrao", "")
+    nome = item["opcoes"].get("nome", repo.split("/")[-1])
+    info = {"id": repo}
+    if not tag:
+        return False, "falta tag=<tag>", info
+    st, rel = api(f"https://api.github.com/repos/{repo}/releases/tags/{urllib.parse.quote(tag)}",
+                  os.environ.get("GITHUB_TOKEN"))
+    if st != 200:
+        return False, f"GitHub respondeu {st} para a tag {tag}", info
+    jars = [a for a in rel.get("assets", []) if a["name"].endswith(".jar")
+            and not re.search(r"(sources|dev|api|javadoc)\.jar$", a["name"])]
+    certos = [a for a in jars if re.search(padrao, a["name"], re.I)]
+    if len(certos) != 1:
+        nomes = ", ".join(a["name"] for a in jars) or "nenhum .jar"
+        return False, f"{len(certos)} arquivos batem com '{padrao}'. Arquivos da release: {nomes}", info
+    arq = certos[0]
+    info.update(versao=f"{tag} ({arq['name']})", publicado=rel.get("published_at"))
+    antes = metadados()
+    rc, out = rodar(["packwiz", "url", "add", nome, arq["browser_download_url"], "--force"])
+    novos = sorted(metadados() - antes)
+    info["arquivos"] = novos
+    info["saida"] = out[-600:]
+    if rc != 0:
+        return False, "packwiz falhou", info
+    if "lado" in item["opcoes"]:
+        ajustar_lado(novos, item["opcoes"]["lado"])
+    return True, "adicionado" if novos else "já estava no pack", info
+
+
+APLICAR = {"mr": aplicar_mr, "cf": aplicar_cf, "url": aplicar_url, "gh": aplicar_gh}
 
 
 def aplicar_ajustes():

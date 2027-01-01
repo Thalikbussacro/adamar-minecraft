@@ -1,5 +1,5 @@
 {
-  "onde": "**Etapas 1 a 4 em montagem.** O teste automático funciona do começo ao fim. O pack base abre em servidor e em cliente de teste com desempenho, horizonte e pré-geração. Ainda não há versão para jogar.",
+  "onde": "**Etapas 1 a 4 montadas nos packs base e b. Pack a em correção.** Os packs abrem em servidor e em cliente de teste com desempenho, horizonte, pré-geração, itens no chão e inventário em grade. Ainda não há versão para jogar.",
   "camadas": [
     [
       "c1-desempenho",
@@ -15,21 +15,21 @@
     ],
     [
       "c4-itens-inventario",
-      "CreativeCore, ItemPhysic, DayZ Inventory, YOSBR",
+      "CreativeCore 2.13.59, ItemPhysic 1.8.19, DayZ Inventory 2.1.0, YOSBR 0.1.2.1",
       "base, a, b",
-      "Na rodada 4"
+      "OK na rodada 4"
     ],
     [
       "c2a-terreno-ultraterraforged",
-      "UltraTerraForged, World Preview",
+      "UltraTerraForged 1.0.5, World Preview 1.5.9",
       "a",
-      "Na rodada 4"
+      "Na rodada 5. Na rodada 4 o gerador não entrou: não está publicado no Modrinth"
     ],
     [
       "c2b-terreno-tectonic",
-      "Lithostitched, Tectonic, Dynamic Waters, World Preview",
+      "Lithostitched, Tectonic, Dynamic Waters, World Preview 1.5.9",
       "b",
-      "Na rodada 4"
+      "OK na rodada 4"
     ],
     [
       "c2c-terreno-reterraforged",
@@ -44,11 +44,11 @@
       "A fazer, como teste"
     ]
   ],
-  "ultima": "Rodada 4, em andamento: itens no chão e inventário no pack base, e os dois geradores de terreno nos packs a e b. A rodada 3 passou inteira.",
+  "ultima": "Rodada 5, em andamento: UltraTerraForged vindo da release do GitHub e o primeiro teste de mundo, que pré-gera 1.536 por 1.536 blocos com a seed 1 em cada pack e desenha o mapa. Na rodada 4 os três packs passaram, mas o pack a estava sem o gerador.",
   "proximos": [
-    "Ler a rodada 4 e corrigir o que falhar.",
-    "Teste de mundo: pré-gerar uma área por seed em cada pack e publicar o mapa visto de cima.",
-    "Comparar os geradores com a régua da etapa 2 e levar os mapas ao dono."
+    "Ler os mapas da rodada 5 e acertar o leitor de mapas.",
+    "Rodar as dez seeds nos três packs com área maior.",
+    "Levar os mapas e as medidas ao dono para a escolha do gerador."
   ],
   "dono": [
     "Nada neste momento.",
