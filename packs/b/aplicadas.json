@@ -1,4 +1,11 @@
 {
+  "cf weather-glass lado=client": {
+    "arquivos": [
+      "mods/weather-glass.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": null
+  },
   "mr ambientsounds": {
     "arquivos": [
       "mods/ambientsounds.pw.toml"
@@ -13,15 +20,10 @@
     "quando": "2027-01-01",
     "versao": "5.2.2+1.21.1-neoforge"
   },
-  "mr cold-sweat": {
+  "mr cold-sweat canal=release": {
     "arquivos": [
       "mods/cold-sweat.pw.toml"
     ],
-    "quando": "2027-01-01",
-    "versao": "2.5-b01a"
-  },
-  "mr cold-sweat canal=release": {
-    "arquivos": [],
     "quando": "2027-01-01",
     "versao": "2.4.5"
   },
@@ -80,6 +82,13 @@
     ],
     "quando": "2027-01-01",
     "versao": "7.0.3-neoforge"
+  },
+  "mr firelight": {
+    "arquivos": [
+      "mods/firelight.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "neoforge-1.0.4+mc1.21-1.21.1"
   },
   "mr first-aid-new": {
     "arquivos": [
@@ -158,6 +167,15 @@
     "quando": "2027-01-01",
     "versao": "mc1.21.1-0.8.15-neoforge"
   },
+  "mr sodium-dynamic-lights": {
+    "arquivos": [
+      "mods/sodium-dynamic-lights.pw.toml",
+      "mods/sodium-options-api.pw.toml",
+      "mods/txnilib.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "2.0.2+1.21.1-neoforge"
+  },
   "mr sound-physics-remastered canal=beta": {
     "arquivos": [
       "mods/sound-physics-remastered.pw.toml"
@@ -179,12 +197,26 @@
     "quando": "2027-01-01",
     "versao": "6.3.0"
   },
+  "mr stellarview": {
+    "arquivos": [
+      "mods/stellarview.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "0.5.3"
+  },
   "mr survivalist-essentials": {
     "arquivos": [
       "mods/survivalist-essentials.pw.toml"
     ],
     "quando": "2027-01-01",
     "versao": "1.21.1-6.3.1.5-NEOFORGE"
+  },
+  "mr swinging-lanterns": {
+    "arquivos": [
+      "mods/swinging-lanterns.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.21.1-2.3.0"
   },
   "mr tectonic": {
     "arquivos": [
@@ -208,19 +240,19 @@
     "quando": "2027-01-01",
     "versao": "1.21.1-2.1.5"
   },
+  "mr true-darkness-biomes": {
+    "arquivos": [
+      "mods/true-darkness-biomes.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.1"
+  },
   "mr wakes-reforged": {
     "arquivos": [
       "mods/wakes-reforged.pw.toml"
     ],
     "quando": "2027-01-01",
     "versao": "1.4.2"
-  },
-  "mr weather-glass": {
-    "arquivos": [
-      "mods/weather-glass.pw.toml"
-    ],
-    "quando": "2027-01-01",
-    "versao": "0.4.0+1.21.1-neoforge"
   },
   "mr world-preview-fork": {
     "arquivos": [

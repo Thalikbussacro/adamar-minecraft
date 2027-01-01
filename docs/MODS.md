@@ -4,7 +4,7 @@ Gerado por `ferramentas/montar.py` a partir de `packs/`. Não editar à mão.
 
 ## Pack a
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c2a-terreno-ultraterraforged.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c2a-terreno-ultraterraforged.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Distant Horizons | `DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar` | client | Modrinth `uCdwusMi`, versão `tEprc6zx` |
 | Farmer's Delight | `FarmersDelight-1.21.1-1.3.5.jar` | both | Modrinth `R2OftAxM`, versão `xd71usVs` |
 | FerriteCore | `ferritecore-7.0.3-neoforge.jar` | both | Modrinth `uXXizFIs`, versão `x7kQWVju` |
+| Firelight | `firelight-neoforge-1.0.4+mc1.21-1.21.1.jar` | client | Modrinth `hv3yc7sd`, versão `3btOYeJL` |
 | FIrst Aid New | `firstaid-1.3.8+neoforge1.21.1.jar` | both | Modrinth `yNbhkSj2`, versão `nI7ZcM8T` |
 | Footsteps Trail | `footsteps-trail 1.5.6 1.21.1-neoforge.jar` | client | Modrinth `gvzCipui`, versão `Pa2DiPOT` |
 | GlitchCore | `GlitchCore-neoforge-1.21.1-2.1.0.2.jar` | both | Modrinth `s3dmwKy5`, versão `S2TfWrZR` |
@@ -27,24 +28,30 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Particle Rain | `particlerain-4.0.5+1.21.1-neoforge.jar` | both | Modrinth `nrikgvxm`, versão `fUkofi3G` |
 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.3.jar` | client | Modrinth `pYFUU6cq`, versão `uxteaTuj` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` | both | Modrinth `e0bNACJD`, versão `pHEgQQUE` |
+| Sodium Dynamic Lights | `sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar` | client | Modrinth `PxQSWIcD`, versão `4cI3bWuZ` |
+| Sodium Options API | `sodium_options_api-2.2.1+1.21.1-neoforge.jar` | client | Modrinth `Es5v4eyq`, versão `EmO1J3rE` |
 | Sodium | `sodium-neoforge-0.8.15+mc1.21.1.jar` | client | Modrinth `AANobbMI`, versão `npJ9iftz` |
 | Sound Physics Remastered | `sound-physics-remastered-neoforge-1.21.1-1.5.5.jar` | both | Modrinth `qyVF9oeo`, versão `FzWntP3D` |
 | spark | `spark-1.10.124-neoforge.jar` | both | Modrinth `l6YH9Als`, versão `v5qtqRQi` |
 | Spoiled | `Spoiled-neoforge-1.21.1-6.3.0.jar` | both | Modrinth `FsHyEZFS`, versão `ATkEvOWh` |
+| Stellar View | `Stellar.View-1.21.1-0.5.3-NeoForge.jar` | client | Modrinth `Iairjv0A`, versão `g6rSPP7e` |
 | Survivalist Essentials | `survivalistessentials-1.21.1-neoforge-6.3.1.5-NEOFORGE.jar` | both | Modrinth `hFW7KOhm`, versão `nGRZAQLS` |
+| Swinging Lanterns & More | `swinginglanterns-neoforge-1.21.1-2.3.0.jar` | both | Modrinth `3IOcW74j`, versão `LE4LeSlR` |
 | The Sound Of Walking (A.K.A. Presence Footsteps Lite) | `TheSoundOfWalking-neoforge-2.1.0+mc1.21.1.jar` | both | Modrinth `hWJmdZnO`, versão `pIPcduwE` |
 | Thirst Was Taken | `ThirstWasTaken-1.21.1-2.1.5.jar` | both | Modrinth `iUheEnjm`, versão `YqPoqXIx` |
+| True Darkness Biomes | `darkness-1.1.jar` | client | Modrinth `c44xmpkF`, versão `TlrUbA2i` |
+| TxniLib | `txnilib-2.1.0+1.21.1-neoforge.jar` | both | Modrinth `vBbPDuOs`, versão `fqFbbxlH` |
 | ultraterraforged | `ultraterraforged-1.0.5+1.21.1-neoforge.jar` | both | endereço direto |
 | Wakes Reforged | `wakes-1.21.1-NeoForge-1.4.2.jar` | both | Modrinth `E0SdeAoH`, versão `Vc7dI6Dt` |
-| Weather Glass | `weatherglass-0.4.0+1.21.1-neoforge.jar` | client | Modrinth `3nFfYOK2`, versão `wCG8tDSJ` |
+| Weather Glass | `weatherglass-0.6.3-1.21.1-neoforge.jar` | client | CurseForge projeto `1757481`, arquivo `10608877` |
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
 
-Total: 31 arquivos.
+Total: 38 arquivos.
 
 ## Pack a8
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c2a-terreno-ultraterraforged, c2d-riachos.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c2a-terreno-ultraterraforged, c2d-riachos.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
@@ -58,6 +65,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Distant Horizons | `DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar` | client | Modrinth `uCdwusMi`, versão `tEprc6zx` |
 | Farmer's Delight | `FarmersDelight-1.21.1-1.3.5.jar` | both | Modrinth `R2OftAxM`, versão `xd71usVs` |
 | FerriteCore | `ferritecore-7.0.3-neoforge.jar` | both | Modrinth `uXXizFIs`, versão `x7kQWVju` |
+| Firelight | `firelight-neoforge-1.0.4+mc1.21-1.21.1.jar` | client | Modrinth `hv3yc7sd`, versão `3btOYeJL` |
 | FIrst Aid New | `firstaid-1.3.8+neoforge1.21.1.jar` | both | Modrinth `yNbhkSj2`, versão `nI7ZcM8T` |
 | Footsteps Trail | `footsteps-trail 1.5.6 1.21.1-neoforge.jar` | client | Modrinth `gvzCipui`, versão `Pa2DiPOT` |
 | GlitchCore | `GlitchCore-neoforge-1.21.1-2.1.0.2.jar` | both | Modrinth `s3dmwKy5`, versão `S2TfWrZR` |
@@ -67,25 +75,31 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Particle Rain | `particlerain-4.0.5+1.21.1-neoforge.jar` | both | Modrinth `nrikgvxm`, versão `fUkofi3G` |
 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.3.jar` | client | Modrinth `pYFUU6cq`, versão `uxteaTuj` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` | both | Modrinth `e0bNACJD`, versão `pHEgQQUE` |
+| Sodium Dynamic Lights | `sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar` | client | Modrinth `PxQSWIcD`, versão `4cI3bWuZ` |
+| Sodium Options API | `sodium_options_api-2.2.1+1.21.1-neoforge.jar` | client | Modrinth `Es5v4eyq`, versão `EmO1J3rE` |
 | Sodium | `sodium-neoforge-0.8.15+mc1.21.1.jar` | client | Modrinth `AANobbMI`, versão `npJ9iftz` |
 | Sound Physics Remastered | `sound-physics-remastered-neoforge-1.21.1-1.5.5.jar` | both | Modrinth `qyVF9oeo`, versão `FzWntP3D` |
 | spark | `spark-1.10.124-neoforge.jar` | both | Modrinth `l6YH9Als`, versão `v5qtqRQi` |
 | Spoiled | `Spoiled-neoforge-1.21.1-6.3.0.jar` | both | Modrinth `FsHyEZFS`, versão `ATkEvOWh` |
+| Stellar View | `Stellar.View-1.21.1-0.5.3-NeoForge.jar` | client | Modrinth `Iairjv0A`, versão `g6rSPP7e` |
 | Streams Reflowing | `StreamsReflowing-1.21.1-neoforge-2.17.5.jar` | both | Modrinth `oLS8HdJ1`, versão `9Phpmmh2` |
 | Survivalist Essentials | `survivalistessentials-1.21.1-neoforge-6.3.1.5-NEOFORGE.jar` | both | Modrinth `hFW7KOhm`, versão `nGRZAQLS` |
+| Swinging Lanterns & More | `swinginglanterns-neoforge-1.21.1-2.3.0.jar` | both | Modrinth `3IOcW74j`, versão `LE4LeSlR` |
 | The Sound Of Walking (A.K.A. Presence Footsteps Lite) | `TheSoundOfWalking-neoforge-2.1.0+mc1.21.1.jar` | both | Modrinth `hWJmdZnO`, versão `pIPcduwE` |
 | Thirst Was Taken | `ThirstWasTaken-1.21.1-2.1.5.jar` | both | Modrinth `iUheEnjm`, versão `YqPoqXIx` |
+| True Darkness Biomes | `darkness-1.1.jar` | client | Modrinth `c44xmpkF`, versão `TlrUbA2i` |
+| TxniLib | `txnilib-2.1.0+1.21.1-neoforge.jar` | both | Modrinth `vBbPDuOs`, versão `fqFbbxlH` |
 | ultraterraforged | `ultraterraforged-1.0.5+1.21.1-neoforge.jar` | both | endereço direto |
 | Wakes Reforged | `wakes-1.21.1-NeoForge-1.4.2.jar` | both | Modrinth `E0SdeAoH`, versão `Vc7dI6Dt` |
-| Weather Glass | `weatherglass-0.4.0+1.21.1-neoforge.jar` | client | Modrinth `3nFfYOK2`, versão `wCG8tDSJ` |
+| Weather Glass | `weatherglass-0.6.3-1.21.1-neoforge.jar` | client | CurseForge projeto `1757481`, arquivo `10608877` |
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
 
-Total: 32 arquivos.
+Total: 39 arquivos.
 
 ## Pack b
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c2b-terreno-tectonic.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c2b-terreno-tectonic.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
@@ -100,6 +114,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Dynamic Waters: Realistic Flowing Rivers | `dynamicwaters-15.1.0-neoforge+1.21.1.jar` | both | Modrinth `wL4lvEci`, versão `OlWlEsV9` |
 | Farmer's Delight | `FarmersDelight-1.21.1-1.3.5.jar` | both | Modrinth `R2OftAxM`, versão `xd71usVs` |
 | FerriteCore | `ferritecore-7.0.3-neoforge.jar` | both | Modrinth `uXXizFIs`, versão `x7kQWVju` |
+| Firelight | `firelight-neoforge-1.0.4+mc1.21-1.21.1.jar` | client | Modrinth `hv3yc7sd`, versão `3btOYeJL` |
 | FIrst Aid New | `firstaid-1.3.8+neoforge1.21.1.jar` | both | Modrinth `yNbhkSj2`, versão `nI7ZcM8T` |
 | Footsteps Trail | `footsteps-trail 1.5.6 1.21.1-neoforge.jar` | client | Modrinth `gvzCipui`, versão `Pa2DiPOT` |
 | GlitchCore | `GlitchCore-neoforge-1.21.1-2.1.0.2.jar` | both | Modrinth `s3dmwKy5`, versão `S2TfWrZR` |
@@ -110,25 +125,31 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Particle Rain | `particlerain-4.0.5+1.21.1-neoforge.jar` | both | Modrinth `nrikgvxm`, versão `fUkofi3G` |
 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.3.jar` | client | Modrinth `pYFUU6cq`, versão `uxteaTuj` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` | both | Modrinth `e0bNACJD`, versão `pHEgQQUE` |
+| Sodium Dynamic Lights | `sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar` | client | Modrinth `PxQSWIcD`, versão `4cI3bWuZ` |
+| Sodium Options API | `sodium_options_api-2.2.1+1.21.1-neoforge.jar` | client | Modrinth `Es5v4eyq`, versão `EmO1J3rE` |
 | Sodium | `sodium-neoforge-0.8.15+mc1.21.1.jar` | client | Modrinth `AANobbMI`, versão `npJ9iftz` |
 | Sound Physics Remastered | `sound-physics-remastered-neoforge-1.21.1-1.5.5.jar` | both | Modrinth `qyVF9oeo`, versão `FzWntP3D` |
 | spark | `spark-1.10.124-neoforge.jar` | both | Modrinth `l6YH9Als`, versão `v5qtqRQi` |
 | Spoiled | `Spoiled-neoforge-1.21.1-6.3.0.jar` | both | Modrinth `FsHyEZFS`, versão `ATkEvOWh` |
+| Stellar View | `Stellar.View-1.21.1-0.5.3-NeoForge.jar` | client | Modrinth `Iairjv0A`, versão `g6rSPP7e` |
 | Survivalist Essentials | `survivalistessentials-1.21.1-neoforge-6.3.1.5-NEOFORGE.jar` | both | Modrinth `hFW7KOhm`, versão `nGRZAQLS` |
+| Swinging Lanterns & More | `swinginglanterns-neoforge-1.21.1-2.3.0.jar` | both | Modrinth `3IOcW74j`, versão `LE4LeSlR` |
 | Tectonic | `tectonic-3.0.28-neoforge-21.1.jar` | both | Modrinth `lWDHr9jE`, versão `n4iyW7aB` |
 | The Sound Of Walking (A.K.A. Presence Footsteps Lite) | `TheSoundOfWalking-neoforge-2.1.0+mc1.21.1.jar` | both | Modrinth `hWJmdZnO`, versão `pIPcduwE` |
 | Thirst Was Taken | `ThirstWasTaken-1.21.1-2.1.5.jar` | both | Modrinth `iUheEnjm`, versão `YqPoqXIx` |
+| True Darkness Biomes | `darkness-1.1.jar` | client | Modrinth `c44xmpkF`, versão `TlrUbA2i` |
+| TxniLib | `txnilib-2.1.0+1.21.1-neoforge.jar` | both | Modrinth `vBbPDuOs`, versão `fqFbbxlH` |
 | Wakes Reforged | `wakes-1.21.1-NeoForge-1.4.2.jar` | both | Modrinth `E0SdeAoH`, versão `Vc7dI6Dt` |
-| Weather Glass | `weatherglass-0.4.0+1.21.1-neoforge.jar` | client | Modrinth `3nFfYOK2`, versão `wCG8tDSJ` |
+| Weather Glass | `weatherglass-0.6.3-1.21.1-neoforge.jar` | client | CurseForge projeto `1757481`, arquivo `10608877` |
 | World Preview (Unofficial Port) | `world_preview-1.5.9.jar` | client | Modrinth `UzHQGpqb`, versão `F5fmWxl7` |
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
 
-Total: 34 arquivos.
+Total: 41 arquivos.
 
 ## Pack base
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
@@ -142,6 +163,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Distant Horizons | `DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar` | client | Modrinth `uCdwusMi`, versão `tEprc6zx` |
 | Farmer's Delight | `FarmersDelight-1.21.1-1.3.5.jar` | both | Modrinth `R2OftAxM`, versão `xd71usVs` |
 | FerriteCore | `ferritecore-7.0.3-neoforge.jar` | both | Modrinth `uXXizFIs`, versão `x7kQWVju` |
+| Firelight | `firelight-neoforge-1.0.4+mc1.21-1.21.1.jar` | client | Modrinth `hv3yc7sd`, versão `3btOYeJL` |
 | FIrst Aid New | `firstaid-1.3.8+neoforge1.21.1.jar` | both | Modrinth `yNbhkSj2`, versão `nI7ZcM8T` |
 | Footsteps Trail | `footsteps-trail 1.5.6 1.21.1-neoforge.jar` | client | Modrinth `gvzCipui`, versão `Pa2DiPOT` |
 | GlitchCore | `GlitchCore-neoforge-1.21.1-2.1.0.2.jar` | both | Modrinth `s3dmwKy5`, versão `S2TfWrZR` |
@@ -151,19 +173,25 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Particle Rain | `particlerain-4.0.5+1.21.1-neoforge.jar` | both | Modrinth `nrikgvxm`, versão `fUkofi3G` |
 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.3.jar` | client | Modrinth `pYFUU6cq`, versão `uxteaTuj` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` | both | Modrinth `e0bNACJD`, versão `pHEgQQUE` |
+| Sodium Dynamic Lights | `sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar` | client | Modrinth `PxQSWIcD`, versão `4cI3bWuZ` |
+| Sodium Options API | `sodium_options_api-2.2.1+1.21.1-neoforge.jar` | client | Modrinth `Es5v4eyq`, versão `EmO1J3rE` |
 | Sodium | `sodium-neoforge-0.8.15+mc1.21.1.jar` | client | Modrinth `AANobbMI`, versão `npJ9iftz` |
 | Sound Physics Remastered | `sound-physics-remastered-neoforge-1.21.1-1.5.5.jar` | both | Modrinth `qyVF9oeo`, versão `FzWntP3D` |
 | spark | `spark-1.10.124-neoforge.jar` | both | Modrinth `l6YH9Als`, versão `v5qtqRQi` |
 | Spoiled | `Spoiled-neoforge-1.21.1-6.3.0.jar` | both | Modrinth `FsHyEZFS`, versão `ATkEvOWh` |
+| Stellar View | `Stellar.View-1.21.1-0.5.3-NeoForge.jar` | client | Modrinth `Iairjv0A`, versão `g6rSPP7e` |
 | Survivalist Essentials | `survivalistessentials-1.21.1-neoforge-6.3.1.5-NEOFORGE.jar` | both | Modrinth `hFW7KOhm`, versão `nGRZAQLS` |
+| Swinging Lanterns & More | `swinginglanterns-neoforge-1.21.1-2.3.0.jar` | both | Modrinth `3IOcW74j`, versão `LE4LeSlR` |
 | The Sound Of Walking (A.K.A. Presence Footsteps Lite) | `TheSoundOfWalking-neoforge-2.1.0+mc1.21.1.jar` | both | Modrinth `hWJmdZnO`, versão `pIPcduwE` |
 | Thirst Was Taken | `ThirstWasTaken-1.21.1-2.1.5.jar` | both | Modrinth `iUheEnjm`, versão `YqPoqXIx` |
+| True Darkness Biomes | `darkness-1.1.jar` | client | Modrinth `c44xmpkF`, versão `TlrUbA2i` |
+| TxniLib | `txnilib-2.1.0+1.21.1-neoforge.jar` | both | Modrinth `vBbPDuOs`, versão `fqFbbxlH` |
 | Wakes Reforged | `wakes-1.21.1-NeoForge-1.4.2.jar` | both | Modrinth `E0SdeAoH`, versão `Vc7dI6Dt` |
-| Weather Glass | `weatherglass-0.4.0+1.21.1-neoforge.jar` | client | Modrinth `3nFfYOK2`, versão `wCG8tDSJ` |
+| Weather Glass | `weatherglass-0.6.3-1.21.1-neoforge.jar` | client | CurseForge projeto `1757481`, arquivo `10608877` |
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
 
-Total: 30 arquivos.
+Total: 37 arquivos.
 
 ## Pack p
 

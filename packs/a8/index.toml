@@ -79,6 +79,11 @@ hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
 
 [[files]]
+file = "mods/firelight.pw.toml"
+hash = "2ba23de37c9578272ddf8032906d5039aff93704a0785ff3a2b2cecf8971652e"
+metafile = true
+
+[[files]]
 file = "mods/first-aid-new.pw.toml"
 hash = "433b2cf6086926897f81d3a9530e6aace1ca6cbbdc6273ef83d9ab89852fa5de"
 metafile = true
@@ -124,6 +129,16 @@ hash = "bcaac076ac981463ee57b7469430e5fb7ff99f8e2387681e7ac737ca5d22596b"
 metafile = true
 
 [[files]]
+file = "mods/sodium-dynamic-lights.pw.toml"
+hash = "ce214eee12c7b57b34b6ad24effac0f82454fd629a08a9ad8a2c1714c4effa6d"
+metafile = true
+
+[[files]]
+file = "mods/sodium-options-api.pw.toml"
+hash = "639d56a377ff9eeb9298a975fee77d09038d560f85dc2116ed997b78b0bafeaf"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
@@ -144,6 +159,11 @@ hash = "bbe8684ea1cffd8741a20eabce3a7fef4fde88b6f5bb94309b3d0daeb9fa9ca7"
 metafile = true
 
 [[files]]
+file = "mods/stellarview.pw.toml"
+hash = "bfbae645c9ab19d3e3b5ef5bc0929774462da167f76d2cbcda117b80f9dc55e3"
+metafile = true
+
+[[files]]
 file = "mods/streams-reflowing.pw.toml"
 hash = "2d411b12c4877129c1b17963fb7b106c0311d87719b4dff8e5639e947f0454f5"
 metafile = true
@@ -154,6 +174,11 @@ hash = "45ced18b59033c6ea381575b349cf70b3357c95906216515fc71c636c070d165"
 metafile = true
 
 [[files]]
+file = "mods/swinging-lanterns.pw.toml"
+hash = "632130f891ab8243f3cf7fc6c21906296f66c25456f7cf6bf4de4aa658e32d20"
+metafile = true
+
+[[files]]
 file = "mods/the-sound-of-walking.pw.toml"
 hash = "9bcf8aa58c816fe69cf469ee72854c74ff1a71287a8d3af0f201e1b2163d8645"
 metafile = true
@@ -161,6 +186,16 @@ metafile = true
 [[files]]
 file = "mods/thirst-was-taken.pw.toml"
 hash = "7186d80f0afd569ac8ec64d0f78382fe03b092de01d72f722f79b77c1cad4412"
+metafile = true
+
+[[files]]
+file = "mods/true-darkness-biomes.pw.toml"
+hash = "191afcf8aed281b2277a7d9362147603827f479ffe46343493e6394f5878138c"
+metafile = true
+
+[[files]]
+file = "mods/txnilib.pw.toml"
+hash = "c6ff88922125e44f8da52fbb56a69610ce8a0cea0160f2450163d65b426069c8"
 metafile = true
 
 [[files]]
@@ -175,7 +210,7 @@ metafile = true
 
 [[files]]
 file = "mods/weather-glass.pw.toml"
-hash = "301c9e300b8f100489a04dc4324eb9454763cf10aa2f67ddcf74745b71ffbf61"
+hash = "f84742be0cfcdaccefcda2e72c924d286f9250815a78a050e5e2c2139f226d15"
 metafile = true
 
 [[files]]
