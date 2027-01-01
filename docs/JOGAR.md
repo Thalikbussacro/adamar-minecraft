@@ -10,6 +10,10 @@ Passo a passo para o dono olhar um pack dentro do jogo. Serve para o que o teste
 - Prism Launcher, em <https://prismlauncher.org/download/>.
 - Cerca de 8 GB de memória livre para o jogo.
 
+## Qual pack abrir
+
+**O pack a é o pack do projeto.** Os outros dois ficam para comparação: o base é o jogo com o terreno original, e o b é o terreno de reserva (Tectonic com Dynamic Waters).
+
 ## Os três packs
 
 | Pack | Terreno | Endereço do pack |
@@ -50,11 +54,22 @@ A cada vez que a instância abre, o instalador confere o pack e baixa o que mudo
 - Para repetir um mundo da régua, usar a mesma seed. As seeds estão em `camadas/seeds.txt`. Copiar o número sem as aspas para o campo de seed.
 - As coordenadas que aparecem nos relatórios da régua (começo e fim do maior rio, melhor reta de campo) servem para ir até o lugar com `/tp`.
 
+## O que já vem configurado no pack a
+
+- Terreno: UltraTerraForged com o preset "Adamar". A tela de criar mundo tem uma aba de terreno com o mapa do mundo antes de criar.
+- Teclas: inventário em Tab, coleta do item sob a mira em E, lista de jogadores em P. Valem numa instância nova. Numa instância que já abriu antes, o jogo mantém as teclas antigas.
+- Andar por cima de um item não coleta. O item fica deitado no chão.
+- Sobrevivência: temperatura do corpo, sede, vida por parte do corpo e começo de jogo com pedra lascada.
+- O First Aid New mostra um aviso de tela cheia na primeira entrada num mundo, explicando a regra de nocaute. Fecha com o botão de confirmar.
+
 ## O que olhar e anotar
 
 - O mundo parece real? Rio, campo, serra, costa.
 - O horizonte distante aparece sem degrau na emenda com o terreno perto?
 - FPS parado e voando. Travadas.
 - No pack a: a prévia da tela "Criar Mundo" bate com o mundo?
+- No pack a: os rios agradam de perto? Tem riacho, rio médio e rio largo?
+- As três teclas funcionam? O item fica no chão e sai com E? O que acontece com item que não cabe no inventário?
+- A barra de sede aparece no painel do inventário?
 - No pack b: os rios aparecem na prévia do World Preview?
 - Qualquer erro, tela preta ou fechamento. O arquivo `logs/latest.log` da instância ajuda a achar a causa.

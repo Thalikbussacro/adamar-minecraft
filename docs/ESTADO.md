@@ -1,10 +1,10 @@
 # Painel do projeto
 
-Atualizado em 01/01/2027 14:36, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
+Atualizado em 01/01/2027 14:41, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
 
 ## Onde estamos
 
-**Etapa 2: gerador escolhido e rios afinados. Falta validar com seeds novas e o dono jogar.** O pack a é o pack do projeto: UltraTerraForged com o preset "Adamar", de rio grande, mais a configuração da etapa 4. O pack b fica de reserva e o base de controle.
+**O pack a está pronto para o primeiro teste do dono dentro do jogo.** Terreno do UltraTerraForged com o preset "Adamar", validado em dez seeds novas. Coleta manual, inventário com tamanho de item e teclas configurados. Primeiro lote de sobrevivência dentro. Nada disso foi jogado ainda.
 
 ## Situação das camadas
 
@@ -15,6 +15,7 @@ Atualizado em 01/01/2027 14:36, horário de Brasília. Gerado por `ferramentas/p
 | c4-itens-inventario | CreativeCore 2.13.59, ItemPhysic 1.8.19, DayZ Inventory 2.1.0, YOSBR 0.1.2.1 | base, a, b | OK na rodada 4 |
 | c2a-terreno-ultraterraforged | UltraTerraForged 1.0.5, com o preset "Adamar" em `presets/` | a | Gerador escolhido pelo dono. Rios afinados nas réguas 4 e 5 |
 | c2b-terreno-tectonic | Lithostitched, Tectonic, Dynamic Waters, World Preview 1.5.9 | b | Reserva. OK na rodada 9 |
+| c5-sobrevivencia | Cold Sweat 2.4.5, Thirst Was Taken 2.1.5, First Aid New 1.3.8, Survivalist Essentials 6.3.1.5 | base, a, b | OK na rodada 19. Cliente testado sem o First Aid New |
 | c2c-terreno-reterraforged | Reserva de terreno | a criar | Sem identificador no Modrinth |
 | c3b-turbo | Turbo for Distant Horizons | a criar | A fazer, como teste |
 
@@ -22,18 +23,18 @@ Situações possíveis: A fazer, Na rodada N, OK (abriu em servidor e em cliente
 
 ## Última rodada
 
-Réguas 4 e 5: duas afinações dos rios do UltraTerraForged. O preset do projeto ficou com rio principal de 25 a 40 blocos de largura, afluentes e riachos, curso contínuo mediano de 2.810 blocos e nenhum nascimento no oceano. As variantes de teste saíram do repositório. A régua 6 valida o pack a com dez seeds novas.
+Régua 6 e rodadas 17 a 19: o preset do projeto foi validado em dez seeds novas (rio longo e campo longo em 9 de 10, 48 pontos de 60), e o primeiro lote de sobrevivência entrou. O servidor e o cliente de teste do pack a abrem com tudo junto.
 
 ## Próximos passos
 
-1. Ler a régua 6, de validação.
-2. Entregar o pack a para o dono abrir no Prism Launcher (`docs/JOGAR.md`).
-3. Com o retorno do dono, fechar as etapas 2, 3 e 4 e abrir a etapa 5.
+1. Receber o retorno do dono sobre o pack dentro do jogo.
+2. Segundo lote da etapa 7: estações, plantio, comida que estraga.
+3. Etapas 5 e 6 (menu, HUD, chegada) dependem de direção visual do dono.
 
 ## Depende do dono
 
-- Dizer se o rio grande agrada ou se prefere a alternativa mais estreita (a5).
 - Instalar o Prism Launcher e abrir o pack a, seguindo `docs/JOGAR.md`. É o primeiro teste dentro do jogo.
+- Dizer se o rio grande agrada, se o aviso do First Aid New incomoda e como ficaram as teclas (Tab, E, P).
 
 ## Como acompanhar
 

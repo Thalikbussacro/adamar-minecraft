@@ -2,6 +2,23 @@
 
 Uma entrada por decisão, da mais nova para a mais antiga.
 
+## 01/01/2027. Primeiro lote de sobrevivência (camada c5)
+
+- **Pedido do dono**: adiantar a entrada de mods enquanto a validação de terreno rodava.
+- **Mods**, todos pelo Modrinth, com a licença como aparece na página do projeto:
+
+| Mod | Versão | Licença | Para quê | Página |
+| --- | --- | --- | --- | --- |
+| Cold Sweat | 2.4.5 | GPL-3.0-or-later | Temperatura do corpo, roupa e isolamento | <https://modrinth.com/mod/cold-sweat> |
+| Thirst Was Taken | 2.1.5 | MIT | Sede, água limpa e suja, cantil | <https://modrinth.com/mod/thirst-was-taken> |
+| First Aid New | 1.3.8 | GPL-3.0-only | Vida por parte do corpo, ferimento e remédio | <https://modrinth.com/mod/first-aid-new> |
+| Survivalist Essentials | 6.3.1.5 | MIT | Começo de jogo com pedra lascada e ferramenta improvisada | <https://modrinth.com/mod/survivalist-essentials> |
+
+- **Versão estável por padrão**: a montagem passou a escolher a versão estável mais nova. Na primeira tentativa o Cold Sweat tinha entrado na beta 2.5.
+- **Sede**: fica o Thirst Was Taken 2.1.5, porque é o mod de sede que o painel do DayZ Inventory reconhece. O Cold Sweat pede a versão 3.0.0 para ligar a integração dele, então frio e calor ainda não mexem na sede (problema 17).
+- **First Aid New**: mostra um aviso de tela cheia na primeira entrada de cada jogador num mundo. Fica para o dono dizer se incomoda (problema 16).
+- **Tocha que apaga**: sem mod escolhido. A busca só trouxe um mod de licença fechada.
+
 ## 01/01/2027. Preset de terreno do projeto
 
 - **Decisão**: o pack a passa a levar o preset "Adamar", que é o preset de fábrica do UltraTerraForged com sete mudanças: leito do rio principal 20, vale 56, profundidade do leito 7, leito do afluente 8, vale do afluente 24, corte de até 80 blocos e nenhum continente pulado.

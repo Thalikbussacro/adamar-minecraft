@@ -1,5 +1,5 @@
 {
-  "onde": "**Etapa 2: gerador escolhido e rios afinados. Falta validar com seeds novas e o dono jogar.** O pack a é o pack do projeto: UltraTerraForged com o preset \"Adamar\", de rio grande, mais a configuração da etapa 4. O pack b fica de reserva e o base de controle.",
+  "onde": "**O pack a está pronto para o primeiro teste do dono dentro do jogo.** Terreno do UltraTerraForged com o preset \"Adamar\", validado em dez seeds novas. Coleta manual, inventário com tamanho de item e teclas configurados. Primeiro lote de sobrevivência dentro. Nada disso foi jogado ainda.",
   "camadas": [
     [
       "c1-desempenho",
@@ -32,6 +32,12 @@
       "Reserva. OK na rodada 9"
     ],
     [
+      "c5-sobrevivencia",
+      "Cold Sweat 2.4.5, Thirst Was Taken 2.1.5, First Aid New 1.3.8, Survivalist Essentials 6.3.1.5",
+      "base, a, b",
+      "OK na rodada 19. Cliente testado sem o First Aid New"
+    ],
+    [
       "c2c-terreno-reterraforged",
       "Reserva de terreno",
       "a criar",
@@ -44,14 +50,14 @@
       "A fazer, como teste"
     ]
   ],
-  "ultima": "Réguas 4 e 5: duas afinações dos rios do UltraTerraForged. O preset do projeto ficou com rio principal de 25 a 40 blocos de largura, afluentes e riachos, curso contínuo mediano de 2.810 blocos e nenhum nascimento no oceano. As variantes de teste saíram do repositório. A régua 6 valida o pack a com dez seeds novas.",
+  "ultima": "Régua 6 e rodadas 17 a 19: o preset do projeto foi validado em dez seeds novas (rio longo e campo longo em 9 de 10, 48 pontos de 60), e o primeiro lote de sobrevivência entrou. O servidor e o cliente de teste do pack a abrem com tudo junto.",
   "proximos": [
-    "Ler a régua 6, de validação.",
-    "Entregar o pack a para o dono abrir no Prism Launcher (`docs/JOGAR.md`).",
-    "Com o retorno do dono, fechar as etapas 2, 3 e 4 e abrir a etapa 5."
+    "Receber o retorno do dono sobre o pack dentro do jogo.",
+    "Segundo lote da etapa 7: estações, plantio, comida que estraga.",
+    "Etapas 5 e 6 (menu, HUD, chegada) dependem de direção visual do dono."
   ],
   "dono": [
-    "Dizer se o rio grande agrada ou se prefere a alternativa mais estreita (a5).",
-    "Instalar o Prism Launcher e abrir o pack a, seguindo `docs/JOGAR.md`. É o primeiro teste dentro do jogo."
+    "Instalar o Prism Launcher e abrir o pack a, seguindo `docs/JOGAR.md`. É o primeiro teste dentro do jogo.",
+    "Dizer se o rio grande agrada, se o aviso do First Aid New incomoda e como ficaram as teclas (Tab, E, P)."
   ]
 }

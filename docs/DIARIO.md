@@ -6,7 +6,7 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
 
 - **Ramo**: `main`. Roda junto com a régua 6.
 - **Entrou**: nenhum mod. O teste de cliente passa a tirar da pasta de mods os que prendem o jogo numa tela (`ferramentas/ci/fora-do-teste-de-cliente.txt`), e diz no relatório quais saíram.
-- **Resultado**: aguardando.
+- **Resultado**: passou. Cliente do pack a OK sem o First Aid New, servidores dos packs a e base OK com os quatro mods de sobrevivência. O único erro no log é o aviso do Cold Sweat sobre o mod de sede (problema 17).
 
 ## Rodada 18. 01/01/2027 14:19
 
@@ -35,7 +35,15 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
 - **Ramo**: `main`.
 - **Pedido**: pack a, seeds 11 a 20 de `camadas/seeds-validacao.txt`, raio de 1.536. Dez mundos novos.
 - **Objetivo**: saber se o preset do projeto é bom em seeds que não foram vistas na afinação. É o passo 9 da etapa 2 do plano.
-- **Resultado**: aguardando.
+- **Resultado**: os dez mundos foram criados e medidos. O preset se manteve nas seeds novas.
+  - Rio longo: 9 de 10 seeds. Mediana de 4.096 blocos de curso contínuo, com 38 de largura.
+  - Campo longo: 9 de 10 seeds.
+  - Travessia: 5 de 10 seeds. É o critério mais fraco: 1,8 paredão a cada 1.000 blocos e 8% das caminhadas em água larga.
+  - Pontos das metas automáticas: 48 de 60. Na régua 3, com outras seeds, a fábrica do mesmo gerador tinha feito 26.
+  - Nenhum mundo com nascimento no mar. Doze vilas por mundo, na mediana. 1.635 construções conferidas, 1% fora do chão, nenhuma sobre água.
+  - Pré-geração a 22,9 chunks por segundo no executor.
+  - Um erro de log em dez servidores: mensagem do jogo original sobre uma sala de monstros.
+- **Critério do plano**: as metas de rio e de campo pediam sete de dez seeds, e deram nove. Falta a parte do dono: aprovar o visual.
 
 ## Rodada 16. 01/01/2027 13:54
 

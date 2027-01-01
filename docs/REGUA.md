@@ -67,7 +67,33 @@ São escolhas de medição, ajustáveis em `ferramentas/mapa.py`. Mudar uma dela
 | 01/01/2027 | `645658e` | Régua 3. Mesmos mundos, mesma medição, publicação num envio só | Vale este resultado. Resumo abaixo |
 | 01/01/2027 | `54042e1` | Régua 4. Afinação dos rios do UltraTerraForged: a (fábrica), a2, a3 e a4, seis seeds | O rio alargou (16, 23, 36 de largura), mas com corte raso a água passou a subir com o terreno, e o maior curso sem subir caiu de 2.287 para 1.340 e 906. Sem continente pulado, o nascimento no oceano sumiu. Detalhe em `presets/LEIAME.md` |
 | 01/01/2027 | `f1af299` | Régua 5. Segunda afinação: a, a4, a5, a6 e a7, seis seeds | Com corte fundo e vale largo, rio de 29 a 30 de largura e curso contínuo de 2.545 a 2.810, contra 16 e 2.287 na fábrica. Nenhum nascimento no oceano. Escolhida a `a6` como preset do projeto. Tabela em `presets/LEIAME.md` |
-| 01/01/2027 | a preencher | Régua 6. Validação do preset do projeto no pack a, com dez seeds novas | Em andamento |
+| 01/01/2027 | `dc2bbaa` | Régua 6. Validação do preset do projeto no pack a, com dez seeds novas | Rio longo em 9 de 10, campo longo em 9 de 10, travessia em 5 de 10. 48 pontos de 60. Nenhum nascimento no mar. Resumo abaixo |
+
+## Resultado da régua 6: o pack do projeto em dez seeds novas
+
+Pack a, UltraTerraForged com o preset "Adamar". Seeds 11 a 20 de `camadas/seeds-validacao.txt`, que não foram vistas na afinação.
+
+| Critério | Peso | Meta do plano | Resultado |
+| --- | --- | --- | --- |
+| 1. Rio longo | 25 | sete de dez seeds | 9 de 10 |
+| 2. Campo longo | 20 | sete de dez seeds | 9 de 10 |
+| 4. Travessia | 15 | sem meta de contagem no plano | 5 de 10 |
+| Pontos das metas automáticas, de 60 | | | 48 |
+
+| Retrato, mediana entre as dez seeds | Valor |
+| --- | --- |
+| Maior rio, comprimento pelo leito | 4.096 blocos |
+| Maior rio, largura | 38 |
+| Maior rio, quanto desce | 20 |
+| Mar em volta do nascimento | 0% |
+| Bioma de campo | 32% da terra |
+| Paredões a cada 1.000 blocos de caminhada | 1,8 |
+| Vilas por mundo | 12 |
+| Pré-geração no executor | 22,9 chunks por segundo |
+
+Conferências: dez servidores criaram e pré-geraram o mundo. 1.635 construções de vila conferidas, 1% fora do chão, nenhuma sobre água.
+
+O que falta para fechar a etapa 2 é do dono: aprovar o visual em pelo menos oito das dez seeds e olhar dentro do jogo o que o mapa não mostra (relevo de perto, prévia, horizonte).
 
 ## Resultado da régua 3
 
