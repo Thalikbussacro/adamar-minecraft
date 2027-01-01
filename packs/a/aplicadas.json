@@ -1,0 +1,86 @@
+{
+  "mr chunksmith": {
+    "arquivos": [
+      "mods/chunksmith.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "5.2.2+1.21.1-neoforge"
+  },
+  "mr creativecore": {
+    "arquivos": [
+      "mods/creativecore.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "2.13.59"
+  },
+  "mr dayz-inventory": {
+    "arquivos": [
+      "mods/dayz-inventory.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "2.1.0+1.21.1"
+  },
+  "mr distanthorizons": {
+    "arquivos": [
+      "mods/distanthorizons.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "3.5.0-1.21.1"
+  },
+  "mr ferrite-core": {
+    "arquivos": [
+      "mods/ferrite-core.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "7.0.3-neoforge"
+  },
+  "mr itemphysic": {
+    "arquivos": [
+      "mods/itemphysic.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.8.19"
+  },
+  "mr lithium": {
+    "arquivos": [
+      "mods/lithium.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "mc1.21.1-0.15.4-neoforge"
+  },
+  "mr modernfix": {
+    "arquivos": [
+      "mods/modernfix.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "5.29.2+mc1.21.1"
+  },
+  "mr sodium": {
+    "arquivos": [
+      "mods/sodium.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "mc1.21.1-0.8.15-neoforge"
+  },
+  "mr spark": {
+    "arquivos": [
+      "mods/spark.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.10.124-neoforge"
+  },
+  "mr world-preview-fork": {
+    "arquivos": [
+      "mods/world-preview-fork.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.5.9"
+  },
+  "mr yosbr-neo": {
+    "arquivos": [
+      "mods/yosbr-neo.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "0.1.2.1"
+  }
+}

@@ -6,6 +6,20 @@
     "quando": "2027-01-01",
     "versao": "5.2.2+1.21.1-neoforge"
   },
+  "mr creativecore": {
+    "arquivos": [
+      "mods/creativecore.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "2.13.59"
+  },
+  "mr dayz-inventory": {
+    "arquivos": [
+      "mods/dayz-inventory.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "2.1.0+1.21.1"
+  },
   "mr distanthorizons": {
     "arquivos": [
       "mods/distanthorizons.pw.toml"
@@ -19,6 +33,13 @@
     ],
     "quando": "2027-01-01",
     "versao": "7.0.3-neoforge"
+  },
+  "mr itemphysic": {
+    "arquivos": [
+      "mods/itemphysic.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.8.19"
   },
   "mr lithium": {
     "arquivos": [
@@ -47,5 +68,12 @@
     ],
     "quando": "2027-01-01",
     "versao": "1.10.124-neoforge"
+  },
+  "mr yosbr-neo": {
+    "arquivos": [
+      "mods/yosbr-neo.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "0.1.2.1"
   }
 }

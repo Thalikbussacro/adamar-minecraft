@@ -1,0 +1,13 @@
+name = "DayZ Inventory"
+filename = "dayz-inventory-neoforge-1.21.1-2.1.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8asZxzdc/versions/Bf2UkyhU/dayz-inventory-neoforge-1.21.1-2.1.0%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "f9c8d5bc69db231a639261e9055b0f4449ee7a57f12db5e6786e345b7d5856c968bf7e64bca10333d62035615029c120df7742c1e0692942ff6cbd3cea157fb7"
+
+[update]
+[update.modrinth]
+mod-id = "8asZxzdc"
+version = "Bf2UkyhU"
