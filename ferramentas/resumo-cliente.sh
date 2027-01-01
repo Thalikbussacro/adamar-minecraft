@@ -10,14 +10,22 @@ LOG="$RAIZ/run/logs/latest.log"
 # Erros esperados num executor sem conta, sem som e sem Realms.
 RUIDO='Failed to fetch user properties|InvalidCredentialsException|MinecraftClientHttpException|OpenAL|SoundSystem|[Rr]ealms|Invalid session|Error loading class'
 OBSERVAR="$RAIZ/packs/${PACK:-base}/observar.txt"
+# Mods que o pack manda instalar no cliente, e quantos chegaram à pasta.
+ESPERADOS="$(grep -L -E '^side *= *"server"' "$RAIZ/packs/${PACK:-base}"/mods/*.pw.toml 2>/dev/null | wc -l)"
+INSTALADOS="$(ls -1 "$RAIZ/run/mods" 2>/dev/null | grep -c '\.jar$' || true)"
+GERAL="OK"
+[ "${RESULTADO:-}" = success ] || GERAL="FALHA (${RESULTADO:-sem resultado})"
+if [ "$GERAL" = OK ] && [ "$INSTALADOS" -lt "$ESPERADOS" ]; then
+  GERAL="FALHA (o pack não foi instalado: $INSTALADOS arquivos na pasta mods, $ESPERADOS esperados)"
+fi
 cp "$LOG" "$SAIDA/cliente-latest.log" 2>/dev/null || true
 cp -r "$RAIZ/run/crash-reports" "$SAIDA/cliente-crash-reports" 2>/dev/null || true
 {
   echo "# Cliente de teste"
   echo
   echo "- Pack ${PACK:-base}"
-  echo "- Resultado: $( [ "${RESULTADO:-}" = success ] && echo OK || echo "FALHA (${RESULTADO:-sem resultado})" )"
-  echo "- Arquivos .jar na pasta mods: $(ls -1 "$RAIZ/run/mods" 2>/dev/null | grep -c '\.jar$' || true)"
+  echo "- Resultado: $GERAL"
+  echo "- Arquivos .jar na pasta mods: $INSTALADOS. Mods de cliente no pack: $ESPERADOS"
   if [ -s "$LOG" ]; then
     echo "- Erros no log, fora o ruído conhecido: $(grep -E '/ERROR\]' "$LOG" | grep -v -c -E "$RUIDO" || true)"
     echo "- Avisos no log: $(grep -c -E '/WARN\]' "$LOG" || true)"
@@ -46,6 +54,14 @@ cp -r "$RAIZ/run/crash-reports" "$SAIDA/cliente-crash-reports" 2>/dev/null || tr
     fi
   else
     echo "- Sem latest.log. O jogo não chegou a abrir."
+  fi
+  if [ "$GERAL" != OK ] && [ -s "$SAIDA/instalacao.log" ]; then
+    echo
+    echo "## Fim da instalação do pack"
+    echo
+    echo '```'
+    tail -30 "$SAIDA/instalacao.log" | cut -c1-240
+    echo '```'
   fi
   if [ -s "$OBSERVAR" ] && [ -s "$LOG" ]; then
     echo

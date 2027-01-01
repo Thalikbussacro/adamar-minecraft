@@ -134,6 +134,8 @@ else
     sleep 15
   fi
   docker logs adamar > "$SAIDA/servidor.log" 2>&1 || true
+  docker cp adamar:/data/mods "$TMP/mods-do-servidor" >/dev/null 2>&1 || true
+  ls -1 "$TMP/mods-do-servidor" 2>/dev/null | grep -c '\.jar$' > "$SAIDA/mods-no-servidor.txt" || true
   docker cp adamar:/data/logs/latest.log "$SAIDA/servidor-latest.log" >/dev/null 2>&1 || true
   docker cp adamar:/data/crash-reports "$SAIDA/servidor-crash-reports" >/dev/null 2>&1 || true
   [ -s "$SAIDA/servidor-latest.log" ] && LOG="$SAIDA/servidor-latest.log"
@@ -196,8 +198,13 @@ fi
 rm -rf "$TMP"
 
 RUIDO='Error loading class'
+ESPERADOS="$(grep -L -E '^side *= *"client"' "$PASTA_PACK"/mods/*.pw.toml 2>/dev/null | wc -l)"
+INSTALADOS="$(cat "$SAIDA/mods-no-servidor.txt" 2>/dev/null || echo 0)"
 geral="OK"
 [ "$estado" = ok ] || geral="FALHA ($estado)"
+if [ "$geral" = OK ] && [ "$reaproveitado" = 0 ] && [ "$INSTALADOS" -lt "$ESPERADOS" ]; then
+  geral="FALHA (o pack não foi instalado: $INSTALADOS arquivos na pasta mods, $ESPERADOS esperados)"
+fi
 if [ "$MUNDO" = 1 ] && [ "$estado" = ok ]; then
   [ "$pregeracao" = ok ] || geral="FALHA (pré-geração: $pregeracao)"
   [ "$mapa" = ok ] || [ "$geral" != OK ] || geral="FALHA (mapa: $mapa)"
@@ -215,6 +222,7 @@ campo() { python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get(sys
     echo "- Linha de carga: $(grep -m1 -o -E 'Done \([0-9.,]+s\)!' "$LOG" || true)"
     echo "- Erros no log: $(grep -c -E '/ERROR\]' "$LOG" || true)"
     echo "- Avisos no log: $(grep -c -E '/WARN\]' "$LOG" || true)"
+    echo "- Arquivos .jar na pasta mods do servidor: $INSTALADOS. Mods de servidor no pack: $ESPERADOS"
   fi
   if [ "$MUNDO" = 1 ]; then
     echo "- Seed $N: \"$SEED\""

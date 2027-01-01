@@ -20,7 +20,13 @@ case "$NOME:$FASE" in
     grep -q "Resultado: OK\|Resultado: PULADO" "$RAIZ/saida/$TESTE.md" 2>/dev/null
     ;;
   cliente*:preparar)
-    "$RAIZ/ferramentas/instalar-pack.sh" "$RAIZ/run" client
+    mkdir -p "$RAIZ/saida"
+    if ! "$RAIZ/ferramentas/instalar-pack.sh" "$RAIZ/run" client > "$RAIZ/saida/instalacao.log" 2>&1; then
+      tail -40 "$RAIZ/saida/instalacao.log"
+      echo "a instalação do pack falhou" >&2
+      exit 1
+    fi
+    tail -25 "$RAIZ/saida/instalacao.log"
     # Sobreposição do teste: desliga o que prende o jogo numa tela.
     mkdir -p "$RAIZ/run/config"
     cp -r "$RAIZ/ferramentas/ci/config-teste/." "$RAIZ/run/config/"
@@ -28,7 +34,7 @@ case "$NOME:$FASE" in
     ;;
   cliente*:concluir)
     RESULTADO="${RESULTADO_JOGO:-}" "$RAIZ/ferramentas/resumo-cliente.sh"
-    [ "${RESULTADO_JOGO:-}" = "success" ]
+    grep -q "^- Resultado: OK" "$RAIZ/saida/$TESTE.md" 2>/dev/null
     ;;
   *)
     echo "teste desconhecido: $TESTE ($FASE)" >&2
