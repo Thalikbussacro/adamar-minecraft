@@ -1,4 +1,11 @@
 {
+  "mr chunksmith": {
+    "arquivos": [
+      "mods/chunksmith.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "5.2.2+1.21.1-neoforge"
+  },
   "mr distanthorizons": {
     "arquivos": [
       "mods/distanthorizons.pw.toml"
