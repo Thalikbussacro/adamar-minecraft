@@ -1,0 +1,22 @@
+{
+  "pack": "a",
+  "teste": "a.mundo-19",
+  "seed_n": "19",
+  "seed": "886785180574457611",
+  "raio": 1536,
+  "centro": [
+    1392,
+    -3440
+  ],
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.269",
+  "pregeracao": "ok",
+  "espera_s": 1822,
+  "regiao_mb": 383,
+  "carga_s": 30.575,
+  "chunks": 37249,
+  "chunks_novos": 37200,
+  "tarefa_s": 1812,
+  "chunks_por_segundo": 20.5,
+  "erros_no_log": 0
+}
