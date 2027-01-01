@@ -16,6 +16,8 @@ Abertos em cima, resolvidos embaixo. Cada linha diz onde apareceu e o que foi fe
 | 14 | As teclas entregues pelo YOSBR (inventário em Tab, coleta em E, lista de jogadores em P) não podem ser conferidas no teste automático. NÃO TESTEI | Rodada 13 | Conferir no computador do dono, numa instância nova |
 | 15 | A coleta por tecla do ItemPhysic não consulta o tamanho de item do DayZ Inventory. NÃO TESTEI o que acontece com item que não cabe | Rodada 13 | Conferir no jogo. Saídas previstas na etapa 4 do plano |
 | 16 | O First Aid New mostra um aviso de tela cheia na primeira entrada de cada jogador num mundo, sobre a regra de nocaute, e não tem opção para desligar | Rodada 17 | Decidir com o dono se o aviso fica. No teste automático a tela é fechada sozinha |
+| 17 | O Cold Sweat 2.4.5 registra um erro na carga: a integração dele com o mod de sede pede a versão 3.0.0, e o pack usa o Thirst Was Taken 2.1.5. O jogo segue, sem o frio e o calor mexerem na sede | Rodadas 17 e 18 | Ver no jogo se faz falta. Trocar o mod de sede tiraria a barra de sede do painel do DayZ Inventory |
+| 18 | O teste de cliente roda sem o First Aid New, porque o aviso dele só fecha com clique. O lado cliente do mod fica sem teste automático | Rodada 19 | Conferir no computador do dono |
 | 6 | A pré-geração ao abrir o mundo segura o jogador até acabar. O raio desceu de 2.048 para 1.024 blocos (cerca de 16.600 chunks) para a espera da primeira entrada ficar em poucos minutos. NÃO TESTEI o tempo num computador de jogo | Rodadas 3 e 16 | Medir no computador do dono e ajustar o raio |
 
 ## Resolvidos

@@ -2,13 +2,22 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 19. 01/01/2027 14:36
+
+- **Ramo**: `main`. Roda junto com a régua 6.
+- **Entrou**: nenhum mod. O teste de cliente passa a tirar da pasta de mods os que prendem o jogo numa tela (`ferramentas/ci/fora-do-teste-de-cliente.txt`), e diz no relatório quais saíram.
+- **Resultado**: aguardando.
+
 ## Rodada 18. 01/01/2027 14:19
 
 - **Ramo**: `main`. Roda junto com a régua 6.
 - **Entrou**: nenhum mod novo. Cold Sweat na versão estável, no lugar da beta.
   - A montagem passa a preferir a versão estável mais nova de cada mod. A opção `canal=` muda isso numa linha.
   - O teste de cliente fecha sozinho a tela que um mod abrir na primeira entrada no mundo.
-- **Resultado**: aguardando.
+- **Resultado**: servidor OK nos dois packs. Cliente do pack a falhou de novo por tempo.
+  - O Cold Sweat estável (2.4.5) entrou, e o aviso sobre o mod de sede continua: a integração dele pede a versão 3.0.0 do mod de sede, e o pack usa a 2.1.5, que é a que o painel do DayZ Inventory reconhece. Fica registrado como problema 17.
+  - Fechar a tela do First Aid New não adianta: o aviso volta até alguém clicar em confirmar.
+- **Correção**: na rodada 19, o First Aid New sai da pasta de mods só no teste de cliente. O servidor de teste continua carregando o mod.
 
 ## Rodada 17. 01/01/2027 14:01
 

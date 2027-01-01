@@ -1,0 +1,4 @@
+# Mods que saem da pasta mods só no teste de cliente, um padrão de nome de arquivo por linha.
+# O pack continua com eles. Servem para mod que prende o teste numa tela que só fecha com clique.
+# First Aid New: aviso de tela cheia sobre nocaute na primeira entrada no mundo. Fechar sem clicar faz o aviso voltar.
+firstaid-*.jar

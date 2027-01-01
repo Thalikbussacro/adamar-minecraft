@@ -27,6 +27,13 @@ case "$NOME:$FASE" in
       exit 1
     fi
     tail -25 "$RAIZ/saida/instalacao.log"
+    # Mods que prendem o teste numa tela: saem só daqui, e o relatório diz quais.
+    : > "$RAIZ/saida/retirados.txt"
+    grep -v -E '^\s*(#|$)' "$RAIZ/ferramentas/ci/fora-do-teste-de-cliente.txt" 2>/dev/null | while read -r padrao; do
+      for arq in "$RAIZ"/run/mods/$padrao; do
+        [ -f "$arq" ] && { basename "$arq" >> "$RAIZ/saida/retirados.txt"; rm -f "$arq"; }
+      done
+    done
     # Sobreposição do teste: desliga o que prende o jogo numa tela.
     mkdir -p "$RAIZ/run/config"
     cp -r "$RAIZ/ferramentas/ci/config-teste/." "$RAIZ/run/config/"
