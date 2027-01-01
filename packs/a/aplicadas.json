@@ -212,6 +212,13 @@
     "quando": "2027-01-01",
     "versao": "1.6.3"
   },
+  "mr rustling-leaves": {
+    "arquivos": [
+      "mods/rustling-leaves.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "2.9.4-neoforge"
+  },
   "mr serene-seasons": {
     "arquivos": [
       "mods/serene-seasons.pw.toml"

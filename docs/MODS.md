@@ -4,7 +4,7 @@ Gerado por `ferramentas/montar.py` a partir de `packs/`. Não editar à mão.
 
 ## Pack a
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c2a-terreno-ultraterraforged, c2d-riachos.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c13-folhas, c2a-terreno-ultraterraforged, c2d-riachos.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
@@ -37,6 +37,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Not Enough Animations | `notenoughanimations-neoforge-1.12.8-mc1.21.1.jar` | client | Modrinth `MPCX6s5C`, versão `wu7rqD9A` |
 | Particle Rain | `particlerain-4.0.5+1.21.1-neoforge.jar` | both | Modrinth `nrikgvxm`, versão `fUkofi3G` |
 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.3.jar` | client | Modrinth `pYFUU6cq`, versão `uxteaTuj` |
+| Rustling Leaves | `rustling_leaves-neoforge-1.21.1-2.9.4.jar` | both | Modrinth `Iawrz1d2`, versão `9GvkDTPi` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` | both | Modrinth `e0bNACJD`, versão `pHEgQQUE` |
 | Snow Under Trees | `snowundertrees-1.21.1-1.7.jar` | both | Modrinth `Q3vyMuj2`, versão `OYaUDns6` |
 | Sodium Dynamic Lights | `sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar` | client | Modrinth `PxQSWIcD`, versão `4cI3bWuZ` |
@@ -61,11 +62,11 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | client | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
 | Complementary Shaders - Reimagined | `ComplementaryReimagined_r5.10.1.zip` | both | Modrinth `HVnmMxH1`, versão `fokAwHpM` |
 
-Total: 52 arquivos.
+Total: 53 arquivos.
 
 ## Pack b
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c2b-terreno-tectonic.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c13-folhas, c2b-terreno-tectonic.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
@@ -100,6 +101,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Not Enough Animations | `notenoughanimations-neoforge-1.12.8-mc1.21.1.jar` | client | Modrinth `MPCX6s5C`, versão `wu7rqD9A` |
 | Particle Rain | `particlerain-4.0.5+1.21.1-neoforge.jar` | both | Modrinth `nrikgvxm`, versão `fUkofi3G` |
 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.3.jar` | client | Modrinth `pYFUU6cq`, versão `uxteaTuj` |
+| Rustling Leaves | `rustling_leaves-neoforge-1.21.1-2.9.4.jar` | both | Modrinth `Iawrz1d2`, versão `9GvkDTPi` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` | both | Modrinth `e0bNACJD`, versão `pHEgQQUE` |
 | Snow Under Trees | `snowundertrees-1.21.1-1.7.jar` | both | Modrinth `Q3vyMuj2`, versão `OYaUDns6` |
 | Sodium Dynamic Lights | `sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar` | client | Modrinth `PxQSWIcD`, versão `4cI3bWuZ` |
@@ -124,11 +126,11 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | client | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
 | Complementary Shaders - Reimagined | `ComplementaryReimagined_r5.10.1.zip` | both | Modrinth `HVnmMxH1`, versão `fokAwHpM` |
 
-Total: 54 arquivos.
+Total: 55 arquivos.
 
 ## Pack base
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c13-folhas.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
@@ -161,6 +163,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Not Enough Animations | `notenoughanimations-neoforge-1.12.8-mc1.21.1.jar` | client | Modrinth `MPCX6s5C`, versão `wu7rqD9A` |
 | Particle Rain | `particlerain-4.0.5+1.21.1-neoforge.jar` | both | Modrinth `nrikgvxm`, versão `fUkofi3G` |
 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.3.jar` | client | Modrinth `pYFUU6cq`, versão `uxteaTuj` |
+| Rustling Leaves | `rustling_leaves-neoforge-1.21.1-2.9.4.jar` | both | Modrinth `Iawrz1d2`, versão `9GvkDTPi` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` | both | Modrinth `e0bNACJD`, versão `pHEgQQUE` |
 | Snow Under Trees | `snowundertrees-1.21.1-1.7.jar` | both | Modrinth `Q3vyMuj2`, versão `OYaUDns6` |
 | Sodium Dynamic Lights | `sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar` | client | Modrinth `PxQSWIcD`, versão `4cI3bWuZ` |
@@ -183,7 +186,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | client | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
 | Complementary Shaders - Reimagined | `ComplementaryReimagined_r5.10.1.zip` | both | Modrinth `HVnmMxH1`, versão `fokAwHpM` |
 
-Total: 50 arquivos.
+Total: 51 arquivos.
 
 ## Pack p
 

@@ -22,7 +22,7 @@ hash = "760df516548b0cdbab7b4b2ff491760afed64f664ac749835207d8c2830b040c"
 
 [[files]]
 file = "config/particular-common.toml"
-hash = "7c31bffc0c3e14f27ff47a2af7abadde594385d98d04f2394aabe7644eb48627"
+hash = "4ef69f1f40522b4ebac060b90a3dad0a01009d9342c3f1b87e8b7d277b0e5c69"
 
 [[files]]
 file = "config/ultraterraforged/modpack-presets/adamar.json"
@@ -179,6 +179,11 @@ metafile = true
 [[files]]
 file = "mods/particular-reforged.pw.toml"
 hash = "4747b05f0439acbadb6d8c707a2dd6b5f3fb3de5da0eab3631f3a3726dae7f50"
+metafile = true
+
+[[files]]
+file = "mods/rustling-leaves.pw.toml"
+hash = "9f71c14866d0f97a642215dc96e0673c9b3fa0be7b939358e8fd5484aba0ead6"
 metafile = true
 
 [[files]]
