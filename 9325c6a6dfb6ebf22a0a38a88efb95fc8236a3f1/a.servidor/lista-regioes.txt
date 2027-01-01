@@ -1,0 +1,7 @@
+total 3976
+drwxrwxr-x 2 runner runner    4096 Jan  1 12:03 .
+drwxr-xr-x 3 runner runner    4096 Jan  1 12:03 ..
+-rw-rw-r-- 1 runner runner 1077248 Jan  1 12:03 r.-1.-1.mca
+-rw-rw-r-- 1 runner runner  679936 Jan  1 12:03 r.-1.0.mca
+-rw-rw-r-- 1 runner runner 1417216 Jan  1 12:03 r.0.-1.mca
+-rw-rw-r-- 1 runner runner  888832 Jan  1 12:03 r.0.0.mca
