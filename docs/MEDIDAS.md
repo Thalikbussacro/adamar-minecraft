@@ -13,3 +13,4 @@ Resultado das conferências, por versão do pack. Seed sempre como texto, entre 
 | 01/01/2027 | d55a605 | a2 sem World Preview, com a configuração da etapa 4 | OK, 0 erros, 10 mods | OK, 0 erros, 13 arquivos | Rodadas 13 e 14 |
 | 01/01/2027 | cb2e0bf | base, a com o preset Adamar, b | OK nos três, 0 erros | OK nos três, 0 erros | Rodada 16. Pack a sem World Preview e com a configuração da etapa 4 |
 | 01/01/2027 | e4d18ce | a e base com a camada de sobrevivência | OK nos dois, 14 e 13 mods, 1 aviso do Cold Sweat | a: OK, sem o First Aid New | Rodada 19. Régua 6: rio 9 de 10, campo 9 de 10, travessia 5 de 10 |
+| 01/01/2027 | 55c662c | a e base com as camadas c5 e c6 | OK nos dois, 18 e 17 mods | a: OK, 20 arquivos, sem o First Aid New | Rodada 20 |

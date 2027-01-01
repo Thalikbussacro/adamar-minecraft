@@ -11,7 +11,7 @@ As quinze etapas do plano, com a situação de cada uma. O detalhe de cada etapa
 | 4 | Itens no chão, tecla de coleta e inventário | Não | Item deitado no chão, E para pegar, Tab para a vizinhança | Montada e configurada. Servidor e cliente de teste abrem. NÃO TESTEI as teclas nem a coleta dentro do jogo |
 | 5 | Cara nova | Não (arte sim) | Menu, carregamento e HUD com identidade própria | A fazer |
 | 6 | Introdução, versão sem código | Não | Primeira entrada com portal, texto e queda | A fazer |
-| 7 | Sobrevivência e campo com mods prontos | Não | Fome, sede, frio, ferimento, plantio e forja jogáveis | Adiantada a pedido do dono. Primeiro lote (temperatura, sede, ferimento, começo de jogo) carregando em servidor e cliente de teste |
+| 7 | Sobrevivência e campo com mods prontos | Não | Fome, sede, frio, ferimento, plantio e forja jogáveis | Adiantada a pedido do dono. Dois lotes dentro: sobrevivência (temperatura, sede, ferimento, começo de jogo) e campo (estações, cozinha, comida que estraga). Carregam em servidor e cliente de teste. NÃO TESTEI dentro do jogo |
 | 8 | Mundo habitado | Não | Estradas, construções de teste, fauna, gente | A fazer |
 | 9 | Primeiro código | Sim | Projeto de mods e testes automáticos | A fazer |
 | 10 | Chegada e Gênese próprias | Sim | Criação de mundo e introdução com a cara do projeto | A fazer |

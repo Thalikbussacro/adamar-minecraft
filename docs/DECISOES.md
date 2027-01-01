@@ -2,6 +2,18 @@
 
 Uma entrada por decisão, da mais nova para a mais antiga.
 
+## 01/01/2027. Segundo lote da etapa 7: campo e comida (camada c6)
+
+| Mod | Versão | Licença | Para quê | Página |
+| --- | --- | --- | --- | --- |
+| GlitchCore | 2.1.0.2 | Todos os direitos reservados | Biblioteca que o Serene Seasons exige | <https://modrinth.com/mod/glitchcore> |
+| Serene Seasons | 10.1.0.9 | Todos os direitos reservados | Estações do ano, com efeito no clima e no plantio | <https://modrinth.com/mod/serene-seasons> |
+| Farmer's Delight | 1.3.5 | MIT | Cozinha, colheita e comida com etapas | <https://modrinth.com/mod/farmers-delight> |
+| Spoiled | 6.3.0 | MIT | Comida que estraga com o tempo | <https://modrinth.com/mod/spoiled> |
+
+- **Licença fechada**: GlitchCore e Serene Seasons não podem ser redistribuídos nem alterados. O pack só aponta para a página deles, e o jogador baixa de lá. Nenhum código deles pode ir para mod do projeto.
+- **Ainda de fora**: plantio com genética (AgriCraft ReReloaded não está no Modrinth) e pesca (candidatos listados na rodada 20, sem escolha).
+
 ## 01/01/2027. Primeiro lote de sobrevivência (camada c5)
 
 - **Pedido do dono**: adiantar a entrada de mods enquanto a validação de terreno rodava.

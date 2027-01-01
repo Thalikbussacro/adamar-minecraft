@@ -1,6 +1,6 @@
 # Painel do projeto
 
-Atualizado em 01/01/2027 14:42, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
+Atualizado em 01/01/2027 14:45, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
 
 ## Onde estamos
 
@@ -16,6 +16,7 @@ Atualizado em 01/01/2027 14:42, horário de Brasília. Gerado por `ferramentas/p
 | c2a-terreno-ultraterraforged | UltraTerraForged 1.0.5, com o preset "Adamar" em `presets/` | a | Gerador escolhido pelo dono. Rios afinados nas réguas 4 e 5 |
 | c2b-terreno-tectonic | Lithostitched, Tectonic, Dynamic Waters, World Preview 1.5.9 | b | Reserva. OK na rodada 9 |
 | c5-sobrevivencia | Cold Sweat 2.4.5, Thirst Was Taken 2.1.5, First Aid New 1.3.8, Survivalist Essentials 6.3.1.5 | base, a, b | OK na rodada 19. Cliente testado sem o First Aid New |
+| c6-campo | GlitchCore 2.1.0.2, Serene Seasons 10.1.0.9, Farmer's Delight 1.3.5, Spoiled 6.3.0 | base, a, b | OK na rodada 20 |
 | c2c-terreno-reterraforged | Reserva de terreno | a criar | Sem identificador no Modrinth |
 | c3b-turbo | Turbo for Distant Horizons | a criar | A fazer, como teste |
 
@@ -23,12 +24,12 @@ Situações possíveis: A fazer, Na rodada N, OK (abriu em servidor e em cliente
 
 ## Última rodada
 
-Régua 6 e rodadas 17 a 19: o preset do projeto foi validado em dez seeds novas (rio longo e campo longo em 9 de 10, 48 pontos de 60), e o primeiro lote de sobrevivência entrou. O servidor e o cliente de teste do pack a abrem com tudo junto.
+Rodada 20: o segundo lote da etapa 7 entrou (estações, cozinha e colheita, comida que estraga). O pack a abre em servidor e em cliente de teste com 18 mods. Antes disso, a régua 6 validou o preset de terreno em dez seeds novas: rio longo e campo longo em 9 de 10.
 
 ## Próximos passos
 
 1. Receber o retorno do dono sobre o pack dentro do jogo.
-2. Segundo lote da etapa 7: estações, plantio, comida que estraga.
+2. Terceiro lote da etapa 7: ofícios, armas e armaduras. Plantio com genética e pesca, quando houver mod escolhido.
 3. Etapas 5 e 6 (menu, HUD, chegada) dependem de direção visual do dono.
 
 ## Depende do dono

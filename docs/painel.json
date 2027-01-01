@@ -38,6 +38,12 @@
       "OK na rodada 19. Cliente testado sem o First Aid New"
     ],
     [
+      "c6-campo",
+      "GlitchCore 2.1.0.2, Serene Seasons 10.1.0.9, Farmer's Delight 1.3.5, Spoiled 6.3.0",
+      "base, a, b",
+      "OK na rodada 20"
+    ],
+    [
       "c2c-terreno-reterraforged",
       "Reserva de terreno",
       "a criar",
@@ -50,10 +56,10 @@
       "A fazer, como teste"
     ]
   ],
-  "ultima": "Régua 6 e rodadas 17 a 19: o preset do projeto foi validado em dez seeds novas (rio longo e campo longo em 9 de 10, 48 pontos de 60), e o primeiro lote de sobrevivência entrou. O servidor e o cliente de teste do pack a abrem com tudo junto.",
+  "ultima": "Rodada 20: o segundo lote da etapa 7 entrou (estações, cozinha e colheita, comida que estraga). O pack a abre em servidor e em cliente de teste com 18 mods. Antes disso, a régua 6 validou o preset de terreno em dez seeds novas: rio longo e campo longo em 9 de 10.",
   "proximos": [
     "Receber o retorno do dono sobre o pack dentro do jogo.",
-    "Segundo lote da etapa 7: estações, plantio, comida que estraga.",
+    "Terceiro lote da etapa 7: ofícios, armas e armaduras. Plantio com genética e pesca, quando houver mod escolhido.",
     "Etapas 5 e 6 (menu, HUD, chegada) dependem de direção visual do dono."
   ],
   "dono": [

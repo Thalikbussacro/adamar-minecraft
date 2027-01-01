@@ -6,7 +6,10 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
 
 - **Ramo**: `main`.
 - **Entrou**: camada `c6-campo` no pack base, que os packs a e b herdam. GlitchCore e Serene Seasons (estações do ano), Farmer's Delight (cozinha e colheita) e Spoiled (comida que estraga).
-- **Resultado**: aguardando.
+- **Resultado**: passou em 3 minutos. Servidor dos packs a e base e cliente do pack a abriram com os quatro mods.
+  - Versões: GlitchCore 2.1.0.2, Serene Seasons 10.1.0.9, Farmer's Delight 1.3.5, Spoiled 6.3.0. Os autores de GlitchCore, Serene Seasons e Spoiled publicam tudo como beta, então não há versão estável para preferir.
+  - O pack a está com 18 mods no servidor e 20 arquivos no cliente de teste.
+  - Plantio com genética (AgriCraft ReReloaded) não aparece no Modrinth. Pesca tem candidatos listados no relatório, sem escolha ainda.
 
 ## Rodada 19. 01/01/2027 14:36
 

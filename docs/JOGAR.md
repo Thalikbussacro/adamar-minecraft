@@ -60,6 +60,7 @@ A cada vez que a instância abre, o instalador confere o pack e baixa o que mudo
 - Teclas: inventário em Tab, coleta do item sob a mira em E, lista de jogadores em P. Valem numa instância nova. Numa instância que já abriu antes, o jogo mantém as teclas antigas.
 - Andar por cima de um item não coleta. O item fica deitado no chão.
 - Sobrevivência: temperatura do corpo, sede, vida por parte do corpo e começo de jogo com pedra lascada.
+- Campo e comida: estações do ano, cozinha e colheita do Farmer's Delight, comida que estraga.
 - O First Aid New mostra um aviso de tela cheia na primeira entrada num mundo, explicando a regra de nocaute. Fecha com o botão de confirmar.
 
 ## O que olhar e anotar
