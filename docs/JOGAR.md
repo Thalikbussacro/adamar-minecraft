@@ -72,6 +72,7 @@ Se o instalador reclamar que um arquivo veio diferente do esperado, esperar cinc
 - **Luz e céu**: tocha na mão ilumina, noite escura de verdade, chama que tremula, lanterna e placa que balançam, céu noturno com Via Láctea.
 - **Corpo e bichos**: corpo visível em primeira pessoa, câmera que inclina de leve, comida que some a cada mordida, animais com animação mais viva.
 - **Mundo**: neve debaixo das árvores, sentar em degrau e laje.
+- **Shader**: Complementary Reimagined instalado e desligado. A tecla K liga. Pesa na placa de vídeo.
 
 A lista completa, com o motivo de cada mod e o que ficou de fora, está em `docs/AMBIENTACAO.md`.
 
@@ -83,6 +84,8 @@ A lista completa, com o motivo de cada mod e o que ficou de fora, está em `docs
 | E | Pega o item sob a mira |
 | P | Lista de jogadores |
 | F6 | Liga e desliga o corpo em primeira pessoa |
+| K | Liga e desliga o shader. Vem desligado |
+| O | Abre a lista de shaders |
 
 As três primeiras valem numa instância nova. Numa instância que já abriu antes, o jogo mantém as teclas antigas.
 
@@ -98,6 +101,7 @@ Anotar o que agradou, o que incomodou e o que quebrou. Mandar as notas no chat, 
 6. **Chuva e vidro (2 min)**. Com `/weather rain`: a chuva em partículas agrada? Pôr alguns blocos de vidro e olhar as gotas. O som da chuva muda perto de folha e de pedra?
 7. **Noite (2 min)**. Com `/time set midnight`: o escuro agrada ou pesa? A tocha na mão ilumina em volta? O céu com Via Láctea agrada? Pendurar uma lanterna numa cerca e ver se balança.
 8. **Corpo e câmera (1 min)**. Olhar para baixo: o corpo aparece? A inclinação da câmera ao virar incomoda? F6 desliga o corpo.
+9. **Shader (opcional)**. Apertar K: agrada? Quanto cai o FPS? Apertar K de novo desliga.
 
 Os comandos `/weather` e `/time` precisam de mundo criado com comandos ligados.
 

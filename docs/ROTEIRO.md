@@ -9,7 +9,7 @@ As quinze etapas do plano, com a situação de cada uma. O detalhe de cada etapa
 | 2 | Mundo | Não | Gerador de terreno escolhido por régua comum | Gerador escolhido pelo dono, rios afinados e preset validado em dez seeds novas (`docs/REGUA.md`). Falta o dono aprovar dentro do jogo |
 | 3 | Criação de mundo com prévia e pré-geração | Não | Ver o mapa, criar, entrar com horizonte pronto | Montada: prévia do próprio gerador e pré-geração de 1.024 blocos ao entrar. NÃO TESTEI dentro do jogo |
 | 4 | Itens no chão, tecla de coleta e inventário | Não | Item deitado no chão, E para pegar, Tab para a vizinhança | Montada e configurada. Servidor e cliente de teste abrem. NÃO TESTEI as teclas nem a coleta dentro do jogo |
-| 5 | Cara nova | Não (arte sim) | Menu, carregamento e HUD com identidade própria | A fazer |
+| 5 | Cara nova | Não (arte sim) | Menu, carregamento e HUD com identidade própria | A parte de som, luz e ambiente foi adiantada a pedido do dono e está no pack (`docs/AMBIENTACAO.md`). Menu, carregamento e HUD esperam a direção visual do dono |
 | 6 | Introdução, versão sem código | Não | Primeira entrada com portal, texto e queda | A fazer |
 | 7 | Sobrevivência e campo com mods prontos | Não | Fome, sede, frio, ferimento, plantio e forja jogáveis | Adiantada a pedido do dono. Dois lotes dentro: sobrevivência (temperatura, sede, ferimento, começo de jogo) e campo (estações, cozinha, comida que estraga). Carregam em servidor e cliente de teste. NÃO TESTEI dentro do jogo |
 | 8 | Mundo habitado | Não | Estradas, construções de teste, fauna, gente | A fazer |
