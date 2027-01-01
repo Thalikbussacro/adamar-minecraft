@@ -55,12 +55,15 @@ def sonda_mr(slug, pendentes):
     if st != 200:
         return [f"### `mr {slug}`", "", f"- Modrinth respondeu {st}.", ""]
     lic = (p.get("license") or {}).get("id")
-    out = [f"### `mr {slug}`: {p.get('title')}", "",
+    out = [f"### `mr {slug}`: {p.get('title')}" + ("" if p.get("project_type") == "mod" else f" ({p.get('project_type')})"), "",
            f"- {cortar(p.get('description'), 200)}",
            f"- Licença: {lic}. Cliente: {p.get('client_side')}. Servidor: {p.get('server_side')}. "
            f"Downloads: {p.get('downloads')}. Atualizado: {(p.get('updated') or '')[:10]}.",
            f"- Código: {p.get('source_url') or 'não informado'}"]
-    q = urllib.parse.urlencode({"loaders": json.dumps([LOADER]), "game_versions": json.dumps([MC])})
+    filtro = {"game_versions": json.dumps([MC])}
+    if p.get("project_type") == "mod":  # pacote de recursos e shader não têm carregador
+        filtro["loaders"] = json.dumps([LOADER])
+    q = urllib.parse.urlencode(filtro)
     st, vers = api(f"https://api.modrinth.com/v2/project/{p['id']}/version?{q}")
     if st != 200:
         out += [f"- Versões: Modrinth respondeu {st}.", ""]

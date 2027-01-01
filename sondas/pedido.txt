@@ -1,125 +1,103 @@
-# Sonda 2. Ambientação: os pequenos detalhes. Pedido do dono em 01/01/2027.
-# Uma consulta por linha: mr <slug>, busca <termos> [limite=N] [ordem=...] [tipo=...] [lado=cliente], gh <dono/repo>, cf <slug>.
+# Sonda 3. Ambientação: conferência de versão, lado e dependência dos candidatos achados na sonda 2.
 
-## Citados pelo dono
-busca weather glass
-mr weather-glass
-cf weather-glass
-mr streams-reflowing
-cf streams-reflowing
+## Som
+mr pf-neoforge
+mr the-sound-of-walking
+mr tread-lightly-aspctt
+mr cool-rain-reforged
+mr dynamic-surroundings-rebirth-by-uawiegrfv
+mr hear-the-wind
+cf dynamic-surroundings
+cf dynamicfx
+cf atmosfera-neo
+busca music limite=8
+mr medievalmusic
 
-## Descoberta: som
-busca ambient sounds limite=12
-busca ambience limite=10
-busca footsteps limite=8
-busca sound reverb echo limite=8
-busca rain sound limite=8
-busca music medieval limite=6
+## Partículas e bichos de enfeite
+mr fallingleavesforge
+mr falling-leaves-plus
+mr rustling-leaves
+mr cosy-critters
+mr cozybirds
+mr flutterflies
+mr breath-sweat
+mr footsteps-trail
+mr visuality
+mr effectual
+mr make_bubbles_pop
+cf firefly-lights
+cf doodles
+busca critters ambient limite=8
+busca ripples splash bubbles limite=8
+busca drip dripping limite=6
 
-## Descoberta: partículas e detalhes visuais
-busca particles limite=14
-busca immersive limite=14
-busca atmosphere atmospheric limite=10
-busca subtle details limite=8
-busca fireflies limite=8
-busca leaves falling limite=8
-busca footprints limite=6
-busca breath cold limite=6
-busca smoke chimney limite=8
-busca dust motes cave limite=6
+## Chuva, neve e tempo
+mr weatherrefind
+mr squall
+mr puddles-floods
+mr rainy-atmosphere
+mr immersive-weather-renewed
+mr immersive-storms
+cf immersive-storms
+mr rainboows
+mr snow-under-trees
+mr immersive-seasons
+mr serene-seasons-plus
+mr serene-seasons-color-addon
+mr rain-should-extinguish-campfires
+mr crops-love-rain
+mr windy
+busca weathering moss icicles limite=8
 
-## Descoberta: tempo, céu e luz
-busca weather limite=14
-busca rain limite=10
-busca snow limite=10
-busca storm thunder lightning limite=8
-busca fog limite=10
-busca clouds limite=8
-busca sky stars limite=8
-busca moon night limite=8
-busca wind limite=8
-busca darkness limite=8
-busca dynamic lights limite=6
-busca lantern candle torch limite=10
-busca window glass limite=8
-busca seasons limite=10
-busca aurora limite=5
+## Céu e luz
+mr auroras
+mr starlit-sky
+mr better-clouds
+mr atmospherics
+mr fog
+mr more-darkness
+mr lambdynamiclights
+mr immersive-lanterns
+busca lantern limite=8
+busca candle limite=6
+busca shooting stars limite=5
 
-## Descoberta: água e natureza
-busca stream river limite=10
-busca waterfall limite=6
-busca water waves splash wake limite=10
-busca puddles limite=6
-busca grass foliage plants limite=10
-busca trees limite=10
-busca birds limite=8
-busca butterflies insects limite=8
-busca fish limite=8
-busca animals wildlife limite=12
-busca nests eggs limite=5
+## Corpo, câmera e gesto
+mr cameraoverhaul
+mr real-camera
+mr punchy-fpa
+mr munch
+mr bl4cks-sit
+mr autohud
+busca hud hide limite=8
+busca third person limite=6
 
-## Descoberta: corpo, câmera e gesto
-busca animations player limite=12
-busca first person limite=8
-busca camera limite=8
-busca sit limite=6
-busca eating drinking animation limite=6
-busca hands held item limite=6
+## Casa e mundo
+mr continuity-neoforged
+mr connected-glass
+mr moreculling
+mr advanced-chimneys
+mr double-doors
+mr sleep-tight
+mr comforts
+mr atlasbound
+mr map-atlases-forge
+mr pandas-falling-trees
+mr better-trees
+mr leaves-be-gone
+mr enchanted-fishing-line
+mr ambient-environment
+busca sleeping bag hammock limite=6
 
-## Descoberta: casa, fogo e objetos
-busca campfire fire limite=10
-busca decorative medieval limite=12
-busca furniture medieval limite=8
-busca connected textures limite=6
-busca doors limite=8
-busca sleep bed night limite=8
-busca map atlas limite=6
+## Pacotes de recurso e shader
+mr fresh-animations
+mr fresh-animations-extensions
+mr complementary-reimagined
+mr complementary-unbound
 
-## Descoberta: pacotes de recurso e shader
-busca fresh animations tipo=resourcepack limite=6
-busca medieval tipo=resourcepack limite=8 ordem=downloads
-busca complementary tipo=shader limite=6
-busca distant horizons tipo=shader limite=8 ordem=downloads
-
-## Candidatos já conhecidos
-mr subtle-effects
-mr particle-rain
-mr particular-reforged
-mr falling-leaves-forge
-mr wakes-reforged
-mr visuality-reforged
-mr dynamic-surroundings
-mr simple-clouds
-mr stellarview
-mr snow-real-magic
-mr immersive-weathering
-mr supplementaries
-mr amendments
-mr decorative-blocks
-mr fusion-connected-textures
-mr iris
-mr entity-model-features
-mr entitytexturefeatures
-mr entityculling
-mr immediatelyfast
-mr camera-overhaul
-mr shoulder-surfing-reloaded
-mr eating-animation
-mr 3dskinlayers
-mr travelers-titles
-mr sodium-extra
-mr hourglass
-mr betterdays
-mr map-atlases
-mr cool-rain
-mr sounds
-mr immersive-particles
-mr ambientfx
-mr atmosfera-neo
-mr critters-and-companions
-mr butterflies
-mr true-darkness-biomes
-mr torches-burn-out
-mr serene-seasons-extended
-mr txnilib
-mr sodium-options-api
+## Bibliotecas
+mr fzzy-config
+mr kiwi
+mr moonlight
+mr cloth-config
+mr architectury-api
