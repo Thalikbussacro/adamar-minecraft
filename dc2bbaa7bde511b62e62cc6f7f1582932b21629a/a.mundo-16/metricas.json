@@ -1,0 +1,232 @@
+{
+  "titulo": "Pack a, seed 16",
+  "versao_da_analise": 3,
+  "area_blocos": 9437184,
+  "chunks": 36864,
+  "lado_x": 3072,
+  "lado_z": 3072,
+  "centro": [
+    4064,
+    4400
+  ],
+  "min_y": -64,
+  "altura_do_mundo": 576,
+  "nivel_do_mar": 62,
+  "agua_pct": 3.5,
+  "mar_pct": 0.0,
+  "agua_doce_pct": 3.55,
+  "agua_acima_do_mar_pct": 3.55,
+  "rio": {
+    "comprimento": 4068,
+    "reta": 3146,
+    "desnivel": 6,
+    "largura_mediana": 27,
+    "no_bioma_de_rio_pct": 74,
+    "continua_fora_da_area": true,
+    "de": [
+      3618,
+      5934
+    ],
+    "ate": [
+      4311,
+      2865
+    ]
+  },
+  "cursos": [
+    {
+      "comprimento": 4068,
+      "reta": 3146,
+      "desnivel": 6,
+      "largura_mediana": 27,
+      "no_bioma_de_rio_pct": 74,
+      "continua_fora_da_area": true,
+      "de": [
+        3618,
+        5934
+      ],
+      "ate": [
+        4311,
+        2865
+      ]
+    },
+    {
+      "comprimento": 2262,
+      "reta": 1329,
+      "desnivel": 18,
+      "largura_mediana": 19,
+      "no_bioma_de_rio_pct": 67,
+      "continua_fora_da_area": false,
+      "de": [
+        3695,
+        4236
+      ],
+      "ate": [
+        3210,
+        2999
+      ]
+    },
+    {
+      "comprimento": 314,
+      "reta": 292,
+      "desnivel": 0,
+      "largura_mediana": 54,
+      "no_bioma_de_rio_pct": 0,
+      "continua_fora_da_area": false,
+      "de": [
+        2650,
+        4501
+      ],
+      "ate": [
+        2570,
+        4782
+      ]
+    },
+    {
+      "comprimento": 81,
+      "reta": 77,
+      "desnivel": 0,
+      "largura_mediana": 26,
+      "no_bioma_de_rio_pct": 0,
+      "continua_fora_da_area": false,
+      "de": [
+        2796,
+        4664
+      ],
+      "ate": [
+        2872,
+        4677
+      ]
+    }
+  ],
+  "cursos_acima_de_1000": 2,
+  "cursos_acima_de_3000": 1,
+  "bioma_de_rio_pct": 2.85,
+  "maior_bioma_de_rio_blocos": 2993,
+  "terra_plana_pct": 54.0,
+  "maior_area_plana_blocos": 3533,
+  "campo_pct_da_terra": 19.3,
+  "maior_campo_plano_blocos": 913,
+  "campos_acima_de_1500": 0,
+  "linha_de_campo": {
+    "pct": 74,
+    "comprimento": 1500,
+    "de": [
+      4367,
+      3296
+    ],
+    "ate": [
+      3120,
+      4129
+    ]
+  },
+  "travessia": {
+    "quantas": 96,
+    "comprimento": 2000,
+    "ok_pct": 79,
+    "paredoes_mediana_por_1000": 2.0,
+    "com_muito_paredao_pct": 19,
+    "com_agua_larga_pct": 2
+  },
+  "altura_min": 39,
+  "altura_media": 105.9,
+  "altura_max": 225,
+  "altura_p95": 153,
+  "estruturas": {
+    "contagem": {
+      "mina abandonada": 148,
+      "câmaras de desafio": 26,
+      "portal em ruínas": 23,
+      "cidade ancestral": 12,
+      "ruínas de trilha": 8,
+      "vila": 4,
+      "posto de saqueadores": 3,
+      "iglu": 2
+    },
+    "vilas": 4,
+    "casas": 42,
+    "casas_fora_do_chao_pct": 14,
+    "casas_sobre_agua_pct": 0,
+    "desvio_mediano": 1.0,
+    "desvio_p90": 6.8
+  },
+  "metas": {
+    "rio_longo": true,
+    "campo_longo": false,
+    "travessia": true
+  },
+  "biomas": [
+    {
+      "bioma": "minecraft:forest",
+      "pct": 34.6,
+      "cor": "#3c8232"
+    },
+    {
+      "bioma": "minecraft:old_growth_birch_forest",
+      "pct": 10.7,
+      "cor": "#78aa64"
+    },
+    {
+      "bioma": "minecraft:plains",
+      "pct": 9.3,
+      "cor": "#96c85a"
+    },
+    {
+      "bioma": "minecraft:taiga",
+      "pct": 8.2,
+      "cor": "#326450"
+    },
+    {
+      "bioma": "minecraft:birch_forest",
+      "pct": 7.7,
+      "cor": "#6ea05a"
+    },
+    {
+      "bioma": "minecraft:meadow",
+      "pct": 4.5,
+      "cor": "#82c882"
+    },
+    {
+      "bioma": "minecraft:grove",
+      "pct": 4.2,
+      "cor": "#bed2c8"
+    },
+    {
+      "bioma": "minecraft:old_growth_pine_taiga",
+      "pct": 3.6,
+      "cor": "#3c6046"
+    },
+    {
+      "bioma": "minecraft:snowy_plains",
+      "pct": 3.1,
+      "cor": "#f0f6f6"
+    },
+    {
+      "bioma": "minecraft:snowy_taiga",
+      "pct": 3.0,
+      "cor": "#96b4aa"
+    },
+    {
+      "bioma": "minecraft:river",
+      "pct": 2.8,
+      "cor": "#5a96e6"
+    },
+    {
+      "bioma": "minecraft:old_growth_spruce_taiga",
+      "pct": 1.7,
+      "cor": "#365a4c"
+    }
+  ],
+  "blocos_sem_cor": {
+    "minecraft:azalea": 26,
+    "minecraft:flowering_azalea": 15,
+    "minecraft:gold_block": 8,
+    "minecraft:crying_obsidian": 5,
+    "minecraft:carved_pumpkin": 2
+  },
+  "blocos_contados_como_agua": {
+    "minecraft:water": 294480,
+    "minecraft:ice": 29907,
+    "minecraft:seagrass": 5775,
+    "minecraft:tall_seagrass": 4593
+  }
+}
