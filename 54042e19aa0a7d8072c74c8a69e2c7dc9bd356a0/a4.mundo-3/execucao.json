@@ -1,0 +1,22 @@
+{
+  "pack": "a4",
+  "teste": "a4.mundo-3",
+  "seed_n": "3",
+  "seed": "1947305586212098431",
+  "raio": 1536,
+  "centro": [
+    -4080,
+    1088
+  ],
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.269",
+  "pregeracao": "ok",
+  "espera_s": 2096,
+  "regiao_mb": 424,
+  "carga_s": 56.678,
+  "chunks": 37249,
+  "chunks_novos": 37200,
+  "tarefa_s": 2084,
+  "chunks_por_segundo": 17.9,
+  "erros_no_log": 0
+}
