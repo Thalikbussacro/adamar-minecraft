@@ -1,0 +1,35 @@
+name: sonda de mods
+
+# Consulta Modrinth, GitHub e CurseForge sem mexer no pack.
+# Serve para escolher mods antes de abrir uma rodada.
+# Pedido em sondas/pedido.txt. Resultado no ramo ci-relatorios, em <commit>/sonda.md.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "sondas/pedido.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sonda
+  cancel-in-progress: true
+
+env:
+  FONTE_SHA: ${{ github.sha }}
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: consulta as plataformas
+        run: python3 ferramentas/sonda.py sondas/pedido.txt saida/sonda.md
+      - name: publica o relatório
+        if: always()
+        run: ferramentas/publicar-relatorio.sh sonda saida/sonda.md

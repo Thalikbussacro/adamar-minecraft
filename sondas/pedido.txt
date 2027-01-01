@@ -1,0 +1,61 @@
+# Sonda 1. Candidatos das etapas 7 e 8 e da parte de som e luz da etapa 5.
+# Uma consulta por linha: mr <slug>, busca <termos>, gh <dono/repo>, cf <slug>.
+
+## Ofícios, armas e armaduras
+mr overgeared
+mr spartan-weaponry-unofficial
+busca spartan weaponry
+cf spartan-weaponry-unofficial
+mr immersive-armors
+busca medieval armor
+busca grindstone sharpen
+
+## Tocha e fogo
+busca torch burn out
+busca realistic torches
+busca campfire fuel
+
+## Campo e pesca
+gh Vivoxti/AgriCraft-ReReloaded
+mr tide
+mr aquaculture
+busca crops seasons
+
+## Estradas e estruturas
+gh Vendalier/four-winds-roadworks
+busca four winds roadworks
+busca roads villages
+mr yungs-api
+mr yungs-better-dungeons
+mr yungs-better-mineshafts
+mr yungs-better-strongholds
+mr yungs-bridges
+mr repurposed-structures-forge
+mr towns-and-towers
+mr ct-overhaul-village
+mr philips-ruins
+busca medieval structures ruins
+
+## Fauna
+mr naturalist
+busca animals wildlife realistic
+
+## Som, luz e corpo
+mr ambientsounds
+mr sound-physics-remastered
+mr sodium-dynamic-lights
+mr first-person-model
+mr not-enough-animations
+mr presence-footsteps
+busca true darkness
+mr carry-on
+mr rightclickharvest
+mr auto-hud
+
+## Sede e temperatura (problema 17)
+mr thirst-was-taken
+mr cold-sweat
+
+## Cola do pack
+mr kubejs
+mr fancymenu
