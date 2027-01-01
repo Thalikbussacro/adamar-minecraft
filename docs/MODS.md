@@ -9,7 +9,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c2
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
 | Chunksmith | `chunksmith-5.2.2+1.21.1-neoforge.jar` | both | Modrinth `4BeAEBIb`, versão `v2QESIPM` |
-| Cold Sweat | `ColdSweat-2.5-b01a.jar` | both | Modrinth `uXhSmPjd`, versão `cv8pjhgA` |
+| Cold Sweat | `ColdSweat-2.4.5.jar` | both | Modrinth `uXhSmPjd`, versão `LTu4f6QB` |
 | CreativeCore | `CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar` | both | Modrinth `OsZiaDHq`, versão `Z1K0Wxbf` |
 | DayZ Inventory | `dayz-inventory-neoforge-1.21.1-2.1.0+mc1.21.1.jar` | both | Modrinth `8asZxzdc`, versão `Bf2UkyhU` |
 | Distant Horizons | `DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar` | client | Modrinth `uCdwusMi`, versão `tEprc6zx` |
@@ -34,7 +34,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c2
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
 | Chunksmith | `chunksmith-5.2.2+1.21.1-neoforge.jar` | both | Modrinth `4BeAEBIb`, versão `v2QESIPM` |
-| Cold Sweat | `ColdSweat-2.5-b01a.jar` | both | Modrinth `uXhSmPjd`, versão `cv8pjhgA` |
+| Cold Sweat | `ColdSweat-2.4.5.jar` | both | Modrinth `uXhSmPjd`, versão `LTu4f6QB` |
 | CreativeCore | `CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar` | both | Modrinth `OsZiaDHq`, versão `Z1K0Wxbf` |
 | DayZ Inventory | `dayz-inventory-neoforge-1.21.1-2.1.0+mc1.21.1.jar` | both | Modrinth `8asZxzdc`, versão `Bf2UkyhU` |
 | Distant Horizons | `DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar` | client | Modrinth `uCdwusMi`, versão `tEprc6zx` |
@@ -62,7 +62,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia.
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
 | Chunksmith | `chunksmith-5.2.2+1.21.1-neoforge.jar` | both | Modrinth `4BeAEBIb`, versão `v2QESIPM` |
-| Cold Sweat | `ColdSweat-2.5-b01a.jar` | both | Modrinth `uXhSmPjd`, versão `cv8pjhgA` |
+| Cold Sweat | `ColdSweat-2.4.5.jar` | both | Modrinth `uXhSmPjd`, versão `LTu4f6QB` |
 | CreativeCore | `CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar` | both | Modrinth `OsZiaDHq`, versão `Z1K0Wxbf` |
 | DayZ Inventory | `dayz-inventory-neoforge-1.21.1-2.1.0+mc1.21.1.jar` | both | Modrinth `8asZxzdc`, versão `Bf2UkyhU` |
 | Distant Horizons | `DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar` | client | Modrinth `uCdwusMi`, versão `tEprc6zx` |

@@ -13,6 +13,11 @@
     "quando": "2027-01-01",
     "versao": "2.5-b01a"
   },
+  "mr cold-sweat canal=release": {
+    "arquivos": [],
+    "quando": "2027-01-01",
+    "versao": "2.4.5"
+  },
   "mr creativecore": {
     "arquivos": [
       "mods/creativecore.pw.toml"

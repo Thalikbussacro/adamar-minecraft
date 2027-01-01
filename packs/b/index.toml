@@ -27,7 +27,7 @@ metafile = true
 
 [[files]]
 file = "mods/cold-sweat.pw.toml"
-hash = "c2efccd00d392a2415b4d70655977bd5aa75e29a0e0c4d930c7ead298d89f356"
+hash = "9e1ebf962e6178fc60a416fd43d8b8dc5368fecf0127d93c73346fd73d0919a7"
 metafile = true
 
 [[files]]
