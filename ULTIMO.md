@@ -1,8 +1,8 @@
 # Fim da rodada
 
-- commit de origem: 2954b0baee3c2f806ec6f97de3a0037bd10e0f02
+- commit de origem: 645658e95a6af8b3519574b76c6b73231bedf837
 - ramo: main
-- montar: failure
-- testes: skipped
-- execução: https://github.com/Thalikbussacro/adamar-minecraft/actions/runs/53154677470
-- terminou em: 01/01/2027 14:56 UTC
+- montar: success
+- testes: success
+- execução: https://github.com/Thalikbussacro/adamar-minecraft/actions/runs/53155357137
+- terminou em: 01/01/2027 15:04 UTC
