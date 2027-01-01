@@ -2,6 +2,14 @@
 
 Uma entrada por decisão, da mais nova para a mais antiga.
 
+## 01/01/2027. Decisões do dono: biomas, continentes e mundo grande
+
+- **Biomas**: ficam todos os do jogo, cerejeiras incluídas. São biomas que existem na vida real. Corte só para bioma fantasioso, se algum mod trouxer. Decisão do dono às 20h20.
+  - O mecanismo de corte (`ferramentas/biomas.py`) fica guardado, provado na régua 8. O pack k, que só existia para a prova, sai.
+- **Continentes**: o mundo deve ter cerca de sete continentes, de tamanhos diferentes, num arranjo que não pareça artificial. Nada de mapa cheio de ilhas do mesmo tamanho. Depois disso o mundo dá a volta.
+- **Mundo grande**: não gerar agora. A medição do planeta de 8.192 blocos fica suspensa.
+- **Efeito**: a pesquisa de continentes está em `docs/MUNDO_VIVO.md`, seção "Continentes". A rodada 34 gera quatro planetas pequenos, da mesma seed, com arranjos diferentes, só para ver a disposição das massas de terra.
+
 ## 01/01/2027. Clima vivo volta para o pack c
 
 - **Decisão**: o LocalizedWeather sai da base e volta a ser experiência, no pack c. O pack a fica como estava antes da rodada 32.

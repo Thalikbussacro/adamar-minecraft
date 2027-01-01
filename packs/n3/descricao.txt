@@ -1,0 +1,1 @@
+Planeta de teste n3: mundo em toro de 3.072 blocos com 3 por 3 células de continente, 25% puladas, variação de tamanho de fábrica. Só para ver o arranjo das massas de terra.

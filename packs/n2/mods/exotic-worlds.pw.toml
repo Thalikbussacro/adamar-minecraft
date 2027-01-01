@@ -1,0 +1,13 @@
+name = "Exotic Worlds"
+filename = "exotic_worlds-1.7.9+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CdjG7l5z/versions/aq2b1cfk/exotic_worlds-1.7.9%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "7e85818d4e63ebcf033032f7924a9ba078754f10346612eae05094cb881e1fc8cd24a81d6cb969a12194d25191383c0c0e5d7f3cb4b883f5ef14976640e59dea"
+
+[update]
+[update.modrinth]
+mod-id = "CdjG7l5z"
+version = "aq2b1cfk"

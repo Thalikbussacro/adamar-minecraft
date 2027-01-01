@@ -687,6 +687,54 @@ def medir_emenda(nivel, bioma, feito):
             "leste_oeste": {"altura": lo[0], "bioma_troca_pct": lo[1], "vizinhas_altura": mlo[0], "vizinhas_bioma_troca_pct": mlo[1]}}
 
 
+def medir_massas(nao_mar, feito, fechado, passo=4):
+    """Massas de terra: manchas ligadas do que não é mar, contadas numa grade de `passo` blocos.
+    Num mundo que dá a volta e foi medido inteiro, as bordas opostas contam como vizinhas.
+    Massa grande é a que ocupa 1% da área ou mais. Abaixo disso é ilha."""
+    g = (nao_mar & feito)[::passo, ::passo]
+    rot, n = ndimage.label(g, structure=np.ones((3, 3), int))
+    vazio = {"quantas": 0, "areas_pct": [], "ilhas": 0, "terra_pct": 0.0, "maior_sobre_menor": None, "fechado": bool(fechado)}
+    if n == 0:
+        return vazio
+    pai = list(range(n + 1))
+
+    def achar(a):
+        while pai[a] != a:
+            pai[a] = pai[pai[a]]
+            a = pai[a]
+        return a
+
+    def unir(a, b):
+        a, b = achar(a), achar(b)
+        if a != b:
+            pai[max(a, b)] = min(a, b)
+
+    if fechado:
+        for borda_a, borda_b in ((rot[0, :], rot[-1, :]), (rot[:, 0], rot[:, -1])):
+            a, b = borda_a.tolist(), borda_b.tolist()
+            k = len(a)
+            for i in range(k):
+                if not a[i]:
+                    continue
+                for j in (i - 1, i, i + 1):          # vizinho em frente e os dois na diagonal, dando a volta
+                    v = b[j % k]
+                    if v:
+                        unir(a[i], v)
+    areas = np.bincount(rot.ravel(), minlength=n + 1)
+    soma = {}
+    for r in range(1, n + 1):
+        raiz = achar(r)
+        soma[raiz] = soma.get(raiz, 0) + int(areas[r])
+    total = g.size
+    pct = sorted((100.0 * v / total for v in soma.values()), reverse=True)
+    grandes = [round(v, 1) for v in pct if v >= 1.0]
+    return {"quantas": len(grandes), "areas_pct": grandes,
+            "ilhas": sum(1 for v in pct if 0.02 <= v < 1.0),
+            "terra_pct": round(sum(pct), 1),
+            "maior_sobre_menor": round(grandes[0] / grandes[-1], 1) if len(grandes) > 1 else None,
+            "fechado": bool(fechado)}
+
+
 def achar_mar(agua, solo, eh_mar_bioma, mar_y):
     """Mar: água em bioma de oceano, mais a água larga no nível do mar (acima de 96 blocos de largura)."""
     baixa = agua & (solo <= mar_y)
@@ -890,7 +938,7 @@ def escala(figura, k, m):
     d.text((x, y - 20), f"{blocos} blocos. Norte para cima", fill=(255, 255, 255), font=fonte(14))
 
 
-def analisar(m, mar, saida, titulo):
+def analisar(m, mar, saida, titulo, fechado=False):
     saida.mkdir(parents=True, exist_ok=True)
     feito = m.sup > VAZIO
     area = int(feito.sum())
@@ -1028,7 +1076,7 @@ def analisar(m, mar, saida, titulo):
         "travessia": bool(trav.get("quantas") and trav["comprimento"] >= 2000 and trav["ok_pct"] >= 75),
     }
     r = {
-        "titulo": titulo, "versao_da_analise": 4, "area_blocos": area, "chunks": m.chunks,
+        "titulo": titulo, "versao_da_analise": 5, "area_blocos": area, "chunks": m.chunks,
         "lado_x": m.w, "lado_z": m.h, "centro": [m.x0 + m.w // 2, m.z0 + m.h // 2],
         "min_y": m.min_y, "altura_do_mundo": m.altura, "nivel_do_mar": mar,
         "agua_pct": round(100 * agua.sum() / area, 1),
@@ -1058,6 +1106,7 @@ def analisar(m, mar, saida, titulo):
         "calor_norte_a_sul": calor_por_faixa(m, feito, 0),
         "calor_oeste_a_leste": calor_por_faixa(m, feito, 1),
         "emenda": medir_emenda(nivel, m.bioma, feito),
+        "massas_de_terra": medir_massas(~mar_mask, feito, fechado),
         "blocos_sem_cor": dict(sorted(desconhecidos.items(), key=lambda kv: -kv[1])[:15]),
         "blocos_contados_como_agua": dict(sorted(como_agua.items(), key=lambda kv: -kv[1])[:8]),
     }
@@ -1137,6 +1186,8 @@ def main():
     ap.add_argument("--raio", type=int)
     ap.add_argument("--mar", type=int, default=62)
     ap.add_argument("--titulo", default="Mapa")
+    ap.add_argument("--fechado", action="store_true",
+                    help="o mundo dá a volta e a área medida é o mundo inteiro: as bordas opostas contam como vizinhas")
     a = ap.parse_args()
     if a.args[0] == "ler" and len(a.args) == 3:
         m = carregar(pathlib.Path(a.args[1]), a.centro, a.raio)
@@ -1151,7 +1202,7 @@ def main():
         saida = pathlib.Path(a.args[1])
     else:
         raise SystemExit(__doc__)
-    r = analisar(m, a.mar, saida, a.titulo)
+    r = analisar(m, a.mar, saida, a.titulo, a.fechado)
     print(json.dumps({kk: v for kk, v in r.items() if kk in ("titulo", "area_blocos", "chunks", "metas", "rio")},
                      ensure_ascii=False))
 

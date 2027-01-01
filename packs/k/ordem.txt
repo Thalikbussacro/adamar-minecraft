@@ -1,2 +1,0 @@
-# Experiência: o pack a com a lista de corte de biomas (corte-de-biomas.txt). Mesmos mods do pack a.
-@a

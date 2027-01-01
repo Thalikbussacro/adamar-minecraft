@@ -1,6 +1,6 @@
 # Painel do projeto
 
-Atualizado em 01/01/2027 20:06, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
+Atualizado em 01/01/2027 20:25, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
 
 ## Onde estamos
 
@@ -26,25 +26,26 @@ Atualizado em 01/01/2027 20:06, horário de Brasília. Gerado por `ferramentas/p
 | c2d-riachos | Streams Reflowing 2.17.5 | a | Adotado na rodada 28, depois da régua 7. Servidor e cliente de teste abrem |
 | c13-folhas | Rustling Leaves 2.9.4 | base, a, b | OK na rodada 30. Um teste embutido do mod reprova na cena de chuva (problema 29) |
 | c14-mundo-redondo | Exotic Worlds 1.7.9, toro de 3.072 blocos | m (experiência) | Passou: planeta inteiro gerado e medido duas vezes (rodada 31 e régua 8). O chão fecha na emenda. Decisão de forma e tamanho com o dono |
-| c15-clima-vivo | LocalizedWeather 1.4.3 | c (experiência) | Passou na rodada 31. Na rodada 32, dentro do pack a, travou uma vez ao fechar o mundo na chuva. Voltou para o pack c (problema 35) |
+| c15-clima-vivo | LocalizedWeather 1.4.3 | c (experiência) | Um travamento ao fechar o mundo em oito entradas com o mod (problema 35). Fica no pack c até repetir mais testes |
 | c15b-vento | Windy 1.1.1, só no cliente | w (experiência) | Cliente abriu na rodada 32. Entra na base na próxima rodada |
 | c16-vegetacao | Geophilic 3.8 | g (experiência) | Servidor abriu na rodada 32. Medição do mundo em andamento |
-| corte de biomas | Lista em `packs/k/corte-de-biomas.txt`, aplicada por `ferramentas/biomas.py` | k (experiência) | Provado na régua 8. A lista definitiva é do dono |
 | c2c-terreno-reterraforged | Reserva de terreno | a criar | Sem identificador no Modrinth |
 | c3b-turbo | Turbo for Distant Horizons 1.8.0, só no cliente | t (experiência) | Cliente abriu na rodada 32. Falta ver no jogo se ele lê o terreno do pack |
+| corte de biomas | `ferramentas/biomas.py`, provado na régua 8 | guardado | O dono decidiu manter todos os biomas do jogo. Serve para bioma fantasioso de mod |
+| arranjo de continentes | Quatro planetas de teste com parâmetros de continente diferentes | n1 a n4 (experiência) | Em teste na rodada 34 |
 
 Situações possíveis: A fazer, Na rodada N, OK (abriu em servidor e em cliente de teste), FALHA, Aceito em jogo (o dono jogou e aprovou).
 
 ## Última rodada
 
-Rodada 33, em andamento: o clima vivo voltou para o pack c depois de um travamento ao fechar o mundo na rodada 32, e o pack a voltou ao conteúdo de antes. Régua 8 fechada: mundo em toro e corte de biomas provados. Régua 9 em andamento: vegetação refeita. Instalação do pack a inteiro em Windows: passou.
+Rodada 34, em andamento: quatro planetas de teste para achar o arranjo de cerca de sete continentes de tamanhos diferentes que o dono pediu. Rodada 33 fechada: o pack a, de volta ao conteúdo de antes, passou em tudo. Régua 9 em andamento: vegetação refeita.
 
 ## Próximos passos
 
-1. Fechar a rodada 33 (pack a de volta ao conteúdo testado, e o travamento do clima vivo) e a régua 9 (vegetação).
-2. Levar o vento (Windy) para a base, se o dono gostar da ideia, e decidir sobre o horizonte pelo ruído depois de ver no jogo.
-3. Medir um mundo em toro maior (8.192 blocos), para ver clima e rios no tamanho de verdade. Custa cerca de quatro horas de pré-geração.
-4. Pôr de pé o mod de dados do pack, com o tipo de mundo (forma, tamanho e lista de biomas) como primeiro uso.
+1. Ler a rodada 34 e levar ao dono os mapas dos quatro arranjos de continentes.
+2. Ler a régua 9 (vegetação refeita contra o pack a).
+3. Decidir com o dono o tamanho do mundo a partir do arranjo de continentes. Mundo grande só depois disso.
+4. Pôr de pé o mod de dados do pack, com o tipo de mundo (forma, tamanho e continentes) como primeiro uso.
 5. Receber o retorno do dono sobre o pack a dentro do jogo, pelo roteiro de 15 minutos do `docs/JOGAR.md`.
 6. Criaturas, armas, ofícios e estruturas ficam para depois, por pedido do dono.
 
@@ -53,7 +54,7 @@ Rodada 33, em andamento: o clima vivo voltou para o pack c depois de um travamen
 - Abrir o pack a pelo Prism Launcher, seguindo `docs/JOGAR.md`. É o primeiro teste dentro do jogo.
 - Seguir o roteiro de 15 minutos do `docs/JOGAR.md` e mandar as notas.
 - Se quiser ver o clima vivo: abrir o pack c numa segunda instância, num mundo de teste (`docs/JOGAR.md`, seção "Pack c").
-- Decidir forma e tamanho do mundo, biomas a cortar, nuvens e correntes: `docs/MUNDO_VIVO.md`, seção 6.
+- Escolher o arranjo de continentes quando os mapas da rodada 34 chegarem, e com ele o tamanho do mundo: `docs/MUNDO_VIVO.md`, seção "Continentes".
 - Decidir dimensões, estruturas do próprio jogo, aldeões e ruínas: `docs/ADAPTACAO.md`, seção 9.
 - Responder as cinco perguntas do fim do `docs/AMBIENTACAO.md`: riachos, noite escura, shader, música e regras pequenas de mundo.
 

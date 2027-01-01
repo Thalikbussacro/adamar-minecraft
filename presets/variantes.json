@@ -25,19 +25,6 @@
       "world.continent.continentSkipping": 0.0
     }
   },
-  "k": {
-    "descricao": "Experiência da lista de corte de biomas",
-    "nome": "Adamar",
-    "mudancas": {
-      "rivers.mainRivers.bedWidth": 20,
-      "rivers.mainRivers.bankWidth": 56,
-      "rivers.mainRivers.bedDepth": 7,
-      "rivers.branchRivers.bedWidth": 8,
-      "rivers.branchRivers.bankWidth": 24,
-      "rivers.gorgeDepth": 80,
-      "world.continent.continentSkipping": 0.0
-    }
-  },
   "g": {
     "descricao": "Experiência da vegetação refeita (Geophilic)",
     "nome": "Adamar",
@@ -88,6 +75,67 @@
       "rivers.branchRivers.bankWidth": 24,
       "rivers.gorgeDepth": 80,
       "world.continent.continentSkipping": 0.0
+    }
+  },
+  "n1": {
+    "descricao": "Planeta de teste: 3 por 3 células de continente, 25% puladas, tamanhos bem variados",
+    "nome": "Adamar",
+    "mudancas": {
+      "rivers.mainRivers.bedWidth": 20,
+      "rivers.mainRivers.bankWidth": 56,
+      "rivers.mainRivers.bedDepth": 7,
+      "rivers.branchRivers.bedWidth": 8,
+      "rivers.branchRivers.bankWidth": 24,
+      "rivers.gorgeDepth": 80,
+      "world.continent.continentSkipping": 0.25,
+      "world.continent.continentScale": 256,
+      "world.continent.continentSizeVariance": 0.75
+    }
+  },
+  "n2": {
+    "descricao": "Planeta de teste: 4 por 4 células de continente, 55% puladas, tamanhos bem variados",
+    "nome": "Adamar",
+    "mudancas": {
+      "rivers.mainRivers.bedWidth": 20,
+      "rivers.mainRivers.bankWidth": 56,
+      "rivers.mainRivers.bedDepth": 7,
+      "rivers.branchRivers.bedWidth": 8,
+      "rivers.branchRivers.bankWidth": 24,
+      "rivers.gorgeDepth": 80,
+      "world.continent.continentSkipping": 0.55,
+      "world.continent.continentScale": 192,
+      "world.continent.continentSizeVariance": 0.75
+    }
+  },
+  "n3": {
+    "descricao": "Planeta de teste: 3 por 3 células de continente, 25% puladas, variação de tamanho de fábrica",
+    "nome": "Adamar",
+    "mudancas": {
+      "rivers.mainRivers.bedWidth": 20,
+      "rivers.mainRivers.bankWidth": 56,
+      "rivers.mainRivers.bedDepth": 7,
+      "rivers.branchRivers.bedWidth": 8,
+      "rivers.branchRivers.bankWidth": 24,
+      "rivers.gorgeDepth": 80,
+      "world.continent.continentSkipping": 0.25,
+      "world.continent.continentScale": 256,
+      "world.continent.continentSizeVariance": 0.25
+    }
+  },
+  "n4": {
+    "descricao": "Planeta de teste: 4 por 4 células de continente, 55% puladas, variação e deslocamento no máximo",
+    "nome": "Adamar",
+    "mudancas": {
+      "rivers.mainRivers.bedWidth": 20,
+      "rivers.mainRivers.bankWidth": 56,
+      "rivers.mainRivers.bedDepth": 7,
+      "rivers.branchRivers.bedWidth": 8,
+      "rivers.branchRivers.bankWidth": 24,
+      "rivers.gorgeDepth": 80,
+      "world.continent.continentSkipping": 0.55,
+      "world.continent.continentScale": 192,
+      "world.continent.continentSizeVariance": 1.0,
+      "world.continent.continentJitter": 1.0
     }
   }
 }

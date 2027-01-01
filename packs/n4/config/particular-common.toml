@@ -1,0 +1,7 @@
+# Ajustes do pack, para não haver efeito em dobro. O resto das opções o mod completa sozinho, com os valores de fábrica.
+# rainRipples: o Particle Rain já desenha a ondinha onde a chuva bate na água.
+# fallingLeaves: as folhas são do Rustling Leaves (camada c13-folhas).
+[general]
+	[general.enabledEffects]
+		rainRipples = false
+		fallingLeaves = false

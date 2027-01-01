@@ -1,0 +1,13 @@
+name = "Firelight"
+filename = "firelight-neoforge-1.0.4+mc1.21-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/hv3yc7sd/versions/3btOYeJL/firelight-neoforge-1.0.4%2Bmc1.21-1.21.1.jar"
+hash-format = "sha512"
+hash = "9237c599074f1e6fa50a2191dec5295f28c26dec0291f7cf0ffb956824f9a914eb05e618c2e8bfd8d59646df371648c044554a4c53bbae854b3a274cb6a14bb0"
+
+[update]
+[update.modrinth]
+mod-id = "hv3yc7sd"
+version = "3btOYeJL"

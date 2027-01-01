@@ -2,12 +2,21 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 34. 01/01/2027 20:30
+
+- **Retorno do dono** (20h20): todos os biomas do jogo ficam. O mundo deve ter cerca de sete continentes de tamanhos diferentes, sem cara de arquipélago. Mundo grande não é para gerar agora.
+- **Leitura do código**: o número de continentes num mundo que dá a volta sai do lado do mundo dividido por quatro vezes o `continentScale`, com piso de duas células por eixo. O planeta de teste tinha quatro continentes iguais por isso.
+- **Entrou**: quatro planetas de teste (packs n1 a n4), 3.072 blocos de lado, seed 11, com três por três e quatro por quatro células de continente, parte delas pulada e variação de tamanho diferente.
+- **Medição**: conta as massas de terra e o tamanho de cada uma, ligando as bordas opostas quando o mundo dá a volta.
+- **Saiu**: o pack k. A prova do corte de biomas está na régua 8.
+- **Resultado**: aguardando.
+
 ## Rodada 33. 01/01/2027 20:10
 
 - **Clima vivo volta para o pack c.** Na rodada 32 a cena de chuva do pack a travou ao fechar o mundo, com o LocalizedWeather dentro. O pack a volta ao conteúdo de antes.
 - **Testes**: pack a em quatro entradas no mundo (servidor, cliente, chuva, noite). Pack c em três (cliente, chuva, neve), para ver se o travamento se repete.
 - **Régua 9**, pedida num fluxo à parte: pack a contra o pack g (Geophilic) em três seeds. A medição do pack g na rodada 32 foi interrompida por esta rodada.
-- **Resultado**: aguardando.
+- **Resultado**: os oito testes passaram. O pack a, de volta ao conteúdo de antes, passou em servidor, cliente, chuva e noite. O pack c, com o clima vivo, passou em cliente, chuva e neve: o travamento não se repetiu. Até aqui é um travamento em oito entradas no mundo com o mod. A causa segue sem explicação, e o mod segue no pack c.
 
 ## Rodada 32. 01/01/2027 19:10
 

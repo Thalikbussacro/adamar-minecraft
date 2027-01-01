@@ -83,14 +83,33 @@ Contas com a velocidade medida na régua 7 para o pack a com riachos: 17,6 chunk
 | --- | --- | --- | --- | --- | --- |
 | 3.072 | 36.864 | 12 min | 35 min | 0,4 GB | Tamanho da experiência da rodada 31 |
 | 8.192 | 262.144 | 32 min | 4 h | 2,8 GB | Maior tamanho pronto na tela. Cabe uma onda de clima de fábrica |
-| 16.384 | 1.048.576 | 63 min | 16 h 30 | 11 GB | Pede datapack de tipo de mundo. Pede dobrar a escala do clima para manter uma faixa quente e uma fria |
-| 32.768 | 4.194.304 | 2 h 06 | 66 h | 44 GB | O mesmo, com escala de clima quatro vezes maior |
+| 16.384 | 1.048.576 | 63 min | 16 h 30 | 11 GB | Pede datapack de tipo de mundo. Uma faixa quente e uma fria por volta, a confirmar pela medição |
+| 32.768 | 4.194.304 | 2 h 06 | 66 h | 44 GB | O mesmo. É o tamanho em que cabem três células de continente por eixo com o preset de hoje |
 
 Pontos que pesam na escolha:
 
 - **Horizonte e emenda**. Com o Distant Horizons, o alcance de visão precisa ficar abaixo de meia volta. Acima disso o jogador enxerga o próprio lugar repetido no horizonte. Num mundo de 8.192 blocos, meia volta são 4.096 blocos, ou 256 chunks. APOSTA.
 - **Rios**. O autor do Exotic Worlds avisa que mundo pequeno ganha rio menor. Os rios longos do preset Adamar foram afinados num mundo aberto. O tamanho em que eles voltam ao normal não está escrito. A medir.
-- **Continentes**. No preset Adamar a escala de continente é de 3.000 blocos. Num mundo de 8.192 cabem cerca de sete células de continente. Num de 16.384 cabem cerca de trinta. Valor LIDO NO CÓDIGO, conta minha, a conferir no mapa.
+- **Continentes**. A conta que estava aqui partia de células de 3.000 blocos e estava errada: cada célula mede quatro vezes o valor do preset, 12.000 blocos. Ver a seção "Continentes".
+
+### Continentes
+
+O dono viu o mapa do planeta de teste e apontou o defeito: várias ilhas quase iguais, sem cara de continente. Pediu cerca de sete continentes, de tamanhos diferentes. Dá para controlar por parâmetro do preset. LIDO NO CÓDIGO (`AdvancedContinentGenerator` do UltraTerraForged e `RtfLap` do Exotic Worlds).
+
+| Parâmetro do preset | O que faz |
+| --- | --- |
+| `world.continent.continentScale` | O mundo é dividido em células, uma por continente. Cada célula mede quatro vezes este valor. No preset Adamar o valor é 3.000, então cada célula tem 12.000 blocos |
+| `world.continent.continentSkipping` | Fração das células que ficam sem continente e viram oceano. No preset Adamar é 0: toda célula tem terra |
+| `world.continent.continentSizeVariance` | Fração dos continentes que sai menor que o tamanho cheio, cada um com um tamanho sorteado. De fábrica é 0,25: três em cada quatro continentes têm o mesmo tamanho |
+| `world.continent.continentJitter` | Quanto o centro de cada continente foge do centro da célula. De fábrica é 0,7 |
+| `continentNoiseOctaves`, `Gain`, `Lacunarity` | Quanto o contorno do litoral se dobra |
+
+- **Num mundo que dá a volta**, o Exotic Worlds encaixa um número inteiro de células em cada volta: o lado do mundo dividido pelo tamanho da célula, arredondado, com piso de duas. LIDO NO CÓDIGO.
+- **Por que o planeta de teste saiu errado**: com 3.072 blocos de lado e células de 12.000, valeu o piso. Duas células por eixo, quatro continentes, nenhum pulado, quase todos do mesmo tamanho. É a leitura do código e bate com o mapa.
+- **Conta para sete continentes**: três células por eixo dão nove. Pulando perto de um quarto, sobram cerca de sete. Com a variação de tamanho alta, eles saem de tamanhos diferentes. Outra saída é quatro células por eixo, dezesseis, pulando um pouco mais da metade: mais oceano e menos cara de grade.
+- O número exato depende do sorteio de cada seed. O parâmetro dá a média, e a seed é escolhida olhando o mapa. A medição passou a contar as massas de terra e o tamanho de cada uma (`massas_de_terra` em `metricas.json`).
+- **Consequência para o tamanho do mundo**: com três células por eixo, o lado do mundo é doze vezes o `continentScale`. Mantendo o valor de hoje, em que os rios foram afinados, o mundo teria cerca de 36.000 blocos de lado. Num mundo de 16.384, o valor cai para perto de 1.365 e os continentes ficam com menos da metade do tamanho. É troca entre tamanho de continente e tempo de viagem, e a decisão é do dono.
+- **Rodada 34**: quatro planetas de 3.072 blocos, da mesma seed, com três por três e quatro por quatro células, para ver a disposição. Em planeta pequeno o relevo fica grosseiro. O que se olha é quantas massas, de que tamanho e como se espalham.
 
 ### Correntes marítimas
 
@@ -215,8 +234,8 @@ Todas as linhas: LIDO NA PÁGINA. O README do UltraTerraForged diz que mods de b
 ## 6. Decisões do dono
 
 1. **Forma**. Toro (dá a volta nos dois sentidos) ou cilindro (só leste e oeste, com fim de mundo nos polos). Recomendação: toro.
-2. **Tamanho**. 8.192, 16.384 ou 32.768 blocos de lado. Recomendação: 16.384. É uma hora a pé para dar a volta, com espaço para cerca de trinta células de continente, e a pré-geração inteira cabe numa noite. A recomendação depende de a experiência do toro passar.
-3. **Biomas a cortar**. Lista a definir. Sugestão de ponto de partida, para aprovar ou trocar: campo de cogumelos, picos de gelo, bosque de cerejeiras, selva de bambu e ermo erodido.
+2. **Tamanho**. Depende do arranjo de continentes (seção "Continentes"). Com sete continentes do tamanho de hoje o mundo teria perto de 36.000 blocos de lado. Com 16.384, os continentes ficam com menos da metade do tamanho. O dono pediu para não gerar mundo grande agora: a decisão fica para depois de ver os planetas de teste da rodada 34.
+3. **Biomas a cortar**. DECIDIDO em 01/01/2027: ficam todos os do jogo. Corte só para bioma fantasioso de mod.
 4. **Nuvens**. Ficar só com o tempo por zona ou testar também o Simple Clouds no computador do dono. Recomendação: testar, com e sem shader.
 5. **Correntes marítimas**. Só clima de costa ou também empurrar barco. Recomendação: deixar para a etapa de mods próprios.
 

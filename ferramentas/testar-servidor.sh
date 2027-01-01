@@ -254,7 +254,9 @@ if [ "$MUNDO" = 1 ] && [ "$estado" = ok ]; then
   mapa="falhou"
   if [ -s "$SAIDA/mundo.npz" ]; then
     mkdir -p "$SAIDA/anexos"
-    if mapa_py analisar "$SAIDA/mundo.npz" "$SAIDA/anexos" --titulo "Pack $PACK, seed $N" > "$SAIDA/mapa.log" 2>&1; then
+    FECHADO=()
+    [ "${MUNDO_FECHADO:-0}" = 1 ] && FECHADO=(--fechado)
+    if mapa_py analisar "$SAIDA/mundo.npz" "$SAIDA/anexos" --titulo "Pack $PACK, seed $N" "${FECHADO[@]}" > "$SAIDA/mapa.log" 2>&1; then
       mapa="ok"
     fi
     [ -f "$RAIZ/camadas/publicar-resumo" ] && cp "$SAIDA/mundo.npz" "$SAIDA/anexos/mundo.npz"

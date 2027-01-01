@@ -1,0 +1,13 @@
+name = "Chunksmith"
+filename = "chunksmith-5.2.2+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4BeAEBIb/versions/v2QESIPM/chunksmith-5.2.2%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "83fd83a3248683b71952bc12171da687e4c3fb901287184a55c87103be2cf7184e1dd36ec558c4d084a706b7d3851d5cd5264e71c590010c4c530b87fd8f0cd6"
+
+[update]
+[update.modrinth]
+mod-id = "4BeAEBIb"
+version = "v2QESIPM"
