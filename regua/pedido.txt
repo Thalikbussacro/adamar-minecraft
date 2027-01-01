@@ -1,7 +1,7 @@
 # Pedido de régua de mundo. Cada mudança neste arquivo, enviada ao ramo main, roda a régua inteira.
 # packs: quais packs comparar. seeds: números de camadas/seeds*.txt.
 # raio: blocos em volta do ponto de nascimento. A área medida é um quadrado de 2 x raio de lado.
-packs: a
+packs: a a8
 seeds: 11 12 13 14 15 16 17 18 19 20
 raio: 1536
-nota: régua 6, validação do preset do projeto (pack a) com dez seeds novas, que não entraram na afinação
+nota: régua 7, pack a contra o pack a8 (pack a com o Streams Reflowing de fábrica), nas dez seeds da validação

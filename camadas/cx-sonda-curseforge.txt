@@ -1,0 +1,4 @@
+# Camada de conferência, só do pack p. Serve para ver se um arquivo do CurseForge baixa sozinho
+# pelo instalador, antes de o mod entrar no pack de verdade. Autor que fecha a distribuição
+# por terceiros faz o instalador pedir o arquivo à mão.
+cf weather-glass lado=client

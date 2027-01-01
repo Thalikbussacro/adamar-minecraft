@@ -41,8 +41,7 @@ case "$NOME:$FASE" in
     # Olhos do teste: fotografa a tela do jogo em segundo plano, enquanto ele roda.
     mkdir -p "$RAIZ/saida/telas"
     if ! command -v import >/dev/null 2>&1; then
-      sudo apt-get update -qq >/dev/null 2>&1 || true
-      sudo apt-get install -y -qq imagemagick >/dev/null 2>&1 || true
+      { sudo apt-get update -qq; sudo apt-get install -y -qq imagemagick; } > "$RAIZ/saida/apt-imagemagick.log" 2>&1 || true
     fi
     nohup "$RAIZ/ferramentas/ci/fotografar.sh" "$RAIZ/saida/telas" > "$RAIZ/saida/fotografar.log" 2>&1 &
     disown 2>/dev/null || true

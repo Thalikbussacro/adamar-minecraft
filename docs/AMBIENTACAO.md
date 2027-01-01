@@ -48,12 +48,11 @@ Um grupo por rodada. A coluna Lado diz onde o mod precisa estar: C só no client
 
 | Mod | O que faz | Licença | Versão | Lado |
 | --- | --- | --- | --- | --- |
-| Weather Glass | Chuva, neve e geada no vidro (citado pelo dono) | MIT | 0.6.3 ou 0.4.0 | C |
-| Particle Rain | Chuva e neve em partículas, no lugar da cortina do jogo original | MIT | 4.0.5 | C |
-| Particular Reforged | Efeitos visuais feitos à mão para o ambiente. Integra com o Cold Sweat | LGPL-3.0 | 1.6.3 | C |
-| Subtle Effects | Muitos detalhes pequenos em partículas e alguns sons | Todos os direitos reservados | 1.15.3 | C |
+| Weather Glass | Chuva, neve e geada no vidro (citado pelo dono) | MIT | 0.4.0 do Modrinth. A 0.6.3 do CurseForge está em conferência | C |
+| Particle Rain | Chuva e neve em partículas, inclinadas pelo vento, mais densas na tempestade. Tempestade de areia em bioma seco. Neblina depois da chuva. Ondinha onde a chuva bate na água | MIT | 4.0.5 | C |
+| Particular Reforged | Respingo e cascata na água, vagalumes ao anoitecer, pólen, folha caindo de cada árvore, neve que cai das folhas, bafo no frio, poeira ao correr, arbusto seco rolando no deserto, brasa de fogueira e fornalha, poeira de caverna, arco-íris depois da chuva | LGPL-3.0 | 1.6.3 | C |
 | Wakes Reforged | Esteira e respingo de quem anda ou navega na água | GPL-3.0 | 1.4.2 | CS |
-| Cosy Critters & Creepy Crawlies | Bichos de enfeite: pássaros, insetos. Só visual | MIT | 0.3.3 | C |
+| Cosy Critters & Creepy Crawlies | Bandos de pássaros que pousam e levantam voo quando alguém chega, mariposas em volta de luz ao ar livre, aranhinhas saindo de teia. Só visual | MIT | 0.3.3 | C |
 | Footsteps Trail | Pegadas que somem, marcadas em areia, neve e lama | Todos os direitos reservados | 1.5.6 | C |
 
 ### Luz, céu e noite (camada `c9-luz`)
@@ -88,7 +87,8 @@ Um grupo por rodada. A coluna Lado diz onde o mod precisa estar: C só no client
 
 | Candidato | Por que interessa | O que falta |
 | --- | --- | --- |
-| Shader: Iris com Complementary Reimagined | É o que mais muda a cara do jogo: sombra, reflexo na água, luz volumétrica. O Complementary declara suporte ao Distant Horizons | Conferir se o Iris 1.8.14 aceita o Sodium do pack. Entraria desligado, com uma tecla para ligar. Pesa na placa de vídeo |
+| Subtle Effects | Faíscas em tocha, vela e fogueira, ronco de quem dorme, coração batendo com pouca vida, estômago roncando com fome, rastro de lesma, fumaça redesenhada | Os termos do autor proíbem que ferramenta de IA leia o projeto (repositório, arquivo do mod, código). Este pack é montado por agente de IA, então o mod fica de fora até o dono decidir. Se entrar, entra como está, e o ajuste fica por conta do dono, dentro do jogo. Exige Fzzy Config e Kotlin for Forge |
+| Weather Glass | Chuva, neve e geada no vidro (citado pelo dono) | MIT | 0.4.0 do Modrinth. A 0.6.3 do CurseForge está em conferência | C | É o que mais muda a cara do jogo: sombra, reflexo na água, luz volumétrica. O Complementary declara suporte ao Distant Horizons | Conferir se o Iris 1.8.14 aceita o Sodium do pack. Entraria desligado, com uma tecla para ligar. Pesa na placa de vídeo |
 | Fog e ATMOSPHERICS | Névoa de manhã, de chuva e de caverna. Céu e névoa por bioma | Névoa por cima do horizonte do Distant Horizons costuma dar emenda visível. Só com o dono olhando |
 | Better Clouds | Nuvens mais bonitas, no estilo do jogo | Mesma dúvida com o Distant Horizons |
 | Snow! Real Magic e Immersive Seasons | Neve que acumula, cobre blocos e toma o mundo no inverno do Serene Seasons | Mudam o inverno inteiro. Decisão de jogo |
@@ -128,7 +128,7 @@ Um grupo por rodada. A coluna Lado diz onde o mod precisa estar: C só no client
 
 ## Sobreposições a ajustar depois da primeira entrada
 
-- **Particular e Subtle Effects**: os dois mexem com partícula de ambiente. Ler a configuração de fábrica dos dois, que o teste de cliente guarda no relatório, e desligar num deles o que estiver em dobro.
+- **Particular e Particle Rain**: os dois desenham ondinha onde a chuva bate na água. Desligar num deles.
 - **Particle Rain e Weather Glass**: o Weather Glass já tira do vidro as gotas do Particle Rain.
 - **Sodium Dynamic Lights e True Darkness Biomes**: com a noite escura, a luz na mão passa a fazer diferença. Conferir o nível de escuro de fábrica e deixar um mínimo de claridade na lua nova.
 - **Shader ligado** muda a conta: o shader desenha o próprio céu, a própria luz e as próprias nuvens, e parte destes mods deixa de aparecer.

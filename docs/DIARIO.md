@@ -2,6 +2,14 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 22. 01/01/2027 16:22
+
+- **Entrou**: camada `c8-ar` no pack base (Weather Glass 0.4.0, Particle Rain, Particular Reforged, Wakes Reforged, Cosy Critters, Footsteps Trail).
+- **Pack de conferência, p**: só para ver se o Weather Glass 0.6.3 do CurseForge baixa sozinho pelo instalador. No Modrinth o mod parou na 0.4.0.
+- **Régua 7 pedida**: pack a contra pack a8, nas seeds 11 a 20.
+- **Saiu da rodada comum**: os testes do pack a8, que levam mais de seis minutos cada. O pack a8 segue montado, para a régua.
+- **Resultado**: aguardando.
+
 ## Rodada 21. 01/01/2027 16:20
 
 - **Pedido do dono**: deixar armas e ofícios para depois e pesquisar a fundo mods de ambientação, os pequenos detalhes que somam. Dois citados por ele: Weather Glass e Streams Reflowing.
@@ -10,7 +18,13 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
 - **Pack novo, a8**: o pack a com o Streams Reflowing (camada `c2d-riachos`), para medir pela régua o que o mod faz sobre o terreno do UltraTerraForged antes de decidir.
 - **Olhos do teste**: o teste de cliente passa a fotografar a tela do jogo a cada 4 segundos e a guardar as fotos no relatório, em `telas/`. Também guarda a pasta `config` que os mods gravam, para ajustar sem adivinhar.
 - **Teste de instalação em Windows** (fluxo `instalação em Windows`): roda num Windows limpo o mesmo comando do `docs/JOGAR.md`.
-- **Resultado**: aguardando.
+- **Resultado**: passou na segunda tentativa.
+  - Primeira tentativa: o cliente de teste nem abriu. A instalação do ImageMagick, posta em segundo plano para as fotos, disputou a trava do `apt` com o passo que abre o jogo. Correção: instalar antes, no preparo.
+  - Segunda tentativa: servidor dos packs a e base e cliente do pack a abriram com os quatro mods de som. O pack a está com 22 mods no servidor e 25 arquivos no cliente de teste.
+  - **Pack a8 (Streams Reflowing 2.17.5)**: o servidor abriu sem erro novo, mas a criação do mundo levou 339 segundos, contra 58 do pack a. O mod planeja os riachos da área inicial antes de liberar o mundo.
+  - **Instalação em Windows**: passou. 20 mods, 49 MB, 17 segundos na primeira vez e 2 segundos na abertura seguinte. Preset de terreno e teclas de fábrica chegaram.
+  - **Fotos de tela**: não saiu nenhuma. Diagnóstico acrescentado na rodada 22.
+  - A configuração de fábrica de todos os mods do servidor ficou guardada no relatório, em `config/`.
 
 ## Rodada 20. 01/01/2027 14:42
 

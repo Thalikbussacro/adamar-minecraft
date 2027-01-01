@@ -32,6 +32,15 @@ cp -r "$RAIZ/run/crash-reports" "$SAIDA/cliente-crash-reports" 2>/dev/null || tr
 # Fotos de tela tiradas durante o teste e configuração gravada pelos mods.
 pkill -f ferramentas/ci/fotografar.sh 2>/dev/null || true
 TELAS="$(python3 "$RAIZ/ferramentas/ci/escolher-telas.py" "$SAIDA/telas" "$SAIDA/anexos/telas" 10 2>/dev/null || echo "sem fotos")"
+mkdir -p "$SAIDA/anexos"
+# Diagnóstico das fotos: o que o fotógrafo viu, para o caso de não sair foto nenhuma.
+{
+  echo "== diário"; cat "$SAIDA/telas/diario.txt" 2>/dev/null
+  echo "== erros do import (fim)"; tail -8 "$SAIDA/telas/erros.txt" 2>/dev/null
+  echo "== saída do fotógrafo"; tail -5 "$SAIDA/fotografar.log" 2>/dev/null
+  echo "== instalação do ImageMagick (fim)"; tail -6 "$SAIDA/apt-imagemagick.log" 2>/dev/null
+  echo "== arquivos na pasta de fotos"; ls -la "$SAIDA/telas" 2>/dev/null | head -12
+} > "$SAIDA/anexos/telas-diagnostico.txt" 2>&1
 rm -rf "$SAIDA/telas"
 "$RAIZ/ferramentas/ci/guardar-config.sh" "$RAIZ/run/config" "$SAIDA/anexos/config"
 cp "$RAIZ/run/options.txt" "$SAIDA/anexos/options.txt" 2>/dev/null || true

@@ -5,5 +5,3 @@
 a servidor
 a cliente
 base servidor
-a8 servidor
-a8 cliente
