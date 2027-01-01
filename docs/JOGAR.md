@@ -61,6 +61,7 @@ Se o instalador reclamar que um arquivo veio diferente do esperado, esperar cinc
   2. O Chunksmith pré-gera 768 blocos em volta do ponto de nascimento e só então solta o jogador.
   
   NÃO TESTEI o tempo num computador de jogo. Anotar quanto levou (problemas 6 e 20).
+- Ao andar para longe do ponto de nascimento, o terreno novo pode demorar a aparecer. O Streams Reflowing planeja os riachos de cada região nova antes de os chunks saírem. O autor do mod recomenda pré-gerar a área de jogo. Se incomodar, avisar: dá para aumentar a pré-geração ou baixar a precisão do mod.
 - O First Aid New mostra um aviso de tela cheia na primeira entrada, explicando a regra de nocaute. Fecha com o botão de confirmar.
 - O Weather Glass escreve uma nota no chat na primeira entrada, sobre o Particle Rain. É só informação.
 

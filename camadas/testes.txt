@@ -3,10 +3,11 @@
 # cliente-<cena>: o mesmo, com uma cena preparada para as fotos de tela (ferramentas/ci/cenas/).
 # mundo-N: sobe o servidor com a seed N de camadas/seeds*.txt, pré-gera a área de camadas/mundo.env e mede o mundo.
 # A comparação completa de geradores não fica aqui: é a régua, pedida em regua/pedido.txt.
-# Com o Streams Reflowing, cada teste do pack a leva de 6 a 8 minutos. Cenas disponíveis: noite, chuva, neve, bichos, corpo.
+# Com o Streams Reflowing, cada teste do pack a leva de 6 a 10 minutos. Cenas disponíveis: noite, chuva, neve, bichos, corpo, folhas.
 a servidor
 a cliente
 a cliente-noite
 a cliente-chuva
 base servidor
 base cliente
+base cliente-folhas

@@ -2,11 +2,20 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 30. 01/01/2027 17:44
+
+- **Entrou**: camada `c13-folhas` no pack base (Rustling Leaves): folhas com física, que caem de cada árvore, juntam no chão, boiam na água e voam com a rajada. As folhas do Particular foram desligadas, para não cair folha em dobro.
+- **Fluxo**: mudança em `comum/` e em `presets/` passa a abrir rodada. Antes só abria junto com outra mudança.
+- **Cena nova**: `folhas`, com quatro árvores num tablado. Roda no pack base, que entra no mundo mais rápido.
+- **Resultado**: aguardando.
+
 ## Rodada 29. 01/01/2027 17:32
 
 - **Relatório do servidor**: passa a mostrar o contexto da primeira exceção do log.
 - **Teste de instalação em Windows** pedido de novo, agora com o pack a completo.
-- **Resultado**: aguardando.
+- **Resultado**: passou. Os seis testes abriram. O servidor do pack a levou 534 segundos para abrir o mundo desta vez: o tempo varia bastante de uma execução para outra (de 223 a 534 segundos até agora).
+  - A exceção vista na rodada 28 não apareceu de novo. Era do fim da execução, quando o teste desliga o servidor logo depois da carga.
+  - O teste de instalação em Windows ficou na fila dos executores e ainda não tinha saído quando a rodada fechou.
 
 ## Rodada 28. 01/01/2027 17:20
 

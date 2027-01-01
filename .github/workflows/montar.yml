@@ -12,6 +12,8 @@ on:
     branches: [main, "variante-*"]
     paths:
       - "camadas/**"
+      - "comum/**"
+      - "presets/**"
       - "packs/**"
       - "ferramentas/**"
       - ".github/workflows/**"
