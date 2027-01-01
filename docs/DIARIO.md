@@ -2,13 +2,22 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 26. 01/01/2027 17:00
+
+- **Correção**: linha `version:3955` nas opções de fábrica, para as teclas e o pacote de animação valerem.
+- **Entrou**: camada `c12-shader` no pack base (Iris e o shader Complementary Reimagined), com o shader desligado de fábrica. A tecla K liga.
+- **Resultado**: aguardando.
+
 ## Rodada 25. 01/01/2027 16:56
 
 - **Entrou**: camada `c11-mundo-vivo` no pack base (Snow Under Trees, Sit).
 - **Ligado**: o pacote Fresh Animations passa a vir ligado numa instância nova, pelas opções de fábrica.
 - **Ajuste**: ondinha de chuva na água fica só com o Particle Rain. No Particular ela foi desligada.
 - **Cenas**: duas novas (`neve`, `bichos`) e as três antigas melhoradas.
-- **Resultado**: aguardando.
+- **Resultado**: passou, e achou um defeito sério.
+  - Servidor dos packs a e base e os seis clientes de teste abriram. O pack a está com 29 mods no servidor e 48 arquivos no cliente de teste.
+  - **Defeito nas opções de fábrica**: o teste passou a copiar o `config/yosbr/options.txt` para o `options.txt`, como o YOSBR faz numa instância nova. O jogo respondeu "Failed to load options". Sem a linha `version:` no começo, o jogo trata o arquivo como de versão antiga, tenta converter as teclas de número para nome, não consegue e ignora o arquivo inteiro. **As teclas Tab, E e P nunca valeram**, e o pacote de animação não ligaria. Correção na rodada 26: linha `version:3955` no começo do arquivo.
+  - As cenas de chuva e de neve mostram a parede com janela, as gotas e a geada do Weather Glass e a lanterna acesa. A cena dos bichos mostra os animais no pasto.
 
 ## Rodada 24. 01/01/2027 16:42
 

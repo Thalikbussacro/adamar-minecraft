@@ -1,0 +1,6 @@
+# Camada 12: shader, instalado e desligado. Ambientação pedida pelo dono em 01/01/2027.
+# O jogo abre sem shader. A tecla K liga e desliga. A tecla O abre a lista de shaders.
+# O Complementary declara suporte ao Distant Horizons. Pesa na placa de vídeo: é escolha do dono.
+
+mr iris
+mr complementary-reimagined

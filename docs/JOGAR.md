@@ -1,8 +1,11 @@
-# Como abrir um pack no computador
+# Como abrir o pack no computador
 
-Passo a passo para o dono olhar um pack dentro do jogo. Serve para o que o teste automático não vê: aparência, horizonte, FPS, menus.
+Passo a passo para o dono olhar o pack dentro do jogo. Serve para o que o teste automático não vê: aparência de perto, horizonte, FPS, som, teclas.
 
-**Situação deste roteiro: NÃO TESTEI no Windows.** O teste automático instala o pack com o mesmo instalador (packwiz-installer), mas a partir de uma pasta local e no Linux. Os passos abaixo são o caminho normal do Prism Launcher com packwiz. O que sair diferente deve ser anotado em `docs/PROBLEMAS.md`.
+**Situação deste roteiro**
+
+- O passo do instalador (baixar os mods pelo endereço do pack) foi testado num Windows limpo pelo teste automático, em 01/01/2027: passou, e a abertura seguinte não baixa nada de novo.
+- Os cliques dentro do Prism Launcher seguem como **NÃO TESTEI**. São o caminho normal do Prism com packwiz. O que sair diferente deve ser anotado em `docs/PROBLEMAS.md`.
 
 ## O que é preciso
 
@@ -12,17 +15,16 @@ Passo a passo para o dono olhar um pack dentro do jogo. Serve para o que o teste
 
 ## Qual pack abrir
 
-**O pack a é o pack do projeto.** Os outros dois ficam para comparação: o base é o jogo com o terreno original, e o b é o terreno de reserva (Tectonic com Dynamic Waters).
+**O pack a é o pack do projeto.** Os outros ficam para comparação.
 
-## Os três packs
-
-| Pack | Terreno | Endereço do pack |
+| Pack | O que é | Endereço do pack |
 | --- | --- | --- |
-| base | Jogo original, como controle | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/base/pack.toml` |
-| a | UltraTerraForged | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/a/pack.toml` |
-| b | Tectonic com Dynamic Waters | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/b/pack.toml` |
+| a | O pack do projeto: terreno do UltraTerraForged com o preset "Adamar", sobrevivência, campo e ambientação | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/a/pack.toml` |
+| a8 | O pack a com os riachos do Streams Reflowing. Em teste | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/a8/pack.toml` |
+| base | Mesmos mods, com o terreno do jogo original. Controle | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/base/pack.toml` |
+| b | Terreno de reserva (Tectonic com Dynamic Waters) | `https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/b/pack.toml` |
 
-Cada pack vira uma instância separada no Prism. Dá para ter os três ao mesmo tempo.
+Cada pack vira uma instância separada no Prism.
 
 ## Criar a instância
 
@@ -37,40 +39,70 @@ Cada pack vira uma instância separada no Prism. Dá para ter os três ao mesmo 
 1. Baixar o arquivo `packwiz-installer-bootstrap.jar` em <https://github.com/packwiz/packwiz-installer-bootstrap/releases>.
 2. No Prism, clicar na instância com o botão direito e escolher "Pasta". Entrar na pasta `minecraft` (em algumas versões aparece como `.minecraft`). Copiar o arquivo `.jar` para dentro dela.
 3. Clicar na instância com o botão direito e escolher "Editar". Abrir "Configurações" e a aba "Comandos personalizados".
-4. Marcar "Comandos personalizados". No campo "Comando de pré-lançamento", colar a linha abaixo, trocando o endereço pelo do pack desejado:
+4. Marcar "Comandos personalizados". No campo "Comando de pré-lançamento", colar a linha abaixo:
 
    ```
    "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/a/pack.toml
    ```
 
-5. Na mesma tela de configurações, aba "Java", marcar "Memória" e pôr o máximo em 8192 MB.
+5. Na mesma tela de configurações, aba "Java":
+   - marcar "Memória" e pôr o máximo em 8192 MB;
+   - marcar "Argumentos do Java" e colar `-XX:+UseZGC -XX:+ZGenerational`. É a recomendação do Distant Horizons para o jogo não engasgar. Sem isso ele avisa no chat a cada entrada.
 6. Fechar e iniciar a instância. Uma janela pequena baixa os mods. Depois o jogo abre.
 
 A cada vez que a instância abre, o instalador confere o pack e baixa o que mudou. Não é preciso baixar mod nenhum à mão.
 
+Se o instalador reclamar que um arquivo veio diferente do esperado, esperar cinco minutos e abrir de novo. O endereço público leva alguns minutos para acompanhar uma mudança recém-enviada ao repositório.
+
 ## Primeira entrada num mundo
 
+- Na tela "Criar Mundo", o tipo de mundo deve vir como UltraTerraForged, com o preset "Adamar", e com uma aba de terreno que mostra o mapa do mundo antes de criar. Isso foi lido no código do mod e configurado no pack. NÃO TESTEI na tela.
 - O pack pré-gera o terreno em volta do ponto de nascimento ao entrar num mundo novo (Chunksmith). Com o raio atual, de 1.024 blocos, a estimativa é de poucos minutos num processador de oito núcleos. O jogo só solta o jogador quando a pré-geração acaba. O número é um ponto de partida e ainda vai ser ajustado (problema 6).
-- Para repetir um mundo da régua, usar a mesma seed. As seeds estão em `camadas/seeds.txt`. Copiar o número sem as aspas para o campo de seed.
-- As coordenadas que aparecem nos relatórios da régua (começo e fim do maior rio, melhor reta de campo) servem para ir até o lugar com `/tp`.
+- O First Aid New mostra um aviso de tela cheia na primeira entrada, explicando a regra de nocaute. Fecha com o botão de confirmar.
+- O Weather Glass escreve uma nota no chat na primeira entrada, sobre o Particle Rain. É só informação.
 
-## O que já vem configurado no pack a
+## O que vem no pack a
 
-- Terreno: UltraTerraForged com o preset "Adamar". A tela de criar mundo tem uma aba de terreno com o mapa do mundo antes de criar.
-- Teclas: inventário em Tab, coleta do item sob a mira em E, lista de jogadores em P. Valem numa instância nova. Numa instância que já abriu antes, o jogo mantém as teclas antigas.
-- Andar por cima de um item não coleta. O item fica deitado no chão.
-- Sobrevivência: temperatura do corpo, sede, vida por parte do corpo e começo de jogo com pedra lascada.
-- Campo e comida: estações do ano, cozinha e colheita do Farmer's Delight, comida que estraga.
-- O First Aid New mostra um aviso de tela cheia na primeira entrada num mundo, explicando a regra de nocaute. Fecha com o botão de confirmar.
+- **Terreno**: UltraTerraForged com o preset "Adamar": rio principal largo, afluentes e campo longo.
+- **Itens e inventário**: item fica deitado no chão e só sai com tecla. Inventário em grade, com tamanho de item.
+- **Sobrevivência**: temperatura do corpo, sede, vida por parte do corpo, começo de jogo com pedra lascada.
+- **Campo e comida**: estações do ano, cozinha e colheita, comida que estraga.
+- **Som**: som de fundo por bioma e hora, eco em caverna, passos por tipo de chão, chuva com som conforme o bloco.
+- **Ar**: chuva e neve em partículas com vento, gota e geada no vidro, respingo e cascata na água, vagalumes, folha caindo, bafo no frio, poeira de caverna, brasa de fogueira, arco-íris depois da chuva, pássaros e mariposas de enfeite, pegadas, esteira de quem nada.
+- **Luz e céu**: tocha na mão ilumina, noite escura de verdade, chama que tremula, lanterna e placa que balançam, céu noturno com Via Láctea.
+- **Corpo e bichos**: corpo visível em primeira pessoa, câmera que inclina de leve, comida que some a cada mordida, animais com animação mais viva.
+- **Mundo**: neve debaixo das árvores, sentar em degrau e laje.
 
-## O que olhar e anotar
+A lista completa, com o motivo de cada mod e o que ficou de fora, está em `docs/AMBIENTACAO.md`.
 
-- O mundo parece real? Rio, campo, serra, costa.
-- O horizonte distante aparece sem degrau na emenda com o terreno perto?
-- FPS parado e voando. Travadas.
-- No pack a: a prévia da tela "Criar Mundo" bate com o mundo?
-- No pack a: os rios agradam de perto? Tem riacho, rio médio e rio largo?
-- As três teclas funcionam? O item fica no chão e sai com E? O que acontece com item que não cabe no inventário?
-- A barra de sede aparece no painel do inventário?
-- No pack b: os rios aparecem na prévia do World Preview?
-- Qualquer erro, tela preta ou fechamento. O arquivo `logs/latest.log` da instância ajuda a achar a causa.
+## Teclas
+
+| Tecla | O que faz |
+| --- | --- |
+| Tab | Abre o inventário |
+| E | Pega o item sob a mira |
+| P | Lista de jogadores |
+| F6 | Liga e desliga o corpo em primeira pessoa |
+
+As três primeiras valem numa instância nova. Numa instância que já abriu antes, o jogo mantém as teclas antigas.
+
+## Roteiro de teste de 15 minutos
+
+Anotar o que agradou, o que incomodou e o que quebrou. Mandar as notas no chat, do jeito que saírem.
+
+1. **Criar o mundo (2 min)**. A prévia do terreno aparece na tela "Criar Mundo"? Quanto tempo leva a pré-geração até o jogo soltar o jogador?
+2. **Olhar em volta (2 min)**. O horizonte distante aparece sem degrau na emenda com o terreno perto? FPS parado e andando.
+3. **Ir até um rio (3 min)**. O rio grande agrada de perto? Tem riacho, rio médio e rio largo? Há paredão demais na margem? Para achar o rio, usar a aba de terreno da criação de mundo ou subir num morro.
+4. **Teclas e itens (2 min)**. Quebrar um bloco: o item fica deitado no chão? Sai com E? Tab abre o inventário em grade? O que acontece com item que não cabe?
+5. **Sobrevivência (1 min)**. A barra de sede aparece acima da fome? O medidor de temperatura aparece?
+6. **Chuva e vidro (2 min)**. Com `/weather rain`: a chuva em partículas agrada? Pôr alguns blocos de vidro e olhar as gotas. O som da chuva muda perto de folha e de pedra?
+7. **Noite (2 min)**. Com `/time set midnight`: o escuro agrada ou pesa? A tocha na mão ilumina em volta? O céu com Via Láctea agrada? Pendurar uma lanterna numa cerca e ver se balança.
+8. **Corpo e câmera (1 min)**. Olhar para baixo: o corpo aparece? A inclinação da câmera ao virar incomoda? F6 desliga o corpo.
+
+Os comandos `/weather` e `/time` precisam de mundo criado com comandos ligados.
+
+## Se algo der errado
+
+- Tela preta, fechamento ou erro: o arquivo `logs/latest.log` da instância ajuda a achar a causa. Mandar o arquivo ou as últimas 50 linhas.
+- Um mod incomoda: dizer qual. A camada dele sai do pack e some do jogo na abertura seguinte.
+- Para repetir um mundo da régua, usar a mesma seed. As seeds estão em `camadas/seeds.txt` e `camadas/seeds-validacao.txt`. Copiar o número sem as aspas para o campo de seed.
