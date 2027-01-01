@@ -2,6 +2,12 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 20. 01/01/2027 14:42
+
+- **Ramo**: `main`.
+- **Entrou**: camada `c6-campo` no pack base, que os packs a e b herdam. GlitchCore e Serene Seasons (estações do ano), Farmer's Delight (cozinha e colheita) e Spoiled (comida que estraga).
+- **Resultado**: aguardando.
+
 ## Rodada 19. 01/01/2027 14:36
 
 - **Ramo**: `main`. Roda junto com a régua 6.

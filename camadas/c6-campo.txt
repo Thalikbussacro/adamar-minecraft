@@ -1,0 +1,9 @@
+# Camada C6: campo e comida. Segundo lote da etapa 7 do plano.
+# Estações do ano, cozinha e colheita, e comida que estraga.
+mr glitchcore
+mr serene-seasons
+mr farmers-delight
+mr spoiled
+# Buscas: só listam candidatos no relatório. Plantio com genética e pesca ainda sem identificador conferido.
+busca agricraft
+busca fishing
