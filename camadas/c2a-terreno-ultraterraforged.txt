@@ -2,5 +2,5 @@
 # O projeto ainda não está publicado no Modrinth (falha da rodada 4). Vem da release do GitHub, pela tag.
 # Formato: gh <dono/repo> tag=<tag> padrao=<expressão que escolhe o arquivo> nome=<nome no pack>
 gh Pandaismyname1/ultraterraforged tag=1.0.5+1.21.1 padrao=neoforge nome=ultraterraforged
-# Instrumento de medida (busca de seed, análise de região), igual nas variantes.
-mr world-preview-fork
+# O World Preview saiu desta camada na rodada 14: o gerador já traz a prévia dele, e os dois juntos
+# davam uma exceção do NeoForge no cliente (problema 9).

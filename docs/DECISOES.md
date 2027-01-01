@@ -2,6 +2,12 @@
 
 Uma entrada por decisão, da mais nova para a mais antiga.
 
+## 01/01/2027. World Preview sai dos packs com UltraTerraForged
+
+- **Decisão**: tirar o World Preview (Unofficial Port) dos packs a, a2, a3 e a4. Ele fica no pack b.
+- **Motivo**: o UltraTerraForged já traz a prévia do mundo na tela de criar mundo. Com os dois juntos, o cliente registrava uma exceção do NeoForge a cada recarga de dados da prévia (problema 9). O World Preview tinha entrado como instrumento de medida, e a régua automática tomou esse lugar.
+- **Como**: apagar `mods/world-preview-fork.pw.toml` de cada pack, tirar a linha da camada `c2a` e do registro de linhas aplicadas.
+
 ## 01/01/2027. Configuração da etapa 4: coleta, inventário e teclas
 
 - **Decisão**: entregar pela pasta `comum/` a coleta manual do ItemPhysic, o tamanho de item do DayZ Inventory e três teclas pelo YOSBR: inventário em Tab, coleta em E, lista de jogadores em P.

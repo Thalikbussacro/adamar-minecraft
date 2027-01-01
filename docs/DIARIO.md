@@ -2,6 +2,12 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 14. 01/01/2027 12:34
+
+- **Ramo**: `main`. Roda junto com a régua 4.
+- **Saiu**: World Preview dos packs a, a2, a3 e a4. O UltraTerraForged já tem prévia própria, e os dois juntos davam erro no cliente.
+- **Resultado**: aguardando.
+
 ## Rodada 13. 01/01/2027 12:29
 
 - **Ramo**: `main`. Roda junto com a régua 4.
@@ -9,7 +15,7 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
   - ItemPhysic com coleta manual: andar por cima não coleta, a tecla de coleta pega o item sob a mira.
   - DayZ Inventory com tamanho de item ligado.
   - Teclas pelo YOSBR: inventário em Tab, coleta em E, lista de jogadores em P.
-- **Resultado**: aguardando.
+- **Resultado**: os três testes passaram. O servidor carregou a coleta manual e o tamanho de item. O cliente carregou a dica com a tecla. As teclas do YOSBR não dão para conferir no teste automático, porque o executor já cria o `options.txt` antes: NÃO TESTEI.
 
 ## Rodada 12. 01/01/2027 12:25
 

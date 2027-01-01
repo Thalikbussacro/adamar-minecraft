@@ -76,13 +76,6 @@
     "quando": "2027-01-01",
     "versao": "1.10.124-neoforge"
   },
-  "mr world-preview-fork": {
-    "arquivos": [
-      "mods/world-preview-fork.pw.toml"
-    ],
-    "quando": "2027-01-01",
-    "versao": "1.5.9"
-  },
   "mr yosbr-neo": {
     "arquivos": [
       "mods/yosbr-neo.pw.toml"
