@@ -70,6 +70,7 @@ Tabela `docs/supported-mods.md` do repositório do mod. LIDO NO CÓDIGO.
 
 - No UltraTerraForged a temperatura é uma onda sobre o eixo norte-sul, com ruído por cima para as faixas não ficarem retas. LIDO NO CÓDIGO (`LegacyTemperature`).
 - Com os valores do preset Adamar (`climate.temperature.scale` 6, `biomeShape.biomeSize` 225), uma onda inteira mede cerca de 8.500 blocos: uma faixa quente e uma faixa fria a cada 8.500 blocos de norte a sul. LIDO NO CÓDIGO, conta minha.
+- **Conferido num mundo do pack a** (seed 11 da régua, 3.072 blocos de lado, mundo aberto). Cada bioma de terra recebeu uma nota de calor, de 0 para gelo a 4 para deserto. De norte a sul a média cai de 2,8 para 1,0. De oeste a leste fica entre 1,7 e 2,3. O clima do pack já segue a latitude. MEDIDO.
 - Num mundo aberto essa onda se repete para sempre. Num mundo fechado ela precisa caber um número inteiro de vezes na volta. O Exotic Worlds ajusta a escala de clima dos geradores da família TerraForged para isso. LIDO NO CÓDIGO (`RtfClimateCompression`, `LapWave`).
 - **Consequência para os polos**. Num toro com uma onda só por volta, existe uma faixa quente e uma faixa fria, em lados opostos do mundo. A faixa quente é o equador. A faixa fria faz o papel dos dois polos: chega-se a ela indo para o norte ou para o sul. Não é preciso mod novo para isso. Basta pôr o ponto de partida e o centro do mapa na faixa quente. APOSTA, a conferir no mapa da rodada 31.
 - Se a medição mostrar as faixas em lugar ruim, a saída é deslocar a onda. O UltraTerraForged é MIT, o que permite um ajuste pequeno no cálculo da temperatura. NÃO TESTEI.
@@ -130,7 +131,16 @@ Todas as linhas: LIDO NA PÁGINA.
 3. **Project Atmosphere por último**, e só se os dois anteriores agradarem.
 4. Os dois primeiros disputam o mesmo papel (tempo por lugar). Usar um de cada vez até saber qual fica. APOSTA.
 
-### O que conferir nos testes
+### O que o teste mostrou (rodada 31, pack c)
+
+- O servidor abriu com o LocalizedWeather, 32 mods. O cliente abriu e entrou no mundo nas cenas de chuva e de noite. Nenhum erro do mod no log. MEDIDO.
+- Na cena de chuva as gotas do Weather Glass continuam aparecendo no vidro. MEDIDO, pela foto.
+- A simulação roda no servidor, e a chuva da zona vale para o mundo: apaga fogo, enche caldeirão, assenta neve, e a pergunta "está chovendo aqui" é respondida pela zona. LIDO NO CÓDIGO (README e registro de mudanças do mod). Isso importa para o Cold Sweat, que molha o personagem por essa pergunta.
+- O mod dirige o nível de chuva que o cliente enxerga. É esse valor que shader e mods de chuva leem. LIDO NO CÓDIGO.
+- Num servidor, quem não tem o mod entra e vê céu limpo. LIDO NO CÓDIGO.
+- O teste automático dura poucos segundos dentro do mundo. A frente chegando, o céu escurecendo de um lado e o trovão com direção só aparecem jogando. NÃO TESTEI.
+
+### O que conferir no jogo
 
 - Chuva no vidro, partícula de chuva e som de chuva seguem o tempo da zona ou o tempo global.
 - Estações continuam trocando chuva por neve no frio.

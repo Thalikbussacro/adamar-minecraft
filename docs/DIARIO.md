@@ -9,7 +9,13 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
 - **Experiência do mundo redondo, pack m**: o pack a com o Exotic Worlds, num toro de 3.072 blocos de lado. O teste gera e mede o mundo inteiro, para ver a emenda e as faixas de clima.
 - **Experiência do clima vivo, pack c**: o pack a com o LocalizedWeather (tempo por zona, tempestade que anda com o vento).
 - **Teste de servidor**: aceita datapack que precisa existir antes da criação do mundo (`packs/<pack>/datapacks-do-mundo/`) e ajustes por pack no teste de mundo (`packs/<pack>/teste-de-mundo.env`).
-- **Resultado**: aguardando.
+- **Resultado parcial** (18h30):
+  - Pack c, clima vivo: servidor, cliente na chuva e cliente de noite passaram.
+  - Pack a e pack base: servidor e cliente passaram.
+  - Pack m, cliente: o jogo abriu e entrou no mundo, mas o teste estourou o limite de 15 minutos. A criação do mundo levou cerca de 11 minutos, e os testes embutidos do Rustling Leaves ainda estavam rodando. Não houve queda.
+  - Pack m, planeta inteiro (`m mundo-11`): em andamento.
+- **Instalação em Windows**: o pack a inteiro instalou num Windows limpo (51 mods, 161 MB, 8 segundos). O fluxo de teste foi refeito para publicar o relatório por um Linux.
+- **Régua 8**, pedida num fluxo à parte para não interromper a rodada: pack a contra o pack k (lista de corte de biomas) e o pack m, na seed 11. A medição ganhou calor por latitude, conferência da emenda e a lista inteira de biomas.
 
 ## Rodada 30. 01/01/2027 17:44
 

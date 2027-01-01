@@ -27,13 +27,13 @@ Abertos em cima, resolvidos embaixo. Cada linha diz onde apareceu e o que foi fe
 | 25 | As fotos do teste não mostram paisagem: o jogo de teste sai antes de desenhar os chunks de longe, e a renderização é por software. Horizonte, FPS e beleza seguem sem conferência automática | Rodada 26 | Depende do dono olhar. Uma cena mais longa exigiria mod de teste com código |
 | 26 | A cópia da pasta `config` em cada teste faz o ramo de relatórios crescer alguns megabytes por rodada | Rodada 21 | Limpar o ramo `ci-relatorios` de tempos em tempos, guardando as réguas |
 | 29 | O jogo de teste executa os testes que alguns mods trazem dentro do próprio arquivo. Um teste do Rustling Leaves (folha que flutua na água) reprovou na cena de chuva do pack a e derrubou o resultado, com o jogo funcionando | Rodada 30 | Desligar a execução de testes embutidos no cliente de teste (`-DMcRuntimeGameTest=false`) na próxima rodada que mexer em ferramenta. Ver no jogo se folha caída na água some com chuva |
-| 30 | O teste de instalação em Windows do pack inteiro, pedido às 17h30, não publicou relatório. Os dois testes anteriores, com 20 mods e com o pack de sonda, passaram em minutos | Pedido no commit `34a1944` | Pedir de novo depois da rodada 31 e ler o que sair. Até lá a instalação do pack inteiro em Windows é NÃO TESTEI |
 | 31 | O Streams Reflowing tem suporte só parcial no Exotic Worlds, e a tabela do autor não diz o que quebra na emenda do mundo | Leitura da documentação, rodada 31 | Ver no mapa do planeta inteiro se rios e riachos atravessam a emenda |
 
 ## Resolvidos
 
 | # | Problema | Causa | Correção | Rodada |
 | --- | --- | --- | --- | --- |
+| 30 | O teste de instalação em Windows do pack inteiro falhava em meio minuto sem publicar relatório (commits `34a1944` e `36da64c`) | A instalação em si estava boa. O que falhava era a publicação do relatório feita de dentro do Windows, que baixava o ramo de relatórios inteiro. O motivo exato não foi lido no log | O fluxo passou a entregar o relatório a um Linux, que publica, e a mostrar o motivo quando o repositório não baixa. Refeito no commit `0c16dab`: pack a inteiro instalado, 51 mods, 161 MB, 8 segundos | Rodada 31 |
 | 1 | O fluxo do GitHub Actions nunca tinha rodado | Era novo | Passou inteiro na primeira tentativa | 1 |
 | 4 | Cliente de teste preso ao entrar no mundo | O Chunksmith pré-gera 4.096 blocos de raio ao abrir um mundo novo, por padrão | Sobreposição de teste desliga a pré-geração só no teste. O pack passa a entregar raio de 2.048 | 2 e 3 |
 | 12 | O teste de cliente do pack a deu OK sem nenhum mod instalado | O instalador do pack falhou e o roteiro de teste seguiu em frente. A causa da falha do instalador não ficou no relatório | O teste agora para se a instalação falhar, confere a quantidade de mods na pasta, no cliente e no servidor, e mostra o fim do log de instalação | 7 e 8 |

@@ -4,7 +4,7 @@ Passo a passo para o dono olhar o pack dentro do jogo. Serve para o que o teste 
 
 **Situação deste roteiro**
 
-- O passo do instalador (baixar os mods pelo endereço do pack) foi testado num Windows limpo pelo teste automático, em 01/01/2027: passou, e a abertura seguinte não baixa nada de novo.
+- O passo do instalador (baixar os mods pelo endereço do pack) foi testado num Windows limpo pelo teste automático, em 01/01/2027, com o pack a inteiro: 51 mods de cliente, 161 MB, pacote de recursos e shader incluídos. A primeira instalação levou 8 segundos na máquina de teste, e a abertura seguinte não baixa nada de novo.
 - Os cliques dentro do Prism Launcher seguem como **NÃO TESTEI**. São o caminho normal do Prism com packwiz. O que sair diferente deve ser anotado em `docs/PROBLEMAS.md`.
 
 ## O que é preciso
