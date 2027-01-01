@@ -37,6 +37,9 @@ Pedido do dono: documentar o progresso sempre, em mais de um arquivo, para o age
 - `camadas/testes.txt` diz quais testes rodar, no formato `<pack> <teste>`.
 - `ferramentas/ci/config-teste/` guarda a configuração que só vale no cliente de teste.
 - O push abre o fluxo `montar e testar`. O relatório sai no ramo `ci-relatorios`.
+- A comparação de geradores de terreno é a régua de mundo. Mudar `regua/pedido.txt` abre o fluxo `régua de mundo`. O método está em `docs/REGUA.md`. O resultado sai em `REGUA.md`, na raiz do ramo `ci-relatorios`.
+- Mudar só a medição: editar `ferramentas/mapa.py` e mudar `regua/medir-de-novo.txt`. Os mundos já lidos são reaproveitados.
+- Ao mudar mod, versão ou configuração de terreno de um pack, trocar o número em `packs/<pack>/versao-do-mundo.txt`. Sem isso a régua mede o mundo antigo.
 - O teste de servidor só roda se existir o arquivo `ferramentas/eula-aceito`, criado quando o dono aceitar o EULA da Mojang.
 - O ambiente de nuvem do agente não alcança Modrinth, CurseForge nem os servidores do Minecraft. Toda a parte de rede acontece no GitHub Actions ou no computador do dono.
 

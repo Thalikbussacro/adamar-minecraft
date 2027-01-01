@@ -1,0 +1,7 @@
+# Pedido de régua de mundo. Cada mudança neste arquivo, enviada ao ramo main, roda a régua inteira.
+# packs: quais packs comparar. seeds: números de camadas/seeds.txt.
+# raio: blocos em volta do ponto de nascimento. A área medida é um quadrado de 2 x raio de lado.
+packs: base a b
+seeds: 1 2 3 4 5 6 7 8 9 10
+raio: 1536
+nota: primeira régua, com os três geradores na configuração de fábrica

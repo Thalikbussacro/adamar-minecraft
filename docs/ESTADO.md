@@ -1,10 +1,10 @@
 # Painel do projeto
 
-Atualizado em 01/01/2027 09:37, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
+Atualizado em 01/01/2027 09:56, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
 
 ## Onde estamos
 
-**Etapas 1 a 4 montadas nos packs base e b. Pack a em correção.** Os packs abrem em servidor e em cliente de teste com desempenho, horizonte, pré-geração, itens no chão e inventário em grade. Ainda não há versão para jogar.
+**Etapa 2 em andamento: comparação dos geradores de terreno.** As camadas das etapas 1, 3 e 4 estão montadas e abrem em servidor e em cliente de teste nos três packs. Ainda não há versão para jogar.
 
 ## Situação das camadas
 
@@ -13,7 +13,7 @@ Atualizado em 01/01/2027 09:37, horário de Brasília. Gerado por `ferramentas/p
 | c1-desempenho | Sodium 0.8.15, Lithium 0.15.4, FerriteCore, ModernFix, spark, Distant Horizons 3.5.0 | base, a, b | OK na rodada 1 |
 | c3-pregeracao | Chunksmith 5.2.2 | base, a, b | OK na rodada 3 |
 | c4-itens-inventario | CreativeCore 2.13.59, ItemPhysic 1.8.19, DayZ Inventory 2.1.0, YOSBR 0.1.2.1 | base, a, b | OK na rodada 4 |
-| c2a-terreno-ultraterraforged | UltraTerraForged 1.0.5, World Preview 1.5.9 | a | Na rodada 5. Na rodada 4 o gerador não entrou: não está publicado no Modrinth |
+| c2a-terreno-ultraterraforged | UltraTerraForged 1.0.5, World Preview 1.5.9 | a | OK na rodada 5. Um erro do World Preview no cliente, sem parar o jogo |
 | c2b-terreno-tectonic | Lithostitched, Tectonic, Dynamic Waters, World Preview 1.5.9 | b | OK na rodada 4 |
 | c2c-terreno-reterraforged | Reserva de terreno | a criar | Sem identificador no Modrinth |
 | c3b-turbo | Turbo for Distant Horizons | a criar | A fazer, como teste |
@@ -22,18 +22,18 @@ Situações possíveis: A fazer, Na rodada N, OK (abriu em servidor e em cliente
 
 ## Última rodada
 
-Rodada 5, em andamento: UltraTerraForged vindo da release do GitHub e o primeiro teste de mundo, que pré-gera 1.536 por 1.536 blocos com a seed 1 em cada pack e desenha o mapa. Na rodada 4 os três packs passaram, mas o pack a estava sem o gerador.
+Rodada 6: a medição de mundo passou a cobrir rio, campo, travessia e vilas, e foi testada nos três packs com a seed 1. Em seguida foi pedida a primeira régua: dez seeds, três packs, 3.072 por 3.072 blocos por mundo. O resultado sai em [REGUA.md](https://github.com/Thalikbussacro/adamar-minecraft/blob/ci-relatorios/REGUA.md), no ramo `ci-relatorios`.
 
 ## Próximos passos
 
-1. Ler os mapas da rodada 5 e acertar o leitor de mapas.
-2. Rodar as dez seeds nos três packs com área maior.
-3. Levar os mapas e as medidas ao dono para a escolha do gerador.
+1. Ler a primeira régua e registrar o resultado em `docs/REGUA.md` e `docs/MEDIDAS.md`.
+2. Levar os mapas e as medidas ao dono para a escolha do gerador.
+3. Enquanto isso, montar a camada de sobrevivência e campo no pack base, que vale para qualquer gerador.
 
 ## Depende do dono
 
-- Nada neste momento.
-- Mais à frente: olhar os mapas dos mundos e escolher o gerador de terreno. Instalar o Prism Launcher no computador para jogar.
+- Olhar os mapas da régua quando ela fechar e dizer qual mundo agrada mais. A nota ajuda, mas a escolha é de gosto.
+- Mais à frente: instalar o Prism Launcher no computador para jogar.
 
 ## Como acompanhar
 

@@ -1,0 +1,102 @@
+name: régua de mundo
+
+# Compara os geradores de terreno com as mesmas seeds e as mesmas medidas (etapa 2 do roteiro).
+# Roda quando regua/pedido.txt muda no ramo main. Cada mundo é um trabalho próprio.
+# O mundo lido fica guardado: ao mudar só a medição, nada é gerado de novo.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'regua/pedido.txt'
+      - 'regua/medir-de-novo.txt'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: regua
+  cancel-in-progress: true
+
+env:
+  FONTE_SHA: ${{ github.sha }}
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    outputs:
+      matriz: ${{ steps.matriz.outputs.matriz }}
+      raio: ${{ steps.matriz.outputs.raio }}
+      limite: ${{ steps.matriz.outputs.limite }}
+      minutos: ${{ steps.matriz.outputs.minutos }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: matriz
+        run: python3 ferramentas/ci/regua-matriz.py >> "$GITHUB_OUTPUT"
+
+  mundo:
+    needs: preparar
+    runs-on: ubuntu-latest
+    timeout-minutes: ${{ fromJson(needs.preparar.outputs.minutos) }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJson(needs.preparar.outputs.matriz) }}
+    env:
+      TESTE: ${{ matrix.teste }}
+      RAIO_PEDIDO: ${{ needs.preparar.outputs.raio }}
+      LIMITE_PREGERACAO_PEDIDO: ${{ needs.preparar.outputs.limite }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: procurar o mundo guardado
+        id: guardado
+        uses: actions/cache/restore@v5
+        with:
+          path: saida/guardado
+          key: mundo-${{ matrix.pack }}-s${{ matrix.n }}-r${{ needs.preparar.outputs.raio }}-${{ hashFiles(format('packs/{0}/versao-do-mundo.txt', matrix.pack), format('packs/{0}/servidor.env', matrix.pack), 'camadas/seeds.txt', 'regua/versao-do-resumo.txt') }}
+      - name: gerar o mundo, ou reaproveitar, e medir
+        run: ferramentas/ci/teste.sh preparar
+      - name: guardar o mundo lido
+        if: always() && steps.guardado.outputs.cache-hit != 'true' && hashFiles('saida/guardado/mundo.npz') != ''
+        uses: actions/cache/save@v5
+        with:
+          path: saida/guardado
+          key: ${{ steps.guardado.outputs.cache-primary-key }}
+      - name: conferir o resultado
+        if: always()
+        run: ferramentas/ci/teste.sh concluir
+      - name: publicar o relatório
+        if: always()
+        run: ferramentas/publicar-relatorio.sh "$TESTE" "saida/$TESTE.md" saida/anexos
+      - name: guardar os logs
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: regua-${{ matrix.teste }}
+          path: |
+            saida/*.log
+            saida/*.md
+            saida/*.txt
+            saida/server.properties
+            saida/servidor-crash-reports
+          if-no-files-found: ignore
+          retention-days: 7
+
+  resumo:
+    needs: [preparar, mundo]
+    if: always() && needs.preparar.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: juntar as medidas
+        run: |
+          git clone --quiet --depth 1 --branch ci-relatorios \
+            "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$RUNNER_TEMP/relatorios"
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" -q install pillow
+          "$RUNNER_TEMP/venv/bin/python" ferramentas/ci/regua-resumo.py "$RUNNER_TEMP/relatorios/$FONTE_SHA" saida
+      - name: publicar a régua
+        run: ferramentas/publicar-relatorio.sh regua saida/regua.md saida/regua

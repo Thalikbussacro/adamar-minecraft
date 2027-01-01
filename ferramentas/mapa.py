@@ -568,7 +568,6 @@ def caminho_mais_longo(mascara):
     """Maior caminho por dentro de uma mancha de água, andando só de água em água.
 
     Duas varreduras de menor caminho: da primeira célula até a mais distante, e dela até a mais distante.
-    A diagonal só vale quando os dois vizinhos retos também são água, para não cortar quina de terra.
     Devolve (comprimento em blocos, linhas, colunas) do caminho.
     """
     n = int(mascara.sum())
@@ -586,10 +585,10 @@ def caminho_mais_longo(mascara):
     liga(a, b, (a >= 0) & (b >= 0), 1.0)
     a, b = idx[:-1, :], idx[1:, :]
     liga(a, b, (a >= 0) & (b >= 0), 1.0)
-    a, b, c, d = idx[:-1, :-1], idx[1:, 1:], idx[:-1, 1:], idx[1:, :-1]
-    tudo = (a >= 0) & (b >= 0) & (c >= 0) & (d >= 0)
-    liga(a, b, tudo, 1.41421356)
-    liga(c, d, tudo, 1.41421356)
+    a, b = idx[:-1, :-1], idx[1:, 1:]
+    liga(a, b, (a >= 0) & (b >= 0), 1.41421356)
+    a, b = idx[:-1, 1:], idx[1:, :-1]
+    liga(a, b, (a >= 0) & (b >= 0), 1.41421356)
     g = coo_matrix((np.concatenate(ww), (np.concatenate(ii), np.concatenate(jj))), shape=(n, n)).tocsr()
     d0 = dijkstra(g, directed=False, indices=0)
     d0[~np.isfinite(d0)] = -1
@@ -613,7 +612,9 @@ def medir_rios(m, agua, feito, eh_mar_bioma, eh_rio_bioma, quantos=8):
     mar = agua & eh_mar_bioma
     perto = ndimage.distance_transform_edt(~mar) <= 24 if mar.any() else np.zeros_like(agua)
     doce = agua & ~perto
-    rot, n = ndimage.label(doce)
+    # falha de até 2 blocos não interrompe o curso: ponte, arco de pedra, água que se toca pela quina
+    emendada = ndimage.binary_closing(doce, structure=np.ones((3, 3), bool)) & ~perto & ~mar
+    rot, n = ndimage.label(emendada, structure=np.ones((3, 3), bool))
     if n == 0:
         return doce, mar, []
     fatias = ndimage.find_objects(rot)
@@ -685,8 +686,12 @@ def melhor_linha(ok, comprimento=1500, passo=50, direcoes=16, grade=16):
     return melhor
 
 
-def travessias(terreno, agua, feito, quantas=64, comprimento=2000, semente=7):
-    """Caminhadas retas sorteadas. Conta paredões (degrau de 3 blocos ou mais) e água larga no caminho."""
+PAREDAO = (8, 4)      # desnível de 8 blocos ou mais em 4 blocos de caminhada
+AGUA_LARGA = 128      # blocos seguidos de água: perto de um minuto nadando
+
+
+def travessias(terreno, agua, feito, quantas=96, comprimento=2000, semente=7):
+    """Caminhadas retas sorteadas. Conta paredões e travessias de água larga no caminho."""
     h, w = feito.shape
     comprimento = int(min(comprimento, (min(h, w) * 2) // 3))
     rng = np.random.default_rng(semente)
@@ -706,15 +711,16 @@ def travessias(terreno, agua, feito, quantas=64, comprimento=2000, semente=7):
         if not feito[zs, xs].all():
             continue
         alt, ag = terreno[zs, xs], agua[zs, xs]
-        degrau = (np.abs(np.diff(alt)) >= 3) & ~ag[1:] & ~ag[:-1]
+        passo = PAREDAO[1]
+        degrau = (np.abs(alt[passo:] - alt[:-passo]) >= PAREDAO[0]) & ~ag[passo:] & ~ag[:-passo]
         pos = np.nonzero(degrau)[0]
-        paredoes = 0 if len(pos) == 0 else 1 + int((np.diff(pos) > 8).sum())
+        paredoes = 0 if len(pos) == 0 else 1 + int((np.diff(pos) > 12).sum())
         maior_agua, corrida = 0, 0
         for v in ag:
             corrida = corrida + 1 if v else 0
             if corrida > maior_agua:
                 maior_agua = corrida
-        res.append((paredoes, maior_agua, paredoes <= limite and maior_agua < 48))
+        res.append((paredoes, maior_agua, paredoes <= limite and maior_agua < AGUA_LARGA))
     if not res:
         return {"quantas": 0, "comprimento": comprimento}
     par = np.array([r[0] for r in res], float)
@@ -723,7 +729,7 @@ def travessias(terreno, agua, feito, quantas=64, comprimento=2000, semente=7):
         "ok_pct": int(round(100 * np.mean([r[2] for r in res]))),
         "paredoes_mediana_por_1000": round(float(np.median(par)) * 1000 / comprimento, 1),
         "com_muito_paredao_pct": int(round(100 * np.mean(par > limite))),
-        "com_agua_larga_pct": int(round(100 * np.mean([r[1] >= 48 for r in res]))),
+        "com_agua_larga_pct": int(round(100 * np.mean([r[1] >= AGUA_LARGA for r in res]))),
     }
 
 
@@ -813,7 +819,8 @@ def analisar(m, mar, saida, titulo):
     sup, chao, solo = m.sup.astype(np.float32), m.chao.astype(np.float32), m.solo.astype(np.float32)
     referencia = float(np.median(solo[feito]))
     bruto = np.where(feito, np.minimum(chao, solo), referencia)
-    terreno = ndimage.median_filter(bruto, size=3)          # chão firme, sem copa, sem tronco solto
+    # chão firme: a abertura tira o que é mais estreito que 5 blocos (tronco, poste, galho caído)
+    terreno = ndimage.grey_opening(ndimage.median_filter(bruto, size=3), size=(5, 5))
     nivel = np.where(agua, solo, terreno)                   # onde se anda ou se navega
     nivel = np.where(feito, nivel, referencia)
     prof = np.where(agua, np.clip(solo - chao, 1, 64), 0)

@@ -2,6 +2,14 @@
 
 Uma entrada por decisão, da mais nova para a mais antiga.
 
+## 01/01/2027. Régua de mundo automática
+
+- **Decisão**: a comparação de geradores da etapa 2 roda no GitHub Actions, num fluxo próprio (`régua de mundo`), pedido por `regua/pedido.txt`. Cada mundo é medido por `ferramentas/mapa.py`, sem abrir o jogo.
+- **Motivo**: o plano previa seguir rio em modo espectador e traçar reta à mão, em dez seeds e três variantes. Medir pelos arquivos do mundo dá o mesmo número para todos e não ocupa o dono.
+- **Como as metas viraram medida**: está em `docs/REGUA.md`, com cada definição. Rio longo, campo longo e travessia são automáticos (60 dos 100 pontos). Relevo e fidelidade da prévia continuam com o dono. Desempenho é medido, mas só vira ponto quando houver piso.
+- **Mundo guardado**: a leitura de cada mundo fica guardada no GitHub. Mudar a medição não obriga a gerar de novo.
+- **Limite**: a régua orienta. A escolha do gerador é do dono, olhando os mapas e depois o jogo.
+
 ## 01/01/2027. Três packs lado a lado, em vez de ramos
 
 - **Decisão**: os geradores de terreno são comparados em três packs na mesma árvore: `packs/base`, `packs/a` e `packs/b`. As camadas comuns são compartilhadas.

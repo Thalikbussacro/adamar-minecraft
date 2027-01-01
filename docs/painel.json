@@ -1,5 +1,5 @@
 {
-  "onde": "**Etapas 1 a 4 montadas nos packs base e b. Pack a em correção.** Os packs abrem em servidor e em cliente de teste com desempenho, horizonte, pré-geração, itens no chão e inventário em grade. Ainda não há versão para jogar.",
+  "onde": "**Etapa 2 em andamento: comparação dos geradores de terreno.** As camadas das etapas 1, 3 e 4 estão montadas e abrem em servidor e em cliente de teste nos três packs. Ainda não há versão para jogar.",
   "camadas": [
     [
       "c1-desempenho",
@@ -23,7 +23,7 @@
       "c2a-terreno-ultraterraforged",
       "UltraTerraForged 1.0.5, World Preview 1.5.9",
       "a",
-      "Na rodada 5. Na rodada 4 o gerador não entrou: não está publicado no Modrinth"
+      "OK na rodada 5. Um erro do World Preview no cliente, sem parar o jogo"
     ],
     [
       "c2b-terreno-tectonic",
@@ -44,14 +44,14 @@
       "A fazer, como teste"
     ]
   ],
-  "ultima": "Rodada 5, em andamento: UltraTerraForged vindo da release do GitHub e o primeiro teste de mundo, que pré-gera 1.536 por 1.536 blocos com a seed 1 em cada pack e desenha o mapa. Na rodada 4 os três packs passaram, mas o pack a estava sem o gerador.",
+  "ultima": "Rodada 6: a medição de mundo passou a cobrir rio, campo, travessia e vilas, e foi testada nos três packs com a seed 1. Em seguida foi pedida a primeira régua: dez seeds, três packs, 3.072 por 3.072 blocos por mundo. O resultado sai em [REGUA.md](https://github.com/Thalikbussacro/adamar-minecraft/blob/ci-relatorios/REGUA.md), no ramo `ci-relatorios`.",
   "proximos": [
-    "Ler os mapas da rodada 5 e acertar o leitor de mapas.",
-    "Rodar as dez seeds nos três packs com área maior.",
-    "Levar os mapas e as medidas ao dono para a escolha do gerador."
+    "Ler a primeira régua e registrar o resultado em `docs/REGUA.md` e `docs/MEDIDAS.md`.",
+    "Levar os mapas e as medidas ao dono para a escolha do gerador.",
+    "Enquanto isso, montar a camada de sobrevivência e campo no pack base, que vale para qualquer gerador."
   ],
   "dono": [
-    "Nada neste momento.",
-    "Mais à frente: olhar os mapas dos mundos e escolher o gerador de terreno. Instalar o Prism Launcher no computador para jogar."
+    "Olhar os mapas da régua quando ela fechar e dizer qual mundo agrada mais. A nota ajuda, mas a escolha é de gosto.",
+    "Mais à frente: instalar o Prism Launcher no computador para jogar."
   ]
 }

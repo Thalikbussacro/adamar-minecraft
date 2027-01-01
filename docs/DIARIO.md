@@ -2,6 +2,16 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Régua 1. 01/01/2027 09:56
+
+- **Ramo**: `main`. Fluxo novo: `régua de mundo`.
+- **Pedido**: dez seeds, três packs (base, a, b), raio de 1.536 blocos, geradores na configuração de fábrica. São trinta mundos de 3.072 por 3.072 blocos.
+- **Entrou**:
+  - Fluxo `régua de mundo`, pedido por `regua/pedido.txt`, com um trabalho por mundo e um resumo no fim.
+  - Relatório `REGUA.md` na raiz do ramo `ci-relatorios`, com a tabela por critério, as medidas por seed e o mosaico dos mapas.
+  - Método e definições em `docs/REGUA.md`.
+- **Resultado**: aguardando.
+
 ## Rodada 6. 01/01/2027 09:37
 
 - **Ramo**: `main`.
@@ -11,7 +21,12 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
   - Imagem nova `analise.jpg`, que mostra por cima do mapa o que foi medido.
   - O mapa agora cobre só a área pré-gerada, com escala, e a grama ganha o tom do bioma.
   - O relatório do cliente mostra as linhas seguintes ao primeiro erro.
-- **Resultado**: aguardando.
+- **Resultado**: os quatro testes passaram. A medição funcionou nos três mundos da seed 1, num quadrado de 1.536 blocos.
+  - Pack a (UltraTerraForged): rio de cerca de 2.900 blocos pelo leito, em cânion, com 9 de largura. Três vilas, 45 construções, nenhuma fora do chão. Pré-geração a 27,9 chunks por segundo.
+  - Pack b (Tectonic com Dynamic Waters): rio de cerca de 2.700 blocos, com 25 de largura e 77 de desnível. Uma vila, 7 construções, nenhuma fora do chão. 13,7 chunks por segundo.
+  - Base (jogo original): maior rio com cerca de 1.060 blocos, ao nível do mar, com 35 de largura. Uma vila, 18 construções, nenhuma fora do chão. 18,7 chunks por segundo.
+  - Erro novo no cliente do pack a: exceção do NeoForge ao recarregar dados, chamada pelo World Preview 1.5.9. O jogo segue. Registrado em `docs/PROBLEMAS.md`.
+- **Correção**: com os mundos da rodada em mãos, a medição foi acertada sem gerar de novo. O chão deixou de contar tronco de árvore, o rio passou a aceitar falha de até 2 blocos, e paredão e água larga ganharam definição mais próxima do que atrapalha quem anda.
 
 ## Rodada 5. 01/01/2027 09:09
 
