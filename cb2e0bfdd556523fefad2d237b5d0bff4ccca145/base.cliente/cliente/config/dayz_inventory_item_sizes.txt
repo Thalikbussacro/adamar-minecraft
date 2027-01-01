@@ -1,0 +1,41 @@
+# DayZ Inventory - item sizes
+#
+# Only used when itemSizes=true in dayz_inventory.properties. On a server, the
+# server's file is the one that counts: players receive it when they open the
+# DayZ screen.
+#
+# One rule per line:   pattern = WIDTHxHEIGHT
+#
+# The main inventory is 9 cells wide and 3 high, so sizes go up to 9x3. The
+# hotbar, armour and offhand slots always hold one item each, whatever its size.
+# Anything no rule matches takes one cell.
+#
+# A pattern is an item id (minecraft:trident), an item tag (#minecraft:swords)
+# or an id with * wildcards (*_sword is every item whose id ends in _sword, from
+# any mod). The first rule that matches an item wins, so keep exact items above
+# the wildcards that would also match them. Lines starting with '# ' are comments.
+
+# Weapons and tools
+minecraft:trident = 1x3
+minecraft:mace = 1x2
+minecraft:bow = 1x2
+minecraft:crossbow = 2x1
+minecraft:fishing_rod = 1x2
+minecraft:carrot_on_a_stick = 1x2
+minecraft:warped_fungus_on_a_stick = 1x2
+minecraft:shield = 2x2
+*_spear = 1x3
+*_sword = 1x2
+*_pickaxe = 1x2
+*_axe = 1x2
+*_shovel = 1x2
+*_hoe = 1x2
+
+# Armour carried in the inventory
+minecraft:elytra = 2x2
+*_chestplate = 2x2
+*_leggings = 1x2
+*_horse_armor = 2x2
+
+# Containers
+*shulker_box = 2x2
