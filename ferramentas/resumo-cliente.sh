@@ -19,6 +19,13 @@ if [ "$GERAL" = OK ] && [ "$INSTALADOS" -lt "$ESPERADOS" ]; then
   GERAL="FALHA (o pack não foi instalado: $INSTALADOS arquivos na pasta mods, $ESPERADOS esperados)"
 fi
 cp "$LOG" "$SAIDA/cliente-latest.log" 2>/dev/null || true
+# Arquivos que o pack pede de volta do cliente, para leitura (configuração gravada pelos mods, teclas).
+if [ -f "$RAIZ/packs/${PACK:-base}/copiar-do-cliente.txt" ]; then
+  mkdir -p "$SAIDA/anexos/cliente"
+  grep -v -E '^\s*(#|$)' "$RAIZ/packs/${PACK:-base}/copiar-do-cliente.txt" | while read -r caminho; do
+    cp -r "$RAIZ/run/$caminho" "$SAIDA/anexos/cliente/" 2>/dev/null || echo "não achei $caminho" >> "$SAIDA/anexos/cliente/faltou.txt"
+  done
+fi
 cp -r "$RAIZ/run/crash-reports" "$SAIDA/cliente-crash-reports" 2>/dev/null || true
 {
   echo "# Cliente de teste"

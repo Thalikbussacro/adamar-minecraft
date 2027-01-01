@@ -2,5 +2,5 @@
 # servidor: sobe o servidor dedicado. cliente: abre o jogo e entra num mundo.
 # mundo-N: sobe o servidor com a seed N de camadas/seeds.txt, pré-gera a área de camadas/mundo.env e mede o mundo.
 # A comparação completa de geradores não fica aqui: é a régua, pedida em regua/pedido.txt.
-a2 servidor
-a2 cliente
+base servidor
+base cliente

@@ -2,6 +2,12 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 12. 01/01/2027 12:25
+
+- **Ramo**: `main`. Roda junto com a régua 4.
+- **Entrou**: nenhum mod. O teste de cliente passa a trazer de volta os arquivos que o pack pedir. No pack base, a pasta `config` do servidor e do cliente e o `options.txt`, para escrever a configuração da etapa 4 (coleta por tecla, inventário, teclas) a partir do que os mods gravam.
+- **Resultado**: aguardando.
+
 ## Régua 4. 01/01/2027 12:24
 
 - **Ramo**: `main`.

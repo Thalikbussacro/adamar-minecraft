@@ -1,0 +1,3 @@
+# Caminhos, a partir da pasta do jogo, que o teste copia para o relatório.
+config
+options.txt
