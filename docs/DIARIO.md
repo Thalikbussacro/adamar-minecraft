@@ -2,6 +2,16 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 21. 01/01/2027 16:20
+
+- **Pedido do dono**: deixar armas e ofícios para depois e pesquisar a fundo mods de ambientação, os pequenos detalhes que somam. Dois citados por ele: Weather Glass e Streams Reflowing.
+- **Ferramenta nova, a sonda** (`ferramentas/sonda.py`, fluxo `sonda de mods`): consulta Modrinth, GitHub e CurseForge sem mexer no pack. Três sondas rodaram, com cerca de 250 projetos vistos. O resultado está em `docs/AMBIENTACAO.md`.
+- **Entrou**: camada `c7-som` no pack base (AmbientSounds, Sound Physics Remastered, The Sound of Walking, Cool Rain Reforged).
+- **Pack novo, a8**: o pack a com o Streams Reflowing (camada `c2d-riachos`), para medir pela régua o que o mod faz sobre o terreno do UltraTerraForged antes de decidir.
+- **Olhos do teste**: o teste de cliente passa a fotografar a tela do jogo a cada 4 segundos e a guardar as fotos no relatório, em `telas/`. Também guarda a pasta `config` que os mods gravam, para ajustar sem adivinhar.
+- **Teste de instalação em Windows** (fluxo `instalação em Windows`): roda num Windows limpo o mesmo comando do `docs/JOGAR.md`.
+- **Resultado**: aguardando.
+
 ## Rodada 20. 01/01/2027 14:42
 
 - **Ramo**: `main`.

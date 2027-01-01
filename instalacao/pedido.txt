@@ -1,0 +1,4 @@
+# Pedido de teste de instalação em Windows. Cada mudança neste arquivo, enviada ao ramo main, roda o teste.
+# O teste repete, num Windows limpo, o comando que o Prism Launcher roda ao abrir a instância (docs/JOGAR.md).
+packs: a
+nota: primeiro teste, antes de o dono abrir o pack

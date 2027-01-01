@@ -29,6 +29,12 @@ if [ -f "$RAIZ/packs/${PACK:-base}/copiar-do-cliente.txt" ]; then
   done
 fi
 cp -r "$RAIZ/run/crash-reports" "$SAIDA/cliente-crash-reports" 2>/dev/null || true
+# Fotos de tela tiradas durante o teste e configuração gravada pelos mods.
+pkill -f ferramentas/ci/fotografar.sh 2>/dev/null || true
+TELAS="$(python3 "$RAIZ/ferramentas/ci/escolher-telas.py" "$SAIDA/telas" "$SAIDA/anexos/telas" 10 2>/dev/null || echo "sem fotos")"
+rm -rf "$SAIDA/telas"
+"$RAIZ/ferramentas/ci/guardar-config.sh" "$RAIZ/run/config" "$SAIDA/anexos/config"
+cp "$RAIZ/run/options.txt" "$SAIDA/anexos/options.txt" 2>/dev/null || true
 {
   echo "# Cliente de teste"
   echo
@@ -38,6 +44,7 @@ cp -r "$RAIZ/run/crash-reports" "$SAIDA/cliente-crash-reports" 2>/dev/null || tr
   if [ "${RETIRADOS:-0}" -gt 0 ]; then
     echo "- Fora deste teste, por prenderem o jogo numa tela: $(tr '\n' ' ' < "$SAIDA/retirados.txt")"
   fi
+  echo "- Fotos de tela: $TELAS. Ficam em telas/, ao lado deste relatório"
   if [ -s "$LOG" ]; then
     echo "- Erros no log, fora o ruído conhecido: $(grep -E '/ERROR\]' "$LOG" | grep -v -c -E "$RUIDO" || true)"
     echo "- Avisos no log: $(grep -c -E '/WARN\]' "$LOG" || true)"

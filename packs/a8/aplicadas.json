@@ -1,0 +1,147 @@
+{
+  "gh Pandaismyname1/ultraterraforged tag=1.0.5+1.21.1 padrao=neoforge nome=ultraterraforged": {
+    "arquivos": [
+      "mods/ultraterraforged.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.0.5+1.21.1 (ultraterraforged-1.0.5+1.21.1-neoforge.jar)"
+  },
+  "mr chunksmith": {
+    "arquivos": [
+      "mods/chunksmith.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "5.2.2+1.21.1-neoforge"
+  },
+  "mr cold-sweat": {
+    "arquivos": [
+      "mods/cold-sweat.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "2.5-b01a"
+  },
+  "mr cold-sweat canal=release": {
+    "arquivos": [],
+    "quando": "2027-01-01",
+    "versao": "2.4.5"
+  },
+  "mr creativecore": {
+    "arquivos": [
+      "mods/creativecore.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "2.13.59"
+  },
+  "mr dayz-inventory": {
+    "arquivos": [
+      "mods/dayz-inventory.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "2.1.0+1.21.1"
+  },
+  "mr distanthorizons": {
+    "arquivos": [
+      "mods/distanthorizons.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "3.5.0-1.21.1"
+  },
+  "mr farmers-delight": {
+    "arquivos": [
+      "mods/farmers-delight.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.21.1-1.3.5"
+  },
+  "mr ferrite-core": {
+    "arquivos": [
+      "mods/ferrite-core.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "7.0.3-neoforge"
+  },
+  "mr first-aid-new": {
+    "arquivos": [
+      "mods/first-aid-new.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.3.8+neoforge1.21.1"
+  },
+  "mr glitchcore": {
+    "arquivos": [
+      "mods/glitchcore.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "2.1.0.2"
+  },
+  "mr itemphysic": {
+    "arquivos": [
+      "mods/itemphysic.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.8.19"
+  },
+  "mr lithium": {
+    "arquivos": [
+      "mods/lithium.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "mc1.21.1-0.15.4-neoforge"
+  },
+  "mr modernfix": {
+    "arquivos": [
+      "mods/modernfix.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "5.29.2+mc1.21.1"
+  },
+  "mr serene-seasons": {
+    "arquivos": [
+      "mods/serene-seasons.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "10.1.0.9"
+  },
+  "mr sodium": {
+    "arquivos": [
+      "mods/sodium.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "mc1.21.1-0.8.15-neoforge"
+  },
+  "mr spark": {
+    "arquivos": [
+      "mods/spark.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.10.124-neoforge"
+  },
+  "mr spoiled": {
+    "arquivos": [
+      "mods/spoiled.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "6.3.0"
+  },
+  "mr survivalist-essentials": {
+    "arquivos": [
+      "mods/survivalist-essentials.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.21.1-6.3.1.5-NEOFORGE"
+  },
+  "mr thirst-was-taken": {
+    "arquivos": [
+      "mods/thirst-was-taken.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.21.1-2.1.5"
+  },
+  "mr yosbr-neo": {
+    "arquivos": [
+      "mods/yosbr-neo.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "0.1.2.1"
+  }
+}

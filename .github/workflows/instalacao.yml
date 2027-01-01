@@ -1,0 +1,42 @@
+name: instalação em Windows
+
+# Repete, num Windows limpo, o que o Prism Launcher faz ao abrir a instância:
+# roda o packwiz-installer-bootstrap com o endereço público do pack e confere o que chegou.
+# Pedido em instalacao/pedido.txt. Resultado no ramo ci-relatorios, em <commit>/instalacao.md.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "instalacao/pedido.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instalacao
+  cancel-in-progress: true
+
+env:
+  FONTE_SHA: ${{ github.sha }}
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  instalar:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: instala pelo endereço público
+        run: ferramentas/ci/instalacao-windows.sh
+      - name: publica o relatório
+        if: always()
+        run: ferramentas/publicar-relatorio.sh instalacao saida/instalacao.md

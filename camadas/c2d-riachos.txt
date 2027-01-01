@@ -1,0 +1,4 @@
+# Riachos, lagos e quedas que seguem o relevo, por cima de qualquer gerador (Streams Reflowing).
+# Citado pelo dono em 01/01/2027. Em teste no pack a8, contra o pack a, pela régua.
+# Licença fechada: o pack só aponta para a página do mod.
+mr streams-reflowing

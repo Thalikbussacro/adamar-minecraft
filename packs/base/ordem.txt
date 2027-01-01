@@ -5,3 +5,4 @@ c3-pregeracao
 c4-itens-inventario
 c5-sobrevivencia
 c6-campo
+c7-som

@@ -108,7 +108,10 @@ def aplicar_mr(item, mc):
         info.update(titulo=proj.get("title"), licenca=(proj.get("license") or {}).get("id"),
                     cliente=proj.get("client_side"), servidor=proj.get("server_side"), atualizado=proj.get("updated"))
         if "versao" not in item["opcoes"]:
-            q = urllib.parse.urlencode({"loaders": json.dumps([LOADER]), "game_versions": json.dumps([mc])})
+            filtro = {"game_versions": json.dumps([mc])}
+            if proj.get("project_type") == "mod":  # pacote de recursos e shader não têm carregador
+                filtro["loaders"] = json.dumps([LOADER])
+            q = urllib.parse.urlencode(filtro)
             st, vers = api(f"https://api.modrinth.com/v2/project/{id_projeto}/version?{q}")
             if st == 200 and not vers:
                 tem = ", ".join(proj.get("loaders") or [])

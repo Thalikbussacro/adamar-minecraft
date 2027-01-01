@@ -139,6 +139,13 @@ else
   if [ -f "$PASTA_PACK/copiar-do-servidor.txt" ]; then
     mkdir -p "$SAIDA/anexos/servidor"
     grep -v -E '^\s*(#|$)' "$PASTA_PACK/copiar-do-servidor.txt" | while read -r caminho; do
+      if [ "$caminho" = config ]; then
+        # A pasta inteira entra filtrada: só arquivos de texto pequenos.
+        rm -rf "$TMP/config-do-servidor"
+        docker cp "adamar:/data/config" "$TMP/config-do-servidor" >/dev/null 2>&1 || true
+        "$RAIZ/ferramentas/ci/guardar-config.sh" "$TMP/config-do-servidor" "$SAIDA/anexos/config"
+        continue
+      fi
       docker cp "adamar:/data/$caminho" "$SAIDA/anexos/servidor/" >/dev/null 2>&1 || echo "não achei $caminho" >> "$SAIDA/anexos/servidor/faltou.txt"
     done
   fi

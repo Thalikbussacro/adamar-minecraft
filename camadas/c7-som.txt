@@ -1,0 +1,11 @@
+# Camada 7: som ambiente. Pedido do dono em 01/01/2027: ambientação, os pequenos detalhes que somam.
+# Tudo roda no cliente. A pesquisa e o motivo de cada escolha estão em docs/AMBIENTACAO.md.
+
+# Som de fundo por bioma, hora e altura: pássaros, vento, grilos, mar, caverna.
+mr ambientsounds
+# Eco em caverna e som abafado atrás de parede. Para 1.21.1 o autor só publica no canal beta.
+mr sound-physics-remastered canal=beta
+# Passos diferentes por tipo de chão.
+mr the-sound-of-walking
+# Chuva com som diferente conforme o bloco em que bate.
+mr cool-rain-reforged
