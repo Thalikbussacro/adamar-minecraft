@@ -17,8 +17,12 @@ file = "config/itemphysic.json"
 hash = "760df516548b0cdbab7b4b2ff491760afed64f664ac749835207d8c2830b040c"
 
 [[files]]
+file = "config/particular-common.toml"
+hash = "7c31bffc0c3e14f27ff47a2af7abadde594385d98d04f2394aabe7644eb48627"
+
+[[files]]
 file = "config/yosbr/options.txt"
-hash = "bbd4b7f25380bd3e364a67b117dd9691e2be01c05511ce91ce90478891fdbde9"
+hash = "4d31ded1d43851b5053cde939c9181243a63e73ab7389c1108ecd393fed4697b"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -28,6 +32,11 @@ metafile = true
 [[files]]
 file = "mods/ambientsounds.pw.toml"
 hash = "eacf1448a13b8df46bcb39e78ad164be69c4b199269255da6df38768bbe48c30"
+metafile = true
+
+[[files]]
+file = "mods/bl4cks-sit.pw.toml"
+hash = "2cfa9768cc635d7ec8cbc0172e62db5ad0fc79117b927344d7f2484b78ebd7b7"
 metafile = true
 
 [[files]]
@@ -171,6 +180,11 @@ hash = "bcaac076ac981463ee57b7469430e5fb7ff99f8e2387681e7ac737ca5d22596b"
 metafile = true
 
 [[files]]
+file = "mods/snow-under-trees.pw.toml"
+hash = "dcb7e97ce31857dd53a4e97688a26f71b9605f5e42fa32ee6b4dbfba9a8b3cc7"
+metafile = true
+
+[[files]]
 file = "mods/sodium-dynamic-lights.pw.toml"
 hash = "ce214eee12c7b57b34b6ad24effac0f82454fd629a08a9ad8a2c1714c4effa6d"
 metafile = true
@@ -267,5 +281,5 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
-hash = "8710191b6a0312e332a08dc3192bb44683df063fd7fe06ca3066cd39f2634a7a"
+hash = "89c0ced778dd2fa228852969a97a6226baeca5de764d3b290ec247e0b154548f"
 metafile = true

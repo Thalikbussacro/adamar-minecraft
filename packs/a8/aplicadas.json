@@ -27,6 +27,13 @@
     "quando": "2027-01-01",
     "versao": "6.4.1"
   },
+  "mr bl4cks-sit": {
+    "arquivos": [
+      "mods/bl4cks-sit.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "v1.4"
+  },
   "mr cameraoverhaul": {
     "arquivos": [
       "mods/cameraoverhaul.pw.toml",
@@ -135,7 +142,7 @@
     "quando": "2027-01-01",
     "versao": "1.5.6+1.21.1-neoforge"
   },
-  "mr fresh-animations": {
+  "mr fresh-animations lado=client": {
     "arquivos": [
       "resourcepacks/fresh-animations.pw.toml"
     ],
@@ -197,6 +204,13 @@
     ],
     "quando": "2027-01-01",
     "versao": "10.1.0.9"
+  },
+  "mr snow-under-trees": {
+    "arquivos": [
+      "mods/snow-under-trees.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "v1.7"
   },
   "mr sodium": {
     "arquivos": [

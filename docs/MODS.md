@@ -4,12 +4,13 @@ Gerado por `ferramentas/montar.py` a partir de `packs/`. Não editar à mão.
 
 ## Pack a
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c2a-terreno-ultraterraforged.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c2a-terreno-ultraterraforged.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
 | 3D Skin Layers | `skinlayers3d-neoforge-1.12.0-mc1.21.1.jar` | client | Modrinth `zV5r3pPn`, versão `OoBtZ9io` |
 | AmbientSounds | `AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar` | client | Modrinth `fM515JnW`, versão `T5hbW7m4` |
+| Sit | `sit-1.21.1-1.4.jar` | both | Modrinth `VKXzIykF`, versão `DpfxOIrO` |
 | Camera Overhaul | `CameraOverhaul-v2.1.2-neoforge+mc[1.21-1.21.1].jar` | client | Modrinth `m0oRwcZx`, versão `rZdpFGSR` |
 | Chunksmith | `chunksmith-5.2.2+1.21.1-neoforge.jar` | both | Modrinth `4BeAEBIb`, versão `v2QESIPM` |
 | Cloth Config API | `cloth-config-15.0.166-neoforge.jar` | both | Modrinth `9s6osm5g`, versão `hKRoaPL6` |
@@ -36,6 +37,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Particle Rain | `particlerain-4.0.5+1.21.1-neoforge.jar` | both | Modrinth `nrikgvxm`, versão `fUkofi3G` |
 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.3.jar` | client | Modrinth `pYFUU6cq`, versão `uxteaTuj` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` | both | Modrinth `e0bNACJD`, versão `pHEgQQUE` |
+| Snow Under Trees | `snowundertrees-1.21.1-1.7.jar` | both | Modrinth `Q3vyMuj2`, versão `OYaUDns6` |
 | Sodium Dynamic Lights | `sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar` | client | Modrinth `PxQSWIcD`, versão `4cI3bWuZ` |
 | Sodium Options API | `sodium_options_api-2.2.1+1.21.1-neoforge.jar` | client | Modrinth `Es5v4eyq`, versão `EmO1J3rE` |
 | Sodium | `sodium-neoforge-0.8.15+mc1.21.1.jar` | client | Modrinth `AANobbMI`, versão `npJ9iftz` |
@@ -54,18 +56,19 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Weather Glass | `weatherglass-0.6.3-1.21.1-neoforge.jar` | client | CurseForge projeto `1757481`, arquivo `10608877` |
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
-| Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | both | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
+| Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | client | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
 
-Total: 47 arquivos.
+Total: 49 arquivos.
 
 ## Pack a8
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c2a-terreno-ultraterraforged, c2d-riachos.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c2a-terreno-ultraterraforged, c2d-riachos.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
 | 3D Skin Layers | `skinlayers3d-neoforge-1.12.0-mc1.21.1.jar` | client | Modrinth `zV5r3pPn`, versão `OoBtZ9io` |
 | AmbientSounds | `AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar` | client | Modrinth `fM515JnW`, versão `T5hbW7m4` |
+| Sit | `sit-1.21.1-1.4.jar` | both | Modrinth `VKXzIykF`, versão `DpfxOIrO` |
 | Camera Overhaul | `CameraOverhaul-v2.1.2-neoforge+mc[1.21-1.21.1].jar` | client | Modrinth `m0oRwcZx`, versão `rZdpFGSR` |
 | Chunksmith | `chunksmith-5.2.2+1.21.1-neoforge.jar` | both | Modrinth `4BeAEBIb`, versão `v2QESIPM` |
 | Cloth Config API | `cloth-config-15.0.166-neoforge.jar` | both | Modrinth `9s6osm5g`, versão `hKRoaPL6` |
@@ -92,6 +95,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Particle Rain | `particlerain-4.0.5+1.21.1-neoforge.jar` | both | Modrinth `nrikgvxm`, versão `fUkofi3G` |
 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.3.jar` | client | Modrinth `pYFUU6cq`, versão `uxteaTuj` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` | both | Modrinth `e0bNACJD`, versão `pHEgQQUE` |
+| Snow Under Trees | `snowundertrees-1.21.1-1.7.jar` | both | Modrinth `Q3vyMuj2`, versão `OYaUDns6` |
 | Sodium Dynamic Lights | `sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar` | client | Modrinth `PxQSWIcD`, versão `4cI3bWuZ` |
 | Sodium Options API | `sodium_options_api-2.2.1+1.21.1-neoforge.jar` | client | Modrinth `Es5v4eyq`, versão `EmO1J3rE` |
 | Sodium | `sodium-neoforge-0.8.15+mc1.21.1.jar` | client | Modrinth `AANobbMI`, versão `npJ9iftz` |
@@ -111,18 +115,19 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Weather Glass | `weatherglass-0.6.3-1.21.1-neoforge.jar` | client | CurseForge projeto `1757481`, arquivo `10608877` |
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
-| Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | both | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
+| Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | client | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
 
-Total: 48 arquivos.
+Total: 50 arquivos.
 
 ## Pack b
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c2b-terreno-tectonic.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c2b-terreno-tectonic.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
 | 3D Skin Layers | `skinlayers3d-neoforge-1.12.0-mc1.21.1.jar` | client | Modrinth `zV5r3pPn`, versão `OoBtZ9io` |
 | AmbientSounds | `AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar` | client | Modrinth `fM515JnW`, versão `T5hbW7m4` |
+| Sit | `sit-1.21.1-1.4.jar` | both | Modrinth `VKXzIykF`, versão `DpfxOIrO` |
 | Camera Overhaul | `CameraOverhaul-v2.1.2-neoforge+mc[1.21-1.21.1].jar` | client | Modrinth `m0oRwcZx`, versão `rZdpFGSR` |
 | Chunksmith | `chunksmith-5.2.2+1.21.1-neoforge.jar` | both | Modrinth `4BeAEBIb`, versão `v2QESIPM` |
 | Cloth Config API | `cloth-config-15.0.166-neoforge.jar` | both | Modrinth `9s6osm5g`, versão `hKRoaPL6` |
@@ -151,6 +156,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Particle Rain | `particlerain-4.0.5+1.21.1-neoforge.jar` | both | Modrinth `nrikgvxm`, versão `fUkofi3G` |
 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.3.jar` | client | Modrinth `pYFUU6cq`, versão `uxteaTuj` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` | both | Modrinth `e0bNACJD`, versão `pHEgQQUE` |
+| Snow Under Trees | `snowundertrees-1.21.1-1.7.jar` | both | Modrinth `Q3vyMuj2`, versão `OYaUDns6` |
 | Sodium Dynamic Lights | `sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar` | client | Modrinth `PxQSWIcD`, versão `4cI3bWuZ` |
 | Sodium Options API | `sodium_options_api-2.2.1+1.21.1-neoforge.jar` | client | Modrinth `Es5v4eyq`, versão `EmO1J3rE` |
 | Sodium | `sodium-neoforge-0.8.15+mc1.21.1.jar` | client | Modrinth `AANobbMI`, versão `npJ9iftz` |
@@ -170,18 +176,19 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | World Preview (Unofficial Port) | `world_preview-1.5.9.jar` | client | Modrinth `UzHQGpqb`, versão `F5fmWxl7` |
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
-| Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | both | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
+| Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | client | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
 
-Total: 50 arquivos.
+Total: 52 arquivos.
 
 ## Pack base
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
 | 3D Skin Layers | `skinlayers3d-neoforge-1.12.0-mc1.21.1.jar` | client | Modrinth `zV5r3pPn`, versão `OoBtZ9io` |
 | AmbientSounds | `AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar` | client | Modrinth `fM515JnW`, versão `T5hbW7m4` |
+| Sit | `sit-1.21.1-1.4.jar` | both | Modrinth `VKXzIykF`, versão `DpfxOIrO` |
 | Camera Overhaul | `CameraOverhaul-v2.1.2-neoforge+mc[1.21-1.21.1].jar` | client | Modrinth `m0oRwcZx`, versão `rZdpFGSR` |
 | Chunksmith | `chunksmith-5.2.2+1.21.1-neoforge.jar` | both | Modrinth `4BeAEBIb`, versão `v2QESIPM` |
 | Cloth Config API | `cloth-config-15.0.166-neoforge.jar` | both | Modrinth `9s6osm5g`, versão `hKRoaPL6` |
@@ -208,6 +215,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Particle Rain | `particlerain-4.0.5+1.21.1-neoforge.jar` | both | Modrinth `nrikgvxm`, versão `fUkofi3G` |
 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.3.jar` | client | Modrinth `pYFUU6cq`, versão `uxteaTuj` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` | both | Modrinth `e0bNACJD`, versão `pHEgQQUE` |
+| Snow Under Trees | `snowundertrees-1.21.1-1.7.jar` | both | Modrinth `Q3vyMuj2`, versão `OYaUDns6` |
 | Sodium Dynamic Lights | `sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar` | client | Modrinth `PxQSWIcD`, versão `4cI3bWuZ` |
 | Sodium Options API | `sodium_options_api-2.2.1+1.21.1-neoforge.jar` | client | Modrinth `Es5v4eyq`, versão `EmO1J3rE` |
 | Sodium | `sodium-neoforge-0.8.15+mc1.21.1.jar` | client | Modrinth `AANobbMI`, versão `npJ9iftz` |
@@ -225,9 +233,9 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Weather Glass | `weatherglass-0.6.3-1.21.1-neoforge.jar` | client | CurseForge projeto `1757481`, arquivo `10608877` |
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
-| Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | both | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
+| Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | client | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
 
-Total: 46 arquivos.
+Total: 48 arquivos.
 
 ## Pack p
 
