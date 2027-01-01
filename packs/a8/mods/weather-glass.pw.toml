@@ -1,0 +1,13 @@
+name = "Weather Glass"
+filename = "weatherglass-0.4.0+1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/3nFfYOK2/versions/wCG8tDSJ/weatherglass-0.4.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "9586041f363fb169e9b54be874d21c1daab7feea9a8ab2fd23700f31a88234abfe6fee8a39aea06cb934ac874977c0fc706752a5700060158657688a9adc170b"
+
+[update]
+[update.modrinth]
+mod-id = "3nFfYOK2"
+version = "wCG8tDSJ"

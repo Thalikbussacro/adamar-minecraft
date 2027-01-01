@@ -1,0 +1,9 @@
+{
+  "cf weather-glass lado=client": {
+    "arquivos": [
+      "mods/weather-glass.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": null
+  }
+}

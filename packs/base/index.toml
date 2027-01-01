@@ -41,6 +41,11 @@ hash = "7c5d1fb47ffd309dc332ad2011e2e392b54d74dc49607872af01222a1df24186"
 metafile = true
 
 [[files]]
+file = "mods/cosy-critters.pw.toml"
+hash = "b3035edda00323cd2439177ee1e8df738a9ceae12428a4fc7233293269323672"
+metafile = true
+
+[[files]]
 file = "mods/creativecore.pw.toml"
 hash = "928ff43562ac66871ebfbf2085c2bbd6a81a4c7d80a8a5ce69f3529f3efb6911"
 metafile = true
@@ -71,6 +76,11 @@ hash = "433b2cf6086926897f81d3a9530e6aace1ca6cbbdc6273ef83d9ab89852fa5de"
 metafile = true
 
 [[files]]
+file = "mods/footsteps-trail.pw.toml"
+hash = "7f5306d40cf0c7ad65abc309eeb4f7be79c4bd8ca57c11a673e4935620af2bb6"
+metafile = true
+
+[[files]]
 file = "mods/glitchcore.pw.toml"
 hash = "e53646f88aeb6bd54c38db50da972abdac91e83c145a8f974107b0ca103b15bc"
 metafile = true
@@ -88,6 +98,16 @@ metafile = true
 [[files]]
 file = "mods/modernfix.pw.toml"
 hash = "6f58d8d46e899edf8825be7debebe72ce0f78eac9c415d886509f6de019078d7"
+metafile = true
+
+[[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "d48dfe31def526a41edaab200483a52027b1c30dec145c2dc42ad872d435e145"
+metafile = true
+
+[[files]]
+file = "mods/particular-reforged.pw.toml"
+hash = "4747b05f0439acbadb6d8c707a2dd6b5f3fb3de5da0eab3631f3a3726dae7f50"
 metafile = true
 
 [[files]]
@@ -128,6 +148,16 @@ metafile = true
 [[files]]
 file = "mods/thirst-was-taken.pw.toml"
 hash = "7186d80f0afd569ac8ec64d0f78382fe03b092de01d72f722f79b77c1cad4412"
+metafile = true
+
+[[files]]
+file = "mods/wakes-reforged.pw.toml"
+hash = "04afb8a105efddc58f91df185ff416d76c88a259e71376e37d5c68453dcd991c"
+metafile = true
+
+[[files]]
+file = "mods/weather-glass.pw.toml"
+hash = "301c9e300b8f100489a04dc4324eb9454763cf10aa2f67ddcf74745b71ffbf61"
 metafile = true
 
 [[files]]

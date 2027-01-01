@@ -1,1 +1,26 @@
 hash-format = "sha256"
+
+[[files]]
+file = "config/chunksmith/config.json"
+hash = "d565b28f9392d1c38684796b97f744bf9b39a032fd6ea46eeef64e3b0c501598"
+
+[[files]]
+file = "config/dayz_inventory.properties"
+hash = "4113e870a27364f9c8f21bb9bd3d84535a662d4d0df16cbefad411e1df827e8a"
+
+[[files]]
+file = "config/itemphysic-client.json"
+hash = "37f3a5baa58c826b5627028bbe06ccab3d470d042b00df0439d963415f14651d"
+
+[[files]]
+file = "config/itemphysic.json"
+hash = "760df516548b0cdbab7b4b2ff491760afed64f664ac749835207d8c2830b040c"
+
+[[files]]
+file = "config/yosbr/options.txt"
+hash = "bbd4b7f25380bd3e364a67b117dd9691e2be01c05511ce91ce90478891fdbde9"
+
+[[files]]
+file = "mods/weather-glass.pw.toml"
+hash = "f84742be0cfcdaccefcda2e72c924d286f9250815a78a050e5e2c2139f226d15"
+metafile = true
