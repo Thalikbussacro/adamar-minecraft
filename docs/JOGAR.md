@@ -73,7 +73,7 @@ Se o instalador reclamar que um arquivo veio diferente do esperado, esperar cinc
 - **Sobrevivência**: temperatura do corpo, sede, vida por parte do corpo, começo de jogo com pedra lascada.
 - **Campo e comida**: estações do ano, cozinha e colheita, comida que estraga.
 - **Som**: som de fundo por bioma e hora, eco em caverna, passos por tipo de chão, chuva com som conforme o bloco.
-- **Ar**: chuva e neve em partículas com vento, gota e geada no vidro, respingo e cascata na água, vagalumes, folha caindo, bafo no frio, poeira de caverna, brasa de fogueira, arco-íris depois da chuva, pássaros e mariposas de enfeite, pegadas, esteira de quem nada.
+- **Ar**: chuva e neve em partículas com vento, gota e geada no vidro, respingo e cascata na água, vagalumes, folhas que caem, juntam no chão e boiam, bafo no frio, poeira de caverna, brasa de fogueira, arco-íris depois da chuva, pássaros e mariposas de enfeite, pegadas, esteira de quem nada.
 - **Luz e céu**: tocha na mão ilumina, noite escura de verdade, chama que tremula, lanterna e placa que balançam, céu noturno com Via Láctea.
 - **Corpo e bichos**: corpo visível em primeira pessoa, câmera que inclina de leve, comida que some a cada mordida, animais com animação mais viva.
 - **Mundo**: neve debaixo das árvores, sentar em degrau e laje.

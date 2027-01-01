@@ -13,7 +13,7 @@ Uma entrada por decisão, da mais nova para a mais antiga.
 - **Como desfazer**: tirar a linha `c2d-riachos` de `packs/a/ordem.txt`. Vale para mundo novo.
 - **Pré-geração inicial**: raio de 768 blocos, no lugar de 1.024, para a primeira entrada não ficar longa demais.
 
-## 01/01/2027. Ambientação: os pequenos detalhes (camadas c7 a c10)
+## 01/01/2027. Ambientação: os pequenos detalhes (camadas c7 a c13)
 
 Pedido do dono: deixar armas e ofícios para depois e pesquisar a fundo mods de ambientação. A pesquisa inteira, com o que ficou de fora e por quê, está em `docs/AMBIENTACAO.md`. Licenças lidas na plataforma pela montagem automática.
 
@@ -34,13 +34,27 @@ Pedido do dono: deixar armas e ofícios para depois e pesquisar a fundo mods de 
 | c9-luz | Firelight | 1.0.4 | MIT | Luz de chama que tremula | <https://modrinth.com/mod/firelight> |
 | c9-luz | Swinging Lanterns & More | 2.3.0 | Todos os direitos reservados | Lanterna, sino, placa e estandarte balançam | <https://modrinth.com/mod/swinging-lanterns> |
 | c9-luz | Stellar View | 0.5.3 | CC BY-NC-SA 4.0 | Céu noturno com Via Láctea e estrela cadente | <https://modrinth.com/mod/stellarview> |
+| c10-corpo | First-person Model | 2.8.0 | MIT | Corpo visível em primeira pessoa | <https://modrinth.com/mod/first-person-model> |
+| c10-corpo | Not Enough Animations | 1.12.8 | Licença protetiva do autor | Exigido pelo First-person Model. Gestos na terceira pessoa | <https://modrinth.com/mod/not-enough-animations> |
+| c10-corpo | Camera Overhaul | 2.1.2 | GPL-3.0 | Câmera que inclina de leve | <https://modrinth.com/mod/cameraoverhaul> |
+| c10-corpo | 3D Skin Layers | 1.12.0 | Licença protetiva do autor | Camada externa da skin em relevo | <https://modrinth.com/mod/3dskinlayers> |
+| c10-corpo | Munch | 1.0.6 | MIT | Comida que some a cada mordida | <https://modrinth.com/mod/munch> |
+| c10-corpo | Entity Model Features e Entity Texture Features | 3.3.17 e 7.2.11 | LGPL-3.0 | Base para o pacote de animação | <https://modrinth.com/mod/entity-model-features> |
+| c10-corpo | Fresh Animations (pacote de recursos) | 1.11.3 | Termos de uso do autor | Animais e criaturas com animação mais viva | <https://modrinth.com/resourcepack/fresh-animations> |
+| c11-mundo-vivo | Snow Under Trees | 1.7 | MIT | Neve debaixo das árvores | <https://modrinth.com/mod/snow-under-trees> |
+| c11-mundo-vivo | Sit | 1.4 | MIT | Sentar em degrau e laje | <https://modrinth.com/mod/bl4cks-sit> |
+| c12-shader | Iris | 1.8.14-beta.1 | LGPL-3.0 | Carrega shader. Vem desligado | <https://modrinth.com/mod/iris> |
+| c12-shader | Complementary Reimagined (shader) | r5.10.1 | Licença própria | Shader no estilo do jogo. Vem desligado | <https://modrinth.com/shader/complementary-reimagined> |
+| c13-folhas | Rustling Leaves | 2.9.4 | MIT | Folhas com física: caem, juntam no chão, boiam, voam com a rajada | <https://modrinth.com/mod/rustling-leaves> |
 
-Bibliotecas que vieram junto, por exigência dos mods acima: YetAnotherConfigLib (The Sound of Walking), Sodium Options API e TxniLib (Sodium Dynamic Lights).
+Bibliotecas que vieram junto, por exigência dos mods acima: YetAnotherConfigLib (The Sound of Walking), Sodium Options API e TxniLib (Sodium Dynamic Lights), Cloth Config (Camera Overhaul).
 
 - **Origem do Weather Glass**: CurseForge, porque no Modrinth o mod parou na 0.4.0. O pack de conferência `p` mostrou, num Windows limpo, que o instalador baixa o arquivo sozinho.
-- **Licenças fechadas ou não comerciais** (Cool Rain Reforged, Footsteps Trail, Swinging Lanterns, Stellar View): o pack só aponta para a página. Nenhum arquivo nem código deles vai para o repositório ou para mod do projeto.
+- **Licenças fechadas, não comerciais ou com termos próprios** (Cool Rain Reforged, Footsteps Trail, Swinging Lanterns, Stellar View, Not Enough Animations, 3D Skin Layers, Fresh Animations, Complementary): o pack só aponta para a página. Nenhum arquivo nem código deles vai para o repositório ou para mod do projeto.
 - **Subtle Effects ficou de fora**: os termos do autor proíbem que ferramenta de IA leia o projeto. Este pack é montado por agente de IA. Só entra por decisão do dono, e sem ajuste feito pelo agente.
-- **Um mod por efeito**: chuva é do Particle Rain, folha e vagalume são do Particular, passos são do The Sound of Walking. O que sobrepunha ficou de fora, com o motivo, em `docs/AMBIENTACAO.md`.
+- **Um mod por efeito**: chuva é do Particle Rain, folha é do Rustling Leaves, vagalume é do Particular, passos são do The Sound of Walking. No Particular ficaram desligadas a ondinha de chuva e a folha caindo (`comum/config/particular-common.toml`).
+- **Shader desligado de fábrica**: ligar é escolha do dono, pela tecla K. Pesa na placa de vídeo e troca o escuro, o céu e as nuvens pelos do shader.
+- **Opções de fábrica**: o arquivo `comum/config/yosbr/options.txt` passou a ter a linha `version:3955`. Sem ela o jogo ignorava o arquivo inteiro, teclas incluídas (problema 19). O que sobrepunha ficou de fora, com o motivo, em `docs/AMBIENTACAO.md`.
 
 ## 01/01/2027. Ferramentas novas do teste automático
 

@@ -50,7 +50,7 @@ Um grupo por rodada. A coluna Lado diz onde o mod precisa estar: C só no client
 | --- | --- | --- | --- | --- |
 | Weather Glass | Chuva, neve e geada no vidro, bafo no vidro gelado, areia na janela depois de tempestade no deserto (citado pelo dono) | MIT no Modrinth, "Custom" no CurseForge | 0.6.3, do CurseForge | C |
 | Particle Rain | Chuva e neve em partículas, inclinadas pelo vento, mais densas na tempestade. Tempestade de areia em bioma seco. Neblina depois da chuva. Ondinha onde a chuva bate na água | MIT | 4.0.5 | C |
-| Particular Reforged | Respingo e cascata na água, vagalumes ao anoitecer, pólen, folha caindo de cada árvore, neve que cai das folhas, bafo no frio, poeira ao correr, arbusto seco rolando no deserto, brasa de fogueira e fornalha, poeira de caverna, arco-íris depois da chuva | LGPL-3.0 | 1.6.3 | C |
+| Particular Reforged | Respingo e cascata na água, vagalumes ao anoitecer, pólen, neve que cai das folhas, bafo no frio, poeira ao correr, arbusto seco rolando no deserto, brasa de fogueira e fornalha, poeira de caverna, arco-íris depois da chuva | LGPL-3.0 | 1.6.3 | C |
 | Wakes Reforged | Esteira e respingo de quem anda ou navega na água | GPL-3.0 | 1.4.2 | CS |
 | Cosy Critters & Creepy Crawlies | Bandos de pássaros que pousam e levantam voo quando alguém chega, mariposas em volta de luz ao ar livre, aranhinhas saindo de teia. Só visual | MIT | 0.3.3 | C |
 | Footsteps Trail | Pegadas que somem, marcadas em areia, neve e lama | Todos os direitos reservados | 1.5.6 | C |
@@ -86,6 +86,14 @@ Um grupo por rodada. A coluna Lado diz onde o mod precisa estar: C só no client
 
 A regra "chuva apaga fogueira" saiu deste grupo e foi para a lista de decisão do dono, por ser regra de jogo.
 
+### Folhas com física (camada `c13-folhas`)
+
+| Mod | O que faz | Licença | Versão | Lado |
+| --- | --- | --- | --- | --- |
+| Rustling Leaves | Cada árvore solta a própria folha. As folhas caem, juntam no chão, boiam na água e seguem a correnteza, voam com a rajada. Pinheiro solta agulha, cerejeira solta pétala. Com o Serene Seasons, flor na primavera e folha no outono. Dá para atravessar um monte de folhas e juntar com enxada | MIT | 2.9.4 | C, opcional no servidor |
+
+Entrou depois da primeira leva, no lugar das folhas do Particular, que foram desligadas.
+
 ### Shader, instalado e desligado (camada `c12-shader`)
 
 | Mod | O que faz | Licença | Versão | Lado |
@@ -114,7 +122,6 @@ O que as fotos não mostram: som, movimento (balanço, tremor da chama, folha ca
 | Fog e ATMOSPHERICS | Névoa de manhã, de chuva e de caverna. Céu e névoa por bioma | Névoa por cima do horizonte do Distant Horizons costuma dar emenda visível. Só com o dono olhando |
 | Better Clouds | Nuvens mais bonitas, no estilo do jogo | Mesma dúvida com o Distant Horizons |
 | Snow! Real Magic e Immersive Seasons | Neve que acumula, cobre blocos e toma o mundo no inverno do Serene Seasons | Mudam o inverno inteiro. Decisão de jogo |
-| Rustling Leaves | Folhas com física, montes de folha para atravessar, rajadas | Roda nos dois lados. Sobrepõe as folhas do Particular |
 | Puddles & Floods | Poças na chuva e rio que sobe na margem | Exige a camada de compatibilidade com Fabric (Forgified Fabric API) |
 | Panda's Falling Trees | A árvore cai inteira ao ser cortada | Muda o ritmo de conseguir madeira. Decisão de jogo |
 | Rain should extinguish campfires | A chuva apaga fogueira descoberta | Regra de jogo pequena. Decisão de jogo |
@@ -150,7 +157,9 @@ O que as fotos não mostram: som, movimento (balanço, tremor da chama, folha ca
 
 ## Sobreposições a ajustar depois da primeira entrada
 
-- **Particular e Particle Rain**: os dois desenham ondinha onde a chuva bate na água. Desligar num deles.
+- **Particular e Particle Rain**: os dois desenham ondinha onde a chuva bate na água. Ficou a do Particle Rain.
+- **Particular e Rustling Leaves**: os dois soltam folha das árvores. Ficou a do Rustling Leaves.
+- **Particular e Streams Reflowing**: os dois fazem espuma em queda d'água. O Streams Reflowing já trata disso: com o Particular instalado, ele põe a espuma do Particular ao pé das próprias quedas e desliga a detecção do Particular na água dos riachos.
 - **Particle Rain e Weather Glass**: o Weather Glass já tira do vidro as gotas do Particle Rain.
 - **Sodium Dynamic Lights e True Darkness Biomes**: com a noite escura, a luz na mão passa a fazer diferença. O True Darkness Biomes não tem opção de nível de escuro: só liga, desliga e escolhe biomas. Se pesar, a saída é tirar o mod ou trocar por outro.
 - **Shader ligado** muda a conta: o shader desenha o próprio céu, a própria luz e as próprias nuvens, e parte destes mods deixa de aparecer.

@@ -12,23 +12,32 @@ Abrir `docs/ESTADO.md`. É o painel do projeto, reescrito a cada rodada, e apont
 
 O repositório não guarda nenhum arquivo `.jar` de terceiros. Guarda só a lista de mods, em `camadas/`, e os metadados que o packwiz gera, em `packs/`.
 
-Há três packs lado a lado, para comparar os geradores de terreno com tudo o mais igual:
+O pack do projeto é o `packs/a`. Os outros ficam para comparação:
 
-| Pack | Terreno |
+| Pack | O que é |
 | --- | --- |
-| `packs/base` | O do jogo original. Serve de controle |
-| `packs/a` | UltraTerraForged |
-| `packs/b` | Tectonic com Dynamic Waters |
+| `packs/a` | **O pack do projeto**: terreno do UltraTerraForged com o preset "Adamar", riachos do Streams Reflowing, sobrevivência, campo e ambientação. Escolhido pelo dono em 01/01/2027 |
+| `packs/base` | Os mesmos mods, com o terreno do jogo original. Serve de controle |
+| `packs/b` | Terreno de reserva: Tectonic com Dynamic Waters |
+| `packs/p` | Pack de conferência, com um mod só. Serve para ver se um arquivo baixa sozinho antes de entrar no pack de verdade |
 
-Quando o dono escolher o gerador, o pack escolhido vira o pack do projeto.
+Para abrir o pack no jogo, seguir `docs/JOGAR.md`.
 
 Cada push que altera uma camada abre uma rodada no GitHub Actions:
 
 1. **montar**: conferir cada mod na origem, chamar o packwiz e gravar os metadados no ramo.
-2. **teste**: para cada pack, subir um servidor dedicado e abrir o jogo em modo de teste, que entra num mundo e fecha.
+2. **teste**: subir um servidor dedicado e abrir o jogo em modo de teste, que entra num mundo, fotografa a tela e fecha. Cenas de noite, chuva e neve são preparadas para as fotos.
 3. **fim**: gravar o resumo.
 
 Os relatórios de cada rodada ficam no ramo `ci-relatorios`, em `<commit>/<etapa>.md`. O arquivo `ULTIMO.md` desse ramo aponta a rodada mais recente.
+
+Outros três fluxos rodam à parte:
+
+| Fluxo | Quando roda | Para quê |
+| --- | --- | --- |
+| `régua de mundo` | Mudança em `regua/pedido.txt` | Gerar mundos de várias seeds e medir rio, campo e travessia (`docs/REGUA.md`) |
+| `sonda de mods` | Mudança em `sondas/pedido.txt` | Consultar Modrinth, CurseForge e GitHub sem mexer no pack |
+| `instalação em Windows` | Mudança em `instalacao/pedido.txt` | Rodar num Windows limpo o instalador que o `docs/JOGAR.md` manda usar |
 
 ## Pastas
 
