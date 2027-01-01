@@ -51,6 +51,11 @@ hash = "3e6c9baa0717d39ef51a929ab01f7b459da15a920b002ccf8f00d5451cfe29a9"
 metafile = true
 
 [[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "e0c0943a6a711cc6877a42961e7280bae20e38f0e52c1dfadca99861265b0e81"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
@@ -58,6 +63,11 @@ metafile = true
 [[files]]
 file = "mods/first-aid-new.pw.toml"
 hash = "433b2cf6086926897f81d3a9530e6aace1ca6cbbdc6273ef83d9ab89852fa5de"
+metafile = true
+
+[[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "e53646f88aeb6bd54c38db50da972abdac91e83c145a8f974107b0ca103b15bc"
 metafile = true
 
 [[files]]
@@ -81,6 +91,11 @@ hash = "6f58d8d46e899edf8825be7debebe72ce0f78eac9c415d886509f6de019078d7"
 metafile = true
 
 [[files]]
+file = "mods/serene-seasons.pw.toml"
+hash = "bcaac076ac981463ee57b7469430e5fb7ff99f8e2387681e7ac737ca5d22596b"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
@@ -88,6 +103,11 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
+metafile = true
+
+[[files]]
+file = "mods/spoiled.pw.toml"
+hash = "bbe8684ea1cffd8741a20eabce3a7fef4fde88b6f5bb94309b3d0daeb9fa9ca7"
 metafile = true
 
 [[files]]
