@@ -23,8 +23,9 @@ while [ "$n" -lt 450 ]; do
     fi
     arq="$DEST/$(printf '%04d' "$n").jpg"
     # Recorta a janela do jogo (o resto da tela virtual é preto) e limita a largura.
-    XAUTHORITY="$auth" DISPLAY="$tela" timeout 12 import -silent -window root \
-      -fuzz 3% -trim +repage -resize '1280x720>' -quality 76 "$arq" 2>>"$DEST/erros.txt" || true
+    # O import só captura. O recorte e a redução ficam com o convert.
+    XAUTHORITY="$auth" DISPLAY="$tela" timeout 12 import -silent -window root png:- 2>>"$DEST/erros.txt" \
+      | convert png:- -fuzz 3% -trim +repage -resize '1280x720>' -quality 76 "$arq" 2>>"$DEST/erros.txt" || true
   elif [ "$visto" = 1 ]; then
     echo "$(date -u +%T) tela virtual sumiu na volta $n" >> "$DIARIO"
     visto=2

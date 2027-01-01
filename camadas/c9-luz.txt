@@ -1,0 +1,13 @@
+# Camada 9: luz, céu e noite. Ambientação pedida pelo dono em 01/01/2027.
+# Tudo roda no cliente. A pesquisa e o motivo de cada escolha estão em docs/AMBIENTACAO.md.
+
+# Tocha e lanterna na mão iluminam em volta.
+mr sodium-dynamic-lights
+# Noite e caverna escuras de verdade, conforme a lua. O nível de escuro é ajustável.
+mr true-darkness-biomes
+# Luz de tocha, lanterna, vela e fogueira que tremula, cada chama no seu ritmo.
+mr firelight
+# Lanterna, sino, placa pendurada, corrente e estandarte balançam, mais forte com chuva e trovoada.
+mr swinging-lanterns
+# Céu noturno com Via Láctea, estrelas mais vivas, estrela cadente e planetas.
+mr stellarview

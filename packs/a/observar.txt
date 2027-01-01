@@ -13,3 +13,8 @@ particle.?rain
 particular
 wakes
 cosy
+dynamic.?lights
+true.?darkness
+firelight
+swinging
+stellar

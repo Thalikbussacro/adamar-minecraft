@@ -316,6 +316,31 @@ def montar_pack(pack, rel, mods_md):
     ordem = ler_ordem(pack)
     rel += [f"# Pack {pack.name}", "", f"- Minecraft {mc}, NeoForge {neo}", f"- Camadas: {', '.join(ordem)}", ""]
     falhas = 0
+    # Linha que saiu das camadas leva o mod embora. Vem antes de aplicar, porque a linha nova
+    # pode gravar um arquivo de mesmo nome (troca de origem ou de opção do mesmo mod).
+    atuais = {item["linha"] for camada in ordem for item in (ler_camada(camada) or [])}
+    saem = [k for k in estado if k not in atuais]
+    if saem:
+        ficam = {a for k, v in estado.items() if k in atuais for a in v.get("arquivos", [])}
+        # Mesma origem e mesmo mod numa linha que já está aplicada: só mudou a opção. O arquivo passa para ela.
+        mesmo_mod = {tuple(k.split()[:2]): k for k in atuais if k in estado}
+        rel += [f"## {pack.name}: linhas que saíram das camadas", ""]
+        for chave in saem:
+            herdeira = mesmo_mod.get(tuple(chave.split()[:2]))
+            if herdeira:
+                juntos = sorted(set(estado[herdeira].get("arquivos", [])) | set(estado[chave].get("arquivos", [])))
+                estado[herdeira]["arquivos"] = juntos
+                rel.append(f"- `{chave}` virou `{herdeira}`. Nenhum arquivo apagado")
+                del estado[chave]
+                continue
+            apagados = []
+            for arq in estado[chave].get("arquivos", []):
+                if arq not in ficam and (pack / arq).exists():
+                    (pack / arq).unlink()
+                    apagados.append(arq)
+            rel.append(f"- SAIU `{chave}`. Arquivos apagados: {', '.join(apagados) or 'nenhum'}")
+            del estado[chave]
+        rel.append("")
     for camada in ordem:
         itens = ler_camada(camada)
         rel.append(f"## {pack.name}: {camada}")

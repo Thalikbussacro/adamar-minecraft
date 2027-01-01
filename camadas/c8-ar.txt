@@ -1,9 +1,9 @@
 # Camada 8: o ar. Chuva, partículas e bichos de enfeite. Ambientação pedida pelo dono em 01/01/2027.
 # A pesquisa e o motivo de cada escolha estão em docs/AMBIENTACAO.md.
 
-# Chuva, neve e geada no vidro. Citado pelo dono. No Modrinth está a 0.4.0. O CurseForge tem a 0.6.3,
-# em conferência no pack p (camadas/cx-sonda-curseforge.txt).
-mr weather-glass
+# Chuva, neve e geada no vidro. Citado pelo dono. Vem do CurseForge (0.6.3), porque no Modrinth o mod
+# parou na 0.4.0. O pack p conferiu em 01/01/2027 que o instalador baixa o arquivo sozinho.
+cf weather-glass lado=client
 # Chuva e neve em partículas, com vento. Tempestade de areia em bioma seco. Ondinha na água.
 mr particle-rain
 # Respingo e cascata de água, vagalume, pólen, folha caindo, bafo no frio, poeira de caverna, brasa, arco-íris.
