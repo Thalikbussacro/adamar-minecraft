@@ -8,7 +8,8 @@ Uso: python3 ferramentas/sonda.py sondas/pedido.txt saida/sonda.md
 
 Linhas do pedido:
   mr <slug>            ficha do projeto no Modrinth, versões para o jogo e dependências
-  busca <termos>       candidatos no Modrinth para o jogo e o carregador do pack
+  busca <termos>       candidatos no Modrinth para o jogo e o carregador do pack.
+                       Opções: limite=N, ordem=downloads|follows|newest|updated, tipo=resourcepack|shader|datapack, lado=cliente
   gh <dono/repo>       licença e lançamentos de um repositório do GitHub
   cf <slug>            ficha do projeto no CurseForge, pelo serviço cfwidget
 """
@@ -88,22 +89,37 @@ def sonda_mr(slug, pendentes):
     return out
 
 
-def sonda_busca(termos):
-    facetas = json.dumps([["project_type:mod"], [f"categories:{LOADER}"], [f"versions:{MC}"]])
-    q = urllib.parse.urlencode({"query": termos, "limit": 8, "facets": facetas})
+def sonda_busca(resto):
+    """busca <termos> [limite=N] [ordem=relevance|downloads|follows|newest|updated] [tipo=mod|resourcepack|shader|datapack] [lado=cliente]"""
+    termos, op = [], {}
+    for t in resto.split():
+        chave, sep, valor = t.partition("=")
+        if sep and chave in ("limite", "ordem", "tipo", "lado"):
+            op[chave] = valor
+        else:
+            termos.append(t)
+    termos = " ".join(termos)
+    tipo = op.get("tipo", "mod")
+    facetas = [[f"project_type:{tipo}"], [f"versions:{MC}"]]
+    if tipo == "mod":
+        facetas.append([f"categories:{LOADER}"])
+    if op.get("lado") == "cliente":
+        facetas += [["client_side:required", "client_side:optional"], ["server_side:unsupported", "server_side:optional"]]
+    q = urllib.parse.urlencode({"query": termos, "limit": int(op.get("limite", 8)),
+                                "index": op.get("ordem", "relevance"), "facets": json.dumps(facetas)})
     st, dados = api(f"https://api.modrinth.com/v2/search?{q}")
-    out = [f"### `busca {termos}`", ""]
+    out = [f"### `busca {resto}`", ""]
     if st != 200:
         return out + [f"- Modrinth respondeu {st}.", ""]
     hits = dados.get("hits", [])
     if not hits:
         return out + ["- Nenhum candidato.", ""]
-    out += ["| Identificador | Título | Licença | Downloads | Atualizado | Lados | Descrição |",
-            "| --- | --- | --- | --- | --- | --- | --- |"]
+    out += ["| Identificador | Título | Licença | Downloads | Seguidores | Atualizado | Lados | Descrição |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- |"]
     for h in hits:
         out.append(f"| `{h.get('slug')}` | {cortar(h.get('title'), 40)} | {h.get('license')} | {h.get('downloads')} | "
-                   f"{(h.get('date_modified') or '')[:10]} | c:{h.get('client_side')} s:{h.get('server_side')} | "
-                   f"{cortar(h.get('description'), 110)} |")
+                   f"{h.get('follows')} | {(h.get('date_modified') or '')[:10]} | "
+                   f"c:{h.get('client_side')} s:{h.get('server_side')} | {cortar(h.get('description'), 130)} |")
     out.append("")
     return out
 

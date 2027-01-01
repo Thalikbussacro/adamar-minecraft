@@ -1,61 +1,125 @@
-# Sonda 1. Candidatos das etapas 7 e 8 e da parte de som e luz da etapa 5.
-# Uma consulta por linha: mr <slug>, busca <termos>, gh <dono/repo>, cf <slug>.
+# Sonda 2. Ambientação: os pequenos detalhes. Pedido do dono em 01/01/2027.
+# Uma consulta por linha: mr <slug>, busca <termos> [limite=N] [ordem=...] [tipo=...] [lado=cliente], gh <dono/repo>, cf <slug>.
 
-## Ofícios, armas e armaduras
-mr overgeared
-mr spartan-weaponry-unofficial
-busca spartan weaponry
-cf spartan-weaponry-unofficial
-mr immersive-armors
-busca medieval armor
-busca grindstone sharpen
+## Citados pelo dono
+busca weather glass
+mr weather-glass
+cf weather-glass
+mr streams-reflowing
+cf streams-reflowing
 
-## Tocha e fogo
-busca torch burn out
-busca realistic torches
-busca campfire fuel
+## Descoberta: som
+busca ambient sounds limite=12
+busca ambience limite=10
+busca footsteps limite=8
+busca sound reverb echo limite=8
+busca rain sound limite=8
+busca music medieval limite=6
 
-## Campo e pesca
-gh Vivoxti/AgriCraft-ReReloaded
-mr tide
-mr aquaculture
-busca crops seasons
+## Descoberta: partículas e detalhes visuais
+busca particles limite=14
+busca immersive limite=14
+busca atmosphere atmospheric limite=10
+busca subtle details limite=8
+busca fireflies limite=8
+busca leaves falling limite=8
+busca footprints limite=6
+busca breath cold limite=6
+busca smoke chimney limite=8
+busca dust motes cave limite=6
 
-## Estradas e estruturas
-gh Vendalier/four-winds-roadworks
-busca four winds roadworks
-busca roads villages
-mr yungs-api
-mr yungs-better-dungeons
-mr yungs-better-mineshafts
-mr yungs-better-strongholds
-mr yungs-bridges
-mr repurposed-structures-forge
-mr towns-and-towers
-mr ct-overhaul-village
-mr philips-ruins
-busca medieval structures ruins
+## Descoberta: tempo, céu e luz
+busca weather limite=14
+busca rain limite=10
+busca snow limite=10
+busca storm thunder lightning limite=8
+busca fog limite=10
+busca clouds limite=8
+busca sky stars limite=8
+busca moon night limite=8
+busca wind limite=8
+busca darkness limite=8
+busca dynamic lights limite=6
+busca lantern candle torch limite=10
+busca window glass limite=8
+busca seasons limite=10
+busca aurora limite=5
 
-## Fauna
-mr naturalist
-busca animals wildlife realistic
+## Descoberta: água e natureza
+busca stream river limite=10
+busca waterfall limite=6
+busca water waves splash wake limite=10
+busca puddles limite=6
+busca grass foliage plants limite=10
+busca trees limite=10
+busca birds limite=8
+busca butterflies insects limite=8
+busca fish limite=8
+busca animals wildlife limite=12
+busca nests eggs limite=5
 
-## Som, luz e corpo
-mr ambientsounds
-mr sound-physics-remastered
-mr sodium-dynamic-lights
-mr first-person-model
-mr not-enough-animations
-mr presence-footsteps
-busca true darkness
-mr carry-on
-mr rightclickharvest
-mr auto-hud
+## Descoberta: corpo, câmera e gesto
+busca animations player limite=12
+busca first person limite=8
+busca camera limite=8
+busca sit limite=6
+busca eating drinking animation limite=6
+busca hands held item limite=6
 
-## Sede e temperatura (problema 17)
-mr thirst-was-taken
-mr cold-sweat
+## Descoberta: casa, fogo e objetos
+busca campfire fire limite=10
+busca decorative medieval limite=12
+busca furniture medieval limite=8
+busca connected textures limite=6
+busca doors limite=8
+busca sleep bed night limite=8
+busca map atlas limite=6
 
-## Cola do pack
-mr kubejs
-mr fancymenu
+## Descoberta: pacotes de recurso e shader
+busca fresh animations tipo=resourcepack limite=6
+busca medieval tipo=resourcepack limite=8 ordem=downloads
+busca complementary tipo=shader limite=6
+busca distant horizons tipo=shader limite=8 ordem=downloads
+
+## Candidatos já conhecidos
+mr subtle-effects
+mr particle-rain
+mr particular-reforged
+mr falling-leaves-forge
+mr wakes-reforged
+mr visuality-reforged
+mr dynamic-surroundings
+mr simple-clouds
+mr stellarview
+mr snow-real-magic
+mr immersive-weathering
+mr supplementaries
+mr amendments
+mr decorative-blocks
+mr fusion-connected-textures
+mr iris
+mr entity-model-features
+mr entitytexturefeatures
+mr entityculling
+mr immediatelyfast
+mr camera-overhaul
+mr shoulder-surfing-reloaded
+mr eating-animation
+mr 3dskinlayers
+mr travelers-titles
+mr sodium-extra
+mr hourglass
+mr betterdays
+mr map-atlases
+mr cool-rain
+mr sounds
+mr immersive-particles
+mr ambientfx
+mr atmosfera-neo
+mr critters-and-companions
+mr butterflies
+mr true-darkness-biomes
+mr torches-burn-out
+mr serene-seasons-extended
+mr txnilib
+mr sodium-options-api
