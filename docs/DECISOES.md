@@ -2,6 +2,14 @@
 
 Uma entrada por decisão, da mais nova para a mais antiga.
 
+## 01/01/2027. Gerador de terreno: UltraTerraForged
+
+- **Decisão do dono**: o pack a (UltraTerraForged) vira a base do terreno. O pack b (Tectonic com Dynamic Waters) fica de reserva. O pack base continua como controle.
+- **Pedido do dono junto com a decisão**: os rios precisam ser variados. Riacho, rio médio e rio largo e grande, "normal", e não só o rio fino em cânion da configuração de fábrica.
+- **Base da decisão**: régua 3 (`docs/REGUA.md`). O pack a atingiu campo longo em 8 de 10 seeds, tem 9% de mar em volta do nascimento contra 56% do pack b, gera 1,6 vez mais rápido, é um mod só, de licença MIT, e traz a prévia na tela de criar mundo. O pack b tem rios melhores de fábrica: mais largos e com mais desnível.
+- **Consequência**: afinar os rios do UltraTerraForged num preset do projeto e medir de novo. As opções ficam em `rivers` no preset: largura do leito e da margem dos rios principais e dos afluentes, quantidade de rios, profundidade máxima do cânion, lagos.
+- **Mod**: UltraTerraForged 1.0.5, <https://github.com/Pandaismyname1/ultraterraforged>, licença MIT lida no arquivo LICENSE do repositório. Ainda sem página no Modrinth (problema 7).
+
 ## 01/01/2027. Régua de mundo automática
 
 - **Decisão**: a comparação de geradores da etapa 2 roda no GitHub Actions, num fluxo próprio (`régua de mundo`), pedido por `regua/pedido.txt`. Cada mundo é medido por `ferramentas/mapa.py`, sem abrir o jogo.

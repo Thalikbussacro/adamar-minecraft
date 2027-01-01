@@ -135,6 +135,13 @@ else
   fi
   docker logs adamar > "$SAIDA/servidor.log" 2>&1 || true
   docker cp adamar:/data/mods "$TMP/mods-do-servidor" >/dev/null 2>&1 || true
+  # Arquivos que o pack pede de volta do servidor, para leitura (por exemplo, a configuração que um mod grava).
+  if [ -f "$PASTA_PACK/copiar-do-servidor.txt" ]; then
+    mkdir -p "$SAIDA/anexos/servidor"
+    grep -v -E '^\s*(#|$)' "$PASTA_PACK/copiar-do-servidor.txt" | while read -r caminho; do
+      docker cp "adamar:/data/$caminho" "$SAIDA/anexos/servidor/" >/dev/null 2>&1 || echo "não achei $caminho" >> "$SAIDA/anexos/servidor/faltou.txt"
+    done
+  fi
   ls -1 "$TMP/mods-do-servidor" 2>/dev/null | grep -c '\.jar$' > "$SAIDA/mods-no-servidor.txt" || true
   docker cp adamar:/data/logs/latest.log "$SAIDA/servidor-latest.log" >/dev/null 2>&1 || true
   docker cp adamar:/data/crash-reports "$SAIDA/servidor-crash-reports" >/dev/null 2>&1 || true

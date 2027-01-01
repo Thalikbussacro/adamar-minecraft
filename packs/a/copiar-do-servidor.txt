@@ -1,0 +1,2 @@
+# Caminhos, a partir da pasta do servidor, que o teste copia para o relatório.
+config/ultraterraforged

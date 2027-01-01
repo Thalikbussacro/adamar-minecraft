@@ -2,6 +2,13 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 10. 01/01/2027 12:15
+
+- **Ramo**: `main`.
+- **Decisão do dono**: o gerador de terreno é o UltraTerraForged (pack a), com o pedido de rios variados: riacho, rio médio e rio largo. Registrado em `docs/DECISOES.md`.
+- **Entrou**: nenhum mod. O teste de servidor passa a trazer de volta os arquivos que o pack pedir. No pack a, a pasta `config/ultraterraforged`, para ler o preset de fábrica e escrever o preset do projeto a partir dele.
+- **Resultado**: aguardando.
+
 ## Rodada 9 e régua 3. 01/01/2027 11:59
 
 - **Ramo**: `main`.
