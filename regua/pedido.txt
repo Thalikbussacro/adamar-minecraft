@@ -1,7 +1,7 @@
 # Pedido de régua de mundo. Cada mudança neste arquivo, enviada ao ramo main, roda a régua inteira.
 # packs: quais packs comparar. seeds: números de camadas/seeds*.txt.
 # raio: blocos em volta do ponto de nascimento. A área medida é um quadrado de 2 x raio de lado.
-packs: a a8
-seeds: 11 12 13 14 15 16 17 18 19 20
+packs: a k m
+seeds: 11
 raio: 1536
-nota: régua 7, pack a contra o pack a8 (pack a com o Streams Reflowing de fábrica), nas dez seeds da validação
+nota: régua 8, uma seed só. Pack a contra o pack k (lista de corte de biomas) e o pack m (mundo em toro de 3.072 blocos, medido inteiro), com calor por latitude e emenda na medição
