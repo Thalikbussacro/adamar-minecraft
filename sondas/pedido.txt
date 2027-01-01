@@ -1,56 +1,77 @@
-# Sonda 4. Ambientação: texto das páginas dos escolhidos, para ler funções, opções e avisos de convivência.
+# Sonda 5. Mundo vivo: mundo finito que dá a volta, clima, biomas, horizonte e controle do que é gerado.
+# Pedido do dono em 01/01/2027, 17h56.
 
-## Citados pelo dono
-texto streams-reflowing letras=9000
-texto weather-glass letras=2500
+## Mundo que dá a volta e clima por latitude
+busca exotic worlds
+mr exotic-worlds
+busca northbound
+mr northbound
+busca world wrap torus limited
+busca latitude temperature
+busca temperature bands
+mr natural-temperature
+busca world border size
 
-## Ar
-texto particular-reforged letras=3200
-texto subtle-effects letras=3600
-texto particle-rain letras=2600
-texto wakes-reforged letras=1500
-texto cosy-critters letras=1800
-texto footsteps-trail letras=1800
-texto rustling-leaves letras=2400
-texto puddles-floods letras=1500
+## Clima vivo: nuvem, frente de chuva, vento
+mr simple-clouds
+texto simple-clouds letras=4500
+mr localizedweather
+texto localizedweather letras=2500
+mr protomanlys-weather
+texto protomanlys-weather letras=3500
+mr weather-storms-tornadoes
+texto weather-storms-tornadoes letras=3000
+mr project-atmosphere
+texto project-atmosphere letras=2500
+mr immersive-winds
+texto immersive-winds letras=1800
+texto windy letras=1200
+cf advanced-weather
+busca weather localized clouds limite=10
+busca wind gusts limite=8
+busca storm front limite=6
+busca barometer forecast limite=6
+busca ocean currents tides limite=8
+busca humidity climate limite=8
+busca sky clouds volumetric limite=8
 
-## Som
-texto the-sound-of-walking letras=1800
-texto cool-rain-reforged letras=1400
-texto ambientsounds letras=1400
-texto sound-physics-remastered letras=1400
-mr reactive-music
+## Biomas realistas, corte e transição
+mr terralith
+mr regions-unexplored
+mr biomes-o-plenty
+mr natures-spirit
+mr oh-the-biomes-weve-gone
+mr terrablender
+mr geophilic
+mr dynamictrees
+busca biome blacklist remove limite=8
+busca biome replace disable limite=8
+busca realistic biomes limite=10
+busca steppe prairie grassland limite=8
+busca vegetation overhaul limite=8
 
-## Luz e céu
-mr swinging-lanterns
-texto swinging-lanterns letras=2000
-texto stellarview letras=2200
-texto true-darkness-biomes letras=2000
-texto sodium-dynamic-lights letras=1500
-mr firelight
-texto firelight letras=1800
-texto better-clouds letras=2000
-texto auroras letras=1200
-mr celestia-sky
-texto atmospherics letras=1800
-texto fog letras=1800
-mr lanterns-bow
-mr beltborne-lanterns
-texto immersive-lanterns letras=1400
+## Horizonte desde o início
+mr distanthorizons
+mr chunksmith
+texto chunksmith letras=5000
+busca distant horizons limite=10
+busca lod pregeneration limite=6
 
-## Corpo e bichos
-texto cameraoverhaul letras=1500
-texto first-person-model letras=1400
-texto munch letras=1400
-texto fresh-animations letras=2000
-mr hudless
-mr auto-hide-hud
+## Controle do que é gerado: estruturas, saque, receitas, monstros
+mr structurify
+texto structurify letras=2600
+mr lithostitched
+texto lithostitched letras=2000
+mr open-loader
+mr paxi
+mr global-packs
+mr lootjs
+mr in-control
+mr bad-mobs
+busca structure config disable spacing limite=8
+busca datapack global loader limite=6
+busca mob spawn control limite=6
 
-## Mundo
-texto immersive-seasons letras=2200
-texto snow-real-magic letras=2200
-texto snow-under-trees letras=900
-
-## Shader
-texto complementary-reimagined letras=2600
-texto iris letras=1200
+## Ruínas, só para catálogo (ficam para depois)
+busca ruins limite=12
+busca abandoned ancient structures limite=8
