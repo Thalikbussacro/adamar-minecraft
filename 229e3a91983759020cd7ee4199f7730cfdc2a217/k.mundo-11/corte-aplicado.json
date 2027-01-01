@@ -1,0 +1,34 @@
+{
+  "entradas": 7593,
+  "biomas_antes": 53,
+  "biomas_depois": 48,
+  "trocas": [
+    {
+      "de": "minecraft:mushroom_fields",
+      "para": "minecraft:deep_ocean",
+      "entradas": 2
+    },
+    {
+      "de": "minecraft:ice_spikes",
+      "para": "minecraft:snowy_plains",
+      "entradas": 102
+    },
+    {
+      "de": "minecraft:cherry_grove",
+      "para": "minecraft:meadow",
+      "entradas": 60
+    },
+    {
+      "de": "minecraft:bamboo_jungle",
+      "para": "minecraft:jungle",
+      "entradas": 104
+    },
+    {
+      "de": "minecraft:eroded_badlands",
+      "para": "minecraft:badlands",
+      "entradas": 144
+    }
+  ],
+  "cortados_que_nao_estavam_na_tabela": [],
+  "substitutos_que_nao_estavam_na_tabela": []
+}
