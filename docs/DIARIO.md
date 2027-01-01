@@ -2,6 +2,25 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 8 e régua 2. 01/01/2027 11:53
+
+- **Ramo**: `main`.
+- **Entrou**: nenhum mod.
+  - Teste: falha de instalação do pack deixa de passar. Contagem de mods conferida no cliente e no servidor.
+  - Medição: maior curso em que a água nunca sobe, e mar reconhecido pela largura. Retrato de cada gerador no relatório da régua.
+  - Pasta `comum/`, com a configuração que vale para todos os packs. A montagem copia para cada pack.
+  - `docs/JOGAR.md`, com o passo a passo para abrir um pack no Prism Launcher. NÃO TESTEI no Windows.
+  - Camada `c5-sobrevivencia` escrita, ainda fora dos packs.
+- **Régua 2**: mesmos trinta mundos, sem gerar de novo, com a medição corrigida.
+- **Resultado**: aguardando.
+
+## Rodada 7. 01/01/2027 11:53
+
+- **Ramo**: `main`. Rodou junto com a régua 1.
+- **Entrou**: nenhum mod. Conferência de servidor e cliente nos três packs depois das mudanças de roteiro.
+- **Resultado**: cinco testes certos e um OK falso. No cliente do pack a, o instalador do pack falhou e o jogo abriu sem nenhum mod. O teste não percebeu.
+- **Correção**: na rodada 8 o teste para quando a instalação falha e confere a quantidade de mods na pasta.
+
 ## Régua 1. 01/01/2027 09:56
 
 - **Ramo**: `main`. Fluxo novo: `régua de mundo`.
@@ -10,7 +29,14 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
   - Fluxo `régua de mundo`, pedido por `regua/pedido.txt`, com um trabalho por mundo e um resumo no fim.
   - Relatório `REGUA.md` na raiz do ramo `ci-relatorios`, com a tabela por critério, as medidas por seed e o mosaico dos mapas.
   - Método e definições em `docs/REGUA.md`.
-- **Resultado**: aguardando.
+- **Resultado**: os trinta mundos foram criados, pré-gerados e medidos, sem erro no log de nenhum servidor. Levou 1 hora e 55 minutos, porque o GitHub roda vinte trabalhos por vez.
+  - Nenhum gerador deixou construção de vila flutuando ou afundada além do que o jogo original já deixa (0% a 2%).
+  - Pré-geração, mediana: base 13,2, a 21,2 e b 12,9 chunks por segundo.
+  - No pack a, a seed 3 nasceu no meio do oceano, num bioma de ilha de cogumelos com 99% de água em volta.
+  - No pack b, em metade das seeds mais da metade da área em volta do nascimento é mar.
+- **Correção**: a leitura dos trinta mundos mostrou dois defeitos na medição, corrigidos na régua 2.
+  - Mar em bioma que não é de oceano contava como água doce. O mar passou a ser reconhecido também pela largura.
+  - O maior caminho pela rede de água subia por um rio e descia por outro. A medida passou a ser o maior curso em que a água nunca sobe.
 
 ## Rodada 6. 01/01/2027 09:37
 

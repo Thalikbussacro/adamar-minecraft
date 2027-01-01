@@ -564,52 +564,81 @@ def maior_extensao(mascara, minimo=1):
     return maior, conta, area_maior
 
 
-def caminho_mais_longo(mascara):
-    """Maior caminho por dentro de uma mancha de água, andando só de água em água.
+def curso_que_desce(mascara, nivel):
+    """Maior curso contínuo em que a água nunca sobe.
 
-    Duas varreduras de menor caminho: da primeira célula até a mais distante, e dela até a mais distante.
-    Devolve (comprimento em blocos, linhas, colunas) do caminho.
+    mascara é uma mancha de água. nivel é a altura da lâmina de água em cada célula.
+    Só se passa de uma célula para a vizinha quando a vizinha não é mais alta. Em água parada, vale ir
+    para qualquer lado. A busca faz quatro varreduras de menor caminho: da célula mais alta para baixo,
+    do fim dela para cima, da célula mais baixa para cima, e do começo achado para baixo. Fica o maior.
+    Devolve (comprimento em blocos, linhas, colunas), da nascente para a foz.
     """
     n = int(mascara.sum())
+    vazio = np.zeros(0, int)
     if n < 2:
-        return 0.0, np.zeros(0, int), np.zeros(0, int)
+        return 0.0, vazio, vazio
     idx = np.full(mascara.shape, -1, np.int32)
     idx[mascara] = np.arange(n, dtype=np.int32)
+    h = nivel[mascara].astype(np.float32)
     ii, jj, ww = [], [], []
 
-    def liga(a, b, ok, peso):
-        ii.append(a[ok])
-        jj.append(b[ok])
-        ww.append(np.full(int(ok.sum()), peso, np.float32))
-    a, b = idx[:, :-1], idx[:, 1:]
-    liga(a, b, (a >= 0) & (b >= 0), 1.0)
-    a, b = idx[:-1, :], idx[1:, :]
-    liga(a, b, (a >= 0) & (b >= 0), 1.0)
-    a, b = idx[:-1, :-1], idx[1:, 1:]
-    liga(a, b, (a >= 0) & (b >= 0), 1.41421356)
-    a, b = idx[:-1, 1:], idx[1:, :-1]
-    liga(a, b, (a >= 0) & (b >= 0), 1.41421356)
-    g = coo_matrix((np.concatenate(ww), (np.concatenate(ii), np.concatenate(jj))), shape=(n, n)).tocsr()
-    d0 = dijkstra(g, directed=False, indices=0)
-    d0[~np.isfinite(d0)] = -1
-    ini = int(np.argmax(d0))
-    d1, pred = dijkstra(g, directed=False, indices=ini, return_predecessors=True)
-    d1[~np.isfinite(d1)] = -1
-    fim = int(np.argmax(d1))
-    cam = [fim]
-    while cam[-1] != ini:
-        p = int(pred[cam[-1]])
-        if p < 0:
-            break
-        cam.append(p)
+    def liga(a, b, peso):
+        ok = (a >= 0) & (b >= 0)
+        a, b = a[ok], b[ok]
+        desce, sobe = h[b] <= h[a], h[a] <= h[b]
+        for de, para in ((a[desce], b[desce]), (b[sobe], a[sobe])):
+            ii.append(de)
+            jj.append(para)
+            ww.append(np.full(len(de), peso, np.float32))
+    liga(idx[:, :-1], idx[:, 1:], 1.0)
+    liga(idx[:-1, :], idx[1:, :], 1.0)
+    liga(idx[:-1, :-1], idx[1:, 1:], 1.41421356)
+    liga(idx[:-1, 1:], idx[1:, :-1], 1.41421356)
+    descida = coo_matrix((np.concatenate(ww), (np.concatenate(ii), np.concatenate(jj))), shape=(n, n)).tocsr()
+    subida = descida.T.tocsr()
+
+    def varrer(grafo, origem):
+        d, pred = dijkstra(grafo, directed=True, indices=origem, return_predecessors=True)
+        d[~np.isfinite(d)] = -1
+        return d, pred, int(np.argmax(d))
+
+    def trilha(pred, de, ate):
+        cam = [de]
+        while cam[-1] != ate:
+            q = int(pred[cam[-1]])
+            if q < 0:
+                break
+            cam.append(q)
+        return cam
+    candidatos = []
+    _, _, foz = varrer(descida, int(np.argmax(h)))
+    d, pred, nascente = varrer(subida, foz)
+    candidatos.append((float(d[nascente]), trilha(pred, nascente, foz)))
+    baixo = int(np.argmin(h))
+    d, pred, nascente2 = varrer(subida, baixo)
+    candidatos.append((float(d[nascente2]), trilha(pred, nascente2, baixo)))
+    melhor_nascente = candidatos[0][1][0] if candidatos[0][0] >= candidatos[1][0] else candidatos[1][1][0]
+    d, pred, foz2 = varrer(descida, melhor_nascente)
+    candidatos.append((float(d[foz2]), trilha(pred, foz2, melhor_nascente)[::-1]))
+    comp, cam = max(candidatos, key=lambda c: c[0])
     ys, xs = np.nonzero(mascara)
     cam = np.asarray(cam)
-    return float(d1[fim]), ys[cam], xs[cam]
+    return comp, ys[cam], xs[cam]
 
 
-def medir_rios(m, agua, feito, eh_mar_bioma, eh_rio_bioma, quantos=8):
-    """Cursos de água doce: água fora do mar e longe dele. Devolve (máscara, lista de cursos do maior ao menor)."""
-    mar = agua & eh_mar_bioma
+def achar_mar(agua, solo, eh_mar_bioma, mar_y):
+    """Mar: água em bioma de oceano, mais a água larga no nível do mar (acima de 96 blocos de largura)."""
+    baixa = agua & (solo <= mar_y)
+    miolo = ndimage.distance_transform_edt(baixa) > 48
+    if not miolo.any():
+        return agua & eh_mar_bioma
+    larga = (ndimage.distance_transform_edt(~miolo) <= 48) & baixa
+    return (agua & eh_mar_bioma) | larga
+
+
+def medir_rios(m, agua, feito, eh_mar_bioma, eh_rio_bioma, mar_y, quantos=8):
+    """Cursos de água doce: água fora do mar e longe dele. Devolve (água doce, mar, cursos do maior ao menor)."""
+    mar = achar_mar(agua, m.solo, eh_mar_bioma, mar_y)
     perto = ndimage.distance_transform_edt(~mar) <= 24 if mar.any() else np.zeros_like(agua)
     doce = agua & ~perto
     # falha de até 2 blocos não interrompe o curso: ponte, arco de pedra, água que se toca pela quina
@@ -617,6 +646,9 @@ def medir_rios(m, agua, feito, eh_mar_bioma, eh_rio_bioma, quantos=8):
     rot, n = ndimage.label(emendada, structure=np.ones((3, 3), bool))
     if n == 0:
         return doce, mar, []
+    # altura da lâmina: a da própria água, e nas emendas a da água mais baixa ao lado
+    lamina = np.where(agua, m.solo, 30000).astype(np.int16)
+    lamina = np.where(agua, lamina, ndimage.minimum_filter(lamina, size=5))
     fatias = ndimage.find_objects(rot)
     ext = np.array([math.hypot(f[0].stop - f[0].start, f[1].stop - f[1].start) for f in fatias])
     largura = ndimage.distance_transform_edt(agua)
@@ -626,14 +658,10 @@ def medir_rios(m, agua, feito, eh_mar_bioma, eh_rio_bioma, quantos=8):
         if ext[i] < 64:
             break
         f = fatias[i]
-        comp, ys, xs = caminho_mais_longo(rot[f] == i + 1)
+        comp, ys, xs = curso_que_desce(rot[f] == i + 1, lamina[f])
         if comp < 64:
             continue
         ys, xs = ys + f[0].start, xs + f[1].start
-        perfil = ndimage.median_filter(m.solo[ys, xs].astype(np.float32), size=9, mode="nearest")
-        fundo = float(perfil.min())
-        esq = np.minimum.accumulate(perfil)
-        dire = np.minimum.accumulate(perfil[::-1])[::-1]
         larg = []
         for k in range(0, len(ys), 8):
             y, x = int(ys[k]), int(xs[k])
@@ -646,8 +674,7 @@ def medir_rios(m, agua, feito, eh_mar_bioma, eh_rio_bioma, quantos=8):
         cursos.append({
             "comprimento": int(round(comp)),
             "reta": int(round(math.hypot(float(ys[0] - ys[-1]), float(xs[0] - xs[-1])))),
-            "desnivel": int(round((perfil[0] - fundo) + (perfil[-1] - fundo))),
-            "corcova": int(round(float((perfil - np.maximum(esq, dire)).max()))),
+            "desnivel": int(lamina[ys[0], xs[0]]) - int(lamina[ys[-1], xs[-1]]),
             "largura_mediana": int(round(float(np.median(larg)))) if larg else 0,
             "no_bioma_de_rio_pct": int(round(100 * float(eh_rio_bioma[ys, xs].mean()))),
             "continua_fora_da_area": bool(na_borda(int(ys[0]), int(xs[0])) or na_borda(int(ys[-1]), int(xs[-1]))),
@@ -878,7 +905,7 @@ def analisar(m, mar, saida, titulo):
     fig_b.quantize(colors=128).save(saida / "biomas.png", optimize=True)
 
     # ---- água e rios
-    doce, mar_mask, cursos = medir_rios(m, agua, feito, eh_mar_bioma, eh_rio_bioma)
+    doce, mar_mask, cursos = medir_rios(m, agua, feito, eh_mar_bioma, eh_rio_bioma, mar)
     elevada = agua & (m.solo > mar)
     rio_b_ext, rios_b_500, _ = maior_extensao(eh_rio_bioma, 500)
     rio = cursos[0] if cursos else None
@@ -935,12 +962,12 @@ def analisar(m, mar, saida, titulo):
     como_agua = {m.blocos[i]: int(c) for i, c in enumerate(cont_base) if c}
     para_fora = [{kk: v for kk, v in c.items() if not kk.startswith("_")} for c in cursos]
     metas = {
-        "rio_longo": bool(rio and rio["comprimento"] >= 3000 and rio["corcova"] < 3),
+        "rio_longo": bool(rio and rio["comprimento"] >= 3000),
         "campo_longo": bool(comp_linha >= 1500 and frac_linha >= 0.8),
         "travessia": bool(trav.get("quantas") and trav["comprimento"] >= 2000 and trav["ok_pct"] >= 75),
     }
     r = {
-        "titulo": titulo, "versao_da_analise": 2, "area_blocos": area, "chunks": m.chunks,
+        "titulo": titulo, "versao_da_analise": 3, "area_blocos": area, "chunks": m.chunks,
         "lado_x": m.w, "lado_z": m.h, "centro": [m.x0 + m.w // 2, m.z0 + m.h // 2],
         "min_y": m.min_y, "altura_do_mundo": m.altura, "nivel_do_mar": mar,
         "agua_pct": round(100 * agua.sum() / area, 1),
@@ -979,9 +1006,9 @@ def analisar(m, mar, saida, titulo):
          "## Régua", "", "| Critério | Medida | Meta | Atingiu |", "| --- | --- | --- | --- |"]
     if rio:
         extra = ", segue para fora da área" if rio["continua_fora_da_area"] else ""
-        l.append(f"| Rio longo | {rio['comprimento']} blocos pelo curso, de {rio['de'][0]}, {rio['de'][1]} "
-                 f"a {rio['ate'][0]}, {rio['ate'][1]}{extra}. Largura mediana {rio['largura_mediana']}. "
-                 f"Desnível {rio['desnivel']}. Subida no meio do curso: {rio['corcova']} | "
+        l.append(f"| Rio longo | {rio['comprimento']} blocos pelo leito sem a água subir, da nascente em "
+                 f"{rio['de'][0]}, {rio['de'][1]} à foz em {rio['ate'][0]}, {rio['ate'][1]}{extra}. "
+                 f"Largura mediana {rio['largura_mediana']}. Desce {rio['desnivel']} blocos | "
                  f"3.000 blocos, sem subir morro | {sn(metas['rio_longo'])} |")
     else:
         l.append("| Rio longo | nenhum curso de água doce na área | 3.000 blocos, sem subir morro | não |")
@@ -1010,9 +1037,9 @@ def analisar(m, mar, saida, titulo):
           f"95% abaixo de {r['altura_p95']}, máxima {r['altura_max']} |"]
     if len(para_fora) > 1:
         l += ["", "## Maiores cursos de água doce", "",
-              "| # | Comprimento | Em linha reta | Largura | Desnível | Subida no meio | Em bioma de rio |",
-              "| --- | --- | --- | --- | --- | --- | --- |"]
-        l += [f"| {i} | {c['comprimento']} | {c['reta']} | {c['largura_mediana']} | {c['desnivel']} | {c['corcova']} | "
+              "| # | Comprimento | Em linha reta | Largura | Desce | Em bioma de rio |",
+              "| --- | --- | --- | --- | --- | --- |"]
+        l += [f"| {i} | {c['comprimento']} | {c['reta']} | {c['largura_mediana']} | {c['desnivel']} | "
               f"{c['no_bioma_de_rio_pct']}% |" for i, c in enumerate(para_fora[:5], 1)]
     l += ["", "## Estruturas", ""]
     if estr["contagem"]:

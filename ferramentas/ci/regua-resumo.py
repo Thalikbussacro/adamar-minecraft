@@ -108,7 +108,7 @@ def main():
         ms = [met(p, s) for s in seeds if met(p, s)]
         return sum(1 for m in ms if m["metas"].get(meta)), len(ms)
 
-    linhas = [("1. Rio longo", "rio_longo", "curso de água doce com 3.000 blocos, sem subir morro"),
+    linhas = [("1. Rio longo", "rio_longo", "curso de água doce com 3.000 blocos em que a água nunca sobe"),
               ("2. Campo longo", "campo_longo", "reta de 1.500 blocos com 80% em campo plano"),
               ("4. Travessia", "travessia", "3 em cada 4 caminhadas de 2.000 blocos sem paredão a cada minuto nem água larga")]
     l += ["", "## Resumo", "", "Cada célula diz em quantas seeds a meta foi atingida.", ""]
@@ -131,6 +131,34 @@ def main():
     l += ["", "A medição automática cobre 60 dos 100 pontos. O desempenho é medido, mas só vira ponto quando houver piso. "
           "Relevo e fidelidade da prévia dependem de olhar o jogo.",
           "", "O executor do GitHub é mais lento que um computador de jogo. O ritmo de pré-geração serve para comparar os packs entre si."]
+
+    # ---- retrato de cada gerador
+    def col(p, funcao):
+        return [funcao(met(p, s)) for s in seeds if met(p, s)]
+
+    def rio_de(m, chave):
+        return (m.get("rio") or {}).get(chave)
+    retrato = [
+        ("Maior rio: comprimento pelo leito", lambda m: rio_de(m, "comprimento") or 0, 0),
+        ("Maior rio: largura", lambda m: rio_de(m, "largura_mediana"), 0),
+        ("Maior rio: quanto desce da nascente à foz", lambda m: rio_de(m, "desnivel"), 0),
+        ("Rios com mais de 1.000 blocos, por mundo", lambda m: m.get("cursos_acima_de_1000"), 0),
+        ("Mar, em % da área", lambda m: m.get("mar_pct"), 1),
+        ("Água doce, em % da área", lambda m: m.get("agua_doce_pct"), 1),
+        ("Bioma de campo, em % da terra", lambda m: m.get("campo_pct_da_terra"), 1),
+        ("Terra plana, em % da terra", lambda m: m.get("terra_plana_pct"), 1),
+        ("Ponto mais alto", lambda m: m.get("altura_max"), 0),
+        ("Paredões a cada 1.000 blocos de caminhada", lambda m: (m.get("travessia") or {}).get("paredoes_mediana_por_1000"), 1),
+        ("Caminhadas que dão em água larga, em %", lambda m: (m.get("travessia") or {}).get("com_agua_larga_pct"), 0),
+        ("Vilas por mundo", lambda m: (m.get("estruturas") or {}).get("vilas"), 0),
+    ]
+    l += ["", "## Retrato de cada gerador", "", "Mediana entre as seeds medidas.", ""]
+    l += cab(("Medida",))
+    for nome, funcao, casas in retrato:
+        l.append(f"| {nome} | " + " | ".join(mediana(col(p, funcao), casas) for p in packs) + " |")
+    l.append("| Mundos com mais da metade da área em mar | " + " | ".join(
+        f"{sum(1 for v in col(p, lambda m: m.get('mar_pct')) if v is not None and v > 50)} de {len(col(p, lambda m: 1))}"
+        for p in packs) + " |")
 
     # ---- conferências que reprovam
     def estr(p, chave):
@@ -177,9 +205,7 @@ def main():
         t = f"{r['comprimento']}"
         if r.get("continua_fora_da_area"):
             t += " ou mais"
-        t += f", largura {r['largura_mediana']}, desnível {r['desnivel']}"
-        if r.get("corcova", 0) >= 3:
-            t += f", **sobe {r['corcova']}**"
+        t += f", largura {r['largura_mediana']}, desce {r['desnivel']}"
         return ("**" + t + "**") if m["metas"].get("rio_longo") else t
 
     def f_campo(p, s):
@@ -219,7 +245,8 @@ def main():
 
     l += ["", "## Medidas por seed", "", "Em negrito, a meta atingida."]
     tabela("Maior curso de água doce", f_rio,
-           "Comprimento seguindo o leito, em blocos. \"Ou mais\" quando o rio sai da área medida.")
+           "Comprimento seguindo o leito, da nascente à foz, em blocos. \"Ou mais\" quando o rio sai da área medida. "
+           "\"Desce\" é a diferença de altura entre as pontas: zero quer dizer rio parado no nível do mar.")
     tabela("Melhor reta de campo", f_campo, "Parte das amostras em campo plano, na melhor reta de 1.500 blocos.")
     tabela("Travessia a pé", f_trav)
     tabela("Água e relevo", f_agua)

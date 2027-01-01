@@ -19,7 +19,7 @@ O resumo de cada mundo fica guardado no GitHub. Ao mudar só a medição, basta 
 
 | Critério do plano | Peso | Medida automática | Cobertura |
 | --- | --- | --- | --- |
-| 1. Rio longo: 3.000 blocos contínuos, sem trecho seco e sem rio subindo morro | 25 | Maior caminho por dentro da água doce, seguindo o leito, com perfil de altura da lâmina de água | Automática |
+| 1. Rio longo: 3.000 blocos contínuos, sem trecho seco e sem rio subindo morro | 25 | Maior curso de água doce em que a lâmina de água nunca sobe, seguido pelo leito da nascente à foz | Automática |
 | 2. Campo longo: reta de 1.500 blocos, 80% das amostras em bioma de campo e declive que se anda | 20 | Melhor reta de 1.500 blocos entre 16 direções, amostrada a cada 50 blocos | Automática |
 | 3. Relevo: costa recortada, serra e vale reconhecíveis | 15 | Mapa com sombra de relevo, alturas, parcela de terra plana | Só apoio. A nota é do dono |
 | 4. Travessia: 2.000 blocos a pé sem paredão a cada minuto e sem oceano de surpresa | 15 | 96 caminhadas retas sorteadas de 2.000 blocos | Automática |
@@ -39,9 +39,9 @@ Conferências que reprovam uma variante:
 São escolhas de medição, ajustáveis em `ferramentas/mapa.py`. Mudar uma delas muda a nota de todos os packs do mesmo jeito.
 
 - **Água**: coluna em que o bloco mais alto, sem contar folhas, é água, alga ou gelo comum. Rio coberto por copa de árvore conta.
-- **Mar**: água em bioma de oceano. **Água doce**: o resto da água, a mais de 24 blocos do mar.
-- **Curso de água doce**: mancha contínua de água doce. Falha de até 2 blocos não interrompe (ponte, arco de pedra). O comprimento é o do maior caminho por dentro da mancha, seguindo as curvas.
-- **Subida no meio do curso**: quanto a lâmina de água sobe entre dois pontos mais baixos do mesmo caminho. Acima de 2 blocos, o rio está subindo morro e a meta não é atingida.
+- **Mar**: água em bioma de oceano, mais a água no nível do mar com mais de 96 blocos de largura, qualquer que seja o bioma. **Água doce**: o resto da água, a mais de 24 blocos do mar.
+- **Curso de água doce**: caminho por dentro da água doce em que a lâmina de água nunca sobe, nem um bloco. Em água parada vale ir para qualquer lado. Falha de até 2 blocos não interrompe (ponte, arco de pedra). O comprimento segue as curvas do leito. É o rio que se desce de barco da nascente à foz.
+- **Desce**: diferença de altura da lâmina entre a nascente e a foz. Zero quer dizer água parada, como os rios do jogo original, que ficam todos no nível do mar.
 - **Chão**: a menor altura entre o topo sólido e o topo sem folhas, alisada para tirar tronco e poste.
 - **Plano**: diferença de até 3 blocos numa janela de 9 por 9.
 - **Campo**: bioma cujo nome contém plains, meadow, savanna, steppe, prairie, grassland, field, shrubland, pasture ou downs. Deserto e floresta não contam.
@@ -62,4 +62,5 @@ São escolhas de medição, ajustáveis em `ferramentas/mapa.py`. Mudar uma dela
 
 | Data | Rodada | Pedido | Resultado |
 | --- | --- | --- | --- |
-| 01/01/2027 | a preencher | Dez seeds, três packs, raio de 1.536, geradores na configuração de fábrica | Em andamento |
+| 01/01/2027 | `f65825d` | Régua 1. Dez seeds, três packs, raio de 1.536, geradores na configuração de fábrica | Trinta mundos gerados e medidos. Serviu para achar dois defeitos da medição (mar fora de bioma de oceano, rio que subia por um afluente). Números substituídos pela régua 2 |
+| 01/01/2027 | a preencher | Régua 2. Mesmos mundos, medição corrigida | Em andamento |

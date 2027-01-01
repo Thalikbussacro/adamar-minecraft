@@ -1,6 +1,6 @@
 # Painel do projeto
 
-Atualizado em 01/01/2027 09:56, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
+Atualizado em 01/01/2027 11:53, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
 
 ## Onde estamos
 
