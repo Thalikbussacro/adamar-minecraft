@@ -46,7 +46,7 @@ A cada vez que a instância abre, o instalador confere o pack e baixa o que mudo
 
 ## Primeira entrada num mundo
 
-- O pack pré-gera o terreno em volta do ponto de nascimento ao entrar num mundo novo (Chunksmith). Com o raio atual, de 2.048 blocos, isso pode levar vários minutos. A barra de progresso aparece na tela. O número é um ponto de partida e ainda vai ser ajustado (problema 6).
+- O pack pré-gera o terreno em volta do ponto de nascimento ao entrar num mundo novo (Chunksmith). Com o raio atual, de 1.024 blocos, a estimativa é de poucos minutos num processador de oito núcleos. O jogo só solta o jogador quando a pré-geração acaba. O número é um ponto de partida e ainda vai ser ajustado (problema 6).
 - Para repetir um mundo da régua, usar a mesma seed. As seeds estão em `camadas/seeds.txt`. Copiar o número sem as aspas para o campo de seed.
 - As coordenadas que aparecem nos relatórios da régua (começo e fim do maior rio, melhor reta de campo) servem para ir até o lugar com `/tp`.
 

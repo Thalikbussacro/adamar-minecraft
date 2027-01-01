@@ -2,6 +2,14 @@
 
 Uma entrada por decisão, da mais nova para a mais antiga.
 
+## 01/01/2027. Preset de terreno do projeto
+
+- **Decisão**: o pack a passa a levar o preset "Adamar", que é o preset de fábrica do UltraTerraForged com sete mudanças: leito do rio principal 20, vale 56, profundidade do leito 7, leito do afluente 8, vale do afluente 24, corte de até 80 blocos e nenhum continente pulado.
+- **Motivo**: o dono pediu riacho, rio médio e rio largo. Nas réguas 4 e 5, essa foi a combinação com o rio mais largo e o maior curso contínuo. O corte fundo é o que impede a água de subir com o terreno. Zerar os continentes pulados tira o nascimento no meio do oceano.
+- **Alternativa guardada**: variante `a5` (leito 16, vale 44, corte 64), com rio um pouco mais estreito. Está em `presets/historico.json`.
+- **Consequência**: os packs a2 a a7 saíram do repositório. O pack b continua como reserva e o pack base como controle.
+- **Pré-geração de entrada**: raio de 1.024 blocos, tudo gravado em disco, no lugar de 2.048 com horizonte só de LOD. A espera da primeira entrada fica menor (problema 6).
+
 ## 01/01/2027. World Preview sai dos packs com UltraTerraForged
 
 - **Decisão**: tirar o World Preview (Unofficial Port) dos packs a, a2, a3 e a4. Ele fica no pack b.

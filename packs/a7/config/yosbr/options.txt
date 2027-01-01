@@ -1,3 +1,0 @@
-key_key.inventory:key.keyboard.tab
-key_key.playerlist:key.keyboard.p
-key_key.pickup.item:key.keyboard.e

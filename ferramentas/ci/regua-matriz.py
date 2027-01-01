@@ -28,10 +28,11 @@ def pedido():
 def main():
     p = pedido()
     conhecidas = set()
-    for bruto in (RAIZ / "camadas" / "seeds.txt").read_text(encoding="utf-8").splitlines():
-        partes = bruto.split("#", 1)[0].split()
-        if len(partes) == 2:
-            conhecidas.add(partes[0])
+    for arq in sorted((RAIZ / "camadas").glob("seeds*.txt")):
+        for bruto in arq.read_text(encoding="utf-8").splitlines():
+            partes = bruto.split("#", 1)[0].split()
+            if len(partes) == 2:
+                conhecidas.add(partes[0])
     packs = [k for k in p["packs"] if (RAIZ / "packs" / k / "pack.toml").exists()]
     seeds = [s for s in p["seeds"] if s in conhecidas]
     matriz = [{"teste": f"{k}.mundo-{s}", "pack": k, "n": s} for s in seeds for k in packs]

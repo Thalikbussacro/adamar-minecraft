@@ -2,12 +2,26 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 16. 01/01/2027 13:54
+
+- **Ramo**: `main`.
+- **Entrou**: nenhum mod. O pack a recebe o preset do projeto. Os packs a2 a a7 saem.
+  - Pré-geração de entrada com raio de 1.024 blocos, para a primeira entrada não demorar.
+  - Dez seeds de validação em `camadas/seeds-validacao.txt`.
+- **Teste desta rodada**: servidor e cliente dos três packs.
+- **Resultado**: aguardando.
+
 ## Régua 5. 01/01/2027 13:14
 
 - **Ramo**: `main`.
 - **Pedido**: packs a, a4, a5, a6 e a7, seeds 1 a 6, raio de 1.536. Os mundos de a e a4 estão guardados. São dezoito mundos novos.
 - **Objetivo**: rio largo sem perder o curso contínuo, com corte fundo e vale largo.
-- **Resultado**: aguardando.
+- **Resultado**: os 30 mundos foram medidos. Com corte de 32 ou mais, o rio ficou largo e contínuo ao mesmo tempo.
+  - Largura mediana do maior rio: 16 na fábrica, 29 no `a5` e no `a7`, 30 no `a6`.
+  - Maior curso em que a água nunca sobe, mediana: 2.287 na fábrica, 2.564 no `a5`, 2.810 no `a6`, 2.545 no `a7`. Na seed 1 o rio contínuo foi de 3.438 para mais de 6.000 blocos.
+  - Nenhuma das seis seeds nasceu no oceano. A seed 3 agora nasce numa costa.
+  - Ritmo de pré-geração, vilas e encaixe das construções não mudaram.
+- **Decisão técnica**: o preset do projeto fica com as mudanças da `a6`. A `a5` é a alternativa se o dono preferir rio mais estreito.
 
 ## Rodada 15. 01/01/2027 13:10
 

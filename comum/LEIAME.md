@@ -10,7 +10,7 @@ Tudo que está nesta pasta é copiado para dentro de cada pack de `packs/` na mo
 
 | Arquivo | Para quê |
 | --- | --- |
-| `config/chunksmith/config.json` | Pré-geração ao entrar num mundo novo: raio de 2.048 blocos, horizonte a partir de 1.024. Números de partida, ainda não medidos num computador de jogo |
+| `config/chunksmith/config.json` | Pré-geração ao entrar num mundo novo: raio de 1.024 blocos, tudo gravado em disco. São cerca de 16.600 chunks. O jogo espera a pré-geração acabar antes de soltar o jogador. Número de partida, ainda não medido num computador de jogo |
 | `config/itemphysic.json` | Liga a coleta manual do ItemPhysic (`pickup.customPickup`). Andar por cima do item não coleta. O resto fica no padrão do mod |
 | `config/itemphysic-client.json` | Mostra a tecla na dica de coleta |
 | `config/dayz_inventory.properties` | Liga o tamanho de item (`itemSizes`). O resto é o padrão do mod |

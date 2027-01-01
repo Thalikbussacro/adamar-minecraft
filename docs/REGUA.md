@@ -66,7 +66,8 @@ São escolhas de medição, ajustáveis em `ferramentas/mapa.py`. Mudar uma dela
 | 01/01/2027 | `2954b0b` | Régua 2. Mesmos mundos, medição corrigida | Medição refeita em 5 minutos com os mundos guardados. Onze relatórios não foram publicados, por disputa no ramo. Substituída pela régua 3 |
 | 01/01/2027 | `645658e` | Régua 3. Mesmos mundos, mesma medição, publicação num envio só | Vale este resultado. Resumo abaixo |
 | 01/01/2027 | `54042e1` | Régua 4. Afinação dos rios do UltraTerraForged: a (fábrica), a2, a3 e a4, seis seeds | O rio alargou (16, 23, 36 de largura), mas com corte raso a água passou a subir com o terreno, e o maior curso sem subir caiu de 2.287 para 1.340 e 906. Sem continente pulado, o nascimento no oceano sumiu. Detalhe em `presets/LEIAME.md` |
-| 01/01/2027 | a preencher | Régua 5. Segunda afinação: a, a4, a5, a6 e a7, seis seeds | Em andamento |
+| 01/01/2027 | `f1af299` | Régua 5. Segunda afinação: a, a4, a5, a6 e a7, seis seeds | Com corte fundo e vale largo, rio de 29 a 30 de largura e curso contínuo de 2.545 a 2.810, contra 16 e 2.287 na fábrica. Nenhum nascimento no oceano. Escolhida a `a6` como preset do projeto. Tabela em `presets/LEIAME.md` |
+| 01/01/2027 | a preencher | Régua 6. Validação do preset do projeto no pack a, com dez seeds novas | Em andamento |
 
 ## Resultado da régua 3
 

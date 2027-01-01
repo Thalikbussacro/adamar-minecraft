@@ -1,2 +1,0 @@
-# Variante a6: mesmas camadas do pack a, com preset de terreno próprio (presets/variantes.json).
-@a

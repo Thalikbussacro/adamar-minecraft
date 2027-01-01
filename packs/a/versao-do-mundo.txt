@@ -1,1 +1,1 @@
-1: UltraTerraForged 1.0.5 na configuração de fábrica
+2: preset Adamar. Rio grande (leito 20, vale 56), corte de até 80, sem continente pulado

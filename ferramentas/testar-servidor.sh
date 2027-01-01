@@ -40,9 +40,9 @@ LIMITE_PREGERACAO_S=2400
 if [[ "$NOME" == mundo-* ]]; then
   MUNDO=1
   N="${NOME#mundo-}"
-  SEED="$(awk -v n="$N" '$1==n {gsub(/"/,"",$2); print $2}' "$RAIZ/camadas/seeds.txt")"
+  SEED="$(cat "$RAIZ"/camadas/seeds*.txt | awk -v n="$N" '$1==n {gsub(/"/,"",$2); print $2; exit}')"
   if [ -z "$SEED" ]; then
-    printf '# Teste de mundo\n\n- Resultado: FALHA. A seed %s não existe em camadas/seeds.txt.\n' "$N" > "$REL"
+    printf '# Teste de mundo\n\n- Resultado: FALHA. A seed %s não existe em camadas/seeds*.txt.\n' "$N" > "$REL"
     cat "$REL"
     exit 1
   fi

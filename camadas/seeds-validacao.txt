@@ -1,0 +1,15 @@
+# Seeds de validação. Formato: <número> "<seed como texto>"
+# Não foram vistas durante a afinação do terreno. Servem para saber se a configuração é boa
+# ou se só ficou boa nas seeds em que foi afinada. Não mudar depois de usar.
+# Ficam num arquivo separado de propósito: a chave dos mundos guardados da régua inclui o
+# conteúdo de camadas/seeds.txt, e mexer nele obrigaria a gerar todos os mundos de novo.
+11 "-1032081847764844335"
+12 "5724823806532320477"
+13 "3594120199741451213"
+14 "-2156151882081533966"
+15 "7099970593347402312"
+16 "6548885459617145206"
+17 "-7957748840289474823"
+18 "4679839033153003712"
+19 "886785180574457611"
+20 "7276002827263708946"

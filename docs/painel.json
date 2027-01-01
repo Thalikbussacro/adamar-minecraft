@@ -1,5 +1,5 @@
 {
-  "onde": "**Etapa 2: o dono escolheu o UltraTerraForged e a afinação dos rios está rodando.** Pedido do dono: riacho, rio médio e rio largo, e não só o rio fino em cânion. A configuração da etapa 4 (coleta por tecla, tamanho de item, teclas) já está nos packs. Ainda não há versão jogada pelo dono.",
+  "onde": "**Etapa 2: gerador escolhido e rios afinados. Falta validar com seeds novas e o dono jogar.** O pack a é o pack do projeto: UltraTerraForged com o preset \"Adamar\", de rio grande, mais a configuração da etapa 4. O pack b fica de reserva e o base de controle.",
   "camadas": [
     [
       "c1-desempenho",
@@ -21,9 +21,9 @@
     ],
     [
       "c2a-terreno-ultraterraforged",
-      "UltraTerraForged 1.0.5",
-      "a, a2, a3, a4",
-      "Gerador escolhido pelo dono. World Preview retirado na rodada 14"
+      "UltraTerraForged 1.0.5, com o preset \"Adamar\" em `presets/`",
+      "a",
+      "Gerador escolhido pelo dono. Rios afinados nas réguas 4 e 5"
     ],
     [
       "c2b-terreno-tectonic",
@@ -44,14 +44,14 @@
       "A fazer, como teste"
     ]
   ],
-  "ultima": "Rodadas 10 a 14: decisão do gerador registrada, preset de fábrica lido, três variações de rio criadas (a2, a3, a4), configuração da etapa 4 entregue e World Preview retirado dos packs com UltraTerraForged. Todos os testes passaram. A régua 4 compara as variações de rio em seis seeds.",
+  "ultima": "Réguas 4 e 5: duas afinações dos rios do UltraTerraForged. O preset do projeto ficou com rio principal de 25 a 40 blocos de largura, afluentes e riachos, curso contínuo mediano de 2.810 blocos e nenhum nascimento no oceano. As variantes de teste saíram do repositório. A régua 6 valida o pack a com dez seeds novas.",
   "proximos": [
-    "Ler a régua 4 e levar ao dono os mapas das variações de rio.",
-    "Fechar o preset do projeto e validar com dez seeds novas.",
-    "Consolidar um pack só para o dono abrir no Prism Launcher (`docs/JOGAR.md`)."
+    "Ler a régua 6, de validação.",
+    "Entregar o pack a para o dono abrir no Prism Launcher (`docs/JOGAR.md`).",
+    "Com o retorno do dono, fechar as etapas 2, 3 e 4 e abrir a etapa 5."
   ],
   "dono": [
-    "Quando a régua 4 fechar: olhar os mapas e dizer qual variação de rio agrada.",
-    "Depois: instalar o Prism Launcher e abrir o pack, para conferir o que o teste automático não vê."
+    "Dizer se o rio grande agrada ou se prefere a alternativa mais estreita (a5).",
+    "Instalar o Prism Launcher e abrir o pack a, seguindo `docs/JOGAR.md`. É o primeiro teste dentro do jogo."
   ]
 }
