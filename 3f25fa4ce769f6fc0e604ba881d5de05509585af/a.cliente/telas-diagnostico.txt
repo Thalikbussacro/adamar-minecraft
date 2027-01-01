@@ -1,0 +1,5 @@
+== diário
+== erros do import (fim)
+== saída do fotógrafo
+== instalação do ImageMagick (fim)
+== arquivos na pasta de fotos
