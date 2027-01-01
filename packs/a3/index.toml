@@ -5,6 +5,14 @@ file = "config/chunksmith/config.json"
 hash = "22a0a2385287f3ca04b82c5b1037e8549e60a74a4238476ddb50d62574786255"
 
 [[files]]
+file = "config/ultraterraforged/modpack-presets/adamar.json"
+hash = "398c58d7ce0604ca5a44e2685408ee9df7df50e0de056cbdc4177d31ffe667d8"
+
+[[files]]
+file = "config/ultraterraforged/modpack.json"
+hash = "20ed16a5166d6724583e003cf7d25b7cb9239785deaaaeb102cab4c93dbc06cb"
+
+[[files]]
 file = "mods/chunksmith.pw.toml"
 hash = "79a5d8bfee60ab06bdcfa19cf614c41b7ee8c1315f15ea66488eab17fcc3cfda"
 metafile = true
