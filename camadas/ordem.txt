@@ -3,3 +3,4 @@
 # Para abrir uma rodada nova: acrescentar uma linha e fazer push.
 c0-buscas
 c1-desempenho
+c3-pregeracao

@@ -79,20 +79,22 @@ LOG="$SAIDA/servidor-latest.log"
   echo "## Primeiros erros"
   echo
   echo '```'
-  grep -n -E '/ERROR\]|Exception|Mod loading has failed|Missing or unsupported mandatory dependencies' "$LOG" | head -40 | cut -c1-300
+  grep -n -E '/ERROR\]|Exception|Mod loading has failed|Missing or unsupported mandatory dependencies' "$LOG" | head -25 | cut -c1-260
   echo '```'
   echo
-  echo "## Fim do log"
-  echo
-  echo '```'
-  tail -40 "$LOG" | cut -c1-300
-  echo '```'
+  if [ "$estado" != ok ]; then
+    echo "## Fim do log"
+    echo
+    echo '```'
+    tail -30 "$LOG" | cut -c1-260
+    echo '```'
+  fi
   if [ -s "$SAIDA/servidor-comandos.txt" ]; then
     echo
     echo "## Comandos no servidor"
     echo
     echo '```'
-    head -80 "$SAIDA/servidor-comandos.txt" | cut -c1-300
+    sed 's/\x1b\[[0-9;]*m//g' "$SAIDA/servidor-comandos.txt" | head -60 | cut -c1-200
     echo '```'
   fi
 } > "$REL"

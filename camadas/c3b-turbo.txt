@@ -1,0 +1,3 @@
+# Camada opcional: horizonte sem gerar chunks.
+# O README do Turbo pedia Distant Horizons 3.3. O pack está com a 3.5.0. Esta camada existe para testar isso.
+mr turbo-for-distant-horizons

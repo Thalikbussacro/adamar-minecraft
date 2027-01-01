@@ -1,5 +1,6 @@
 # Camada C4: item parado no chão, coleta por tecla e inventário em grade.
+# Identificadores conferidos na rodada 1 (busca no Modrinth).
 mr creativecore
 mr itemphysic
-busca dayz inventory
-busca yosbr
+mr dayz-inventory
+mr yosbr-neo

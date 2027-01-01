@@ -1,4 +1,4 @@
-# Camada C3: pré-geração e horizonte.
-mr chunky
-busca chunksmith
-busca turbo for distant horizons
+# Camada C3: pré-geração.
+# Chunksmith é derivado do Chunky: pré-gera chunks e monta o horizonte do Distant Horizons no mesmo passo.
+# Identificador conferido na rodada 1 (busca no Modrinth).
+mr chunksmith

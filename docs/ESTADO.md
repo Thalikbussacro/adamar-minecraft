@@ -1,39 +1,39 @@
 # Painel do projeto
 
-Atualizado em 01/01/2027 08:35, horário de Brasília. Este arquivo é reescrito a cada rodada.
+Atualizado em 01/01/2027 08:41, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
 
 ## Onde estamos
 
-**Etapa 1 de 14: desempenho e horizonte.** A primeira rodada de montagem foi aberta. Ainda não há versão jogável.
+**Etapa 1 de 14: desempenho e horizonte.** O teste automático funciona do começo ao fim. O pack abre em servidor e em cliente de teste com a camada de desempenho. Ainda não há versão para jogar.
 
 ## Situação das camadas
 
-| Camada | Conteúdo | Situação |
-| --- | --- | --- |
-| c0-buscas | Pesquisa dos identificadores das próximas camadas | Na rodada 1 |
-| c1-desempenho | Sodium, Lithium, FerriteCore, ModernFix, spark, Distant Horizons | Na rodada 1 |
-| c2a-terreno-ultraterraforged | Finalista A de terreno | A fazer, em ramo próprio |
-| c2b-terreno-tectonic | Finalista B: Tectonic, Dynamic Waters, World Preview | A fazer, em ramo próprio |
-| c2c-terreno-reterraforged | Reserva de terreno | A fazer |
-| c3-pregeracao | Chunky, Chunksmith, Turbo | A fazer |
-| c4-itens-inventario | ItemPhysic, CreativeCore, DayZ Inventory | A fazer |
+| Camada | Conteúdo | Ramo | Situação |
+| --- | --- | --- | --- |
+| c1-desempenho | Sodium 0.8.15, Lithium 0.15.4, FerriteCore, ModernFix, spark, Distant Horizons 3.5.0 | main | OK na rodada 1 |
+| c3-pregeracao | Chunksmith | main | Na rodada 2 |
+| c4-itens-inventario | CreativeCore, ItemPhysic, DayZ Inventory, YOSBR | main | A fazer |
+| c2a-terreno-ultraterraforged | Finalista A: UltraTerraForged, World Preview | variante-a | A fazer |
+| c2b-terreno-tectonic | Finalista B: Lithostitched, Tectonic, Dynamic Waters, World Preview | variante-b | A fazer |
+| c2c-terreno-reterraforged | Reserva de terreno | a criar | Sem identificador no Modrinth |
+| c3b-turbo | Turbo for Distant Horizons | a criar | A fazer, como teste |
 
 Situações possíveis: A fazer, Na rodada N, OK (abriu em servidor e em cliente de teste), FALHA, Aceito em jogo (o dono jogou e aprovou).
 
 ## Última rodada
 
-Rodada 1, aberta em 01/01/2027 08:35. Resultado ainda não lido. Ver `docs/DIARIO.md`.
+Rodada 2, em andamento: Chunksmith sobre a base da rodada 1. A rodada 1 passou nas quatro etapas em cerca de 2 minutos e meio.
 
 ## Próximos passos
 
-1. Ler o relatório da rodada 1 e corrigir o fluxo até as etapas terminarem.
-2. Abrir os ramos `variante-a` e `variante-b` com os dois geradores de terreno.
-3. Acrescentar pré-geração, itens no chão e inventário, uma camada por rodada.
+1. Rodada 3: itens no chão e inventário em grade.
+2. Rodada 4: ramos `variante-a` e `variante-b`, com os dois geradores de terreno.
+3. Teste de mundo: pré-gerar uma área por seed e publicar o mapa visto de cima, para comparar os geradores.
 
 ## Depende do dono
 
 - Nada neste momento.
-- Mais à frente: olhar os mundos gerados e escolher o gerador de terreno. Instalar o Prism Launcher no computador para jogar.
+- Mais à frente: olhar os mapas dos mundos e escolher o gerador de terreno. Instalar o Prism Launcher no computador para jogar.
 
 ## Como acompanhar
 

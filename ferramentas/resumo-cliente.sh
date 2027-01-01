@@ -7,6 +7,8 @@ SAIDA="$RAIZ/saida"
 TESTE="${TESTE:-cliente}"
 mkdir -p "$SAIDA"
 LOG="$RAIZ/run/logs/latest.log"
+# Erros esperados num executor sem conta, sem som e sem Realms.
+RUIDO='Failed to fetch user properties|InvalidCredentialsException|MinecraftClientHttpException|OpenAL|SoundSystem|[Rr]ealms|Invalid session'
 cp "$LOG" "$SAIDA/cliente-latest.log" 2>/dev/null || true
 cp -r "$RAIZ/run/crash-reports" "$SAIDA/cliente-crash-reports" 2>/dev/null || true
 {
@@ -15,20 +17,22 @@ cp -r "$RAIZ/run/crash-reports" "$SAIDA/cliente-crash-reports" 2>/dev/null || tr
   echo "- Resultado: $( [ "${RESULTADO:-}" = success ] && echo OK || echo "FALHA (${RESULTADO:-sem resultado})" )"
   echo "- Arquivos .jar na pasta mods: $(ls -1 "$RAIZ/run/mods" 2>/dev/null | grep -c '\.jar$' || true)"
   if [ -s "$LOG" ]; then
-    echo "- Erros no log: $(grep -c -E '/ERROR\]' "$LOG" || true)"
+    echo "- Erros no log, fora o ruído conhecido: $(grep -E '/ERROR\]' "$LOG" | grep -v -c -E "$RUIDO" || true)"
     echo "- Avisos no log: $(grep -c -E '/WARN\]' "$LOG" || true)"
     echo
     echo "## Primeiros erros"
     echo
     echo '```'
-    grep -n -E '/ERROR\]|Exception|Mod loading has failed|Missing or unsupported mandatory dependencies|Mixin apply failed' "$LOG" | head -40 | cut -c1-300
+    grep -n -E '/ERROR\]|Exception|Mod loading has failed|Missing or unsupported mandatory dependencies|Mixin apply failed' "$LOG" | grep -v -E "$RUIDO" | head -25 | cut -c1-260
     echo '```'
     echo
-    echo "## Fim do log"
-    echo
-    echo '```'
-    tail -40 "$LOG" | cut -c1-300
-    echo '```'
+    if [ "${RESULTADO:-}" != success ]; then
+      echo "## Fim do log"
+      echo
+      echo '```'
+      tail -30 "$LOG" | cut -c1-260
+      echo '```'
+    fi
   else
     echo "- Sem latest.log. O jogo não chegou a abrir."
   fi
