@@ -25,13 +25,13 @@ Cada afirmação carrega uma marca de origem.
 
 | Pedido | Situação | Marca |
 | --- | --- | --- |
-| Mundo que dá a volta | Existe mod pronto, o Exotic Worlds, e o autor declara suporte ao gerador de terreno do pack. Experiência em andamento no pack m | LIDO NO CÓDIGO, teste na rodada 31 |
-| Frio nos polos, calor no meio | O gerador de terreno do pack já calcula a temperatura pela latitude. Falta medir onde as faixas caem num mundo fechado | LIDO NO CÓDIGO, medição na rodada 31 |
+| Mundo que dá a volta | Funciona com o terreno do pack. Um planeta inteiro de 3.072 blocos foi gerado e medido duas vezes: o chão continua de um lado para o outro da emenda | MEDIDO (rodada 31 e régua 8) |
+| Frio nos polos, calor no meio | O gerador do pack já faz clima por latitude. No planeta fechado saiu uma faixa fria e uma quente por volta, ainda tortas num mundo tão pequeno | MEDIDO |
 | Correntes marítimas | Nenhum mod achado. Fica como trabalho próprio | LIDO NA PÁGINA (busca vazia) |
-| Ver a chuva chegando | Dois candidatos bons. O mais leve está em teste no pack c | LIDO NA PÁGINA, teste na rodada 31 |
+| Ver a chuva chegando | O LocalizedWeather passou nos testes e entrou no pack a. Vento visível (Windy) passou num pack à parte | MEDIDO que abre e roda. A frente de chuva em si, NÃO TESTEI |
 | Biomas realistas | O gerador já casa relevo e clima. Mod de bioma novo pede régua própria | LIDO NO CÓDIGO, APOSTA |
-| Lista de corte de biomas | Dá para fazer sem mod, pela lista de biomas do tipo de mundo | APOSTA, NÃO TESTEI |
-| Horizonte desde o início | O pré-gerador do pack já monta o horizonte junto. Mundo finito permite gerar tudo uma vez | LIDO NA PÁGINA, MEDIDO em parte |
+| Lista de corte de biomas | Funciona sem mod, pela tabela de biomas do tipo de mundo. Dois biomas cortados sumiram e o resto do mundo ficou igual | MEDIDO (régua 8) |
+| Horizonte desde o início | O pré-gerador do pack já monta o horizonte junto. Mundo finito permite gerar tudo uma vez. Um mod que desenha o horizonte em segundos abriu sem erro com o pack | LIDO NA PÁGINA, MEDIDO em parte |
 
 ## 1. Mundo que dá a volta
 
@@ -103,7 +103,7 @@ Pontos que pesam na escolha:
 ### A experiência em andamento
 
 - **Pack m**: o pack a com o Exotic Worlds, num toro de 3.072 blocos de lado, centrado na origem. O teste `m mundo-11` gera e mede o mundo inteiro. Com o mapa do planeta todo dá para ver a emenda, repetindo o mapa lado a lado, e as faixas de clima.
-- Resultado: ver a seção "Resultado da rodada 31" no fim deste documento.
+- Resultado: ver a seção "Resultados medidos" no fim deste documento.
 
 ## 2. Clima vivo
 
@@ -159,8 +159,8 @@ Todas as linhas: LIDO NA PÁGINA.
 
 ### Lista de corte
 
-- O tipo de mundo do UltraTerraForged usa a tabela pronta `minecraft:overworld`. LIDO NO CÓDIGO. O formato do jogo aceita, no mesmo lugar, uma lista escrita à mão com cada bioma e sua faixa de clima. Isso vem do formato de datapack do jogo, não de teste feito aqui. NÃO TESTEI.
-- **Proposta**: gerar essa lista a partir do relatório que o próprio jogo emite (`reports/biome_parameters`), trocar cada bioma cortado por um vizinho de clima e entregar o resultado no datapack de tipo de mundo. É o mesmo arquivo que declara a forma do mundo. Não pede mod.
+- O tipo de mundo do UltraTerraForged usa a tabela pronta `minecraft:overworld`. LIDO NO CÓDIGO. O formato do jogo aceita, no mesmo lugar, uma lista escrita por extenso com cada bioma e sua faixa de clima. MEDIDO na régua 8, com o pack k.
+- **Como ficou**: `ferramentas/biomas.py` pega a tabela que o próprio jogo emite (7.593 entradas, 53 biomas), troca cada bioma cortado pelo substituto da lista e grava o tipo de mundo. É o mesmo arquivo que declara a forma do mundo. Não pede mod. A lista fica em `packs/<pack>/corte-de-biomas.txt`.
 - O Lithostitched, na versão para 1.21.1, não tem modificador de remover bioma. Tem de trocar clima, efeitos, criaturas e vegetação de um bioma. LIDO NO CÓDIGO.
 - Mods de bioma baseados em TerraBlender montam a tabela por regiões e tendem a fugir desse controle. É motivo para deixá-los por último. APOSTA.
 - **Quais biomas cortar é decisão do dono.** Ver a seção de decisões.
@@ -220,6 +220,55 @@ Todas as linhas: LIDO NA PÁGINA. O README do UltraTerraForged diz que mods de b
 4. **Nuvens**. Ficar só com o tempo por zona ou testar também o Simple Clouds no computador do dono. Recomendação: testar, com e sem shader.
 5. **Correntes marítimas**. Só clima de costa ou também empurrar barco. Recomendação: deixar para a etapa de mods próprios.
 
-## Resultado da rodada 31
+## Resultados medidos
 
-Aguardando. Esta seção recebe o mapa do planeta, as faixas de clima medidas e o que apareceu na emenda.
+### Planeta em toro (pack m, seed 11, 3.072 blocos de lado)
+
+Gerado e medido inteiro duas vezes: na rodada 31 e na régua 8. Os dois resultados batem.
+
+| Medida | Planeta em toro | Mundo aberto do pack a, mesma área |
+| --- | --- | --- |
+| Diferença de altura entre a borda norte e a borda sul | 0,8 bloco | 20,5 blocos |
+| Diferença de altura entre a borda leste e a borda oeste | 1,0 bloco | 25,9 blocos |
+| Diferença de altura entre duas linhas vizinhas no meio do mapa | 0,3 bloco | 0,3 bloco |
+| Bioma diferente de um lado para o outro da emenda norte-sul | 5,8% das colunas | 100% |
+| Bioma diferente de um lado para o outro da emenda leste-oeste | 8,3% das colunas | 94,3% |
+| Bioma diferente entre duas linhas vizinhas no meio | 0,2% | 0,1% |
+
+- **O mundo fecha.** O chão continua de uma borda para a outra. Na imagem do mapa repetido lado a lado os continentes atravessam a emenda inteiros. MEDIDO.
+- **Existe uma costura fina de bioma.** Na emenda o bioma troca em 6% a 8% das colunas, contra 0,2% no resto do mapa. O relevo não quebra, mas a cor da grama ou o tipo de árvore pode mudar numa linha. Falta ver de perto, no jogo, se aparece. MEDIDO o número, NÃO TESTEI a aparência.
+- **O pré-gerador funciona no toro.** O Chunksmith gerou os 36.864 chunks do planeta a partir do centro. Ritmo de 12,5 e 15,0 chunks por segundo nas duas passadas, contra 17,1 do pack a na mesma régua. Pasta de regiões com 365 MB. MEDIDO.
+- **Clima.** A nota de calor por latitude mostra uma faixa fria, a cerca de um quarto do caminho a partir da borda norte, e calor na borda norte-sul e na metade sul. É uma onda por volta, como o código indicava. Mas neste tamanho as faixas saem tortas: há neve em mais de uma latitude e deserto em duas. O mod encolhe a escala do clima para caber num mundo pequeno, e o ruído pesa mais. MEDIDO.
+- **Polos.** Com uma faixa fria e uma quente por volta, o desenho "frio nas pontas, quente no meio" sai pondo o centro do mapa na faixa quente. Neste planeta a faixa quente está na emenda norte-sul. Num mundo definitivo o ajuste é escolher onde fica o centro, ou deslocar a onda. APOSTA, a medir num mundo maior.
+- **Água e rios.** 46% do planeta é água, 42% mar. O rio mais longo tem 793 blocos, e nenhuma meta de rio, campo ou travessia da régua foi atingida. O autor do mod avisa que mundo pequeno ganha rio menor. Este tamanho serviu para provar o mecanismo, não serve para jogar. MEDIDO.
+- **Campo de cogumelos.** Ocupa 3,6% do planeta, numa mancha grande no meio do mar. É um argumento a favor de cortá-lo. MEDIDO.
+- **Cliente.** O jogo abriu e entrou num mundo com o mod. Na rodada 31 o teste estourou o limite de tempo sem queda. NÃO TESTEI a travessia da emenda andando nem o horizonte do Distant Horizons por cima da emenda.
+
+### Lista de corte de biomas (pack k contra pack a, seed 11, mesma área)
+
+| Bioma | Pack a | Pack k |
+| --- | --- | --- |
+| Bosque de cerejeiras (`cherry_grove`) | 0,55% | 0 |
+| Campina (`meadow`), o substituto | 1,00% | 1,55% |
+| Ermo erodido (`eroded_badlands`) | 3,21% | 0 |
+| Ermo (`badlands`), o substituto | 2,51% | 5,73% |
+
+- O substituto ocupou exatamente o lugar do cortado. Todos os outros biomas ficaram iguais, com diferença abaixo de 0,01 ponto. MEDIDO.
+- Rio mais longo, campo, travessia e água ficaram idênticos nos dois packs. O corte não mexe no relevo. MEDIDO.
+- Os outros três cortes da lista de prova (campo de cogumelos, picos de gelo, selva de bambu) não existiam nesta área, então não foram postos à prova aqui.
+
+### Clima vivo, vento, horizonte e vegetação (rodadas 31 e 32)
+
+| Experiência | Resultado |
+| --- | --- |
+| LocalizedWeather (pack c, depois base) | Servidor, cena de chuva e cena de noite passaram na rodada 31. Na rodada 32 o servidor do pack a passou com o mod |
+| Windy (pack w) | O cliente abriu e entrou no mundo |
+| Turbo for Distant Horizons (pack t) | O cliente abriu e entrou no mundo com o Distant Horizons 3.5.0 e o terreno do pack. A parte do chat que a foto mostra não tem o aviso de terreno ilegível. Se o horizonte saiu certo, NÃO TESTEI |
+| Geophilic 3.8 (pack g) | O servidor abriu. A medição da mesma área da régua está rodando |
+
+### O que o computador do dono ainda precisa mostrar
+
+- A emenda vista de perto e atravessada a pé.
+- A frente de chuva chegando, o céu escurecendo de um lado, o vento.
+- O horizonte com o Turbo, com e sem pré-geração.
+- O tempo de pré-geração num computador de jogo.

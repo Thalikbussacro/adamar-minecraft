@@ -69,6 +69,27 @@ São escolhas de medição, ajustáveis em `ferramentas/mapa.py`. Mudar uma dela
 | 01/01/2027 | `f1af299` | Régua 5. Segunda afinação: a, a4, a5, a6 e a7, seis seeds | Com corte fundo e vale largo, rio de 29 a 30 de largura e curso contínuo de 2.545 a 2.810, contra 16 e 2.287 na fábrica. Nenhum nascimento no oceano. Escolhida a `a6` como preset do projeto. Tabela em `presets/LEIAME.md` |
 | 01/01/2027 | `dc2bbaa` | Régua 6. Validação do preset do projeto no pack a, com dez seeds novas | Rio longo em 9 de 10, campo longo em 9 de 10, travessia em 5 de 10. 48 pontos de 60. Nenhum nascimento no mar. Resumo abaixo |
 | 01/01/2027 | `3f25fa4` | Régua 7. Pack a contra o pack a8 (pack a com o Streams Reflowing), seeds 11 a 20 | O mod roda sem erro e não mexe no relevo nem nos rios grandes. Água doce sobe de 4,1% para 5,6% da área. 50 pontos de 60, contra 48. Criação do mundo bem mais lenta. Resumo abaixo |
+| 01/01/2027 | `229e3a9` | Régua 8. Uma seed (11). Pack a contra o pack k (lista de corte de biomas) e o pack m (mundo em toro de 3.072 blocos, medido inteiro) | O corte de biomas funciona e não mexe no relevo. O mundo em toro fecha na emenda. A medição ganhou calor por latitude, emenda e lista inteira de biomas |
+
+## Resultado da régua 8: corte de biomas e mundo em toro
+
+Uma seed só (11), área de 3.072 por 3.072 blocos. Não é régua de escolha de gerador: serviu para provar dois mecanismos.
+
+| Medida | Pack a | Pack k (corte) | Pack m (toro) |
+| --- | --- | --- | --- |
+| Metas automáticas (rio, campo, travessia) | 3 de 3 | 3 de 3 | 0 de 3 |
+| Rio mais longo | 3.046 blocos | 3.046 blocos | 793 blocos |
+| Água, e quanto dela é mar | 4,8%, 0% | 4,8%, 0% | 45,9%, 42,4% |
+| Biomas presentes | 26 | 24 | 47 |
+| Chunks por segundo na pré-geração | 17,1 | 13,8 | 15,0 |
+| Diferença de altura na emenda norte-sul | 20,5 blocos | 20,5 blocos | 0,8 bloco |
+
+- **Pack k**: os dois biomas cortados que existiam na área sumiram e os substitutos ocuparam o lugar. Nada mais mudou.
+- **Pack m**: o mundo inteiro foi medido, centrado na origem. O chão continua de uma borda para a outra. As metas de rio e campo não valem para este tamanho de planeta.
+- O pack k saiu mais lento na pré-geração. É uma passada só, num executor só. Não dá para dizer que a tabela de biomas por extenso custa desempenho. A conferir com mais seeds.
+- **Medidas novas** em `metricas.json`: `calor_norte_a_sul` e `calor_oeste_a_leste` (média da nota de calor dos biomas de terra por faixa), `emenda` (borda contra borda, comparada com linhas vizinhas do meio) e `biomas_todos`.
+
+A leitura completa está em `docs/MUNDO_VIVO.md`, seção "Resultados medidos".
 
 ## Resultado da régua 7: Streams Reflowing sobre o pack do projeto
 

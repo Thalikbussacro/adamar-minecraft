@@ -27,7 +27,10 @@ Abertos em cima, resolvidos embaixo. Cada linha diz onde apareceu e o que foi fe
 | 25 | As fotos do teste não mostram paisagem: o jogo de teste sai antes de desenhar os chunks de longe, e a renderização é por software. Horizonte, FPS e beleza seguem sem conferência automática | Rodada 26 | Depende do dono olhar. Uma cena mais longa exigiria mod de teste com código |
 | 26 | A cópia da pasta `config` em cada teste faz o ramo de relatórios crescer alguns megabytes por rodada | Rodada 21 | Limpar o ramo `ci-relatorios` de tempos em tempos, guardando as réguas |
 | 29 | O jogo de teste executa os testes que alguns mods trazem dentro do próprio arquivo. Um teste do Rustling Leaves (folha que flutua na água) reprovou na cena de chuva do pack a e derrubou o resultado, com o jogo funcionando | Rodada 30 | Desligar a execução de testes embutidos no cliente de teste (`-DMcRuntimeGameTest=false`) na próxima rodada que mexer em ferramenta. Ver no jogo se folha caída na água some com chuva |
-| 31 | O Streams Reflowing tem suporte só parcial no Exotic Worlds, e a tabela do autor não diz o que quebra na emenda do mundo | Leitura da documentação, rodada 31 | Ver no mapa do planeta inteiro se rios e riachos atravessam a emenda |
+| 31 | O Streams Reflowing tem suporte só parcial no Exotic Worlds, e a tabela do autor não diz o que quebra na emenda do mundo. No planeta de 3.072 blocos os riachos ficaram pequenos demais para o mapa mostrar se atravessam a emenda | Leitura da documentação, rodada 31 e régua 8 | Ver de perto no jogo, num mundo maior |
+| 32 | No mundo em toro o relevo fecha na emenda, mas o bioma troca em 6% a 8% das colunas de um lado para o outro, contra 0,2% no resto do mapa | Régua 8 | Ver no jogo se a costura aparece. Se aparecer, relatar ao autor do Exotic Worlds com o mapa |
+| 33 | No planeta de 3.072 blocos o clima por latitude sai torto: neve em mais de uma latitude, deserto em duas. O mod encolhe a escala do clima em mundo pequeno | Régua 8 | Medir um mundo maior antes de decidir o tamanho. Custa horas de pré-geração |
+| 34 | O relatório do teste de cliente não mostra o que o Turbo for Distant Horizons decidiu sobre o terreno do pack. Só prova que o jogo abre | Rodada 32 | Ver no jogo (linha do F3 e chat). Pôr a linha do mod entre as observadas no relatório |
 
 ## Resolvidos
 

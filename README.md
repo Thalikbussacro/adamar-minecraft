@@ -25,6 +25,8 @@ Para abrir o pack no jogo, seguir `docs/JOGAR.md`.
 
 A direção atual do trabalho (mundo que dá a volta, clima, biomas e horizonte) está em `docs/MUNDO_VIVO.md`. A forma de adaptar mods às regras do cenário está em `docs/ADAPTACAO.md`.
 
+Para ler os relatórios das rodadas numa cópia local, buscar o ramo com a referência completa: `git fetch origin "+refs/heads/ci-relatorios:refs/remotes/origin/ci-relatorios"`. Sem isso a cópia local pode ficar parada num relatório antigo.
+
 Cada push que altera uma camada abre uma rodada no GitHub Actions:
 
 1. **montar**: conferir cada mod na origem, chamar o packwiz e gravar os metadados no ramo.

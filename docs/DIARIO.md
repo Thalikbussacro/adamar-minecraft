@@ -10,7 +10,11 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
 - **Experiência do horizonte pelo ruído, pack t**: o pack a com o Turbo for Distant Horizons, só no cliente.
 - **Sonda 6**: vento, aceleradores de horizonte, mar, vegetação e controle por script. O que ela trouxe está em `docs/MUNDO_VIVO.md` e `docs/ADAPTACAO.md`.
 - **Cliente de teste**: deixa de executar os testes que os mods trazem embutidos (problema 29), e o limite da etapa sobe de 15 para 22 minutos.
-- **Resultado**: aguardando.
+- **Resultado parcial** (19h55):
+  - Montagem: LocalizedWeather, Windy, Turbo for Distant Horizons e Geophilic 3.8 entraram sem erro.
+  - Pack a com o clima vivo: servidor passou, 32 mods. Clientes em andamento.
+  - Pack base: servidor e cliente passaram.
+  - Pack w (vento): cliente passou. Pack t (horizonte pelo ruído): cliente passou. Pack g (vegetação): servidor passou, mundo em andamento.
 
 ## Rodada 31. 01/01/2027 18:25
 
@@ -23,9 +27,15 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
   - Pack c, clima vivo: servidor, cliente na chuva e cliente de noite passaram.
   - Pack a e pack base: servidor e cliente passaram.
   - Pack m, cliente: o jogo abriu e entrou no mundo, mas o teste estourou o limite de 15 minutos. A criação do mundo levou cerca de 11 minutos, e os testes embutidos do Rustling Leaves ainda estavam rodando. Não houve queda.
-  - Pack m, planeta inteiro (`m mundo-11`): em andamento.
+  - Pack m, planeta inteiro (`m mundo-11`): passou. 36.990 chunks em 2.963 segundos, mapa completo.
 - **Instalação em Windows**: o pack a inteiro instalou num Windows limpo (51 mods, 161 MB, 8 segundos). O fluxo de teste foi refeito para publicar o relatório por um Linux.
 - **Régua 8**, pedida num fluxo à parte para não interromper a rodada: pack a contra o pack k (lista de corte de biomas) e o pack m, na seed 11. A medição ganhou calor por latitude, conferência da emenda e a lista inteira de biomas.
+- **Resultado final** (fechado às 19h03; lido às 19h50, ver a nota abaixo):
+  - **O mundo em toro fecha.** Na emenda o chão muda 0,8 a 1,0 bloco de altura, contra 20 a 26 num mundo aberto. O bioma troca em 6% a 8% das colunas da emenda.
+  - **A lista de corte de biomas funciona.** No pack k, cerejeiras e ermo erodido sumiram e os substitutos ocuparam o lugar. Rios, campo e travessia ficaram idênticos aos do pack a.
+  - **O clima do pack segue a latitude.** No pack a, mundo aberto, a nota de calor cai de 2,8 no norte para 1,0 no sul em 3.072 blocos.
+  - Números e leitura em `docs/MUNDO_VIVO.md`, seção "Resultados medidos".
+- **Erro meu de acompanhamento**: entre 19h00 e 19h50 a consulta ao ramo de relatórios foi feita com um comando que não atualizava a cópia local. Os resultados estavam publicados e eu lia uma cópia velha. Custou 45 minutos de espera à toa e levou a uma explicação errada ao dono ("o teste está lento"). Correção: buscar sempre com a referência completa, `git fetch origin "+refs/heads/ci-relatorios:refs/remotes/origin/ci-relatorios"`, que é o que o roteiro de espera já fazia.
 
 ## Rodada 30. 01/01/2027 17:44
 

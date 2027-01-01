@@ -14,3 +14,7 @@ Resultado das conferências, por versão do pack. Seed sempre como texto, entre 
 | 01/01/2027 | cb2e0bf | base, a com o preset Adamar, b | OK nos três, 0 erros | OK nos três, 0 erros | Rodada 16. Pack a sem World Preview e com a configuração da etapa 4 |
 | 01/01/2027 | e4d18ce | a e base com a camada de sobrevivência | OK nos dois, 14 e 13 mods, 1 aviso do Cold Sweat | a: OK, sem o First Aid New | Rodada 19. Régua 6: rio 9 de 10, campo 9 de 10, travessia 5 de 10 |
 | 01/01/2027 | 55c662c | a e base com as camadas c5 e c6 | OK nos dois, 18 e 17 mods | a: OK, 20 arquivos, sem o First Aid New | Rodada 20 |
+| 01/01/2027 | a799f8a | packs c (clima vivo) e m (mundo em toro), ao lado de a e base | a, base e c: OK. m: planeta inteiro gerado, 36.990 chunks a 12,5 por segundo | a, c na chuva e c de noite: OK. m: abriu, estourou o limite de 15 minutos | Rodada 31 |
+| 01/01/2027 | 0c16dab | instalação do pack a inteiro num Windows limpo | | 51 mods, 161 MB, 8 segundos na primeira instalação, 2 na abertura seguinte | Teste de instalação em Windows |
+| 01/01/2027 | 229e3a9 | régua 8: a, k (corte de biomas), m (toro), seed 11 | três mundos de 3.072 blocos medidos | | Emenda do toro: 0,8 bloco de altura. Corte de biomas: 2 biomas a menos, relevo igual |
+| 01/01/2027 | 64c19e7 | a e base com o clima vivo. Packs de teste w, t, g | a, base e g: OK | base, t e w: OK. Clientes do pack a em andamento | Rodada 32, parcial |
