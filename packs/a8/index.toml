@@ -29,6 +29,11 @@ file = "config/yosbr/options.txt"
 hash = "bbd4b7f25380bd3e364a67b117dd9691e2be01c05511ce91ce90478891fdbde9"
 
 [[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "eacf1448a13b8df46bcb39e78ad164be69c4b199269255da6df38768bbe48c30"
+metafile = true
+
+[[files]]
 file = "mods/chunksmith.pw.toml"
 hash = "79a5d8bfee60ab06bdcfa19cf614c41b7ee8c1315f15ea66488eab17fcc3cfda"
 metafile = true
@@ -36,6 +41,11 @@ metafile = true
 [[files]]
 file = "mods/cold-sweat.pw.toml"
 hash = "9e1ebf962e6178fc60a416fd43d8b8dc5368fecf0127d93c73346fd73d0919a7"
+metafile = true
+
+[[files]]
+file = "mods/cool-rain-reforged.pw.toml"
+hash = "7c5d1fb47ffd309dc332ad2011e2e392b54d74dc49607872af01222a1df24186"
 metafile = true
 
 [[files]]
@@ -99,6 +109,11 @@ hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
 
 [[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "63eeeb6266ee35ddc518c48ff10e46918e9f947ff484c73c40b529aeb0e985ee"
+metafile = true
+
+[[files]]
 file = "mods/spark.pw.toml"
 hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
@@ -109,8 +124,18 @@ hash = "bbe8684ea1cffd8741a20eabce3a7fef4fde88b6f5bb94309b3d0daeb9fa9ca7"
 metafile = true
 
 [[files]]
+file = "mods/streams-reflowing.pw.toml"
+hash = "2d411b12c4877129c1b17963fb7b106c0311d87719b4dff8e5639e947f0454f5"
+metafile = true
+
+[[files]]
 file = "mods/survivalist-essentials.pw.toml"
 hash = "45ced18b59033c6ea381575b349cf70b3357c95906216515fc71c636c070d165"
+metafile = true
+
+[[files]]
+file = "mods/the-sound-of-walking.pw.toml"
+hash = "9bcf8aa58c816fe69cf469ee72854c74ff1a71287a8d3af0f201e1b2163d8645"
 metafile = true
 
 [[files]]
@@ -121,6 +146,11 @@ metafile = true
 [[files]]
 file = "mods/ultraterraforged.pw.toml"
 hash = "667ac6be76092fc6a5c618433c3686d3221a9ff608d92dfe8ac1b5a406aa96a1"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
 metafile = true
 
 [[files]]

@@ -1,4 +1,11 @@
 {
+  "mr ambientsounds": {
+    "arquivos": [
+      "mods/ambientsounds.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "6.4.1"
+  },
   "mr chunksmith": {
     "arquivos": [
       "mods/chunksmith.pw.toml"
@@ -17,6 +24,13 @@
     "arquivos": [],
     "quando": "2027-01-01",
     "versao": "2.4.5"
+  },
+  "mr cool-rain-reforged": {
+    "arquivos": [
+      "mods/cool-rain-reforged.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.0.2"
   },
   "mr creativecore": {
     "arquivos": [
@@ -116,6 +130,13 @@
     "quando": "2027-01-01",
     "versao": "mc1.21.1-0.8.15-neoforge"
   },
+  "mr sound-physics-remastered canal=beta": {
+    "arquivos": [
+      "mods/sound-physics-remastered.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "neoforge-1.21.1-1.5.5"
+  },
   "mr spark": {
     "arquivos": [
       "mods/spark.pw.toml"
@@ -143,6 +164,14 @@
     ],
     "quando": "2027-01-01",
     "versao": "3.0.28-neoforge-21.1"
+  },
+  "mr the-sound-of-walking": {
+    "arquivos": [
+      "mods/the-sound-of-walking.pw.toml",
+      "mods/yacl.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "2.1.0+mc1.21.1"
   },
   "mr thirst-was-taken": {
     "arquivos": [
