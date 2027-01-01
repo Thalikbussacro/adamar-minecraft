@@ -2,6 +2,16 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 32. 01/01/2027 19:10
+
+- **Clima vivo na base** (camada `c15-clima-vivo`): LocalizedWeather, já testado como pack c. O pack c deixa de existir. O pack a fica igual ao pack c testado.
+- **Experiência do vento visível, pack w**: o pack a com o Windy (partículas de vento, só no cliente).
+- **Experiência da vegetação, pack g**: o pack a com o Geophilic. Servidor e a mesma área da régua na seed 11.
+- **Experiência do horizonte pelo ruído, pack t**: o pack a com o Turbo for Distant Horizons, só no cliente.
+- **Sonda 6**: vento, aceleradores de horizonte, mar, vegetação e controle por script. O que ela trouxe está em `docs/MUNDO_VIVO.md` e `docs/ADAPTACAO.md`.
+- **Cliente de teste**: deixa de executar os testes que os mods trazem embutidos (problema 29), e o limite da etapa sobe de 15 para 22 minutos.
+- **Resultado**: aguardando.
+
 ## Rodada 31. 01/01/2027 18:25
 
 - **Direção nova do dono** (17h56): os mods citados eram exemplos. Mobs, armas e estruturas ficam para depois, porque vão precisar ser adaptados ao cenário. Foco em terreno, chunks e horizonte desde o início, biomas realistas com lista de corte, clima vivo e mundo finito que dá a volta, com polos frios e meio quente.

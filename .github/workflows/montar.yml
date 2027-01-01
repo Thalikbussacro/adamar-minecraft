@@ -83,7 +83,8 @@ jobs:
         id: jogo
         if: contains(matrix.teste, '.cliente')
         continue-on-error: true
-        timeout-minutes: 15
+        # Com o Streams Reflowing a criação do mundo leva de 6 a 11 minutos no executor.
+        timeout-minutes: 22
         uses: headlesshq/mc-runtime-test@5.1.0
         with:
           mc: ${{ needs.montar.outputs.mc }}

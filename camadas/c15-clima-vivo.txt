@@ -1,5 +1,7 @@
-# Camada 15, em experiência no pack c: tempo que acontece num lugar (LocalizedWeather).
+# Camada 15: tempo que acontece num lugar (LocalizedWeather).
 # Pedido do dono em 01/01/2027: ver a chuva chegando, a nuvem se formando, o vento.
 # Zonas de 256 blocos com tempo próprio, tempestade que anda com o vento, cortina de chuva vista de longe,
 # céu que escurece para o lado da tempestade, trovão que vem da direção dela.
+# Testado na rodada 31 como pack c (servidor, cena de chuva e cena de noite). Entrou na base na rodada 32.
+# Para desfazer: tirar a linha c15-clima-vivo de packs/base/ordem.txt.
 mr localizedweather

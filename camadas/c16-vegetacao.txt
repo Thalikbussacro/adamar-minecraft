@@ -1,0 +1,5 @@
+# Camada 16, em experiência no pack g: vegetação dos biomas do jogo refeita (Geophilic).
+# Pedido do dono em 01/01/2027: biomas realistas. O mod não cria bioma nem bloco: refaz árvores, moitas e
+# cobertura dos biomas que já existem. A lista de biomas e o clima ficam como estão.
+# Mexe no que nasce em chunk novo: não entra nem sai com mundo em uso.
+mr geophilic

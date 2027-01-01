@@ -1,3 +1,8 @@
-# Camada opcional: horizonte sem gerar chunks.
-# O README do Turbo pedia Distant Horizons 3.3. O pack está com a 3.5.0. Esta camada existe para testar isso.
-mr turbo-for-distant-horizons
+# Camada 3b, em experiência no pack t: horizonte montado direto do ruído do mundo (Turbo for Distant Horizons).
+# Pedido do dono em 01/01/2027: o Distant Horizons funcionar desde o início.
+# O mod desenha o terreno distante sem gerar chunk: segundo o autor, o horizonte inteiro aparece em segundos.
+# Pede Distant Horizons 3.3.3 ou mais novo. Conferido pelo autor com FreeTerraForged e ReTerraForged: From the Ashes,
+# da mesma família do gerador do pack. O UltraTerraForged não está na lista: se o mod não conseguir ler o terreno,
+# ele avisa no chat e deixa o Distant Horizons trabalhar sozinho.
+# Só no cliente nesta experiência: o pack não põe o Distant Horizons no servidor.
+mr turbo-for-distant-horizons lado=client

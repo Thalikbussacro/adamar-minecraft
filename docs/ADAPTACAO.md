@@ -38,8 +38,8 @@ Todo mod de conteúdo traz coisas que o cenário pode não ter: povos, materiais
 | 3 | Modificadores do NeoForge, no mesmo datapack | Acrescentar e remover criaturas e vegetação por bioma. Criaturas de uma estrutura | nenhum | FORMATO DO JOGO. NÃO TESTEI |
 | 4 | Modificadores do Lithostitched, no mesmo datapack | Tirar estruturas de um conjunto, acrescentar peças a estruturas de outros mods, aplicar processadores a peças, condição para a estrutura nascer, clima e efeitos de um bioma | Lithostitched 1.8.1 (MIT) | LIDO NO CÓDIGO |
 | 5 | Structurify | Desligar estruturas, uma a uma ou todas. Distância e separação. Lista de biomas por estrutura. Exigir terreno plano | Structurify 2.0.43 (CC BY-NC-ND 4.0) e YACL | LIDO NA PÁGINA |
-| 6 | Scripts do KubeJS com LootJS | Receitas, saque, esconder e remover itens, eventos de jogo | KubeJS (a sondar) e LootJS 3.7.0 (LGPL-3.0) | LIDO NA PÁGINA |
-| 7 | Controle de criaturas | Regras de nascimento por bioma, altura, hora, estrutura. Lista de criaturas proibidas | In Control! (MIT, só beta para 1.21) ou Bad Mobs 21.1.1 (LGPL-2.1) | LIDO NA PÁGINA |
+| 6 | Scripts do KubeJS com LootJS | Receitas, saque, esconder e remover itens, eventos de jogo | KubeJS 2101.7.2 (LGPL-3.0, pede Rhino) e LootJS 3.7.0 (LGPL-3.0) | LIDO NA PÁGINA |
+| 7 | Controle de criaturas | Regras em arquivo para bloquear ou permitir nascimento conforme a condição, mudar atributos da criatura, o saque e a experiência. Lista de criaturas proibidas | In Control! (MIT, só beta para 1.21) ou Bad Mobs 21.1.1 (LGPL-2.1) | LIDO NA PÁGINA |
 | 8 | Pacote de recursos do pack | Nomes, texturas, modelos e sons. Serve para dar a um item ou criatura o nome que o cenário usa | nenhum | MEDIDO em parte: o pack já entrega um pacote de recursos ligado de fábrica |
 | 9 | Mod próprio | Tudo o que não é dado: regra de jogo, tela, criatura nova | código próprio | Previsto no plano, etapa de mods próprios |
 | 10 | Alterar código de terceiro, por cópia modificada ou por mixin | Comportamento que o autor não expôs | só com licença livre | Último recurso. Custo de manutenção a cada atualização |

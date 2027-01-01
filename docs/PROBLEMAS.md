@@ -7,7 +7,7 @@ Abertos em cima, resolvidos embaixo. Cada linha diz onde apareceu e o que foi fe
 | # | Problema | Onde apareceu | Próximo passo |
 | --- | --- | --- | --- |
 | 2 | Four Winds Roadworks, Cinematic: Beginning e ReTerraForged: From the Ashes não apareceram na busca do Modrinth com filtro de 1.21.1 e NeoForge | Rodada 1 | Procurar pelo identificador do CurseForge quando a camada de cada um entrar |
-| 3 | O Turbo for Distant Horizons pedia a linha 3.3 do Distant Horizons, e o pack está com a 3.5.0 | Leitura do README | Testar na camada `c3b-turbo` |
+| 3 | O Turbo for Distant Horizons pedia a linha 3.3 do Distant Horizons, e o pack está com a 3.5.0. O README da versão 1.8.0 diz que 3.4 e 3.5 funcionam. Falta ver se ele lê o terreno do UltraTerraForged, que não está na lista conferida pelo autor | Leitura do README | Ler o relatório do pack t na rodada 32 |
 | 7 | UltraTerraForged não está no Modrinth. Vem da release do GitHub, por endereço direto. Sem atualização automática pelo packwiz | Rodada 4 | Trocar para a plataforma quando a página for aprovada |
 | 8 | Licença do ItemPhysic diverge: LGPL-2.1-only no Modrinth, LGPL versão 3 no arquivo do repositório | Rodada 4 | Só importa se houver derivado. Conferir com o autor nesse caso |
 | 10 | No pack a, a seed 3 põe o ponto de nascimento no meio do oceano (99% de água em 3.072 blocos) | Régua 1 | Se o pack a for escolhido, ver se a configuração do gerador ou a busca de nascimento resolve |

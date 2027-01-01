@@ -1,3 +1,0 @@
-# Experiência: o pack a com tempo por zona (LocalizedWeather).
-@a
-c15-clima-vivo

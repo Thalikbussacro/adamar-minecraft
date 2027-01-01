@@ -95,6 +95,7 @@ Pontos que pesam na escolha:
 ### Correntes marítimas
 
 - As buscas por corrente marítima e maré no Modrinth voltaram vazias. LIDO NA PÁGINA.
+- Uma segunda rodada de buscas (maré, onda de mar, corrente que leva barco, vela e vento) também não trouxe nada que sirva: só um mod de pesca com nome parecido. LIDO NA PÁGINA (sonda 6).
 - O que existe no pack: o Streams Reflowing dá correnteza com direção nos rios. Nada faz o mesmo no mar.
 - Corrente que esquenta ou esfria a costa é, na prática, um desvio de temperatura ao longo do litoral. No gerador do pack isso seria mais uma camada no cálculo do clima. Corrente que empurra barco é outro trabalho, de mod próprio.
 - Proposta: deixar para a etapa de mods próprios e tratar como regra de jogo a definir com o dono. Qualquer desenho novo entra em `docs/LORE_MINECRAFT.md` marcado NÃO CANÔNICO.
@@ -120,13 +121,13 @@ Chuva no vidro e gotas na tela (Weather Glass), chuva e neve em partícula (Part
 | Weather Storms & Tornadoes | Tempo por região, frentes, vento, cata-vento e anemômetro, folhas e partículas no vento | 1.21.0-2.8.7 | Todos os direitos reservados | Tornado destrói construção. Mexe em muita coisa de uma vez |
 | ProtoManly's Weather | Tempestades desenhadas por raymarching | só alfa | Todos os direitos reservados | Não funciona com shader, segundo a própria página. Descartado |
 | Immersive Winds | Vento, plantas e fogo balançando | só Fabric | CC BY-NC-ND 4.0 | Pede camada de compatibilidade no NeoForge. Descartado |
-| Windy | Partículas de vento, só no cliente | a sondar | a sondar | Leve. Fica na lista de espera |
+| **Windy** | Partículas de vento no ar, só no cliente | 1.1.1 | LGPL-3.0 | Leve. Pede a biblioteca YACL, que o pack já tem. 1,6 milhão de downloads. Em teste no pack w, rodada 32 |
 
 Todas as linhas: LIDO NA PÁGINA.
 
 ### Proposta
 
-1. **LocalizedWeather primeiro**. É o que mais se aproxima do pedido com menos peso: a tempestade passa a ter lugar, direção de chegada e direção de saída. Entra no pack a se o pack c passar.
+1. **LocalizedWeather primeiro**. É o que mais se aproxima do pedido com menos peso: a tempestade passa a ter lugar, direção de chegada e direção de saída. O pack c passou, e o mod entra na base na rodada 32. O **Windy**, que põe o vento no ar, é testado ao lado, no pack w, e entra em seguida se passar.
 2. **Simple Clouds no computador do dono**. A nuvem que se forma antes da chuva é o forte dele, mas o custo é de placa de vídeo, e a máquina de teste não tem uma. O dono precisa ver com e sem shader. NÃO TESTEI.
 3. **Project Atmosphere por último**, e só se os dois anteriores agradarem.
 4. Os dois primeiros disputam o mesmo papel (tempo por lugar). Usar um de cada vez até saber qual fica. APOSTA.
@@ -168,11 +169,11 @@ Todas as linhas: LIDO NA PÁGINA.
 
 | Mod | O que é | Dependência | Licença | Avaliação |
 | --- | --- | --- | --- | --- |
-| **Geophilic** 3.7 | Refaz a vegetação dos biomas do jogo, sem bioma nem bloco novo | nenhuma | Todos os direitos reservados | Menor risco. Não muda a lista de biomas, então a lista de corte continua simples |
+| **Geophilic** 3.7 | Refaz a vegetação de quase todo bioma de terra do jogo: árvores caídas, clareiras, pedras, tocos, moitas, musgo. Sem bioma, bloco nem item novo | nenhuma | Todos os direitos reservados | Menor risco. A página diz que só mexe nos arquivos de bioma do jogo e convive com mods de terreno. Não muda a lista de biomas, então a lista de corte continua simples. Em teste no pack g, rodada 32 |
 | Regions Unexplored 0.6.3 | Biomas novos com árvores e blocos próprios | Lithostitched | MIT | Candidato a biomas novos. Pede régua |
 | Nature's Spirit 2.3.2 | Biomas novos com blocos próprios | Lithostitched | licença própria | Candidato. Pede régua |
 | Terralith 2.6.2 | Quase 100 biomas só com blocos do jogo | Lithostitched | Stardust Labs | Refaz também o relevo. Pode brigar com o gerador do pack |
-| Expanded Ecosphere | Quase 200 biomas e todos os do jogo refeitos | a sondar | CC BY-ND 4.0 | É gerador de mundo inteiro. Mesma dúvida |
+| Expanded Ecosphere 3.4.7 | Quase 200 biomas e todos os do jogo refeitos | Cristel Lib | CC BY-ND 4.0 | É gerador de mundo inteiro. Mesma dúvida |
 | Biomes O' Plenty | Mais de 50 biomas | TerraBlender, GlitchCore | Todos os direitos reservados | Só beta para 1.21.1. TerraBlender |
 | Oh The Biomes We've Gone | Mais de 50 biomas, muitos de fantasia | TerraBlender, CorgiLib, GeckoLib | Todos os direitos reservados | Foge do tom realista |
 | Dynamic Trees 1.7.2 | Árvores que crescem e florestas que se espalham | nenhuma | MIT | Muda jogo e desempenho. Avaliar depois |
@@ -193,7 +194,13 @@ Todas as linhas: LIDO NA PÁGINA. O README do UltraTerraForged diz que mods de b
 - Ele também sabe gerar só o horizonte: dentro de um raio os chunks são guardados, fora dele o chunk é gerado, vira horizonte e é descartado. LIDO NA PÁGINA.
 - Hoje o pack pré-gera um raio de 768 blocos ao abrir um mundo novo. MEDIDO nas rodadas 28 a 30: o mundo abre, a espera no computador do dono não foi medida.
 - **Com mundo finito, a proposta muda**: gerar o planeta inteiro uma vez, antes de jogar, com horizonte junto. Depois disso não existe mais geração de terreno durante o jogo, e o horizonte mostra o mundo todo desde o primeiro minuto. O custo é o da tabela de tamanhos.
-- Candidatos a acelerar, ainda não sondados a fundo: Turbo for Distant Horizons (MIT, atualizado em 01/01/2027; ver o problema 3 em `docs/PROBLEMAS.md` sobre a versão do Distant Horizons que ele pedia), e os dois citados no README do UltraTerraForged, Bye Pregen e Generator Accelerator. APOSTA: todos precisam de prova com o terreno e os riachos do pack, porque geram o horizonte por atalho.
+- **Turbo for Distant Horizons** 1.8.0 (MIT, versão de 01/01/2027). Desenha o terreno distante direto do ruído do mundo, sem gerar chunk. Segundo o autor, o horizonte inteiro aparece cerca de 3 segundos depois de entrar num mundo novo e vai ganhando detalhe. Árvores e estruturas saem das regras e da seed do próprio jogo. LIDO NA PÁGINA.
+  - Pede Distant Horizons 3.3.3 ou mais novo, e o README diz que 3.4 e 3.5 funcionam. O pack está com o 3.5.0. Isso fecha a dúvida do problema 3. LIDO NO CÓDIGO.
+  - Conferido pelo autor com FreeTerraForged e ReTerraForged: From the Ashes, da mesma família do gerador do pack: alturas dentro de 4 blocos em 98% a 99% das colunas, sem desenhar a erosão. O UltraTerraForged não está na lista. LIDO NO CÓDIGO.
+  - Mundo cujo terreno o mod não consegue ler fica com o Distant Horizons sozinho, e o mod avisa no chat. Por isso a experiência é segura. LIDO NO CÓDIGO.
+  - Riachos do Streams Reflowing não saem do ruído. De longe eles não devem aparecer até o chunk de verdade existir. APOSTA.
+  - Em teste no pack t, rodada 32.
+- Dois aceleradores de geração citados no README do UltraTerraForged existem para 1.21.1 no CurseForge, ambos em beta: Bye Pregen (1,9 milhão de downloads) e Generator Accelerator 2 (32 mil). LIDO NA PÁGINA. NÃO TESTEI.
 - O Distant Horizons SeedGen fica fora: o Exotic Worlds o declara não suportado.
 
 ## 5. Ordem proposta

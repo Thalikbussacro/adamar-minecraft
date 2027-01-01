@@ -3,14 +3,19 @@
 # cliente-<cena>: o mesmo, com uma cena preparada para as fotos de tela (ferramentas/ci/cenas/).
 # mundo-N: sobe o servidor com a seed N de camadas/seeds*.txt, pré-gera a área de camadas/mundo.env e mede o mundo.
 # A comparação completa de geradores não fica aqui: é a régua, pedida em regua/pedido.txt.
-# Com o Streams Reflowing, cada teste do pack a leva de 6 a 10 minutos. Cenas disponíveis: noite, chuva, neve, bichos, corpo, folhas.
+# Com o Streams Reflowing, cada teste do pack a leva de 6 a 11 minutos. Cenas disponíveis: noite, chuva, neve, bichos, corpo, folhas.
 a servidor
 a cliente
+a cliente-chuva
+a cliente-noite
 base servidor
-# Experiência do mundo redondo: o planeta inteiro de um toro de 3.072 blocos, gerado e medido.
-m mundo-11
+base cliente
+# Experiência do mundo redondo: só o cliente, com limite de tempo maior. O planeta inteiro está na régua 8.
 m cliente
-# Experiência do clima vivo.
-c servidor
-c cliente-chuva
-c cliente-noite
+# Experiência da vegetação refeita: servidor e a mesma área da régua na seed 11, para comparar com o pack a.
+g servidor
+g mundo-11
+# Experiência do horizonte pelo ruído: só o cliente, para ler o que o mod diz do terreno do pack.
+t cliente
+# Experiência do vento visível: só o cliente.
+w cliente

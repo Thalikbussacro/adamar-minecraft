@@ -2,6 +2,37 @@
 
 Uma entrada por decisão, da mais nova para a mais antiga.
 
+## 01/01/2027. Clima vivo entra na base (camada c15-clima-vivo)
+
+- **Decisão**: o LocalizedWeather 1.4.3 (<https://modrinth.com/mod/localizedweather>, MIT) sai da experiência e entra na base, valendo para os packs a e b. O pack c deixa de existir. O Windy 1.1.1 (<https://modrinth.com/mod/windy>, LGPL-3.0, só no cliente), que põe partículas de vento no ar, é testado ao lado no pack w (camada `c15b-vento`) e entra na base se passar.
+- **Motivo**: pedido do dono, e o pack c passou nos três testes da rodada 31 (servidor, cena de chuva, cena de noite). O código mostra que a chuva da zona vale no servidor e que o mod entrega ao cliente o nível de chuva que shader e mods de chuva leem.
+- **O que muda para quem joga**: `/weather rain` e `/weather thunder` passam a valer só para a região onde o jogador está. `/localweather` mostra o tempo do lugar.
+- **NÃO TESTEI**: a frente de chuva vista de longe, a convivência com estações e com a temperatura do corpo durante jogo de verdade.
+- **Como desfazer**: tirar a linha `c15-clima-vivo` de `packs/base/ordem.txt`. O mundo não é afetado.
+
+## 01/01/2027. Experiência do horizonte pelo ruído: Turbo for Distant Horizons no pack t (camada c3b-turbo)
+
+- **Decisão**: abrir o pack t, igual ao pack a mais o Turbo for Distant Horizons 1.8.0 (<https://modrinth.com/mod/turbo-for-distant-horizons>), só no cliente. É experiência.
+- **Motivo**: o dono pediu horizonte funcionando desde o início. O mod desenha o terreno distante direto do ruído do mundo, sem gerar chunk. Se funcionar com o terreno do pack, o horizonte aparece em segundos em vez de depender da pré-geração.
+- **Licença**: MIT, lida na página do Modrinth e no repositório.
+- **Risco anotado**: o UltraTerraForged não está na lista conferida pelo autor. Se o mod não ler o terreno, ele avisa no chat e não faz nada.
+- **Situação**: em teste na rodada 32.
+
+## 01/01/2027. Experiência da vegetação refeita: Geophilic no pack g (camada c16-vegetacao)
+
+- **Decisão**: abrir o pack g, igual ao pack a mais o Geophilic 3.7 (<https://modrinth.com/mod/geophilic>). É experiência.
+- **Motivo**: o dono pediu biomas realistas. O Geophilic refaz a vegetação dos biomas do jogo sem criar bioma nem bloco, então não mexe na escolha de biomas nem na lista de corte.
+- **Licença**: todos os direitos reservados, lida na página do Modrinth. O pack só aponta para a página.
+- **Regra**: mexe no que nasce em chunk novo. Não entra nem sai com mundo em uso.
+- **Situação**: em teste na rodada 32, com a mesma seed e a mesma área da régua 8, para comparar com o pack a.
+
+## 01/01/2027. Lista de corte de biomas pelo tipo de mundo (pack k)
+
+- **Decisão**: o corte de biomas é feito pela tabela de biomas do tipo de mundo, sem mod. `ferramentas/biomas.py` pega a tabela que o próprio jogo emite, troca cada bioma cortado pelo substituto e grava o tipo de mundo. A lista fica em `packs/<pack>/corte-de-biomas.txt`.
+- **Motivo**: o gerador do pack usa a tabela de biomas do jogo, e o formato aceita a tabela por extenso. O substituto herda a faixa de clima do cortado, então a transição entre biomas continua seguindo o clima.
+- **Lista usada na prova** (pack k): campo de cogumelos, picos de gelo, bosque de cerejeiras, selva de bambu e ermo erodido. É ponto de partida. A lista definitiva é decisão do dono.
+- **Situação**: em medição na régua 8. O pack k só existe para essa prova.
+
 ## 01/01/2027. Direção do dono: primeiro o mundo, depois o conteúdo
 
 - **Decisão do dono** (17h56): os mods citados por ele eram exemplos. O foco passa a ser terreno, chunks e horizonte desde o início, biomas realistas com lista de corte, clima vivo e mundo finito que dá a volta, com polos frios e meio quente. Mods de criaturas, armas e estruturas ficam para depois, porque vão precisar de adaptação ao cenário. Conteúdo não canônico fica por último.
