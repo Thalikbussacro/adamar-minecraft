@@ -2,7 +2,7 @@ name: montar e testar
 
 # Cada push que mexe nas camadas, no pack ou nas ferramentas abre uma rodada:
 # 1. montar: aplica as camadas com o packwiz e grava os metadados no ramo
-# 2. teste: um trabalho por linha de camadas/testes.txt (servidor, cliente)
+# 2. teste: um trabalho por linha de camadas/testes.txt (pack e teste)
 # 3. fim: grava o resumo da rodada
 # Os relatórios ficam no ramo ci-relatorios, em <commit>/<etapa>.md.
 # A lógica fica nos roteiros de ferramentas/, para este arquivo mudar pouco.
@@ -12,7 +12,7 @@ on:
     branches: [main, "variante-*"]
     paths:
       - "camadas/**"
-      - "pack/**"
+      - "packs/**"
       - "ferramentas/**"
       - ".github/workflows/**"
   workflow_dispatch:
@@ -75,7 +75,7 @@ jobs:
         run: ferramentas/ci/teste.sh preparar
       - name: abre o jogo em modo de teste
         id: jogo
-        if: startsWith(matrix.teste, 'cliente')
+        if: contains(matrix.teste, '.cliente')
         continue-on-error: true
         timeout-minutes: 15
         uses: headlesshq/mc-runtime-test@5.1.0
@@ -92,7 +92,7 @@ jobs:
         run: ferramentas/ci/teste.sh concluir
       - name: publica o relatório
         if: always()
-        run: ferramentas/publicar-relatorio.sh "$TESTE" "saida/$TESTE.md"
+        run: ferramentas/publicar-relatorio.sh "$TESTE" "saida/$TESTE.md" saida/anexos
       - name: guarda os logs
         if: always()
         uses: actions/upload-artifact@v7

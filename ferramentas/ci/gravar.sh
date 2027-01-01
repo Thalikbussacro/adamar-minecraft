@@ -3,7 +3,7 @@
 set -euo pipefail
 git config user.name "adamar-ci"
 git config user.email "adamar-ci@users.noreply.github.com"
-git add -A pack camadas docs
+git add -A packs camadas docs
 if ! git diff --cached --quiet; then
   git commit -m "chore: atualiza metadados do pack pela montagem automática"
   git pull --rebase origin "$GITHUB_REF_NAME"

@@ -33,7 +33,9 @@ Pedido do dono: documentar o progresso sempre, em mais de um arquivo, para o age
 
 ## Como uma rodada funciona
 
-- As listas de mods ficam em `camadas/`. `camadas/ordem.txt` diz quais estão ativas no ramo.
+- As listas de mods ficam em `camadas/`. Cada pack de `packs/` tem um `ordem.txt` com as camadas que usa. Uma linha `@base` traz as camadas do pack base.
+- `camadas/testes.txt` diz quais testes rodar, no formato `<pack> <teste>`.
+- `ferramentas/ci/config-teste/` guarda a configuração que só vale no cliente de teste.
 - O push abre o fluxo `montar e testar`. O relatório sai no ramo `ci-relatorios`.
 - O teste de servidor só roda se existir o arquivo `ferramentas/eula-aceito`, criado quando o dono aceitar o EULA da Mojang.
 - O ambiente de nuvem do agente não alcança Modrinth, CurseForge nem os servidores do Minecraft. Toda a parte de rede acontece no GitHub Actions ou no computador do dono.

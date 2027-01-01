@@ -2,11 +2,23 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 4. 01/01/2027 09:01
+
+- **Ramo**: `main`.
+- **Entrou**:
+  - Reorganização: três packs lado a lado (`packs/base`, `packs/a`, `packs/b`) no lugar de ramos. Motivo em `docs/DECISOES.md`.
+  - Camada `c4-itens-inventario` nos três packs: CreativeCore, ItemPhysic, DayZ Inventory e YOSBR.
+  - Pack a: UltraTerraForged e World Preview. Servidor com `level-type=ultraterraforged:ultraterraforged`.
+  - Pack b: Lithostitched, Tectonic, Dynamic Waters e World Preview.
+  - Amostra pequena do mundo gerado pelo servidor, para desenvolver o leitor de mapas.
+- **Resultado**: aguardando.
+
 ## Rodada 3. 01/01/2027 08:55
 
 - **Ramo**: `main`.
 - **Entrou**: correções da rodada 2, sem mod novo. Distant Horizons só no cliente. Configuração do Chunksmith no pack (pré-geração ao abrir o mundo com raio de 2.048 blocos e horizonte a partir de 1.024). Sobreposição de teste que desliga essa pré-geração no cliente de teste. Limite de 15 minutos para o passo que abre o jogo. Rodada nova passa a cancelar a anterior do mesmo ramo.
-- **Resultado**: aguardando.
+- **Resultado**: passou nas quatro etapas em cerca de 2 minutos. Servidor sem erro no log. Cliente entrou no mundo com o Chunksmith instalado.
+- **Correção**: nenhuma.
 
 ## Rodada 2. 01/01/2027 08:41
 

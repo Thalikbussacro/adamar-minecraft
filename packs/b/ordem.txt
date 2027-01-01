@@ -1,0 +1,3 @@
+# Variante B: Tectonic com Dynamic Waters.
+@base
+c2b-terreno-tectonic

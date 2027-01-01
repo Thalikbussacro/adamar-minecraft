@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Aplica ao pack as camadas listadas em camadas/ordem.txt.
+"""Aplica a cada pack de packs/ as camadas listadas no ordem.txt dele.
 
 Para cada linha nova de uma camada, conferir o projeto na origem e chamar o packwiz.
-Linhas ja aplicadas ficam em camadas/aplicadas.json e nao sao repetidas, para que a
+Linhas ja aplicadas ficam em packs/<nome>/aplicadas.json e nao sao repetidas, para que a
 versao de um mod so mude por decisao registrada (packwiz update), nunca por acaso.
 
 Saidas:
-  pack/                 arquivos .pw.toml e indice, prontos para commit
+  packs/<nome>/         arquivos .pw.toml e indice, prontos para commit
   docs/MODS.md          lista do que esta no pack
   saida/montagem.md     relatorio desta rodada (fora do git)
 """
@@ -23,9 +23,9 @@ import urllib.parse
 import urllib.request
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
-PACK = RAIZ / "pack"
+PACKS = RAIZ / "packs"
+PACK = PACKS / "base"  # trocado a cada volta do laco principal
 CAMADAS = RAIZ / "camadas"
-ESTADO = CAMADAS / "aplicadas.json"
 SAIDA = RAIZ / "saida"
 UA = "Thalikbussacro/adamar-minecraft (montagem do pack em CI)"
 SEM_REDE = os.environ.get("ADAMAR_SEM_REDE") == "1"
@@ -197,10 +197,8 @@ def aplicar_ajustes():
     return rel
 
 
-def gerar_mods_md():
-    linhas = ["# Mods do pack", "",
-              "Gerado por `ferramentas/montar.py` a partir de `pack/`. Não editar à mão.", "",
-              "| Nome | Arquivo | Lado | Origem | Pasta |", "| --- | --- | --- | --- | --- |"]
+def linhas_mods():
+    linhas = ["| Nome | Arquivo | Lado | Origem |", "| --- | --- | --- | --- |"]
     total = 0
     for rel in sorted(metadados()):
         with open(PACK / rel, "rb") as f:
@@ -215,35 +213,51 @@ def gerar_mods_md():
         else:
             origem = "endereço direto"
         nome = str(d.get("name", "")).replace("|", "/")
-        linhas.append(f"| {nome} | `{d.get('filename', '')}` | {d.get('side', 'both')} | {origem} | `{pathlib.Path(rel).parent.as_posix()}` |")
+        linhas.append(f"| {nome} | `{d.get('filename', '')}` | {d.get('side', 'both')} | {origem} |")
         total += 1
-    linhas += ["", f"Total: {total} arquivos."]
-    (RAIZ / "docs").mkdir(exist_ok=True)
-    (RAIZ / "docs" / "MODS.md").write_text("\n".join(linhas) + "\n", encoding="utf-8")
-    return total
+    return linhas, total
 
 
-def main():
-    SAIDA.mkdir(exist_ok=True)
-    pack = ler_pack()
-    mc = pack["versions"]["minecraft"]
-    neo = pack["versions"].get(LOADER, "?")
-    estado = json.loads(ESTADO.read_text(encoding="utf-8")) if ESTADO.exists() else {}
-    ordem = [l.split("#", 1)[0].strip() for l in (CAMADAS / "ordem.txt").read_text(encoding="utf-8").splitlines()]
-    ordem = [l for l in ordem if l]
-    rel = [f"# Montagem do pack", "", f"- Minecraft {mc}, NeoForge {neo}",
-           f"- Camadas ativas: {', '.join(ordem)}",
-           f"- Quando: {datetime.datetime.now(datetime.timezone.utc).strftime('%d/%m/%Y %H:%M')} UTC", ""]
+def ler_ordem(pack, vistos=()):
+    """Camadas de um pack. Uma linha @nome traz antes as camadas de outro pack."""
+    arq = pack / "ordem.txt"
+    camadas = []
+    if not arq.exists() or pack.name in vistos:
+        return camadas
+    for bruto in arq.read_text(encoding="utf-8").splitlines():
+        linha = bruto.split("#", 1)[0].strip()
+        if not linha:
+            continue
+        if linha.startswith("@"):
+            for c in ler_ordem(PACKS / linha[1:], vistos + (pack.name,)):
+                if c not in camadas:
+                    camadas.append(c)
+        elif linha not in camadas:
+            camadas.append(linha)
+    return camadas
+
+
+def montar_pack(pack, rel, mods_md):
+    global PACK
+    PACK = pack
+    dados = ler_pack()
+    mc = dados["versions"]["minecraft"]
+    neo = dados["versions"].get(LOADER, "?")
+    arq_estado = pack / "aplicadas.json"
+    estado = json.loads(arq_estado.read_text(encoding="utf-8")) if arq_estado.exists() else {}
+    ordem = ler_ordem(pack)
+    rel += [f"# Pack {pack.name}", "", f"- Minecraft {mc}, NeoForge {neo}", f"- Camadas: {', '.join(ordem)}", ""]
     falhas = 0
     for camada in ordem:
         itens = ler_camada(camada)
-        rel.append(f"## {camada}")
+        rel.append(f"## {pack.name}: {camada}")
         rel.append("")
         if itens is None:
-            rel.append("Arquivo da camada não encontrado.")
+            rel.append("- FALHA: arquivo da camada não encontrado.")
             rel.append("")
             falhas += 1
             continue
+        repetidos = 0
         for item in itens:
             chave = item["linha"]
             if item["origem"] == "busca":
@@ -253,7 +267,7 @@ def main():
                     rel.append(f"  - `{c['slug']}` | {c['titulo']} | {c['autor']} | {c['downloads']} downloads | {c['licenca']} | {c['atualizado']}")
                 continue
             if chave in estado:
-                rel.append(f"- já aplicado: `{chave}`")
+                repetidos += 1
                 continue
             if item["origem"] not in APLICAR or not item["args"]:
                 rel.append(f"- FALHA `{chave}`: origem desconhecida ou linha incompleta")
@@ -277,21 +291,37 @@ def main():
                     rel.append("  ```")
                     rel += ["  " + l for l in info["saida"].splitlines()[-8:]]
                     rel.append("  ```")
+        if repetidos:
+            rel.append(f"- {repetidos} linhas já aplicadas em rodada anterior")
         rel.append("")
     rel += aplicar_ajustes()
     rc, out = rodar(["packwiz", "refresh"])
-    rel.append("## Índice")
+    linhas, total = linhas_mods()
+    rel.append(f"## {pack.name}: índice")
     rel.append("")
     rel.append(f"- `packwiz refresh`: {'ok' if rc == 0 else 'FALHOU'}")
     if rc != 0:
         rel += ["```", out[-800:], "```"]
-    total = gerar_mods_md()
-    rel.append(f"- Arquivos de metadados no pack: {total}")
+    rel.append(f"- Arquivos de metadados: {total}")
     rel.append(f"- Falhas nesta rodada: {falhas}")
-    ESTADO.write_text(json.dumps(estado, indent=2, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
+    rel.append("")
+    arq_estado.write_text(json.dumps(estado, indent=2, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
+    mods_md += [f"## Pack {pack.name}", "", f"Camadas: {', '.join(ordem)}.", ""] + linhas + ["", f"Total: {total} arquivos.", ""]
+    return rc
+
+
+def main():
+    SAIDA.mkdir(exist_ok=True)
+    rel = [f"Montagem de {datetime.datetime.now(datetime.timezone.utc).strftime('%d/%m/%Y %H:%M')} UTC", ""]
+    mods_md = ["# Mods dos packs", "", "Gerado por `ferramentas/montar.py` a partir de `packs/`. Não editar à mão.", ""]
+    pior = 0
+    for pack in sorted(p for p in PACKS.iterdir() if (p / "pack.toml").exists()):
+        pior = max(pior, montar_pack(pack, rel, mods_md))
+    (RAIZ / "docs").mkdir(exist_ok=True)
+    (RAIZ / "docs" / "MODS.md").write_text("\n".join(mods_md).rstrip("\n") + "\n", encoding="utf-8")
     (SAIDA / "montagem.md").write_text("\n".join(rel) + "\n", encoding="utf-8")
     print("\n".join(rel))
-    return 1 if rc != 0 else 0
+    return 1 if pior != 0 else 0
 
 
 if __name__ == "__main__":

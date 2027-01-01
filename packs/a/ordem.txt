@@ -1,0 +1,3 @@
+# Variante A: gerador integrado UltraTerraForged.
+@base
+c2a-terreno-ultraterraforged

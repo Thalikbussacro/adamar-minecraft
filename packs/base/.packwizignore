@@ -1,0 +1,6 @@
+# Arquivos de controle que não vão para o jogador
+.git/**
+*.md
+ordem.txt
+aplicadas.json
+servidor.env

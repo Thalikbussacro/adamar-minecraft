@@ -4,7 +4,7 @@
 set -uo pipefail
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 SAIDA="$RAIZ/saida"
-TESTE="${TESTE:-cliente}"
+TESTE="${TESTE:-${PACK:-base}.cliente}"
 mkdir -p "$SAIDA"
 LOG="$RAIZ/run/logs/latest.log"
 # Erros esperados num executor sem conta, sem som e sem Realms.
@@ -14,6 +14,7 @@ cp -r "$RAIZ/run/crash-reports" "$SAIDA/cliente-crash-reports" 2>/dev/null || tr
 {
   echo "# Cliente de teste"
   echo
+  echo "- Pack ${PACK:-base}"
   echo "- Resultado: $( [ "${RESULTADO:-}" = success ] && echo OK || echo "FALHA (${RESULTADO:-sem resultado})" )"
   echo "- Arquivos .jar na pasta mods: $(ls -1 "$RAIZ/run/mods" 2>/dev/null | grep -c '\.jar$' || true)"
   if [ -s "$LOG" ]; then

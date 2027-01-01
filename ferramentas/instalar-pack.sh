@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Instala o pack numa pasta de jogo, com o instalador do packwiz.
-# Uso: ferramentas/instalar-pack.sh <pasta de destino> <client|server>
+# Uso: PACK=<nome do pack> ferramentas/instalar-pack.sh <pasta de destino> <client|server>
 set -euo pipefail
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 DEST="${1:?pasta de destino}"
@@ -22,6 +22,6 @@ if [ ! -s "$BOOT" ]; then
   fi
 fi
 cd "$DEST"
-java -jar packwiz-installer-bootstrap.jar -g -s "$LADO" "$RAIZ/pack/pack.toml"
+java -jar packwiz-installer-bootstrap.jar -g -s "$LADO" "$RAIZ/packs/${PACK:-base}/pack.toml"
 echo "Mods instalados em $DEST/mods:"
 ls -1 mods 2>/dev/null | sed 's/^/  /' || echo "  (nenhum)"

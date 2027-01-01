@@ -1,15 +1,22 @@
 #!/usr/bin/env bash
-# Roda uma fase de um teste da rodada. O nome do teste vem na variável TESTE.
+# Roda uma fase de um teste da rodada.
+# A variável TESTE vem como "<pack>.<teste>", por exemplo "base.servidor".
 # Uso: ferramentas/ci/teste.sh <preparar|concluir>
 set -uo pipefail
 FASE="${1:?fase}"
 TESTE="${TESTE:?nome do teste}"
 RAIZ="$(cd "$(dirname "$0")/../.." && pwd)"
-case "$TESTE:$FASE" in
-  servidor*:preparar)
+export PACK="${TESTE%%.*}"
+NOME="${TESTE#*.}"
+if [ ! -f "$RAIZ/packs/$PACK/pack.toml" ]; then
+  echo "pack desconhecido: $PACK" >&2
+  exit 2
+fi
+case "$NOME:$FASE" in
+  servidor*:preparar|mundo*:preparar)
     "$RAIZ/ferramentas/testar-servidor.sh"
     ;;
-  servidor*:concluir)
+  servidor*:concluir|mundo*:concluir)
     grep -q "Resultado: OK\|Resultado: PULADO" "$RAIZ/saida/$TESTE.md" 2>/dev/null
     ;;
   cliente*:preparar)

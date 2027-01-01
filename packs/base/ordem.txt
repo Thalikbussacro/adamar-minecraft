@@ -1,0 +1,5 @@
+# Camadas deste pack, na ordem em que entram. Uma por linha, sem a extensão.
+# Uma linha @nome traz antes as camadas de outro pack.
+c1-desempenho
+c3-pregeracao
+c4-itens-inventario

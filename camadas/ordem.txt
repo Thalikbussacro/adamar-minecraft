@@ -1,6 +1,0 @@
-# Camadas ativas neste ramo, na ordem em que entram no pack.
-# Uma por linha, sem a extensão. Linha com # é comentário.
-# Para abrir uma rodada nova: acrescentar uma linha e fazer push.
-c0-buscas
-c1-desempenho
-c3-pregeracao

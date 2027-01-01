@@ -1,2 +1,8 @@
-servidor
-cliente
+# Testes da rodada. Formato: <pack> <teste>
+# servidor: sobe o servidor dedicado. cliente: abre o jogo e entra num mundo.
+base servidor
+base cliente
+a servidor
+a cliente
+b servidor
+b cliente

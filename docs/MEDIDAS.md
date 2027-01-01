@@ -5,3 +5,4 @@ Resultado das conferências, por versão do pack. Seed sempre como texto, entre 
 | Data | Commit | Camadas | Servidor | Cliente | Observação |
 | --- | --- | --- | --- | --- | --- |
 | 01/01/2027 | fb54dd0 | c1-desempenho | OK, carga em 6,7 s, 20 TPS | OK, entrou num mundo e fechou | Rodada 1. Fluxo inteiro em 2 min e meio |
+| 01/01/2027 | aab63c2 | c1 e c3 (base) | OK, carga em 6,6 s, 20 TPS, 0 erros | OK | Rodada 3. Distant Horizons só no cliente |

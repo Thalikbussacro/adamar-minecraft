@@ -2,6 +2,24 @@
 
 Uma entrada por decisão, da mais nova para a mais antiga.
 
+## 01/01/2027. Três packs lado a lado, em vez de ramos
+
+- **Decisão**: os geradores de terreno são comparados em três packs na mesma árvore: `packs/base`, `packs/a` e `packs/b`. As camadas comuns são compartilhadas.
+- **Motivo**: o plano falava em um ramo por variante. Como a montagem grava metadados de volta no repositório, ramos paralelos dariam conflito a cada junção. Packs lado a lado rodam na mesma rodada e ficam sempre iguais no que é comum.
+- **Efeito**: uma rodada testa os três. A diferença entre o resultado de `base` e o de uma variante aponta direto para a camada de terreno.
+
+## 01/01/2027. Distant Horizons só no cliente
+
+- **Decisão**: com o Chunksmith no pack, o Distant Horizons fica marcado como mod só de cliente.
+- **Motivo**: aviso do próprio Chunksmith no log do servidor, na rodada 2. Ele monta os dados de horizonte no servidor e entrega ao cliente de cada jogador.
+- **Fonte**: log do servidor de teste e código do Chunksmith (GPL-3.0).
+
+## 01/01/2027. Pré-geração ao abrir o mundo
+
+- **Decisão**: o pack entrega o Chunksmith com pré-geração ligada ao abrir um mundo novo, raio de 2.048 blocos e horizonte a partir de 1.024.
+- **Motivo**: o padrão do mod é 4.096 blocos, cerca de 205 mil chunks, grande demais para uma primeira entrada. O pedido do dono é pré-gerar só o começo.
+- **Situação**: ponto de partida. NÃO TESTEI o tempo. Ajustar no computador do dono.
+
 ## 01/01/2027. Montagem e teste pelo GitHub Actions
 
 - **Decisão**: a parte de rede da montagem (conferir, baixar e abrir o jogo em teste) roda no GitHub Actions.

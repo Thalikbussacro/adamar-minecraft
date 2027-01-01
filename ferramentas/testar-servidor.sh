@@ -6,7 +6,9 @@ set -uo pipefail
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 SAIDA="$RAIZ/saida"
 mkdir -p "$SAIDA"
-TESTE="${TESTE:-servidor}"
+PACK="${PACK:-base}"
+TESTE="${TESTE:-$PACK.servidor}"
+PASTA_PACK="$RAIZ/packs/$PACK"
 REL="$SAIDA/$TESTE.md"
 LIMITE_S="${LIMITE_S:-1200}"
 
@@ -16,16 +18,21 @@ if [ ! -f "$RAIZ/ferramentas/eula-aceito" ]; then
   exit 0
 fi
 
-MC="$(python3 -c "import tomllib,sys;print(tomllib.load(open('$RAIZ/pack/pack.toml','rb'))['versions']['minecraft'])")"
-NEO="$(python3 -c "import tomllib,sys;print(tomllib.load(open('$RAIZ/pack/pack.toml','rb'))['versions']['neoforge'])")"
+MC="$(python3 -c "import tomllib,sys;print(tomllib.load(open('$PASTA_PACK/pack.toml','rb'))['versions']['minecraft'])")"
+NEO="$(python3 -c "import tomllib,sys;print(tomllib.load(open('$PASTA_PACK/pack.toml','rb'))['versions']['neoforge'])")"
 
 # O pack é servido por HTTP local, porque a imagem espera um endereço de pack.toml.
-( cd "$RAIZ/pack" && exec python3 -m http.server 8099 --bind 127.0.0.1 ) >/dev/null 2>&1 &
+( cd "$PASTA_PACK" && exec python3 -m http.server 8099 --bind 127.0.0.1 ) >/dev/null 2>&1 &
 HTTP_PID=$!
 sleep 1
 
 docker rm -f adamar >/dev/null 2>&1 || true
-docker run -d --name adamar --network host \
+ENV_PACK=()
+if [ -f "$PASTA_PACK/servidor.env" ]; then
+  grep -v -E '^\s*(#|$)' "$PASTA_PACK/servidor.env" > "$SAIDA/servidor.env"
+  ENV_PACK=(--env-file "$SAIDA/servidor.env")
+fi
+docker run -d --name adamar --network host "${ENV_PACK[@]}" \
   -e EULA=TRUE -e TYPE=NEOFORGE -e VERSION="$MC" -e NEOFORGE_VERSION="$NEO" \
   -e PACKWIZ_URL="http://127.0.0.1:8099/pack.toml" \
   -e MEMORY=6G -e MAX_TICK_TIME=-1 -e SERVER_PORT=25565 \
@@ -53,6 +60,17 @@ fi
 docker logs adamar > "$SAIDA/servidor.log" 2>&1 || true
 docker cp adamar:/data/logs/latest.log "$SAIDA/servidor-latest.log" >/dev/null 2>&1 || true
 docker cp adamar:/data/crash-reports "$SAIDA/servidor-crash-reports" >/dev/null 2>&1 || true
+if [ -f "$RAIZ/camadas/amostra-regiao" ] && [ "$estado" = ok ]; then
+  # Amostra pequena do mundo gerado, para desenvolver o leitor de mapas.
+  mkdir -p "$SAIDA/anexos" "$SAIDA/mundo-tmp"
+  docker cp adamar:/data/world/region "$SAIDA/mundo-tmp/region" >/dev/null 2>&1 || true
+  docker cp adamar:/data/world/level.dat "$SAIDA/anexos/level.dat" >/dev/null 2>&1 || true
+  ls -S "$SAIDA/mundo-tmp/region"/*.mca 2>/dev/null | head -2 | while read -r f; do
+    [ "$(stat -c %s "$f")" -le 6000000 ] && cp "$f" "$SAIDA/anexos/"
+  done
+  ls -la "$SAIDA/mundo-tmp/region" > "$SAIDA/anexos/lista-regioes.txt" 2>&1 || true
+  rm -rf "$SAIDA/mundo-tmp"
+fi
 docker rm -f adamar >/dev/null 2>&1 || true
 kill "$HTTP_PID" >/dev/null 2>&1 || true
 
@@ -62,7 +80,7 @@ LOG="$SAIDA/servidor-latest.log"
   echo "# Servidor de teste"
   echo
   echo "- Resultado: $( [ "$estado" = ok ] && echo OK || echo "FALHA ($estado)" )"
-  echo "- Minecraft $MC, NeoForge $NEO"
+  echo "- Pack $PACK, Minecraft $MC, NeoForge $NEO"
   echo "- Tempo até o fim: ${duracao}s"
   echo "- Linha de carga: $(grep -m1 -E 'Done \([0-9.,]+s\)!' "$LOG" | tail -c 120 || true)"
   echo "- Erros no log: $(grep -c -E '\[[^]]*ERROR\]|/ERROR\]' "$LOG" || true)"

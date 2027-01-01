@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Publica um relatório no ramo ci-relatorios, em <commit de origem>/<nome>.md.
 # O ramo serve só para leitura do resultado das rodadas. Não entra no pack.
-# Uso: ferramentas/publicar-relatorio.sh <nome> <arquivo.md>
+# Uso: ferramentas/publicar-relatorio.sh <nome> <arquivo.md> [pasta de anexos]
+# Os anexos (imagens, amostras) vão para <commit>/<nome>/.
 set -euo pipefail
 NOME="${1:?nome do relatório}"
 ARQ="${2:?arquivo do relatório}"
@@ -11,6 +12,8 @@ if [ ! -s "$ARQ" ]; then
   printf '# %s\n\n- Resultado: SEM RELATÓRIO. A etapa parou antes de escrever.\n' "$NOME" > "$ARQ"
 fi
 ARQ_ABS="$(realpath "$ARQ")"
+ANEXOS="${3:-}"
+[ -n "$ANEXOS" ] && [ -d "$ANEXOS" ] && ANEXOS="$(realpath "$ANEXOS")" || ANEXOS=""
 URL="https://x-access-token:${GITHUB_TOKEN:?}@github.com/${GITHUB_REPOSITORY:?}.git"
 TMP="$(mktemp -d)"
 if ! git clone --quiet --depth 1 --branch ci-relatorios "$URL" "$TMP" 2>/dev/null; then
@@ -24,6 +27,7 @@ git config user.email "adamar-ci@users.noreply.github.com"
 for tentativa in 1 2 3 4 5 6; do
   mkdir -p "$SHA"
   cp "$ARQ_ABS" "$SHA/$NOME.md"
+  if [ -n "$ANEXOS" ]; then mkdir -p "$SHA/$NOME"; cp -r "$ANEXOS/." "$SHA/$NOME/"; fi
   if [ "$NOME" = "fim" ]; then cp "$SHA/fim.md" ULTIMO.md; fi
   git add -A
   git commit --quiet -m "relatório $NOME de ${SHA:0:7}" || true
