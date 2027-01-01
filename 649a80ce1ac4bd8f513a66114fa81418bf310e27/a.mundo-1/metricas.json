@@ -1,0 +1,102 @@
+{
+  "titulo": "Pack a, seed 1",
+  "area_blocos": 2701824,
+  "chunks": 10554,
+  "lado_x": 2560,
+  "lado_z": 2560,
+  "centro": [
+    -3328,
+    1792
+  ],
+  "min_y": -64,
+  "altura_do_mundo": 576,
+  "nivel_do_mar": 62,
+  "agua_pct": 1.7,
+  "agua_estreita_pct": 1.74,
+  "agua_acima_do_mar_pct": 1.74,
+  "maior_agua_estreita_blocos": 2030,
+  "aguas_estreitas_acima_de_500": 2,
+  "bioma_de_rio_pct": 1.72,
+  "maior_bioma_de_rio_blocos": 1947,
+  "biomas_de_rio_acima_de_500": 2,
+  "terra_plana_pct": 64.1,
+  "maior_area_plana_blocos": 2004,
+  "maior_area_plana_m2": 660065,
+  "campo_pct_da_terra": 55.4,
+  "maior_campo_plano_blocos": 1231,
+  "maior_campo_plano_m2": 366469,
+  "campos_acima_de_1500": 0,
+  "altura_min": 34,
+  "altura_media": 97.2,
+  "altura_max": 170,
+  "altura_p95": 131,
+  "biomas": [
+    {
+      "bioma": "minecraft:savanna",
+      "pct": 54.3,
+      "cor": "#b4aa50"
+    },
+    {
+      "bioma": "minecraft:desert",
+      "pct": 39.7,
+      "cor": "#e6d28c"
+    },
+    {
+      "bioma": "minecraft:river",
+      "pct": 1.7,
+      "cor": "#5a96e6"
+    },
+    {
+      "bioma": "minecraft:wooded_badlands",
+      "pct": 1.5,
+      "cor": "#b48246"
+    },
+    {
+      "bioma": "minecraft:badlands",
+      "pct": 1.3,
+      "cor": "#c86e32"
+    },
+    {
+      "bioma": "minecraft:eroded_badlands",
+      "pct": 1.1,
+      "cor": "#d2783c"
+    },
+    {
+      "bioma": "minecraft:plains",
+      "pct": 0.3,
+      "cor": "#96c85a"
+    },
+    {
+      "bioma": "minecraft:dripstone_caves",
+      "pct": 0.0,
+      "cor": "#60c42b"
+    },
+    {
+      "bioma": "minecraft:meadow",
+      "pct": 0.0,
+      "cor": "#82c882"
+    },
+    {
+      "bioma": "minecraft:lush_caves",
+      "pct": 0.0,
+      "cor": "#9138b5"
+    }
+  ],
+  "blocos_sem_cor": {
+    "minecraft:netherrack": 337,
+    "minecraft:torch": 69,
+    "minecraft:brown_wall_banner": 44,
+    "minecraft:jungle_button": 24,
+    "minecraft:wall_torch": 11,
+    "minecraft:white_wall_banner": 8,
+    "minecraft:composter": 5,
+    "minecraft:bell": 4,
+    "minecraft:big_dripleaf": 4,
+    "minecraft:carved_pumpkin": 4,
+    "minecraft:jungle_trapdoor": 4,
+    "minecraft:potted_cactus": 3,
+    "minecraft:chest": 2,
+    "minecraft:acacia_fence_gate": 2,
+    "minecraft:small_dripleaf": 1
+  }
+}
