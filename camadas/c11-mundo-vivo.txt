@@ -1,0 +1,7 @@
+# Camada 11: mundo vivo. Detalhes pequenos que rodam no servidor. Ambientação pedida pelo dono em 01/01/2027.
+# Nada aqui muda regra de jogo. O que muda regra espera decisão do dono (docs/AMBIENTACAO.md).
+
+# Neve também debaixo das árvores, nos biomas de neve.
+mr snow-under-trees
+# Sentar em degrau e em laje.
+mr bl4cks-sit

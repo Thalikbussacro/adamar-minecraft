@@ -15,4 +15,5 @@ Tudo que está nesta pasta é copiado para dentro de cada pack de `packs/` na mo
 | `config/itemphysic-client.json` | Mostra a tecla na dica de coleta |
 | `config/dayz_inventory.properties` | Liga o tamanho de item (`itemSizes`). O resto é o padrão do mod |
 | `config/yosbr/options.txt` | Só as teclas que o projeto muda: inventário em Tab, coleta em E, lista de jogadores em P. O YOSBR copia para o `options.txt` na primeira abertura e não mexe depois |
-
+| `config/yosbr/options.txt`, linhas `resourcePacks` e `incompatibleResourcePacks` | Ligam o pacote de recursos Fresh Animations numa instância nova. O nome do arquivo precisa acompanhar a versão do pacote em `camadas/c10-corpo.txt` |
+| `config/particular-common.toml` | Desliga no Particular a ondinha de chuva na água, que o Particle Rain já desenha. Arquivo parcial: o mod completa o resto com os valores de fábrica |

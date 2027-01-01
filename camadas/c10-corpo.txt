@@ -12,4 +12,4 @@ mr munch
 # Base para o pacote de animação dos bichos. Traz junto o Entity Texture Features.
 mr entity-model-features
 # Pacote de recursos: animais e criaturas com animação mais viva.
-mr fresh-animations
+mr fresh-animations lado=client

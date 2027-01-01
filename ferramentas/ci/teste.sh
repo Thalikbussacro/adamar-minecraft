@@ -38,10 +38,15 @@ case "$NOME:$FASE" in
     mkdir -p "$RAIZ/run/config"
     cp -r "$RAIZ/ferramentas/ci/config-teste/." "$RAIZ/run/config/"
     rm -f "$RAIZ/run/config/LEIAME.md"
+    # Opções de fábrica do pack (teclas, pacote de recursos). Numa instância nova quem copia é o YOSBR.
+    # Aqui a ação de teste cria o options.txt antes do jogo, então a cópia é feita à mão.
+    cp "$RAIZ/run/config/yosbr/options.txt" "$RAIZ/run/options.txt" 2>/dev/null || true
     # Cena das fotos: o teste "cliente-<cena>" usa ferramentas/ci/cenas/<cena>.mcfunction.
     CENA="${NOME#cliente}"
     CENA="${CENA#-}"
     if [ -n "$CENA" ]; then
+      # Janela maior e chat escondido, para a foto mostrar a cena e não os avisos.
+      printf 'chatVisibility:2\noverrideWidth:1280\noverrideHeight:720\n' >> "$RAIZ/run/options.txt"
       if [ -f "$RAIZ/ferramentas/ci/cenas/$CENA.mcfunction" ]; then
         "$RAIZ/ferramentas/ci/montar-cena.sh" "$RAIZ/ferramentas/ci/cenas/$CENA.mcfunction" "$RAIZ/run/mods" || echo "a cena $CENA não foi montada" >&2
       else

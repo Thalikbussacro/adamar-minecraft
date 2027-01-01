@@ -2,11 +2,22 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 25. 01/01/2027 16:56
+
+- **Entrou**: camada `c11-mundo-vivo` no pack base (Snow Under Trees, Sit).
+- **Ligado**: o pacote Fresh Animations passa a vir ligado numa instância nova, pelas opções de fábrica.
+- **Ajuste**: ondinha de chuva na água fica só com o Particle Rain. No Particular ela foi desligada.
+- **Cenas**: duas novas (`neve`, `bichos`) e as três antigas melhoradas.
+- **Resultado**: aguardando.
+
 ## Rodada 24. 01/01/2027 16:42
 
 - **Entrou**: camada `c10-corpo` no pack base (First-person Model, Camera Overhaul, 3D Skin Layers, Munch, Entity Model Features e o pacote de recursos Fresh Animations).
 - **Cenas para as fotos**: o teste de cliente ganhou três cenas (`dia`, `noite`, `chuva`), preparadas por um mod só de dados que existe apenas no teste. Cada cena é um teste próprio, em paralelo. O método está em `ferramentas/ci/cenas/LEIAME.md`.
-- **Resultado**: aguardando.
+- **Resultado**: passou. Servidor dos packs a e base e os quatro clientes de teste abriram. O pack a está com 27 mods no servidor e 46 arquivos no cliente de teste.
+  - **As três cenas renderam**. Na chuva, as gotas do Weather Glass aparecem na parede de vidro. Na noite, aparecem o céu estrelado do Stellar View, o escuro do True Darkness e a fogueira acesa. No dia, a vista do alto mostra a mata e o céu.
+  - As fotos ainda saem com os avisos do chat por cima. A rodada 25 esconde o chat nas cenas e aumenta a janela para 1280 x 720.
+  - A montagem demorou 7 minutos para começar: a régua 7 ocupava os executores.
 
 ## Rodada 23. 01/01/2027 16:30
 

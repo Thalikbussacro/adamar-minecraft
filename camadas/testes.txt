@@ -8,4 +8,6 @@ a cliente
 a cliente-dia
 a cliente-noite
 a cliente-chuva
+a cliente-neve
+a cliente-bichos
 base servidor
