@@ -4,27 +4,35 @@ Gerado por `ferramentas/montar.py` a partir de `packs/`. Não editar à mão.
 
 ## Pack a
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c2a-terreno-ultraterraforged.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c2a-terreno-ultraterraforged.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
+| 3D Skin Layers | `skinlayers3d-neoforge-1.12.0-mc1.21.1.jar` | client | Modrinth `zV5r3pPn`, versão `OoBtZ9io` |
 | AmbientSounds | `AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar` | client | Modrinth `fM515JnW`, versão `T5hbW7m4` |
+| Camera Overhaul | `CameraOverhaul-v2.1.2-neoforge+mc[1.21-1.21.1].jar` | client | Modrinth `m0oRwcZx`, versão `rZdpFGSR` |
 | Chunksmith | `chunksmith-5.2.2+1.21.1-neoforge.jar` | both | Modrinth `4BeAEBIb`, versão `v2QESIPM` |
+| Cloth Config API | `cloth-config-15.0.166-neoforge.jar` | both | Modrinth `9s6osm5g`, versão `hKRoaPL6` |
 | Cold Sweat | `ColdSweat-2.4.5.jar` | both | Modrinth `uXhSmPjd`, versão `LTu4f6QB` |
 | Cool Rain Reforged | `coolrain-1.21.1-NeoForge-1.0.2.jar` | both | Modrinth `IgftU6Mn`, versão `SwSSfJQQ` |
 | Cosy Critters & Creepy Crawlies | `cosycritters-0.3.3+1.21.1-neoforge.jar` | client | Modrinth `61PI8Hzj`, versão `QnJ9WVDV` |
 | CreativeCore | `CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar` | both | Modrinth `OsZiaDHq`, versão `Z1K0Wxbf` |
 | DayZ Inventory | `dayz-inventory-neoforge-1.21.1-2.1.0+mc1.21.1.jar` | both | Modrinth `8asZxzdc`, versão `Bf2UkyhU` |
 | Distant Horizons | `DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar` | client | Modrinth `uCdwusMi`, versão `tEprc6zx` |
+| [EMF] Entity Model Features | `entity_model_features-3.3.17-1.21-neoforge.jar` | client | Modrinth `4I1XuqiY`, versão `u8G9bycc` |
+| [ETF] Entity Texture Features | `entity_texture_features-7.2.11-1.21-neoforge.jar` | client | Modrinth `BVzZfTc1`, versão `B3V6gc0V` |
 | Farmer's Delight | `FarmersDelight-1.21.1-1.3.5.jar` | both | Modrinth `R2OftAxM`, versão `xd71usVs` |
 | FerriteCore | `ferritecore-7.0.3-neoforge.jar` | both | Modrinth `uXXizFIs`, versão `x7kQWVju` |
 | Firelight | `firelight-neoforge-1.0.4+mc1.21-1.21.1.jar` | client | Modrinth `hv3yc7sd`, versão `3btOYeJL` |
 | FIrst Aid New | `firstaid-1.3.8+neoforge1.21.1.jar` | both | Modrinth `yNbhkSj2`, versão `nI7ZcM8T` |
+| First-person Model | `firstperson-neoforge-2.8.0-mc1.21.1.jar` | client | Modrinth `H5XMjpHi`, versão `UnFqHSAN` |
 | Footsteps Trail | `footsteps-trail 1.5.6 1.21.1-neoforge.jar` | client | Modrinth `gvzCipui`, versão `Pa2DiPOT` |
 | GlitchCore | `GlitchCore-neoforge-1.21.1-2.1.0.2.jar` | both | Modrinth `s3dmwKy5`, versão `S2TfWrZR` |
 | ItemPhysic | `ItemPhysic_NEOFORGE_v1.8.19_mc1.21.1.jar` | both | Modrinth `aT8BzaOj`, versão `abg42dgH` |
 | Lithium | `lithium-neoforge-0.15.4+mc1.21.1.jar` | both | Modrinth `gvQqBUqZ`, versão `DDUrRVCA` |
 | ModernFix | `modernfix-neoforge-5.29.2+mc1.21.1.jar` | both | Modrinth `nmDcB62a`, versão `sKWZJdbL` |
+| Munch | `munch-neoforge-1.0.6+mc1.21-1.21.1.jar` | client | Modrinth `D3lssbuQ`, versão `XGN44vPK` |
+| Not Enough Animations | `notenoughanimations-neoforge-1.12.8-mc1.21.1.jar` | client | Modrinth `MPCX6s5C`, versão `wu7rqD9A` |
 | Particle Rain | `particlerain-4.0.5+1.21.1-neoforge.jar` | both | Modrinth `nrikgvxm`, versão `fUkofi3G` |
 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.3.jar` | client | Modrinth `pYFUU6cq`, versão `uxteaTuj` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` | both | Modrinth `e0bNACJD`, versão `pHEgQQUE` |
@@ -46,32 +54,41 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Weather Glass | `weatherglass-0.6.3-1.21.1-neoforge.jar` | client | CurseForge projeto `1757481`, arquivo `10608877` |
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
+| Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | both | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
 
-Total: 38 arquivos.
+Total: 47 arquivos.
 
 ## Pack a8
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c2a-terreno-ultraterraforged, c2d-riachos.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c2a-terreno-ultraterraforged, c2d-riachos.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
+| 3D Skin Layers | `skinlayers3d-neoforge-1.12.0-mc1.21.1.jar` | client | Modrinth `zV5r3pPn`, versão `OoBtZ9io` |
 | AmbientSounds | `AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar` | client | Modrinth `fM515JnW`, versão `T5hbW7m4` |
+| Camera Overhaul | `CameraOverhaul-v2.1.2-neoforge+mc[1.21-1.21.1].jar` | client | Modrinth `m0oRwcZx`, versão `rZdpFGSR` |
 | Chunksmith | `chunksmith-5.2.2+1.21.1-neoforge.jar` | both | Modrinth `4BeAEBIb`, versão `v2QESIPM` |
+| Cloth Config API | `cloth-config-15.0.166-neoforge.jar` | both | Modrinth `9s6osm5g`, versão `hKRoaPL6` |
 | Cold Sweat | `ColdSweat-2.4.5.jar` | both | Modrinth `uXhSmPjd`, versão `LTu4f6QB` |
 | Cool Rain Reforged | `coolrain-1.21.1-NeoForge-1.0.2.jar` | both | Modrinth `IgftU6Mn`, versão `SwSSfJQQ` |
 | Cosy Critters & Creepy Crawlies | `cosycritters-0.3.3+1.21.1-neoforge.jar` | client | Modrinth `61PI8Hzj`, versão `QnJ9WVDV` |
 | CreativeCore | `CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar` | both | Modrinth `OsZiaDHq`, versão `Z1K0Wxbf` |
 | DayZ Inventory | `dayz-inventory-neoforge-1.21.1-2.1.0+mc1.21.1.jar` | both | Modrinth `8asZxzdc`, versão `Bf2UkyhU` |
 | Distant Horizons | `DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar` | client | Modrinth `uCdwusMi`, versão `tEprc6zx` |
+| [EMF] Entity Model Features | `entity_model_features-3.3.17-1.21-neoforge.jar` | client | Modrinth `4I1XuqiY`, versão `u8G9bycc` |
+| [ETF] Entity Texture Features | `entity_texture_features-7.2.11-1.21-neoforge.jar` | client | Modrinth `BVzZfTc1`, versão `B3V6gc0V` |
 | Farmer's Delight | `FarmersDelight-1.21.1-1.3.5.jar` | both | Modrinth `R2OftAxM`, versão `xd71usVs` |
 | FerriteCore | `ferritecore-7.0.3-neoforge.jar` | both | Modrinth `uXXizFIs`, versão `x7kQWVju` |
 | Firelight | `firelight-neoforge-1.0.4+mc1.21-1.21.1.jar` | client | Modrinth `hv3yc7sd`, versão `3btOYeJL` |
 | FIrst Aid New | `firstaid-1.3.8+neoforge1.21.1.jar` | both | Modrinth `yNbhkSj2`, versão `nI7ZcM8T` |
+| First-person Model | `firstperson-neoforge-2.8.0-mc1.21.1.jar` | client | Modrinth `H5XMjpHi`, versão `UnFqHSAN` |
 | Footsteps Trail | `footsteps-trail 1.5.6 1.21.1-neoforge.jar` | client | Modrinth `gvzCipui`, versão `Pa2DiPOT` |
 | GlitchCore | `GlitchCore-neoforge-1.21.1-2.1.0.2.jar` | both | Modrinth `s3dmwKy5`, versão `S2TfWrZR` |
 | ItemPhysic | `ItemPhysic_NEOFORGE_v1.8.19_mc1.21.1.jar` | both | Modrinth `aT8BzaOj`, versão `abg42dgH` |
 | Lithium | `lithium-neoforge-0.15.4+mc1.21.1.jar` | both | Modrinth `gvQqBUqZ`, versão `DDUrRVCA` |
 | ModernFix | `modernfix-neoforge-5.29.2+mc1.21.1.jar` | both | Modrinth `nmDcB62a`, versão `sKWZJdbL` |
+| Munch | `munch-neoforge-1.0.6+mc1.21-1.21.1.jar` | client | Modrinth `D3lssbuQ`, versão `XGN44vPK` |
+| Not Enough Animations | `notenoughanimations-neoforge-1.12.8-mc1.21.1.jar` | client | Modrinth `MPCX6s5C`, versão `wu7rqD9A` |
 | Particle Rain | `particlerain-4.0.5+1.21.1-neoforge.jar` | both | Modrinth `nrikgvxm`, versão `fUkofi3G` |
 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.3.jar` | client | Modrinth `pYFUU6cq`, versão `uxteaTuj` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` | both | Modrinth `e0bNACJD`, versão `pHEgQQUE` |
@@ -94,17 +111,21 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Weather Glass | `weatherglass-0.6.3-1.21.1-neoforge.jar` | client | CurseForge projeto `1757481`, arquivo `10608877` |
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
+| Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | both | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
 
-Total: 39 arquivos.
+Total: 48 arquivos.
 
 ## Pack b
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c2b-terreno-tectonic.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c2b-terreno-tectonic.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
+| 3D Skin Layers | `skinlayers3d-neoforge-1.12.0-mc1.21.1.jar` | client | Modrinth `zV5r3pPn`, versão `OoBtZ9io` |
 | AmbientSounds | `AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar` | client | Modrinth `fM515JnW`, versão `T5hbW7m4` |
+| Camera Overhaul | `CameraOverhaul-v2.1.2-neoforge+mc[1.21-1.21.1].jar` | client | Modrinth `m0oRwcZx`, versão `rZdpFGSR` |
 | Chunksmith | `chunksmith-5.2.2+1.21.1-neoforge.jar` | both | Modrinth `4BeAEBIb`, versão `v2QESIPM` |
+| Cloth Config API | `cloth-config-15.0.166-neoforge.jar` | both | Modrinth `9s6osm5g`, versão `hKRoaPL6` |
 | Cold Sweat | `ColdSweat-2.4.5.jar` | both | Modrinth `uXhSmPjd`, versão `LTu4f6QB` |
 | Cool Rain Reforged | `coolrain-1.21.1-NeoForge-1.0.2.jar` | both | Modrinth `IgftU6Mn`, versão `SwSSfJQQ` |
 | Cosy Critters & Creepy Crawlies | `cosycritters-0.3.3+1.21.1-neoforge.jar` | client | Modrinth `61PI8Hzj`, versão `QnJ9WVDV` |
@@ -112,16 +133,21 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | DayZ Inventory | `dayz-inventory-neoforge-1.21.1-2.1.0+mc1.21.1.jar` | both | Modrinth `8asZxzdc`, versão `Bf2UkyhU` |
 | Distant Horizons | `DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar` | client | Modrinth `uCdwusMi`, versão `tEprc6zx` |
 | Dynamic Waters: Realistic Flowing Rivers | `dynamicwaters-15.1.0-neoforge+1.21.1.jar` | both | Modrinth `wL4lvEci`, versão `OlWlEsV9` |
+| [EMF] Entity Model Features | `entity_model_features-3.3.17-1.21-neoforge.jar` | client | Modrinth `4I1XuqiY`, versão `u8G9bycc` |
+| [ETF] Entity Texture Features | `entity_texture_features-7.2.11-1.21-neoforge.jar` | client | Modrinth `BVzZfTc1`, versão `B3V6gc0V` |
 | Farmer's Delight | `FarmersDelight-1.21.1-1.3.5.jar` | both | Modrinth `R2OftAxM`, versão `xd71usVs` |
 | FerriteCore | `ferritecore-7.0.3-neoforge.jar` | both | Modrinth `uXXizFIs`, versão `x7kQWVju` |
 | Firelight | `firelight-neoforge-1.0.4+mc1.21-1.21.1.jar` | client | Modrinth `hv3yc7sd`, versão `3btOYeJL` |
 | FIrst Aid New | `firstaid-1.3.8+neoforge1.21.1.jar` | both | Modrinth `yNbhkSj2`, versão `nI7ZcM8T` |
+| First-person Model | `firstperson-neoforge-2.8.0-mc1.21.1.jar` | client | Modrinth `H5XMjpHi`, versão `UnFqHSAN` |
 | Footsteps Trail | `footsteps-trail 1.5.6 1.21.1-neoforge.jar` | client | Modrinth `gvzCipui`, versão `Pa2DiPOT` |
 | GlitchCore | `GlitchCore-neoforge-1.21.1-2.1.0.2.jar` | both | Modrinth `s3dmwKy5`, versão `S2TfWrZR` |
 | ItemPhysic | `ItemPhysic_NEOFORGE_v1.8.19_mc1.21.1.jar` | both | Modrinth `aT8BzaOj`, versão `abg42dgH` |
 | Lithium | `lithium-neoforge-0.15.4+mc1.21.1.jar` | both | Modrinth `gvQqBUqZ`, versão `DDUrRVCA` |
 | Lithostitched | `lithostitched-1.8.1-neoforge-21.1.jar` | both | Modrinth `XaDC71GB`, versão `cZu4cHY3` |
 | ModernFix | `modernfix-neoforge-5.29.2+mc1.21.1.jar` | both | Modrinth `nmDcB62a`, versão `sKWZJdbL` |
+| Munch | `munch-neoforge-1.0.6+mc1.21-1.21.1.jar` | client | Modrinth `D3lssbuQ`, versão `XGN44vPK` |
+| Not Enough Animations | `notenoughanimations-neoforge-1.12.8-mc1.21.1.jar` | client | Modrinth `MPCX6s5C`, versão `wu7rqD9A` |
 | Particle Rain | `particlerain-4.0.5+1.21.1-neoforge.jar` | both | Modrinth `nrikgvxm`, versão `fUkofi3G` |
 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.3.jar` | client | Modrinth `pYFUU6cq`, versão `uxteaTuj` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` | both | Modrinth `e0bNACJD`, versão `pHEgQQUE` |
@@ -144,32 +170,41 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | World Preview (Unofficial Port) | `world_preview-1.5.9.jar` | client | Modrinth `UzHQGpqb`, versão `F5fmWxl7` |
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
+| Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | both | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
 
-Total: 41 arquivos.
+Total: 50 arquivos.
 
 ## Pack base
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
+| 3D Skin Layers | `skinlayers3d-neoforge-1.12.0-mc1.21.1.jar` | client | Modrinth `zV5r3pPn`, versão `OoBtZ9io` |
 | AmbientSounds | `AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar` | client | Modrinth `fM515JnW`, versão `T5hbW7m4` |
+| Camera Overhaul | `CameraOverhaul-v2.1.2-neoforge+mc[1.21-1.21.1].jar` | client | Modrinth `m0oRwcZx`, versão `rZdpFGSR` |
 | Chunksmith | `chunksmith-5.2.2+1.21.1-neoforge.jar` | both | Modrinth `4BeAEBIb`, versão `v2QESIPM` |
+| Cloth Config API | `cloth-config-15.0.166-neoforge.jar` | both | Modrinth `9s6osm5g`, versão `hKRoaPL6` |
 | Cold Sweat | `ColdSweat-2.4.5.jar` | both | Modrinth `uXhSmPjd`, versão `LTu4f6QB` |
 | Cool Rain Reforged | `coolrain-1.21.1-NeoForge-1.0.2.jar` | both | Modrinth `IgftU6Mn`, versão `SwSSfJQQ` |
 | Cosy Critters & Creepy Crawlies | `cosycritters-0.3.3+1.21.1-neoforge.jar` | client | Modrinth `61PI8Hzj`, versão `QnJ9WVDV` |
 | CreativeCore | `CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar` | both | Modrinth `OsZiaDHq`, versão `Z1K0Wxbf` |
 | DayZ Inventory | `dayz-inventory-neoforge-1.21.1-2.1.0+mc1.21.1.jar` | both | Modrinth `8asZxzdc`, versão `Bf2UkyhU` |
 | Distant Horizons | `DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar` | client | Modrinth `uCdwusMi`, versão `tEprc6zx` |
+| [EMF] Entity Model Features | `entity_model_features-3.3.17-1.21-neoforge.jar` | client | Modrinth `4I1XuqiY`, versão `u8G9bycc` |
+| [ETF] Entity Texture Features | `entity_texture_features-7.2.11-1.21-neoforge.jar` | client | Modrinth `BVzZfTc1`, versão `B3V6gc0V` |
 | Farmer's Delight | `FarmersDelight-1.21.1-1.3.5.jar` | both | Modrinth `R2OftAxM`, versão `xd71usVs` |
 | FerriteCore | `ferritecore-7.0.3-neoforge.jar` | both | Modrinth `uXXizFIs`, versão `x7kQWVju` |
 | Firelight | `firelight-neoforge-1.0.4+mc1.21-1.21.1.jar` | client | Modrinth `hv3yc7sd`, versão `3btOYeJL` |
 | FIrst Aid New | `firstaid-1.3.8+neoforge1.21.1.jar` | both | Modrinth `yNbhkSj2`, versão `nI7ZcM8T` |
+| First-person Model | `firstperson-neoforge-2.8.0-mc1.21.1.jar` | client | Modrinth `H5XMjpHi`, versão `UnFqHSAN` |
 | Footsteps Trail | `footsteps-trail 1.5.6 1.21.1-neoforge.jar` | client | Modrinth `gvzCipui`, versão `Pa2DiPOT` |
 | GlitchCore | `GlitchCore-neoforge-1.21.1-2.1.0.2.jar` | both | Modrinth `s3dmwKy5`, versão `S2TfWrZR` |
 | ItemPhysic | `ItemPhysic_NEOFORGE_v1.8.19_mc1.21.1.jar` | both | Modrinth `aT8BzaOj`, versão `abg42dgH` |
 | Lithium | `lithium-neoforge-0.15.4+mc1.21.1.jar` | both | Modrinth `gvQqBUqZ`, versão `DDUrRVCA` |
 | ModernFix | `modernfix-neoforge-5.29.2+mc1.21.1.jar` | both | Modrinth `nmDcB62a`, versão `sKWZJdbL` |
+| Munch | `munch-neoforge-1.0.6+mc1.21-1.21.1.jar` | client | Modrinth `D3lssbuQ`, versão `XGN44vPK` |
+| Not Enough Animations | `notenoughanimations-neoforge-1.12.8-mc1.21.1.jar` | client | Modrinth `MPCX6s5C`, versão `wu7rqD9A` |
 | Particle Rain | `particlerain-4.0.5+1.21.1-neoforge.jar` | both | Modrinth `nrikgvxm`, versão `fUkofi3G` |
 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.3.jar` | client | Modrinth `pYFUU6cq`, versão `uxteaTuj` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` | both | Modrinth `e0bNACJD`, versão `pHEgQQUE` |
@@ -190,8 +225,9 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | Weather Glass | `weatherglass-0.6.3-1.21.1-neoforge.jar` | client | CurseForge projeto `1757481`, arquivo `10608877` |
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
+| Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | both | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
 
-Total: 37 arquivos.
+Total: 46 arquivos.
 
 ## Pack p
 
