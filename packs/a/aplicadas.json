@@ -270,6 +270,13 @@
     "quando": "2027-01-01",
     "versao": "0.5.3"
   },
+  "mr streams-reflowing": {
+    "arquivos": [
+      "mods/streams-reflowing.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "2.17.5"
+  },
   "mr survivalist-essentials": {
     "arquivos": [
       "mods/survivalist-essentials.pw.toml"

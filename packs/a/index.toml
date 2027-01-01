@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/chunksmith/config.json"
-hash = "d565b28f9392d1c38684796b97f744bf9b39a032fd6ea46eeef64e3b0c501598"
+hash = "112281dbcf4be0bc436d28ba57f10c9b51368e3cd1fa705f6547eadfa9591f14"
 
 [[files]]
 file = "config/dayz_inventory.properties"
@@ -224,6 +224,11 @@ metafile = true
 [[files]]
 file = "mods/stellarview.pw.toml"
 hash = "bfbae645c9ab19d3e3b5ef5bc0929774462da167f76d2cbcda117b80f9dc55e3"
+metafile = true
+
+[[files]]
+file = "mods/streams-reflowing.pw.toml"
+hash = "2d411b12c4877129c1b17963fb7b106c0311d87719b4dff8e5639e947f0454f5"
 metafile = true
 
 [[files]]

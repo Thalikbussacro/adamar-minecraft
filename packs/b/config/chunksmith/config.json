@@ -1,5 +1,5 @@
 {
   "worldEnterPregen": true,
-  "worldEnterPregenRadius": 1024,
+  "worldEnterPregenRadius": 768,
   "worldEnterLodHorizon": 0
 }
