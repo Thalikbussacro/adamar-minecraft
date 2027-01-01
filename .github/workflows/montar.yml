@@ -1,0 +1,114 @@
+name: montar e testar
+
+# Cada push que mexe nas camadas, no pack ou nas ferramentas abre uma rodada:
+# 1. montar: aplica as camadas com o packwiz e grava os metadados no ramo
+# 2. teste: um trabalho por linha de camadas/testes.txt (servidor, cliente)
+# 3. fim: grava o resumo da rodada
+# Os relatórios ficam no ramo ci-relatorios, em <commit>/<etapa>.md.
+# A lógica fica nos roteiros de ferramentas/, para este arquivo mudar pouco.
+
+on:
+  push:
+    branches: [main, "variante-*"]
+    paths:
+      - "camadas/**"
+      - "pack/**"
+      - "ferramentas/**"
+      - ".github/workflows/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: montar-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  FONTE_SHA: ${{ github.sha }}
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      sha: ${{ steps.grava.outputs.sha }}
+      matriz: ${{ steps.matriz.outputs.matriz }}
+      mc: ${{ steps.matriz.outputs.mc }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: instala o packwiz
+        run: ferramentas/ci/instalar-packwiz.sh
+      - name: aplica as camadas
+        run: python3 ferramentas/montar.py
+      - name: grava os metadados no ramo
+        id: grava
+        run: ferramentas/ci/gravar.sh
+      - name: define os testes
+        id: matriz
+        run: python3 ferramentas/ci/matriz.py >> "$GITHUB_OUTPUT"
+      - name: publica o relatório
+        if: always()
+        run: ferramentas/publicar-relatorio.sh montagem saida/montagem.md
+
+  teste:
+    needs: montar
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        teste: ${{ fromJson(needs.montar.outputs.matriz) }}
+    env:
+      TESTE: ${{ matrix.teste }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.montar.outputs.sha }}
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: prepara
+        run: ferramentas/ci/teste.sh preparar
+      - name: abre o jogo em modo de teste
+        id: jogo
+        if: startsWith(matrix.teste, 'cliente')
+        continue-on-error: true
+        uses: headlesshq/mc-runtime-test@5.1.0
+        with:
+          mc: ${{ needs.montar.outputs.mc }}
+          modloader: neoforge
+          regex: .*neoforge.*
+          mc-runtime-test: neoforge
+          java: "21"
+      - name: conclui
+        if: always()
+        env:
+          RESULTADO_JOGO: ${{ steps.jogo.outcome }}
+        run: ferramentas/ci/teste.sh concluir
+      - name: publica o relatório
+        if: always()
+        run: ferramentas/publicar-relatorio.sh "$TESTE" "saida/$TESTE.md"
+      - name: guarda os logs
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: logs-${{ matrix.teste }}
+          path: saida/
+          if-no-files-found: ignore
+
+  fim:
+    needs: [montar, teste]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: grava o resumo da rodada
+        env:
+          R_MONTAR: ${{ needs.montar.result }}
+          R_TESTE: ${{ needs.teste.result }}
+        run: ferramentas/ci/fim.sh

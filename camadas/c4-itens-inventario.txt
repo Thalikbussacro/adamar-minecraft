@@ -1,0 +1,5 @@
+# Camada C4: item parado no chão, coleta por tecla e inventário em grade.
+mr creativecore
+mr itemphysic
+busca dayz inventory
+busca yosbr

@@ -1,0 +1,5 @@
+# Camada C2, finalista B: relevo em camadas, mais rios do Dynamic Waters.
+mr lithostitched
+mr tectonic
+mr dynamic-waters-realistic-flowing-rivers
+mr world-preview-fork

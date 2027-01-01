@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+# Resume o resultado do cliente de teste (pasta run/) em saida/cliente.md.
+# A variável RESULTADO vem do passo que abriu o jogo: success, failure ou outro.
+set -uo pipefail
+RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
+SAIDA="$RAIZ/saida"
+TESTE="${TESTE:-cliente}"
+mkdir -p "$SAIDA"
+LOG="$RAIZ/run/logs/latest.log"
+cp "$LOG" "$SAIDA/cliente-latest.log" 2>/dev/null || true
+cp -r "$RAIZ/run/crash-reports" "$SAIDA/cliente-crash-reports" 2>/dev/null || true
+{
+  echo "# Cliente de teste"
+  echo
+  echo "- Resultado: $( [ "${RESULTADO:-}" = success ] && echo OK || echo "FALHA (${RESULTADO:-sem resultado})" )"
+  echo "- Arquivos .jar na pasta mods: $(ls -1 "$RAIZ/run/mods" 2>/dev/null | grep -c '\.jar$' || true)"
+  if [ -s "$LOG" ]; then
+    echo "- Erros no log: $(grep -c -E '/ERROR\]' "$LOG" || true)"
+    echo "- Avisos no log: $(grep -c -E '/WARN\]' "$LOG" || true)"
+    echo
+    echo "## Primeiros erros"
+    echo
+    echo '```'
+    grep -n -E '/ERROR\]|Exception|Mod loading has failed|Missing or unsupported mandatory dependencies|Mixin apply failed' "$LOG" | head -40 | cut -c1-300
+    echo '```'
+    echo
+    echo "## Fim do log"
+    echo
+    echo '```'
+    tail -40 "$LOG" | cut -c1-300
+    echo '```'
+  else
+    echo "- Sem latest.log. O jogo não chegou a abrir."
+  fi
+  if ls "$RAIZ"/run/crash-reports/* >/dev/null 2>&1; then
+    echo
+    echo "## Relatório de falha"
+    echo
+    echo '```'
+    head -60 "$(ls -t "$RAIZ"/run/crash-reports/* | head -1)"
+    echo '```'
+  fi
+} > "$SAIDA/$TESTE.md"
+cat "$SAIDA/$TESTE.md"

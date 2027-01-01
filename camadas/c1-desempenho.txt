@@ -1,0 +1,12 @@
+# Camada C1: desempenho e horizonte, sobre o mundo original.
+# Formato: origem  identificador  [opções]
+#   mr     slug ou id do Modrinth        opções: versao=<id da versão>  lado=client|server|both
+#   cf     slug do CurseForge (mc-mods)
+#   url    nome  endereço direto do arquivo
+#   busca  termos                        só pesquisa no Modrinth e lista candidatos no relatório
+mr sodium
+mr lithium
+mr ferrite-core
+mr modernfix
+mr spark
+mr distanthorizons

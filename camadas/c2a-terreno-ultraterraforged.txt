@@ -1,0 +1,4 @@
+# Camada C2, finalista A: gerador integrado, com prévia na tela Criar Mundo.
+mr ultraterraforged
+# Instrumento de medida (busca de seed, análise de região), igual nas variantes.
+mr world-preview-fork
