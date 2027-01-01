@@ -68,8 +68,28 @@ jobs:
       - name: conferir o resultado
         if: always()
         run: ferramentas/ci/teste.sh concluir
-      - name: publicar o relatório
+      - name: separar o que vai para o relatório
         if: always()
+        run: |
+          mkdir -p "saida/publicar/$TESTE"
+          cp "saida/$TESTE.md" saida/publicar/ 2>/dev/null || true
+          cp -r saida/anexos/. "saida/publicar/$TESTE/" 2>/dev/null || true
+      - name: entregar o relatório ao resumo
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: publicar-${{ matrix.teste }}
+          path: saida/publicar
+          if-no-files-found: ignore
+          retention-days: 3
+      # Publicação adiantada, para acompanhar a régua enquanto os mundos são gerados. Só vale quando
+      # o mundo foi gerado agora: com mundo guardado, os trinta trabalhos terminam juntos e disputam
+      # o ramo. O resumo publica tudo de novo, de uma vez.
+      - name: publicar o relatório deste mundo
+        if: always() && steps.guardado.outputs.cache-hit != 'true'
+        continue-on-error: true
+        env:
+          TENTATIVAS: 3
         run: ferramentas/publicar-relatorio.sh "$TESTE" "saida/$TESTE.md" saida/anexos
       - name: guardar os logs
         if: always()
@@ -91,12 +111,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: juntar as medidas
+      - name: receber os relatórios dos mundos
+        uses: actions/download-artifact@v8
+        with:
+          pattern: publicar-*
+          path: artefatos
+          merge-multiple: true
+      - name: juntar as medidas e publicar a régua
         run: |
-          git clone --quiet --depth 1 --branch ci-relatorios \
-            "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$RUNNER_TEMP/relatorios"
           python3 -m venv "$RUNNER_TEMP/venv"
           "$RUNNER_TEMP/venv/bin/pip" -q install pillow
-          "$RUNNER_TEMP/venv/bin/python" ferramentas/ci/regua-resumo.py "$RUNNER_TEMP/relatorios/$FONTE_SHA" saida
-      - name: publicar a régua
-        run: ferramentas/publicar-relatorio.sh regua saida/regua.md saida/regua
+          mkdir -p artefatos
+          ferramentas/ci/publicar-regua.sh artefatos "$RUNNER_TEMP/venv/bin/python"

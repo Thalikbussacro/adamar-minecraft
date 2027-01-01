@@ -24,7 +24,7 @@ fi
 cd "$TMP"
 git config user.name "adamar-ci"
 git config user.email "adamar-ci@users.noreply.github.com"
-for tentativa in 1 2 3 4 5 6 7 8 9 10 11 12; do
+for tentativa in $(seq 1 "${TENTATIVAS:-20}"); do
   mkdir -p "$SHA"
   cp "$ARQ_ABS" "$SHA/$NOME.md"
   if [ -n "$ANEXOS" ]; then mkdir -p "$SHA/$NOME"; cp -r "$ANEXOS/." "$SHA/$NOME/"; fi
@@ -42,7 +42,7 @@ for tentativa in 1 2 3 4 5 6 7 8 9 10 11 12; do
   # Outra etapa publicou antes: alinhar com o ramo e tentar de novo.
   git fetch --quiet origin ci-relatorios
   git reset --quiet --hard origin/ci-relatorios
-  sleep $((tentativa * 2 + RANDOM % 7))
+  sleep $(( (tentativa > 6 ? 6 : tentativa) * 2 + RANDOM % 9 ))
 done
 echo "não foi possível publicar o relatório $NOME" >&2
 exit 1

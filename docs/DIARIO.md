@@ -2,6 +2,13 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 9 e régua 3. 01/01/2027 11:59
+
+- **Ramo**: `main`.
+- **Entrou**: nenhum mod. Publicação da régua num envio só, e repetição da rodada 8, que não chegou aos testes.
+- **Régua 3**: mesmos trinta mundos guardados, mesma medição da régua 2.
+- **Resultado**: aguardando.
+
 ## Rodada 8 e régua 2. 01/01/2027 11:53
 
 - **Ramo**: `main`.
@@ -12,7 +19,8 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
   - `docs/JOGAR.md`, com o passo a passo para abrir um pack no Prism Launcher. NÃO TESTEI no Windows.
   - Camada `c5-sobrevivencia` escrita, ainda fora dos packs.
 - **Régua 2**: mesmos trinta mundos, sem gerar de novo, com a medição corrigida.
-- **Resultado**: aguardando.
+- **Resultado**: o mundo guardado funcionou, e a medição dos trinta mundos foi refeita em 5 minutos. A publicação falhou em parte: trinta trabalhos terminaram juntos e disputaram o ramo de relatórios. Onze relatórios de mundo não entraram, e a montagem da rodada 8 falhou ao publicar, o que pulou os testes.
+- **Correção**: na rodada 9 cada trabalho da régua entrega o relatório ao resumo, e o resumo publica tudo num envio só. A publicação adiantada fica só para quando o mundo é gerado na hora.
 
 ## Rodada 7. 01/01/2027 11:53
 
