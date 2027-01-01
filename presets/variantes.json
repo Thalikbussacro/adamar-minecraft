@@ -1,0 +1,41 @@
+{
+  "a2": {
+    "descricao": "UltraTerraForged com rio largo",
+    "nome": "Adamar, rio largo",
+    "mudancas": {
+      "rivers.mainRivers.bedWidth": 16,
+      "rivers.mainRivers.bankWidth": 36,
+      "rivers.mainRivers.bedDepth": 6,
+      "rivers.branchRivers.bedWidth": 7,
+      "rivers.branchRivers.bankWidth": 18,
+      "rivers.gorgeDepth": 16
+    }
+  },
+  "a3": {
+    "descricao": "UltraTerraForged com rio grande e menos rios",
+    "nome": "Adamar, rio grande",
+    "mudancas": {
+      "rivers.riverCount": 6,
+      "rivers.mainRivers.bedWidth": 24,
+      "rivers.mainRivers.bankWidth": 52,
+      "rivers.mainRivers.bedDepth": 7,
+      "rivers.branchRivers.bedWidth": 9,
+      "rivers.branchRivers.bankWidth": 22,
+      "rivers.gorgeDepth": 12,
+      "rivers.lakes.chance": 0.4
+    }
+  },
+  "a4": {
+    "descricao": "UltraTerraForged com rio largo e sem continente pulado",
+    "nome": "Adamar, rio largo, todo continente",
+    "mudancas": {
+      "rivers.mainRivers.bedWidth": 16,
+      "rivers.mainRivers.bankWidth": 36,
+      "rivers.mainRivers.bedDepth": 6,
+      "rivers.branchRivers.bedWidth": 7,
+      "rivers.branchRivers.bankWidth": 18,
+      "rivers.gorgeDepth": 16,
+      "world.continent.continentSkipping": 0.0
+    }
+  }
+}

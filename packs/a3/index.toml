@@ -1,0 +1,70 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/chunksmith/config.json"
+hash = "22a0a2385287f3ca04b82c5b1037e8549e60a74a4238476ddb50d62574786255"
+
+[[files]]
+file = "mods/chunksmith.pw.toml"
+hash = "79a5d8bfee60ab06bdcfa19cf614c41b7ee8c1315f15ea66488eab17fcc3cfda"
+metafile = true
+
+[[files]]
+file = "mods/creativecore.pw.toml"
+hash = "928ff43562ac66871ebfbf2085c2bbd6a81a4c7d80a8a5ce69f3529f3efb6911"
+metafile = true
+
+[[files]]
+file = "mods/dayz-inventory.pw.toml"
+hash = "91214dfa7481803bb8aa855d2fd5a03a5e66cce7c351694b61a7cb08e86c8580"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "1245f1f432f9fa551447b71851e632e294c6ee30e5df1c946d2d534002f8f513"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
+metafile = true
+
+[[files]]
+file = "mods/itemphysic.pw.toml"
+hash = "19f900068309d464a867df1f64c90db3174675c9fffba00b8fa10f2bfec2ac52"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "6f58d8d46e899edf8825be7debebe72ce0f78eac9c415d886509f6de019078d7"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
+metafile = true
+
+[[files]]
+file = "mods/ultraterraforged.pw.toml"
+hash = "667ac6be76092fc6a5c618433c3686d3221a9ff608d92dfe8ac1b5a406aa96a1"
+metafile = true
+
+[[files]]
+file = "mods/world-preview-fork.pw.toml"
+hash = "0acc5fc866dfabffa5eb9d2d09fd5a399dc774a9de88075e0d3aa04902f464cb"
+metafile = true
+
+[[files]]
+file = "mods/yosbr-neo.pw.toml"
+hash = "f093cf9ea51450d9e691d1826517179c014fe94b216a519a9c36c1984859afdc"
+metafile = true

@@ -1,0 +1,13 @@
+name = "Ruínas de Adamar, variante A3"
+author = "Thalik"
+version = "0.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "6a68fee040c2597a84d4cc6b8be7b12464baa5acea1ede5d3773522510da8fe9"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"

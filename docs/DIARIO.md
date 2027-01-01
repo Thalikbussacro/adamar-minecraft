@@ -2,12 +2,23 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 11. 01/01/2027 12:20
+
+- **Ramo**: `main`.
+- **Entrou**: nenhum mod. Três variações do pack a, para afinar os rios a pedido do dono.
+  - `a2`, rio largo: leito do rio principal de 8 para 16 de meia largura, vale de 20 para 36, cânion de 32 para 16 de profundidade máxima.
+  - `a3`, rio grande e menos rios: leito 24, vale 52, cânion 12, seis rios principais por continente em vez de oito, mais lagos.
+  - `a4`, igual ao `a2`, sem continente pulado, para ver se o nascimento no meio do oceano some.
+  - Ferramenta `ferramentas/preset.py` e pasta `presets/`, com o preset de fábrica e a lista de mudanças de cada variação.
+- **Teste desta rodada**: servidor e cliente do `a2`, para confirmar que o gerador lê o preset do pack.
+- **Resultado**: aguardando.
+
 ## Rodada 10. 01/01/2027 12:15
 
 - **Ramo**: `main`.
 - **Decisão do dono**: o gerador de terreno é o UltraTerraForged (pack a), com o pedido de rios variados: riacho, rio médio e rio largo. Registrado em `docs/DECISOES.md`.
 - **Entrou**: nenhum mod. O teste de servidor passa a trazer de volta os arquivos que o pack pedir. No pack a, a pasta `config/ultraterraforged`, para ler o preset de fábrica e escrever o preset do projeto a partir dele.
-- **Resultado**: aguardando.
+- **Resultado**: passou em 2 minutos e meio. O preset de fábrica veio no relatório e está em `presets/fabrica-ultraterraforged.json`.
 
 ## Rodada 9 e régua 3. 01/01/2027 11:59
 
