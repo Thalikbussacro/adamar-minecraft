@@ -15,6 +15,7 @@ import json
 import os
 import pathlib
 import re
+import shutil
 import subprocess
 import sys
 import tomllib
@@ -26,6 +27,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 PACKS = RAIZ / "packs"
 PACK = PACKS / "base"  # trocado a cada volta do laco principal
 CAMADAS = RAIZ / "camadas"
+COMUM = RAIZ / "comum"
 SAIDA = RAIZ / "saida"
 UA = "Thalikbussacro/adamar-minecraft (montagem do pack em CI)"
 SEM_REDE = os.environ.get("ADAMAR_SEM_REDE") == "1"
@@ -273,6 +275,22 @@ def ler_ordem(pack, vistos=()):
     return camadas
 
 
+def copiar_comum(pack):
+    """Copia a pasta comum/ para dentro do pack. E a configuracao que vale para todos os packs."""
+    copiados = []
+    if not COMUM.is_dir():
+        return copiados
+    for arq in sorted(COMUM.rglob("*")):
+        if not arq.is_file() or arq.name == "LEIAME.md":
+            continue
+        destino = pack / arq.relative_to(COMUM)
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        if not destino.exists() or destino.read_bytes() != arq.read_bytes():
+            shutil.copyfile(arq, destino)
+            copiados.append(str(arq.relative_to(COMUM)))
+    return copiados
+
+
 def montar_pack(pack, rel, mods_md):
     global PACK
     PACK = pack
@@ -331,6 +349,9 @@ def montar_pack(pack, rel, mods_md):
             rel.append(f"- {repetidos} linhas já aplicadas em rodada anterior")
         rel.append("")
     rel += aplicar_ajustes()
+    copiados = copiar_comum(pack)
+    if copiados:
+        rel += [f"## {pack.name}: configuração comum", ""] + [f"- copiado `{c}`" for c in copiados] + [""]
     rc, out = rodar(["packwiz", "refresh"])
     linhas, total = linhas_mods()
     rel.append(f"## {pack.name}: índice")
