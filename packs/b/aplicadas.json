@@ -49,6 +49,13 @@
     "quando": "2027-01-01",
     "versao": "2.4.5"
   },
+  "mr complementary-reimagined": {
+    "arquivos": [
+      "shaderpacks/complementary-reimagined.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "r5.10.1"
+  },
   "mr cool-rain-reforged": {
     "arquivos": [
       "mods/cool-rain-reforged.pw.toml"
@@ -155,6 +162,13 @@
     ],
     "quando": "2027-01-01",
     "versao": "2.1.0.2"
+  },
+  "mr iris": {
+    "arquivos": [
+      "mods/iris.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.8.14-beta.1+1.21.1-neoforge"
   },
   "mr itemphysic": {
     "arquivos": [

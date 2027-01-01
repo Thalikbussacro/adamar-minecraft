@@ -9,6 +9,10 @@ file = "config/dayz_inventory.properties"
 hash = "4113e870a27364f9c8f21bb9bd3d84535a662d4d0df16cbefad411e1df827e8a"
 
 [[files]]
+file = "config/iris.properties"
+hash = "cc6461e4f8cee8438462b46f258520786210135564e96d123657b930caf81f65"
+
+[[files]]
 file = "config/itemphysic-client.json"
 hash = "37f3a5baa58c826b5627028bbe06ccab3d470d042b00df0439d963415f14651d"
 
@@ -30,7 +34,7 @@ hash = "20ed16a5166d6724583e003cf7d25b7cb9239785deaaaeb102cab4c93dbc06cb"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "4d31ded1d43851b5053cde939c9181243a63e73ab7389c1108ecd393fed4697b"
+hash = "a8133626ebb5734cff552c9075156d9642f8a6f202e905ab42fee2bf3665b78b"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -135,6 +139,11 @@ metafile = true
 [[files]]
 file = "mods/glitchcore.pw.toml"
 hash = "e53646f88aeb6bd54c38db50da972abdac91e83c145a8f974107b0ca103b15bc"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
 
 [[files]]
@@ -280,4 +289,9 @@ metafile = true
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
 hash = "89c0ced778dd2fa228852969a97a6226baeca5de764d3b290ec247e0b154548f"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "80af4c44d04126210e622677a7f0331bb6fb17abda4be5fb7fe9561f3a0fe470"
 metafile = true

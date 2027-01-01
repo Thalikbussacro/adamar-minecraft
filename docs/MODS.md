@@ -4,7 +4,7 @@ Gerado por `ferramentas/montar.py` a partir de `packs/`. Não editar à mão.
 
 ## Pack a
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c2a-terreno-ultraterraforged.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c2a-terreno-ultraterraforged.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
@@ -29,6 +29,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | First-person Model | `firstperson-neoforge-2.8.0-mc1.21.1.jar` | client | Modrinth `H5XMjpHi`, versão `UnFqHSAN` |
 | Footsteps Trail | `footsteps-trail 1.5.6 1.21.1-neoforge.jar` | client | Modrinth `gvzCipui`, versão `Pa2DiPOT` |
 | GlitchCore | `GlitchCore-neoforge-1.21.1-2.1.0.2.jar` | both | Modrinth `s3dmwKy5`, versão `S2TfWrZR` |
+| Iris Shaders | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` | client | Modrinth `YL57xq9U`, versão `KduFYu4t` |
 | ItemPhysic | `ItemPhysic_NEOFORGE_v1.8.19_mc1.21.1.jar` | both | Modrinth `aT8BzaOj`, versão `abg42dgH` |
 | Lithium | `lithium-neoforge-0.15.4+mc1.21.1.jar` | both | Modrinth `gvQqBUqZ`, versão `DDUrRVCA` |
 | ModernFix | `modernfix-neoforge-5.29.2+mc1.21.1.jar` | both | Modrinth `nmDcB62a`, versão `sKWZJdbL` |
@@ -57,12 +58,13 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
 | Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | client | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
+| Complementary Shaders - Reimagined | `ComplementaryReimagined_r5.10.1.zip` | both | Modrinth `HVnmMxH1`, versão `fokAwHpM` |
 
-Total: 49 arquivos.
+Total: 51 arquivos.
 
 ## Pack a8
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c2a-terreno-ultraterraforged, c2d-riachos.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c2a-terreno-ultraterraforged, c2d-riachos.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
@@ -87,6 +89,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | First-person Model | `firstperson-neoforge-2.8.0-mc1.21.1.jar` | client | Modrinth `H5XMjpHi`, versão `UnFqHSAN` |
 | Footsteps Trail | `footsteps-trail 1.5.6 1.21.1-neoforge.jar` | client | Modrinth `gvzCipui`, versão `Pa2DiPOT` |
 | GlitchCore | `GlitchCore-neoforge-1.21.1-2.1.0.2.jar` | both | Modrinth `s3dmwKy5`, versão `S2TfWrZR` |
+| Iris Shaders | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` | client | Modrinth `YL57xq9U`, versão `KduFYu4t` |
 | ItemPhysic | `ItemPhysic_NEOFORGE_v1.8.19_mc1.21.1.jar` | both | Modrinth `aT8BzaOj`, versão `abg42dgH` |
 | Lithium | `lithium-neoforge-0.15.4+mc1.21.1.jar` | both | Modrinth `gvQqBUqZ`, versão `DDUrRVCA` |
 | ModernFix | `modernfix-neoforge-5.29.2+mc1.21.1.jar` | both | Modrinth `nmDcB62a`, versão `sKWZJdbL` |
@@ -116,12 +119,13 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
 | Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | client | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
+| Complementary Shaders - Reimagined | `ComplementaryReimagined_r5.10.1.zip` | both | Modrinth `HVnmMxH1`, versão `fokAwHpM` |
 
-Total: 50 arquivos.
+Total: 52 arquivos.
 
 ## Pack b
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c2b-terreno-tectonic.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader, c2b-terreno-tectonic.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
@@ -147,6 +151,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | First-person Model | `firstperson-neoforge-2.8.0-mc1.21.1.jar` | client | Modrinth `H5XMjpHi`, versão `UnFqHSAN` |
 | Footsteps Trail | `footsteps-trail 1.5.6 1.21.1-neoforge.jar` | client | Modrinth `gvzCipui`, versão `Pa2DiPOT` |
 | GlitchCore | `GlitchCore-neoforge-1.21.1-2.1.0.2.jar` | both | Modrinth `s3dmwKy5`, versão `S2TfWrZR` |
+| Iris Shaders | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` | client | Modrinth `YL57xq9U`, versão `KduFYu4t` |
 | ItemPhysic | `ItemPhysic_NEOFORGE_v1.8.19_mc1.21.1.jar` | both | Modrinth `aT8BzaOj`, versão `abg42dgH` |
 | Lithium | `lithium-neoforge-0.15.4+mc1.21.1.jar` | both | Modrinth `gvQqBUqZ`, versão `DDUrRVCA` |
 | Lithostitched | `lithostitched-1.8.1-neoforge-21.1.jar` | both | Modrinth `XaDC71GB`, versão `cZu4cHY3` |
@@ -177,12 +182,13 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
 | Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | client | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
+| Complementary Shaders - Reimagined | `ComplementaryReimagined_r5.10.1.zip` | both | Modrinth `HVnmMxH1`, versão `fokAwHpM` |
 
-Total: 52 arquivos.
+Total: 54 arquivos.
 
 ## Pack base
 
-Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo.
+Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6-campo, c7-som, c8-ar, c9-luz, c10-corpo, c11-mundo-vivo, c12-shader.
 
 | Nome | Arquivo | Lado | Origem |
 | --- | --- | --- | --- |
@@ -207,6 +213,7 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | First-person Model | `firstperson-neoforge-2.8.0-mc1.21.1.jar` | client | Modrinth `H5XMjpHi`, versão `UnFqHSAN` |
 | Footsteps Trail | `footsteps-trail 1.5.6 1.21.1-neoforge.jar` | client | Modrinth `gvzCipui`, versão `Pa2DiPOT` |
 | GlitchCore | `GlitchCore-neoforge-1.21.1-2.1.0.2.jar` | both | Modrinth `s3dmwKy5`, versão `S2TfWrZR` |
+| Iris Shaders | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` | client | Modrinth `YL57xq9U`, versão `KduFYu4t` |
 | ItemPhysic | `ItemPhysic_NEOFORGE_v1.8.19_mc1.21.1.jar` | both | Modrinth `aT8BzaOj`, versão `abg42dgH` |
 | Lithium | `lithium-neoforge-0.15.4+mc1.21.1.jar` | both | Modrinth `gvQqBUqZ`, versão `DDUrRVCA` |
 | ModernFix | `modernfix-neoforge-5.29.2+mc1.21.1.jar` | both | Modrinth `nmDcB62a`, versão `sKWZJdbL` |
@@ -234,8 +241,9 @@ Camadas: c1-desempenho, c3-pregeracao, c4-itens-inventario, c5-sobrevivencia, c6
 | YetAnotherConfigLib (YACL) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | both | Modrinth `1eAoo2KR`, versão `7TVdVtxF` |
 | Your Options Shall Be Neoforged (YOSBR) | `yosbr-neo-0.1.2.1.jar` | both | Modrinth `1Q1Lbl0G`, versão `PsfpGPE3` |
 | Fresh Animations | `FreshAnimations_v1.11.3_1.20+.zip` | client | Modrinth `50dA9Sha`, versão `Mhvuk1Hn` |
+| Complementary Shaders - Reimagined | `ComplementaryReimagined_r5.10.1.zip` | both | Modrinth `HVnmMxH1`, versão `fokAwHpM` |
 
-Total: 48 arquivos.
+Total: 50 arquivos.
 
 ## Pack p
 
