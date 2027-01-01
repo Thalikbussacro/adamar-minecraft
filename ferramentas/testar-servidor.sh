@@ -94,8 +94,38 @@ else
   # Datapack que precisa estar no mundo antes da criação (forma do mundo, por exemplo):
   # a imagem copia o que estiver em /datapacks para a pasta datapacks do mundo novo.
   VOL_DATAPACKS=()
+  rm -rf "$TMP/datapacks"
   if [ -d "$PASTA_PACK/datapacks-do-mundo" ]; then
-    rm -rf "$TMP/datapacks" && cp -r "$PASTA_PACK/datapacks-do-mundo" "$TMP/datapacks" && chmod -R a+rX "$TMP/datapacks"
+    cp -r "$PASTA_PACK/datapacks-do-mundo" "$TMP/datapacks"
+    rm -f "$TMP/datapacks"/*.md
+  fi
+  # Lista de corte de biomas (packs/<pack>/corte-de-biomas.txt): o tipo de mundo ganha a tabela de biomas
+  # por extenso, com os cortados trocados. Se o pack já tem um tipo de mundo próprio, a tabela entra nele.
+  if [ -f "$PASTA_PACK/corte-de-biomas.txt" ]; then
+    mkdir -p "$TMP/datapacks" "$SAIDA/anexos"
+    corte_ok=1
+    "$RAIZ/ferramentas/ci/relatorio-do-jogo.sh" "$MC" "$TMP/relatorio-do-jogo" > "$SAIDA/relatorio-do-jogo.log" 2>&1 || corte_ok=0
+    tipo_do_pack="$(find "$TMP/datapacks" -path '*/data/ultraterraforged/worldgen/world_preset/ultraterraforged.json' | head -1)"
+    base_tipo="${tipo_do_pack:-$RAIZ/presets/tipo-de-mundo-ultraterraforged.json}"
+    if [ "$corte_ok" = 1 ]; then
+      python3 "$RAIZ/ferramentas/biomas.py" montar "$TMP/relatorio-do-jogo/overworld.json" "$PASTA_PACK/corte-de-biomas.txt" \
+        "$base_tipo" "$TMP/corte" > "$SAIDA/corte-de-biomas.log" 2>&1 || corte_ok=0
+    fi
+    if [ "$corte_ok" = 1 ]; then
+      cp "$TMP/corte/corte-aplicado.json" "$SAIDA/anexos/corte-aplicado.json"
+      if [ -n "$tipo_do_pack" ]; then
+        cp "$TMP/corte/data/ultraterraforged/worldgen/world_preset/ultraterraforged.json" "$tipo_do_pack"
+      else
+        mkdir -p "$TMP/datapacks/adamar-biomas"
+        cp -r "$TMP/corte/data" "$TMP/corte/pack.mcmeta" "$TMP/datapacks/adamar-biomas/"
+      fi
+    else
+      echo "corte de biomas não aplicado" > "$SAIDA/anexos/corte-falhou.txt"
+      cat "$SAIDA/relatorio-do-jogo.log" "$SAIDA/corte-de-biomas.log" 2>/dev/null | tail -30 >> "$SAIDA/anexos/corte-falhou.txt" || true
+    fi
+  fi
+  if [ -d "$TMP/datapacks" ] && [ -n "$(ls -A "$TMP/datapacks")" ]; then
+    chmod -R a+rX "$TMP/datapacks"
     lista="$(cd "$TMP/datapacks" && ls -1 | sed 's#^#/datapacks/#' | paste -sd, -)"
     VOL_DATAPACKS=(-v "$TMP/datapacks:/datapacks:ro" -e "DATAPACKS=$lista")
   fi

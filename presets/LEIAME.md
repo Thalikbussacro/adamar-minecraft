@@ -50,3 +50,7 @@ Com o corte de volta a 32 ou mais, o curso contínuo voltou e o rio ficou largo 
 ## Nascimento no meio do oceano
 
 Com `world.continent.continentSkipping` acima de zero, parte dos continentes é pulada e vira oceano. O ponto de nascimento é procurado no centro do continente mais perto da origem, mesmo que esse continente tenha sido pulado. Foi o que aconteceu na seed 3 da régua 3 (problema 10). As variantes `a4` a `a7` usaram o valor zero, e em nenhuma das seis seeds o nascimento caiu no oceano. O preset do projeto usa zero.
+
+## Tipo de mundo de fábrica
+
+`tipo-de-mundo-ultraterraforged.json` é o tipo de mundo que vem dentro do UltraTerraForged 1.0.5 (licença MIT), copiado sem mudança. Serve de base para `ferramentas/biomas.py` montar o tipo de mundo com a lista de corte de biomas. Ao atualizar o gerador, conferir se o arquivo de fábrica mudou.

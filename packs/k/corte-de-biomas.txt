@@ -1,0 +1,8 @@
+# Lista de corte de biomas. Uma troca por linha: bioma cortado -> bioma que entra no lugar.
+# Ponto de partida para provar o mecanismo. A lista definitiva é decisão do dono (docs/MUNDO_VIVO.md, seção 6).
+# O substituto herda a faixa de clima do cortado, então a transição continua seguindo o clima.
+minecraft:mushroom_fields -> minecraft:deep_ocean
+minecraft:ice_spikes -> minecraft:snowy_plains
+minecraft:cherry_grove -> minecraft:meadow
+minecraft:bamboo_jungle -> minecraft:jungle
+minecraft:eroded_badlands -> minecraft:badlands

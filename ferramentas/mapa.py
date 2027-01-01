@@ -626,6 +626,67 @@ def curso_que_desce(mascara, nivel):
     return comp, ys[cam], xs[cam]
 
 
+def nota_de_calor(nome):
+    """Nota de calor de um bioma do jogo, de 0 (gelo) a 4 (deserto). Mar, rio e praia ficam fora (-1)."""
+    n = nome.split(":", 1)[-1]
+    if "ocean" in n or "river" in n or "beach" in n or "shore" in n or n == "mushroom_fields":
+        return -1
+    if any(k in n for k in ("snowy", "frozen", "ice_", "jagged")):
+        return 0
+    if any(k in n for k in ("taiga", "grove", "windswept_hills", "windswept_forest", "windswept_gravelly", "stony_peaks")):
+        return 1
+    if any(k in n for k in ("desert", "badlands")):
+        return 4
+    if any(k in n for k in ("savanna", "jungle", "mangrove")):
+        return 3
+    return 2
+
+
+def calor_por_faixa(m, feito, eixo, faixas=24):
+    """Média da nota de calor dos biomas de terra em faixas ao longo de um eixo (0: norte a sul, 1: oeste a leste)."""
+    notas = np.array([nota_de_calor(b) for b in m.biomas], np.int8)[m.bioma]
+    vale = feito & (notas >= 0)
+    n = m.h if eixo == 0 else m.w
+    saida = []
+    for f in range(faixas):
+        a, b = f * n // faixas, (f + 1) * n // faixas
+        v = vale[a:b] if eixo == 0 else vale[:, a:b]
+        x = notas[a:b] if eixo == 0 else notas[:, a:b]
+        saida.append(round(float(x[v].mean()), 2) if v.sum() >= 0.05 * v.size else None)
+    return saida
+
+
+def medir_emenda(nivel, bioma, feito):
+    """Compara as bordas opostas da área com linhas vizinhas do meio.
+    Num mundo que dá a volta, e medido inteiro, a borda norte continua na borda sul e a leste na oeste:
+    a diferença na emenda fica parecida com a diferença entre linhas vizinhas. Num mundo aberto fica muito maior."""
+    h, w = nivel.shape
+
+    def par(a, b, fa, fb, ba, bb):
+        v = fa & fb
+        if v.sum() < 16:
+            return None, None
+        return (round(float(np.abs(a[v] - b[v]).mean()), 2), round(100 * float((ba[v] != bb[v]).mean()), 1))
+
+    def meio(eixo):
+        n = h if eixo == 0 else w
+        alt, bio = [], []
+        for r in range(n // 4, 3 * n // 4, max(1, n // 64)):
+            if eixo == 0:
+                q = par(nivel[r], nivel[r + 1], feito[r], feito[r + 1], bioma[r], bioma[r + 1])
+            else:
+                q = par(nivel[:, r], nivel[:, r + 1], feito[:, r], feito[:, r + 1], bioma[:, r], bioma[:, r + 1])
+            if q[0] is not None:
+                alt.append(q[0]); bio.append(q[1])
+        return (round(float(np.mean(alt)), 2), round(float(np.mean(bio)), 1)) if alt else (None, None)
+
+    ns = par(nivel[0], nivel[-1], feito[0], feito[-1], bioma[0], bioma[-1])
+    lo = par(nivel[:, 0], nivel[:, -1], feito[:, 0], feito[:, -1], bioma[:, 0], bioma[:, -1])
+    mns, mlo = meio(0), meio(1)
+    return {"norte_sul": {"altura": ns[0], "bioma_troca_pct": ns[1], "vizinhas_altura": mns[0], "vizinhas_bioma_troca_pct": mns[1]},
+            "leste_oeste": {"altura": lo[0], "bioma_troca_pct": lo[1], "vizinhas_altura": mlo[0], "vizinhas_bioma_troca_pct": mlo[1]}}
+
+
 def achar_mar(agua, solo, eh_mar_bioma, mar_y):
     """Mar: água em bioma de oceano, mais a água larga no nível do mar (acima de 96 blocos de largura)."""
     baixa = agua & (solo <= mar_y)
@@ -967,7 +1028,7 @@ def analisar(m, mar, saida, titulo):
         "travessia": bool(trav.get("quantas") and trav["comprimento"] >= 2000 and trav["ok_pct"] >= 75),
     }
     r = {
-        "titulo": titulo, "versao_da_analise": 3, "area_blocos": area, "chunks": m.chunks,
+        "titulo": titulo, "versao_da_analise": 4, "area_blocos": area, "chunks": m.chunks,
         "lado_x": m.w, "lado_z": m.h, "centro": [m.x0 + m.w // 2, m.z0 + m.h // 2],
         "min_y": m.min_y, "altura_do_mundo": m.altura, "nivel_do_mar": mar,
         "agua_pct": round(100 * agua.sum() / area, 1),
@@ -993,6 +1054,10 @@ def analisar(m, mar, saida, titulo):
         "estruturas": estr,
         "metas": metas,
         "biomas": [{"bioma": b, "pct": round(100 * c / area, 1), "cor": "#%02x%02x%02x" % cor_do_bioma(b)} for c, b in top],
+        "biomas_todos": {m.biomas[i]: int(c) for i, c in sorted(enumerate(cont), key=lambda kv: -kv[1]) if c},
+        "calor_norte_a_sul": calor_por_faixa(m, feito, 0),
+        "calor_oeste_a_leste": calor_por_faixa(m, feito, 1),
+        "emenda": medir_emenda(nivel, m.bioma, feito),
         "blocos_sem_cor": dict(sorted(desconhecidos.items(), key=lambda kv: -kv[1])[:15]),
         "blocos_contados_como_agua": dict(sorted(como_agua.items(), key=lambda kv: -kv[1])[:8]),
     }
