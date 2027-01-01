@@ -1,0 +1,5 @@
+# Ajuste do pack. O Particle Rain já desenha a ondinha onde a chuva bate na água.
+# O resto das opções o mod completa sozinho, com os valores de fábrica.
+[general]
+	[general.enabledEffects]
+		rainRipples = false
