@@ -55,6 +55,11 @@ hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
 
 [[files]]
+file = "mods/ultraterraforged.pw.toml"
+hash = "667ac6be76092fc6a5c618433c3686d3221a9ff608d92dfe8ac1b5a406aa96a1"
+metafile = true
+
+[[files]]
 file = "mods/world-preview-fork.pw.toml"
 hash = "0acc5fc866dfabffa5eb9d2d09fd5a399dc774a9de88075e0d3aa04902f464cb"
 metafile = true

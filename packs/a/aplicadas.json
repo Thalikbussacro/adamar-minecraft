@@ -1,4 +1,11 @@
 {
+  "gh Pandaismyname1/ultraterraforged tag=1.0.5+1.21.1 padrao=neoforge nome=ultraterraforged": {
+    "arquivos": [
+      "mods/ultraterraforged.pw.toml"
+    ],
+    "quando": "2027-01-01",
+    "versao": "1.0.5+1.21.1 (ultraterraforged-1.0.5+1.21.1-neoforge.jar)"
+  },
   "mr chunksmith": {
     "arquivos": [
       "mods/chunksmith.pw.toml"
