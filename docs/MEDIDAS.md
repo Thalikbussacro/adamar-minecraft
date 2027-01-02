@@ -26,3 +26,4 @@ Resultado das conferências, por versão do pack. Seed sempre como texto, entre 
 | 01/01/2027 | 05fe2fd | pack a sem o clima vivo, pack c com ele | a e base: OK | a: cliente, chuva e noite OK. c: cliente, chuva e neve OK | Rodada 33. O travamento ao fechar o mundo não se repetiu |
 | 01/01/2027 | 3b1edd4 | régua 9: a contra g (Geophilic), seeds 11 a 13 | seis mundos medidos | | Terreno idêntico. Pré-geração 16,7 contra 15,2 chunks por segundo |
 | 01/01/2027 | f5c9e51 | planetas de teste n1, n2 e n4 (arranjo de continentes), seed 11 | três planetas de 3.072 blocos medidos inteiros | | Rodada 34. 7, 8 e 6 massas de terra. Maior sobre menor: 2,2, 2,3 e 2,6 |
+| 02/01/2027 | 00abd815 | WorldGenesis 0.3.1, atlas seed "11" | OK, 413 s, 32 JARs, 20 TPS | OK, 52 JARs, First Aid retirado no teste | 67/100 seeds com 27 critérios completos, [evidência](WORLDGENESIS.md) |

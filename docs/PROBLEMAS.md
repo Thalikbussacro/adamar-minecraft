@@ -6,6 +6,9 @@ Abertos em cima, resolvidos embaixo. Cada linha diz onde apareceu e o que foi fe
 
 | # | Problema | Onde apareceu | Próximo passo |
 | --- | --- | --- | --- |
+| WG1 | Atlas fixo por instância e consultas de continente parcialmente adaptadas | 0.3.1 | Medir a costa real e fazer associação ao save |
+| WG2 | 33 de 100 seeds falharam em pelo menos um critério do núcleo | CI 53306749323 | Corrigir heurísticas e causas depois da medição real |
+| WG3 | Continuidade dos polos, rios, biomas, travessia e tela de criação própria ainda sem comprovação | 0.3.1 | Ensaios incrementais no cliente e servidor |
 | 2 | Four Winds Roadworks, Cinematic: Beginning e ReTerraForged: From the Ashes não apareceram na busca do Modrinth com filtro de 1.21.1 e NeoForge | Rodada 1 | Procurar pelo identificador do CurseForge quando a camada de cada um entrar |
 | 3 | O Turbo for Distant Horizons pedia a linha 3.3 do Distant Horizons, e o pack está com a 3.5.0. O README da versão 1.8.0 diz que 3.4 e 3.5 funcionam. Falta ver se ele lê o terreno do UltraTerraForged, que não está na lista conferida pelo autor | Leitura do README | Ler o relatório do pack t na rodada 32 |
 | 7 | UltraTerraForged não está no Modrinth. Vem da release do GitHub, por endereço direto. Sem atualização automática pelo packwiz | Rodada 4 | Trocar para a plataforma quando a página for aprovada |

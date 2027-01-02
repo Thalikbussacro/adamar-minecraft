@@ -1,5 +1,11 @@
 # Diário das rodadas
 
+## WorldGenesis 0.3.1. 02/01/2027
+
+- Compilação e 100 seeds conferidas na CI. 67/100 passaram por todos os critérios.
+- Servidor dedicado e cliente da variante abriram com o atlas ativo. Spawn observado perto da origem. Ver [relatório e limites](WORLDGENESIS.md).
+- Aguardar as demais réguas da rodada antes de publicar o comparador real de superfície.
+
 ## 02/01/2027. Integração WorldGenesis
 
 Criada variante de a com adaptador 0.3.1 e atlas fixo da seed "11". Rodada anterior 35 conferida no ramo de relatórios, seis resultados OK. Verificar o cliente e o servidor da nova variante separadamente.
