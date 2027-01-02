@@ -1,5 +1,5 @@
 {
-  "onde": "**WorldGenesis 0.3.1 abriu em servidor dedicado e cliente de teste em 02/01/2027.** Atlas ativo e entrada junto à origem comprovados. O ensaio fica na branch variante-worldgenesis. A [evidência](WORLDGENESIS.md) registra as limitações. **Em pausa, a pedido do dono, desde 01/01/2027 às 21h45. O pack a está pronto e o dono vai rodá-lo no computador dele.** O que ficou provado da direção nova: o mundo em toro fecha na emenda com o terreno do pack, a lista de corte de biomas funciona sem mod, o clima do pack segue a latitude, e a quantidade de continentes sai por parâmetro. Decisões do dono: todos os biomas do jogo ficam, cerca de sete continentes, arranjo só por parâmetro por agora, mundo grande depois. O tempo por região (LocalizedWeather) está no pack c, de teste, por um travamento ao fechar o mundo em oito entradas. Vento visível, horizonte em segundos e vegetação refeita também estão em packs de teste. Pesquisa e resultados em `docs/MUNDO_VIVO.md`. Adaptação ao cenário em `docs/ADAPTACAO.md`. Nada foi jogado ainda.",
+  "onde": "**WorldGenesis experimental: núcleo 0.3.2 em validação.** A rodada anterior comprovou abertura do cliente e servidor e 99,56% de concordância física local da costa na seed 11. A nova rodada melhorou a aprovação de 67/100 para 77/100; CI de jogo ainda pendente. [Evidências](WORLDGENESIS.md). O pack a original permanece intacto. O pack a está pronto e o dono vai rodá-lo no computador dele. O que ficou provado da direção nova: o mundo em toro fecha na emenda com o terreno do pack, a lista de corte de biomas funciona sem mod, o clima do pack segue a latitude, e a quantidade de continentes sai por parâmetro. Decisões do dono: todos os biomas do jogo ficam, cerca de sete continentes, arranjo só por parâmetro por agora, mundo grande depois. O tempo por região (LocalizedWeather) está no pack c, de teste, por um travamento ao fechar o mundo em oito entradas. Vento visível, horizonte em segundos e vegetação refeita também estão em packs de teste. Pesquisa e resultados em `docs/MUNDO_VIVO.md`. Adaptação ao cenário em `docs/ADAPTACAO.md`. Nada foi jogado ainda.",
   "camadas": [
     [
       "c1-desempenho",
@@ -140,9 +140,9 @@
       "Rodada 34: a quantidade obedece ao parâmetro (7 continentes), o tamanho varia pouco. Rodada 35 em andamento"
     ]
   ],
-  "ultima": "WorldGenesis 0.3.1 (commit 00abd815), montagem OK, núcleo e Java OK, servidor e cliente OK nos testes da variante. Demais réguas da rodada ainda executavam às 11h11. Rodada 35 enviada e não lida: planeta n5 em três seeds, n6 e um planeta de referência com o terreno reserva. Os relatórios ficam no ramo `ci-relatorios`, pasta do commit `8a6d27a`. Rodada 34: sete continentes saem por parâmetro, de tamanhos parecidos. Rodada 33: o pack a passou em servidor, cliente, chuva e noite.",
+  "ultima": "WorldGenesis núcleo 0.3.2: dois conjuntos de 100 seeds, terceiro 768 com 100, clima pareado em 100, compilação Java local e validação WGA3 em três resoluções. Réguas de jogo da nova geografia pendentes. A rodada anterior 0.3.1 foi medida com sucesso.",
   "proximos": [
-    "Concluir as réguas em curso e medir a correspondência do atlas com os blocos do WorldGenesis, sem promover à main.",
+    "Concluir CI da seed 11 com atlas 0.3.2; corrigir reprovações remanescentes, sem promover à main.",
     "Receber o retorno do dono sobre o pack a dentro do jogo, pelo roteiro de 15 minutos do `docs/JOGAR.md`.",
     "Ao retomar o mundo: ler a rodada 35, escolher arranjo de continentes e seed com o dono, depois o tamanho do mundo.",
     "Pôr de pé o mod de dados do pack, com o tipo de mundo (forma, tamanho e continentes) como primeiro uso.",

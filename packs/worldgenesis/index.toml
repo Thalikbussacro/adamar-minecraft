@@ -34,7 +34,7 @@ hash = "20ed16a5166d6724583e003cf7d25b7cb9239785deaaaeb102cab4c93dbc06cb"
 
 [[files]]
 file = "config/worldgenesis/active.wga.gz"
-hash = "51e4f6b279c74c6f9791f4bb5d675a33954b9fdeb0c86fb892f833d19a4ba3f7"
+hash = "8a0831cb33662255cc9db231fa70234a81f627462214cfd8bd330a2091d45aac"
 
 [[files]]
 file = "config/yosbr/options.txt"

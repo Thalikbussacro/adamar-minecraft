@@ -1,2 +1,4 @@
-# Matriz da branch temporária de medição. A rodada anterior continua intacta na variante-worldgenesis.
+# Matriz isolada da variante de medição; os outros packs não são alterados.
+worldgenesis servidor
+worldgenesis cliente
 worldgenesis mundo-1001

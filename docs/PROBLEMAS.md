@@ -6,6 +6,9 @@ Abertos em cima, resolvidos embaixo. Cada linha diz onde apareceu e o que foi fe
 
 | # | Problema | Onde apareceu | Próximo passo |
 | --- | --- | --- | --- |
+| WG-Q1 | 23/100 reprovações no conjunto principal; A03 piorou | núcleo 0.3.2 | Revisar conectividade das massas, variação térmica e mares interiores sem forçar sementes |
+| WG-Q2 | Correntes com manchas fragmentadas; magnitude não calibrada | mapas 0.3.2 | Refinar transporte e confrontar com referências oceanográficas |
+| WG-Q3 | Prévia 1536 levou 4,2 s; navegador local indisponível | 02/01/2027 | Testar navegador e processamento assíncrono |
 | WG1 | Atlas fixo por instância e consultas de continente parcialmente adaptadas | 0.3.1 | Medir a costa real e fazer associação ao save |
 | WG2 | 33 de 100 seeds falharam em pelo menos um critério do núcleo | CI 53306749323 | Corrigir heurísticas e causas depois da medição real |
 | WG3 | Continuidade dos polos, rios, biomas, travessia e tela de criação própria ainda sem comprovação | 0.3.1 | Ensaios incrementais no cliente e servidor |

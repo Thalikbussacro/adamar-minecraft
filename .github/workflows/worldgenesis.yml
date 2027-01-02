@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - name: executar 100 seeds, compilar a ponte e validar o atlas
+      - name: executar dois conjuntos de 100 seeds, clima pareado, compilar a ponte e validar o atlas
         run: python packs/worldgenesis/fonte/rodada.py "$RUNNER_TEMP/wg-deps"
       - name: guardar resultados
         if: always()
@@ -31,4 +31,6 @@ jobs:
           name: worldgenesis-validacao
           path: |
             packs/worldgenesis/fonte/report-384-1.json
+            packs/worldgenesis/fonte/report-384-1001.json
+            packs/worldgenesis/fonte/clima-pareado.json
             packs/worldgenesis/fonte/mod/worldgenesis-0.3.1.jar

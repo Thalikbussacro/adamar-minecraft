@@ -1,5 +1,9 @@
 # Decisões
 
+## 02/01/2027. Núcleo WorldGenesis 0.3.2
+
+Selecionar primeiro candidato de qualidade entre três ensaios pareados; manter ponte UltraTerraForged 0.3.1 e formato WGA3, incrementar versão de mundo para 2. Não mudar critérios de aprovação. Atlas entregue deve ser idêntico ao exportado pela prévia. Nenhum mod de terceiros novo. Não promover à main.
+
 ## 02/01/2027. WorldGenesis experimental
 
 Usar [WorldGenesis 0.3.1](../packs/worldgenesis/README.md), código próprio com direitos reservados conforme neoforge.mods.toml. Manter [UltraTerraForged 1.0.5](https://github.com/Pandaismyname1/ultraterraforged/blob/1.0.5+1.21.1/LICENSE) como dependência MIT, sem incorporar suas classes. Testar o atlas e o início da busca de spawn na origem sem alterar o preset de a.

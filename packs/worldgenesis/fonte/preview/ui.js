@@ -144,7 +144,7 @@ $('json').onclick=()=>{
  if(current.w===1536){$('msg').textContent='Para alta resolução use o formato WGA. O JSON é limitado a 768 × 384.';return}
  exportData(current,'atlas')
 }
-$('mod').onclick=()=>{const url=URL.createObjectURL(new Blob([atlas(current)],{type:'application/octet-stream'}));save(url,'active.wga');setTimeout(()=>URL.revokeObjectURL(url),5000)}
+$('mod').onclick=async()=>{const a=current;try{const blob=await compressedAtlas(a);const url=URL.createObjectURL(blob);const b=document.createElement('a');b.href=url;b.download='WG-'+a.c.seed+'-active.wga.gz';b.click();setTimeout(()=>URL.revokeObjectURL(url),5000)}catch(e){$('msg').textContent='Não foi possível compactar o atlas: '+e.message}}
 $('report').onclick=()=>exportData({version:current.version,config:current.c,tests,pending,batch},'relatorio')
 $('load').onclick=()=>$('file').click()
 $('file').onchange=async()=>{

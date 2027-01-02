@@ -1,0 +1,6796 @@
+{
+  "comparacao": {
+    "base:report-384-1": {
+      "aprovadas": 67,
+      "falhas": {
+        "M02": 5,
+        "M09": 2,
+        "M07": 21,
+        "M10": 4,
+        "M03": 3,
+        "A03": 1,
+        "M01": 1,
+        "M08": 1
+      },
+      "seeds": [
+        {
+          "seed": "1",
+          "falhas": []
+        },
+        {
+          "seed": "2",
+          "falhas": [
+            "M02"
+          ]
+        },
+        {
+          "seed": "3",
+          "falhas": []
+        },
+        {
+          "seed": "4",
+          "falhas": [
+            "M09"
+          ]
+        },
+        {
+          "seed": "5",
+          "falhas": []
+        },
+        {
+          "seed": "6",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "7",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "8",
+          "falhas": []
+        },
+        {
+          "seed": "9",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "10",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "11",
+          "falhas": []
+        },
+        {
+          "seed": "12",
+          "falhas": []
+        },
+        {
+          "seed": "13",
+          "falhas": []
+        },
+        {
+          "seed": "14",
+          "falhas": []
+        },
+        {
+          "seed": "15",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "16",
+          "falhas": []
+        },
+        {
+          "seed": "17",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "18",
+          "falhas": []
+        },
+        {
+          "seed": "19",
+          "falhas": []
+        },
+        {
+          "seed": "20",
+          "falhas": [
+            "M02"
+          ]
+        },
+        {
+          "seed": "21",
+          "falhas": []
+        },
+        {
+          "seed": "22",
+          "falhas": []
+        },
+        {
+          "seed": "23",
+          "falhas": []
+        },
+        {
+          "seed": "24",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "25",
+          "falhas": []
+        },
+        {
+          "seed": "26",
+          "falhas": []
+        },
+        {
+          "seed": "27",
+          "falhas": []
+        },
+        {
+          "seed": "28",
+          "falhas": []
+        },
+        {
+          "seed": "29",
+          "falhas": []
+        },
+        {
+          "seed": "30",
+          "falhas": []
+        },
+        {
+          "seed": "31",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "32",
+          "falhas": []
+        },
+        {
+          "seed": "33",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "34",
+          "falhas": []
+        },
+        {
+          "seed": "35",
+          "falhas": []
+        },
+        {
+          "seed": "36",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "37",
+          "falhas": []
+        },
+        {
+          "seed": "38",
+          "falhas": []
+        },
+        {
+          "seed": "39",
+          "falhas": []
+        },
+        {
+          "seed": "40",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "41",
+          "falhas": []
+        },
+        {
+          "seed": "42",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "43",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "44",
+          "falhas": []
+        },
+        {
+          "seed": "45",
+          "falhas": []
+        },
+        {
+          "seed": "46",
+          "falhas": []
+        },
+        {
+          "seed": "47",
+          "falhas": []
+        },
+        {
+          "seed": "48",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "49",
+          "falhas": []
+        },
+        {
+          "seed": "50",
+          "falhas": []
+        },
+        {
+          "seed": "51",
+          "falhas": [
+            "M02"
+          ]
+        },
+        {
+          "seed": "52",
+          "falhas": []
+        },
+        {
+          "seed": "53",
+          "falhas": []
+        },
+        {
+          "seed": "54",
+          "falhas": []
+        },
+        {
+          "seed": "55",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "56",
+          "falhas": []
+        },
+        {
+          "seed": "57",
+          "falhas": []
+        },
+        {
+          "seed": "58",
+          "falhas": []
+        },
+        {
+          "seed": "59",
+          "falhas": []
+        },
+        {
+          "seed": "60",
+          "falhas": []
+        },
+        {
+          "seed": "61",
+          "falhas": []
+        },
+        {
+          "seed": "62",
+          "falhas": []
+        },
+        {
+          "seed": "63",
+          "falhas": []
+        },
+        {
+          "seed": "64",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "65",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "66",
+          "falhas": []
+        },
+        {
+          "seed": "67",
+          "falhas": []
+        },
+        {
+          "seed": "68",
+          "falhas": []
+        },
+        {
+          "seed": "69",
+          "falhas": []
+        },
+        {
+          "seed": "70",
+          "falhas": []
+        },
+        {
+          "seed": "71",
+          "falhas": []
+        },
+        {
+          "seed": "72",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "73",
+          "falhas": []
+        },
+        {
+          "seed": "74",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "75",
+          "falhas": [
+            "A03",
+            "M02",
+            "M07"
+          ]
+        },
+        {
+          "seed": "76",
+          "falhas": []
+        },
+        {
+          "seed": "77",
+          "falhas": []
+        },
+        {
+          "seed": "78",
+          "falhas": []
+        },
+        {
+          "seed": "79",
+          "falhas": [
+            "M09",
+            "M10"
+          ]
+        },
+        {
+          "seed": "80",
+          "falhas": []
+        },
+        {
+          "seed": "81",
+          "falhas": []
+        },
+        {
+          "seed": "82",
+          "falhas": []
+        },
+        {
+          "seed": "83",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "84",
+          "falhas": []
+        },
+        {
+          "seed": "85",
+          "falhas": [
+            "M07",
+            "M10"
+          ]
+        },
+        {
+          "seed": "86",
+          "falhas": []
+        },
+        {
+          "seed": "87",
+          "falhas": [
+            "M01",
+            "M02"
+          ]
+        },
+        {
+          "seed": "88",
+          "falhas": []
+        },
+        {
+          "seed": "89",
+          "falhas": []
+        },
+        {
+          "seed": "90",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "91",
+          "falhas": []
+        },
+        {
+          "seed": "92",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "93",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "94",
+          "falhas": []
+        },
+        {
+          "seed": "95",
+          "falhas": []
+        },
+        {
+          "seed": "96",
+          "falhas": []
+        },
+        {
+          "seed": "97",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "98",
+          "falhas": []
+        },
+        {
+          "seed": "99",
+          "falhas": []
+        },
+        {
+          "seed": "100",
+          "falhas": [
+            "M07"
+          ]
+        }
+      ]
+    },
+    "base:report-384-1001": {
+      "aprovadas": 60,
+      "falhas": {
+        "A03": 5,
+        "M07": 22,
+        "M01": 4,
+        "M10": 4,
+        "M03": 7,
+        "M08": 4,
+        "M09": 2
+      },
+      "seeds": [
+        {
+          "seed": "1001",
+          "falhas": []
+        },
+        {
+          "seed": "1002",
+          "falhas": [
+            "A03",
+            "M07"
+          ]
+        },
+        {
+          "seed": "1003",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1004",
+          "falhas": []
+        },
+        {
+          "seed": "1005",
+          "falhas": []
+        },
+        {
+          "seed": "1006",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1007",
+          "falhas": [
+            "M01"
+          ]
+        },
+        {
+          "seed": "1008",
+          "falhas": []
+        },
+        {
+          "seed": "1009",
+          "falhas": []
+        },
+        {
+          "seed": "1010",
+          "falhas": []
+        },
+        {
+          "seed": "1011",
+          "falhas": []
+        },
+        {
+          "seed": "1012",
+          "falhas": []
+        },
+        {
+          "seed": "1013",
+          "falhas": []
+        },
+        {
+          "seed": "1014",
+          "falhas": []
+        },
+        {
+          "seed": "1015",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "1016",
+          "falhas": []
+        },
+        {
+          "seed": "1017",
+          "falhas": [
+            "M03",
+            "M08"
+          ]
+        },
+        {
+          "seed": "1018",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "1019",
+          "falhas": []
+        },
+        {
+          "seed": "1020",
+          "falhas": []
+        },
+        {
+          "seed": "1021",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "1022",
+          "falhas": []
+        },
+        {
+          "seed": "1023",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1024",
+          "falhas": [
+            "M01"
+          ]
+        },
+        {
+          "seed": "1025",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "1026",
+          "falhas": []
+        },
+        {
+          "seed": "1027",
+          "falhas": []
+        },
+        {
+          "seed": "1028",
+          "falhas": []
+        },
+        {
+          "seed": "1029",
+          "falhas": []
+        },
+        {
+          "seed": "1030",
+          "falhas": []
+        },
+        {
+          "seed": "1031",
+          "falhas": []
+        },
+        {
+          "seed": "1032",
+          "falhas": []
+        },
+        {
+          "seed": "1033",
+          "falhas": [
+            "M03",
+            "M07",
+            "M08"
+          ]
+        },
+        {
+          "seed": "1034",
+          "falhas": []
+        },
+        {
+          "seed": "1035",
+          "falhas": []
+        },
+        {
+          "seed": "1036",
+          "falhas": []
+        },
+        {
+          "seed": "1037",
+          "falhas": []
+        },
+        {
+          "seed": "1038",
+          "falhas": []
+        },
+        {
+          "seed": "1039",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1040",
+          "falhas": []
+        },
+        {
+          "seed": "1041",
+          "falhas": []
+        },
+        {
+          "seed": "1042",
+          "falhas": []
+        },
+        {
+          "seed": "1043",
+          "falhas": []
+        },
+        {
+          "seed": "1044",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "1045",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1046",
+          "falhas": []
+        },
+        {
+          "seed": "1047",
+          "falhas": [
+            "M01"
+          ]
+        },
+        {
+          "seed": "1048",
+          "falhas": []
+        },
+        {
+          "seed": "1049",
+          "falhas": []
+        },
+        {
+          "seed": "1050",
+          "falhas": []
+        },
+        {
+          "seed": "1051",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "1052",
+          "falhas": []
+        },
+        {
+          "seed": "1053",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "1054",
+          "falhas": []
+        },
+        {
+          "seed": "1055",
+          "falhas": []
+        },
+        {
+          "seed": "1056",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1057",
+          "falhas": []
+        },
+        {
+          "seed": "1058",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "1059",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1060",
+          "falhas": [
+            "M07",
+            "M09"
+          ]
+        },
+        {
+          "seed": "1061",
+          "falhas": []
+        },
+        {
+          "seed": "1062",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1063",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1064",
+          "falhas": []
+        },
+        {
+          "seed": "1065",
+          "falhas": [
+            "M03",
+            "M07"
+          ]
+        },
+        {
+          "seed": "1066",
+          "falhas": []
+        },
+        {
+          "seed": "1067",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1068",
+          "falhas": []
+        },
+        {
+          "seed": "1069",
+          "falhas": []
+        },
+        {
+          "seed": "1070",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1071",
+          "falhas": []
+        },
+        {
+          "seed": "1072",
+          "falhas": []
+        },
+        {
+          "seed": "1073",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1074",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "1075",
+          "falhas": []
+        },
+        {
+          "seed": "1076",
+          "falhas": []
+        },
+        {
+          "seed": "1077",
+          "falhas": [
+            "M01"
+          ]
+        },
+        {
+          "seed": "1078",
+          "falhas": [
+            "M09"
+          ]
+        },
+        {
+          "seed": "1079",
+          "falhas": []
+        },
+        {
+          "seed": "1080",
+          "falhas": []
+        },
+        {
+          "seed": "1081",
+          "falhas": []
+        },
+        {
+          "seed": "1082",
+          "falhas": [
+            "A03",
+            "M07"
+          ]
+        },
+        {
+          "seed": "1083",
+          "falhas": []
+        },
+        {
+          "seed": "1084",
+          "falhas": []
+        },
+        {
+          "seed": "1085",
+          "falhas": []
+        },
+        {
+          "seed": "1086",
+          "falhas": []
+        },
+        {
+          "seed": "1087",
+          "falhas": []
+        },
+        {
+          "seed": "1088",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1089",
+          "falhas": []
+        },
+        {
+          "seed": "1090",
+          "falhas": []
+        },
+        {
+          "seed": "1091",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1092",
+          "falhas": [
+            "M03",
+            "M07"
+          ]
+        },
+        {
+          "seed": "1093",
+          "falhas": []
+        },
+        {
+          "seed": "1094",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1095",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "1096",
+          "falhas": []
+        },
+        {
+          "seed": "1097",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "1098",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "1099",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1100",
+          "falhas": []
+        }
+      ]
+    },
+    "base:report-768-2001": {
+      "aprovadas": 77,
+      "falhas": {
+        "M07": 10,
+        "M09": 4,
+        "M10": 3,
+        "M01": 1,
+        "M08": 3,
+        "A03": 2,
+        "M02": 3,
+        "M03": 3,
+        "M04": 1,
+        "M05": 2
+      },
+      "seeds": [
+        {
+          "seed": "2001",
+          "falhas": []
+        },
+        {
+          "seed": "2002",
+          "falhas": [
+            "M07",
+            "M09"
+          ]
+        },
+        {
+          "seed": "2003",
+          "falhas": [
+            "M07",
+            "M10"
+          ]
+        },
+        {
+          "seed": "2004",
+          "falhas": []
+        },
+        {
+          "seed": "2005",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "2006",
+          "falhas": []
+        },
+        {
+          "seed": "2007",
+          "falhas": [
+            "M01",
+            "M08"
+          ]
+        },
+        {
+          "seed": "2008",
+          "falhas": []
+        },
+        {
+          "seed": "2009",
+          "falhas": []
+        },
+        {
+          "seed": "2010",
+          "falhas": []
+        },
+        {
+          "seed": "2011",
+          "falhas": []
+        },
+        {
+          "seed": "2012",
+          "falhas": []
+        },
+        {
+          "seed": "2013",
+          "falhas": [
+            "M09"
+          ]
+        },
+        {
+          "seed": "2014",
+          "falhas": []
+        },
+        {
+          "seed": "2015",
+          "falhas": []
+        },
+        {
+          "seed": "2016",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "2017",
+          "falhas": []
+        },
+        {
+          "seed": "2018",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "2019",
+          "falhas": []
+        },
+        {
+          "seed": "2020",
+          "falhas": []
+        },
+        {
+          "seed": "2021",
+          "falhas": [
+            "M02",
+            "M08"
+          ]
+        },
+        {
+          "seed": "2022",
+          "falhas": []
+        },
+        {
+          "seed": "2023",
+          "falhas": []
+        },
+        {
+          "seed": "2024",
+          "falhas": []
+        },
+        {
+          "seed": "2025",
+          "falhas": []
+        },
+        {
+          "seed": "2026",
+          "falhas": []
+        },
+        {
+          "seed": "2027",
+          "falhas": []
+        },
+        {
+          "seed": "2028",
+          "falhas": []
+        },
+        {
+          "seed": "2029",
+          "falhas": []
+        },
+        {
+          "seed": "2030",
+          "falhas": []
+        },
+        {
+          "seed": "2031",
+          "falhas": []
+        },
+        {
+          "seed": "2032",
+          "falhas": []
+        },
+        {
+          "seed": "2033",
+          "falhas": []
+        },
+        {
+          "seed": "2034",
+          "falhas": []
+        },
+        {
+          "seed": "2035",
+          "falhas": []
+        },
+        {
+          "seed": "2036",
+          "falhas": [
+            "M03",
+            "M08"
+          ]
+        },
+        {
+          "seed": "2037",
+          "falhas": []
+        },
+        {
+          "seed": "2038",
+          "falhas": []
+        },
+        {
+          "seed": "2039",
+          "falhas": []
+        },
+        {
+          "seed": "2040",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "2041",
+          "falhas": []
+        },
+        {
+          "seed": "2042",
+          "falhas": []
+        },
+        {
+          "seed": "2043",
+          "falhas": [
+            "M02",
+            "M07"
+          ]
+        },
+        {
+          "seed": "2044",
+          "falhas": []
+        },
+        {
+          "seed": "2045",
+          "falhas": []
+        },
+        {
+          "seed": "2046",
+          "falhas": []
+        },
+        {
+          "seed": "2047",
+          "falhas": []
+        },
+        {
+          "seed": "2048",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "2049",
+          "falhas": []
+        },
+        {
+          "seed": "2050",
+          "falhas": []
+        },
+        {
+          "seed": "2051",
+          "falhas": [
+            "M04",
+            "M07"
+          ]
+        },
+        {
+          "seed": "2052",
+          "falhas": []
+        },
+        {
+          "seed": "2053",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "2054",
+          "falhas": []
+        },
+        {
+          "seed": "2055",
+          "falhas": []
+        },
+        {
+          "seed": "2056",
+          "falhas": []
+        },
+        {
+          "seed": "2057",
+          "falhas": []
+        },
+        {
+          "seed": "2058",
+          "falhas": []
+        },
+        {
+          "seed": "2059",
+          "falhas": []
+        },
+        {
+          "seed": "2060",
+          "falhas": [
+            "M05"
+          ]
+        },
+        {
+          "seed": "2061",
+          "falhas": []
+        },
+        {
+          "seed": "2062",
+          "falhas": []
+        },
+        {
+          "seed": "2063",
+          "falhas": []
+        },
+        {
+          "seed": "2064",
+          "falhas": []
+        },
+        {
+          "seed": "2065",
+          "falhas": []
+        },
+        {
+          "seed": "2066",
+          "falhas": [
+            "M02"
+          ]
+        },
+        {
+          "seed": "2067",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "2068",
+          "falhas": []
+        },
+        {
+          "seed": "2069",
+          "falhas": []
+        },
+        {
+          "seed": "2070",
+          "falhas": []
+        },
+        {
+          "seed": "2071",
+          "falhas": []
+        },
+        {
+          "seed": "2072",
+          "falhas": []
+        },
+        {
+          "seed": "2073",
+          "falhas": []
+        },
+        {
+          "seed": "2074",
+          "falhas": []
+        },
+        {
+          "seed": "2075",
+          "falhas": [
+            "M05"
+          ]
+        },
+        {
+          "seed": "2076",
+          "falhas": []
+        },
+        {
+          "seed": "2077",
+          "falhas": []
+        },
+        {
+          "seed": "2078",
+          "falhas": []
+        },
+        {
+          "seed": "2079",
+          "falhas": []
+        },
+        {
+          "seed": "2080",
+          "falhas": []
+        },
+        {
+          "seed": "2081",
+          "falhas": []
+        },
+        {
+          "seed": "2082",
+          "falhas": [
+            "M07",
+            "M09"
+          ]
+        },
+        {
+          "seed": "2083",
+          "falhas": []
+        },
+        {
+          "seed": "2084",
+          "falhas": []
+        },
+        {
+          "seed": "2085",
+          "falhas": []
+        },
+        {
+          "seed": "2086",
+          "falhas": []
+        },
+        {
+          "seed": "2087",
+          "falhas": []
+        },
+        {
+          "seed": "2088",
+          "falhas": []
+        },
+        {
+          "seed": "2089",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "2090",
+          "falhas": []
+        },
+        {
+          "seed": "2091",
+          "falhas": []
+        },
+        {
+          "seed": "2092",
+          "falhas": [
+            "M03",
+            "M10"
+          ]
+        },
+        {
+          "seed": "2093",
+          "falhas": []
+        },
+        {
+          "seed": "2094",
+          "falhas": []
+        },
+        {
+          "seed": "2095",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "2096",
+          "falhas": []
+        },
+        {
+          "seed": "2097",
+          "falhas": [
+            "M09"
+          ]
+        },
+        {
+          "seed": "2098",
+          "falhas": []
+        },
+        {
+          "seed": "2099",
+          "falhas": []
+        },
+        {
+          "seed": "2100",
+          "falhas": []
+        }
+      ]
+    },
+    "candidate:report-384-1": {
+      "aprovadas": 77,
+      "falhas": {
+        "M08": 3,
+        "M07": 12,
+        "A03": 5,
+        "M02": 4,
+        "M09": 1,
+        "M10": 2
+      },
+      "seeds": [
+        {
+          "seed": "1",
+          "falhas": []
+        },
+        {
+          "seed": "2",
+          "falhas": []
+        },
+        {
+          "seed": "3",
+          "falhas": []
+        },
+        {
+          "seed": "4",
+          "falhas": []
+        },
+        {
+          "seed": "5",
+          "falhas": []
+        },
+        {
+          "seed": "6",
+          "falhas": []
+        },
+        {
+          "seed": "7",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "8",
+          "falhas": []
+        },
+        {
+          "seed": "9",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "10",
+          "falhas": []
+        },
+        {
+          "seed": "11",
+          "falhas": []
+        },
+        {
+          "seed": "12",
+          "falhas": []
+        },
+        {
+          "seed": "13",
+          "falhas": []
+        },
+        {
+          "seed": "14",
+          "falhas": []
+        },
+        {
+          "seed": "15",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "16",
+          "falhas": []
+        },
+        {
+          "seed": "17",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "18",
+          "falhas": []
+        },
+        {
+          "seed": "19",
+          "falhas": []
+        },
+        {
+          "seed": "20",
+          "falhas": [
+            "A03",
+            "M02"
+          ]
+        },
+        {
+          "seed": "21",
+          "falhas": []
+        },
+        {
+          "seed": "22",
+          "falhas": []
+        },
+        {
+          "seed": "23",
+          "falhas": []
+        },
+        {
+          "seed": "24",
+          "falhas": []
+        },
+        {
+          "seed": "25",
+          "falhas": []
+        },
+        {
+          "seed": "26",
+          "falhas": []
+        },
+        {
+          "seed": "27",
+          "falhas": []
+        },
+        {
+          "seed": "28",
+          "falhas": []
+        },
+        {
+          "seed": "29",
+          "falhas": []
+        },
+        {
+          "seed": "30",
+          "falhas": []
+        },
+        {
+          "seed": "31",
+          "falhas": []
+        },
+        {
+          "seed": "32",
+          "falhas": []
+        },
+        {
+          "seed": "33",
+          "falhas": []
+        },
+        {
+          "seed": "34",
+          "falhas": []
+        },
+        {
+          "seed": "35",
+          "falhas": []
+        },
+        {
+          "seed": "36",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "37",
+          "falhas": []
+        },
+        {
+          "seed": "38",
+          "falhas": []
+        },
+        {
+          "seed": "39",
+          "falhas": []
+        },
+        {
+          "seed": "40",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "41",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "42",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "43",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "44",
+          "falhas": []
+        },
+        {
+          "seed": "45",
+          "falhas": []
+        },
+        {
+          "seed": "46",
+          "falhas": []
+        },
+        {
+          "seed": "47",
+          "falhas": []
+        },
+        {
+          "seed": "48",
+          "falhas": []
+        },
+        {
+          "seed": "49",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "50",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "51",
+          "falhas": [
+            "M02",
+            "M09"
+          ]
+        },
+        {
+          "seed": "52",
+          "falhas": []
+        },
+        {
+          "seed": "53",
+          "falhas": []
+        },
+        {
+          "seed": "54",
+          "falhas": []
+        },
+        {
+          "seed": "55",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "56",
+          "falhas": []
+        },
+        {
+          "seed": "57",
+          "falhas": []
+        },
+        {
+          "seed": "58",
+          "falhas": []
+        },
+        {
+          "seed": "59",
+          "falhas": []
+        },
+        {
+          "seed": "60",
+          "falhas": []
+        },
+        {
+          "seed": "61",
+          "falhas": []
+        },
+        {
+          "seed": "62",
+          "falhas": []
+        },
+        {
+          "seed": "63",
+          "falhas": []
+        },
+        {
+          "seed": "64",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "65",
+          "falhas": []
+        },
+        {
+          "seed": "66",
+          "falhas": []
+        },
+        {
+          "seed": "67",
+          "falhas": []
+        },
+        {
+          "seed": "68",
+          "falhas": []
+        },
+        {
+          "seed": "69",
+          "falhas": []
+        },
+        {
+          "seed": "70",
+          "falhas": []
+        },
+        {
+          "seed": "71",
+          "falhas": []
+        },
+        {
+          "seed": "72",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "73",
+          "falhas": []
+        },
+        {
+          "seed": "74",
+          "falhas": []
+        },
+        {
+          "seed": "75",
+          "falhas": [
+            "A03",
+            "M02"
+          ]
+        },
+        {
+          "seed": "76",
+          "falhas": []
+        },
+        {
+          "seed": "77",
+          "falhas": []
+        },
+        {
+          "seed": "78",
+          "falhas": []
+        },
+        {
+          "seed": "79",
+          "falhas": []
+        },
+        {
+          "seed": "80",
+          "falhas": []
+        },
+        {
+          "seed": "81",
+          "falhas": []
+        },
+        {
+          "seed": "82",
+          "falhas": []
+        },
+        {
+          "seed": "83",
+          "falhas": []
+        },
+        {
+          "seed": "84",
+          "falhas": []
+        },
+        {
+          "seed": "85",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "86",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "87",
+          "falhas": [
+            "M02",
+            "M08"
+          ]
+        },
+        {
+          "seed": "88",
+          "falhas": []
+        },
+        {
+          "seed": "89",
+          "falhas": []
+        },
+        {
+          "seed": "90",
+          "falhas": []
+        },
+        {
+          "seed": "91",
+          "falhas": []
+        },
+        {
+          "seed": "92",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "93",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "94",
+          "falhas": []
+        },
+        {
+          "seed": "95",
+          "falhas": []
+        },
+        {
+          "seed": "96",
+          "falhas": []
+        },
+        {
+          "seed": "97",
+          "falhas": []
+        },
+        {
+          "seed": "98",
+          "falhas": []
+        },
+        {
+          "seed": "99",
+          "falhas": []
+        },
+        {
+          "seed": "100",
+          "falhas": [
+            "M07"
+          ]
+        }
+      ]
+    },
+    "candidate:report-384-1001": {
+      "aprovadas": 72,
+      "falhas": {
+        "A03": 5,
+        "M07": 15,
+        "M08": 2,
+        "M01": 2,
+        "M10": 3,
+        "M03": 2,
+        "M09": 1
+      },
+      "seeds": [
+        {
+          "seed": "1001",
+          "falhas": []
+        },
+        {
+          "seed": "1002",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "1003",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1004",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "1005",
+          "falhas": []
+        },
+        {
+          "seed": "1006",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1007",
+          "falhas": [
+            "M01"
+          ]
+        },
+        {
+          "seed": "1008",
+          "falhas": []
+        },
+        {
+          "seed": "1009",
+          "falhas": []
+        },
+        {
+          "seed": "1010",
+          "falhas": []
+        },
+        {
+          "seed": "1011",
+          "falhas": []
+        },
+        {
+          "seed": "1012",
+          "falhas": []
+        },
+        {
+          "seed": "1013",
+          "falhas": []
+        },
+        {
+          "seed": "1014",
+          "falhas": []
+        },
+        {
+          "seed": "1015",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "1016",
+          "falhas": []
+        },
+        {
+          "seed": "1017",
+          "falhas": []
+        },
+        {
+          "seed": "1018",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "1019",
+          "falhas": []
+        },
+        {
+          "seed": "1020",
+          "falhas": []
+        },
+        {
+          "seed": "1021",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "1022",
+          "falhas": []
+        },
+        {
+          "seed": "1023",
+          "falhas": []
+        },
+        {
+          "seed": "1024",
+          "falhas": [
+            "M01"
+          ]
+        },
+        {
+          "seed": "1025",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "1026",
+          "falhas": []
+        },
+        {
+          "seed": "1027",
+          "falhas": []
+        },
+        {
+          "seed": "1028",
+          "falhas": []
+        },
+        {
+          "seed": "1029",
+          "falhas": []
+        },
+        {
+          "seed": "1030",
+          "falhas": []
+        },
+        {
+          "seed": "1031",
+          "falhas": []
+        },
+        {
+          "seed": "1032",
+          "falhas": []
+        },
+        {
+          "seed": "1033",
+          "falhas": [
+            "M03",
+            "M08"
+          ]
+        },
+        {
+          "seed": "1034",
+          "falhas": []
+        },
+        {
+          "seed": "1035",
+          "falhas": []
+        },
+        {
+          "seed": "1036",
+          "falhas": []
+        },
+        {
+          "seed": "1037",
+          "falhas": []
+        },
+        {
+          "seed": "1038",
+          "falhas": []
+        },
+        {
+          "seed": "1039",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1040",
+          "falhas": []
+        },
+        {
+          "seed": "1041",
+          "falhas": []
+        },
+        {
+          "seed": "1042",
+          "falhas": []
+        },
+        {
+          "seed": "1043",
+          "falhas": []
+        },
+        {
+          "seed": "1044",
+          "falhas": []
+        },
+        {
+          "seed": "1045",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1046",
+          "falhas": []
+        },
+        {
+          "seed": "1047",
+          "falhas": []
+        },
+        {
+          "seed": "1048",
+          "falhas": []
+        },
+        {
+          "seed": "1049",
+          "falhas": []
+        },
+        {
+          "seed": "1050",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1051",
+          "falhas": []
+        },
+        {
+          "seed": "1052",
+          "falhas": [
+            "M09"
+          ]
+        },
+        {
+          "seed": "1053",
+          "falhas": []
+        },
+        {
+          "seed": "1054",
+          "falhas": []
+        },
+        {
+          "seed": "1055",
+          "falhas": []
+        },
+        {
+          "seed": "1056",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1057",
+          "falhas": []
+        },
+        {
+          "seed": "1058",
+          "falhas": []
+        },
+        {
+          "seed": "1059",
+          "falhas": []
+        },
+        {
+          "seed": "1060",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1061",
+          "falhas": []
+        },
+        {
+          "seed": "1062",
+          "falhas": []
+        },
+        {
+          "seed": "1063",
+          "falhas": []
+        },
+        {
+          "seed": "1064",
+          "falhas": []
+        },
+        {
+          "seed": "1065",
+          "falhas": [
+            "M03",
+            "M07"
+          ]
+        },
+        {
+          "seed": "1066",
+          "falhas": []
+        },
+        {
+          "seed": "1067",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1068",
+          "falhas": []
+        },
+        {
+          "seed": "1069",
+          "falhas": []
+        },
+        {
+          "seed": "1070",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1071",
+          "falhas": []
+        },
+        {
+          "seed": "1072",
+          "falhas": []
+        },
+        {
+          "seed": "1073",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1074",
+          "falhas": []
+        },
+        {
+          "seed": "1075",
+          "falhas": []
+        },
+        {
+          "seed": "1076",
+          "falhas": []
+        },
+        {
+          "seed": "1077",
+          "falhas": []
+        },
+        {
+          "seed": "1078",
+          "falhas": []
+        },
+        {
+          "seed": "1079",
+          "falhas": []
+        },
+        {
+          "seed": "1080",
+          "falhas": []
+        },
+        {
+          "seed": "1081",
+          "falhas": []
+        },
+        {
+          "seed": "1082",
+          "falhas": []
+        },
+        {
+          "seed": "1083",
+          "falhas": []
+        },
+        {
+          "seed": "1084",
+          "falhas": []
+        },
+        {
+          "seed": "1085",
+          "falhas": []
+        },
+        {
+          "seed": "1086",
+          "falhas": []
+        },
+        {
+          "seed": "1087",
+          "falhas": []
+        },
+        {
+          "seed": "1088",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1089",
+          "falhas": []
+        },
+        {
+          "seed": "1090",
+          "falhas": []
+        },
+        {
+          "seed": "1091",
+          "falhas": []
+        },
+        {
+          "seed": "1092",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1093",
+          "falhas": []
+        },
+        {
+          "seed": "1094",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1095",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "1096",
+          "falhas": []
+        },
+        {
+          "seed": "1097",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "1098",
+          "falhas": []
+        },
+        {
+          "seed": "1099",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1100",
+          "falhas": [
+            "A03"
+          ]
+        }
+      ]
+    },
+    "iteration2:report-384-1": {
+      "aprovadas": 78,
+      "falhas": {
+        "M08": 3,
+        "M10": 2,
+        "M05": 2,
+        "A03": 6,
+        "M07": 8,
+        "M03": 2
+      },
+      "seeds": [
+        {
+          "seed": "1",
+          "falhas": []
+        },
+        {
+          "seed": "2",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "3",
+          "falhas": []
+        },
+        {
+          "seed": "4",
+          "falhas": []
+        },
+        {
+          "seed": "5",
+          "falhas": []
+        },
+        {
+          "seed": "6",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "7",
+          "falhas": []
+        },
+        {
+          "seed": "8",
+          "falhas": [
+            "M05"
+          ]
+        },
+        {
+          "seed": "9",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "10",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "11",
+          "falhas": []
+        },
+        {
+          "seed": "12",
+          "falhas": []
+        },
+        {
+          "seed": "13",
+          "falhas": []
+        },
+        {
+          "seed": "14",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "15",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "16",
+          "falhas": []
+        },
+        {
+          "seed": "17",
+          "falhas": []
+        },
+        {
+          "seed": "18",
+          "falhas": [
+            "M05"
+          ]
+        },
+        {
+          "seed": "19",
+          "falhas": []
+        },
+        {
+          "seed": "20",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "21",
+          "falhas": []
+        },
+        {
+          "seed": "22",
+          "falhas": []
+        },
+        {
+          "seed": "23",
+          "falhas": []
+        },
+        {
+          "seed": "24",
+          "falhas": []
+        },
+        {
+          "seed": "25",
+          "falhas": []
+        },
+        {
+          "seed": "26",
+          "falhas": [
+            "A03",
+            "M07"
+          ]
+        },
+        {
+          "seed": "27",
+          "falhas": []
+        },
+        {
+          "seed": "28",
+          "falhas": []
+        },
+        {
+          "seed": "29",
+          "falhas": []
+        },
+        {
+          "seed": "30",
+          "falhas": []
+        },
+        {
+          "seed": "31",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "32",
+          "falhas": []
+        },
+        {
+          "seed": "33",
+          "falhas": []
+        },
+        {
+          "seed": "34",
+          "falhas": []
+        },
+        {
+          "seed": "35",
+          "falhas": []
+        },
+        {
+          "seed": "36",
+          "falhas": []
+        },
+        {
+          "seed": "37",
+          "falhas": []
+        },
+        {
+          "seed": "38",
+          "falhas": []
+        },
+        {
+          "seed": "39",
+          "falhas": []
+        },
+        {
+          "seed": "40",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "41",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "42",
+          "falhas": []
+        },
+        {
+          "seed": "43",
+          "falhas": []
+        },
+        {
+          "seed": "44",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "45",
+          "falhas": []
+        },
+        {
+          "seed": "46",
+          "falhas": []
+        },
+        {
+          "seed": "47",
+          "falhas": []
+        },
+        {
+          "seed": "48",
+          "falhas": []
+        },
+        {
+          "seed": "49",
+          "falhas": []
+        },
+        {
+          "seed": "50",
+          "falhas": []
+        },
+        {
+          "seed": "51",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "52",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "53",
+          "falhas": []
+        },
+        {
+          "seed": "54",
+          "falhas": []
+        },
+        {
+          "seed": "55",
+          "falhas": []
+        },
+        {
+          "seed": "56",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "57",
+          "falhas": []
+        },
+        {
+          "seed": "58",
+          "falhas": []
+        },
+        {
+          "seed": "59",
+          "falhas": []
+        },
+        {
+          "seed": "60",
+          "falhas": []
+        },
+        {
+          "seed": "61",
+          "falhas": []
+        },
+        {
+          "seed": "62",
+          "falhas": []
+        },
+        {
+          "seed": "63",
+          "falhas": []
+        },
+        {
+          "seed": "64",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "65",
+          "falhas": []
+        },
+        {
+          "seed": "66",
+          "falhas": []
+        },
+        {
+          "seed": "67",
+          "falhas": []
+        },
+        {
+          "seed": "68",
+          "falhas": []
+        },
+        {
+          "seed": "69",
+          "falhas": []
+        },
+        {
+          "seed": "70",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "71",
+          "falhas": []
+        },
+        {
+          "seed": "72",
+          "falhas": []
+        },
+        {
+          "seed": "73",
+          "falhas": []
+        },
+        {
+          "seed": "74",
+          "falhas": []
+        },
+        {
+          "seed": "75",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "76",
+          "falhas": []
+        },
+        {
+          "seed": "77",
+          "falhas": []
+        },
+        {
+          "seed": "78",
+          "falhas": []
+        },
+        {
+          "seed": "79",
+          "falhas": []
+        },
+        {
+          "seed": "80",
+          "falhas": []
+        },
+        {
+          "seed": "81",
+          "falhas": []
+        },
+        {
+          "seed": "82",
+          "falhas": []
+        },
+        {
+          "seed": "83",
+          "falhas": []
+        },
+        {
+          "seed": "84",
+          "falhas": []
+        },
+        {
+          "seed": "85",
+          "falhas": []
+        },
+        {
+          "seed": "86",
+          "falhas": []
+        },
+        {
+          "seed": "87",
+          "falhas": []
+        },
+        {
+          "seed": "88",
+          "falhas": []
+        },
+        {
+          "seed": "89",
+          "falhas": []
+        },
+        {
+          "seed": "90",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "91",
+          "falhas": []
+        },
+        {
+          "seed": "92",
+          "falhas": []
+        },
+        {
+          "seed": "93",
+          "falhas": []
+        },
+        {
+          "seed": "94",
+          "falhas": []
+        },
+        {
+          "seed": "95",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "96",
+          "falhas": []
+        },
+        {
+          "seed": "97",
+          "falhas": []
+        },
+        {
+          "seed": "98",
+          "falhas": []
+        },
+        {
+          "seed": "99",
+          "falhas": []
+        },
+        {
+          "seed": "100",
+          "falhas": []
+        }
+      ]
+    },
+    "iteration2:report-384-1001": {
+      "aprovadas": 71,
+      "falhas": {
+        "M07": 12,
+        "M03": 4,
+        "M01": 2,
+        "A03": 4,
+        "M08": 7,
+        "M10": 3,
+        "M05": 2,
+        "M06": 1
+      },
+      "seeds": [
+        {
+          "seed": "1001",
+          "falhas": []
+        },
+        {
+          "seed": "1002",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1003",
+          "falhas": []
+        },
+        {
+          "seed": "1004",
+          "falhas": []
+        },
+        {
+          "seed": "1005",
+          "falhas": []
+        },
+        {
+          "seed": "1006",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "1007",
+          "falhas": [
+            "M01",
+            "M03"
+          ]
+        },
+        {
+          "seed": "1008",
+          "falhas": [
+            "A03",
+            "M08"
+          ]
+        },
+        {
+          "seed": "1009",
+          "falhas": []
+        },
+        {
+          "seed": "1010",
+          "falhas": []
+        },
+        {
+          "seed": "1011",
+          "falhas": []
+        },
+        {
+          "seed": "1012",
+          "falhas": []
+        },
+        {
+          "seed": "1013",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1014",
+          "falhas": []
+        },
+        {
+          "seed": "1015",
+          "falhas": []
+        },
+        {
+          "seed": "1016",
+          "falhas": []
+        },
+        {
+          "seed": "1017",
+          "falhas": []
+        },
+        {
+          "seed": "1018",
+          "falhas": [
+            "M07",
+            "M10"
+          ]
+        },
+        {
+          "seed": "1019",
+          "falhas": []
+        },
+        {
+          "seed": "1020",
+          "falhas": []
+        },
+        {
+          "seed": "1021",
+          "falhas": []
+        },
+        {
+          "seed": "1022",
+          "falhas": [
+            "M05"
+          ]
+        },
+        {
+          "seed": "1023",
+          "falhas": []
+        },
+        {
+          "seed": "1024",
+          "falhas": [
+            "M03",
+            "M08"
+          ]
+        },
+        {
+          "seed": "1025",
+          "falhas": []
+        },
+        {
+          "seed": "1026",
+          "falhas": [
+            "A03",
+            "M07"
+          ]
+        },
+        {
+          "seed": "1027",
+          "falhas": [
+            "A03",
+            "M07"
+          ]
+        },
+        {
+          "seed": "1028",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "1029",
+          "falhas": []
+        },
+        {
+          "seed": "1030",
+          "falhas": []
+        },
+        {
+          "seed": "1031",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1032",
+          "falhas": [
+            "M01"
+          ]
+        },
+        {
+          "seed": "1033",
+          "falhas": []
+        },
+        {
+          "seed": "1034",
+          "falhas": []
+        },
+        {
+          "seed": "1035",
+          "falhas": []
+        },
+        {
+          "seed": "1036",
+          "falhas": []
+        },
+        {
+          "seed": "1037",
+          "falhas": []
+        },
+        {
+          "seed": "1038",
+          "falhas": []
+        },
+        {
+          "seed": "1039",
+          "falhas": []
+        },
+        {
+          "seed": "1040",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1041",
+          "falhas": []
+        },
+        {
+          "seed": "1042",
+          "falhas": []
+        },
+        {
+          "seed": "1043",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1044",
+          "falhas": []
+        },
+        {
+          "seed": "1045",
+          "falhas": []
+        },
+        {
+          "seed": "1046",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "1047",
+          "falhas": []
+        },
+        {
+          "seed": "1048",
+          "falhas": []
+        },
+        {
+          "seed": "1049",
+          "falhas": []
+        },
+        {
+          "seed": "1050",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1051",
+          "falhas": []
+        },
+        {
+          "seed": "1052",
+          "falhas": []
+        },
+        {
+          "seed": "1053",
+          "falhas": []
+        },
+        {
+          "seed": "1054",
+          "falhas": []
+        },
+        {
+          "seed": "1055",
+          "falhas": []
+        },
+        {
+          "seed": "1056",
+          "falhas": [
+            "M05"
+          ]
+        },
+        {
+          "seed": "1057",
+          "falhas": []
+        },
+        {
+          "seed": "1058",
+          "falhas": []
+        },
+        {
+          "seed": "1059",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1060",
+          "falhas": []
+        },
+        {
+          "seed": "1061",
+          "falhas": []
+        },
+        {
+          "seed": "1062",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "1063",
+          "falhas": []
+        },
+        {
+          "seed": "1064",
+          "falhas": []
+        },
+        {
+          "seed": "1065",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1066",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "1067",
+          "falhas": []
+        },
+        {
+          "seed": "1068",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1069",
+          "falhas": [
+            "M06"
+          ]
+        },
+        {
+          "seed": "1070",
+          "falhas": []
+        },
+        {
+          "seed": "1071",
+          "falhas": []
+        },
+        {
+          "seed": "1072",
+          "falhas": []
+        },
+        {
+          "seed": "1073",
+          "falhas": []
+        },
+        {
+          "seed": "1074",
+          "falhas": []
+        },
+        {
+          "seed": "1075",
+          "falhas": []
+        },
+        {
+          "seed": "1076",
+          "falhas": []
+        },
+        {
+          "seed": "1077",
+          "falhas": []
+        },
+        {
+          "seed": "1078",
+          "falhas": []
+        },
+        {
+          "seed": "1079",
+          "falhas": []
+        },
+        {
+          "seed": "1080",
+          "falhas": []
+        },
+        {
+          "seed": "1081",
+          "falhas": []
+        },
+        {
+          "seed": "1082",
+          "falhas": []
+        },
+        {
+          "seed": "1083",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "1084",
+          "falhas": []
+        },
+        {
+          "seed": "1085",
+          "falhas": []
+        },
+        {
+          "seed": "1086",
+          "falhas": []
+        },
+        {
+          "seed": "1087",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "1088",
+          "falhas": []
+        },
+        {
+          "seed": "1089",
+          "falhas": []
+        },
+        {
+          "seed": "1090",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "1091",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "1092",
+          "falhas": []
+        },
+        {
+          "seed": "1093",
+          "falhas": []
+        },
+        {
+          "seed": "1094",
+          "falhas": []
+        },
+        {
+          "seed": "1095",
+          "falhas": []
+        },
+        {
+          "seed": "1096",
+          "falhas": []
+        },
+        {
+          "seed": "1097",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "1098",
+          "falhas": []
+        },
+        {
+          "seed": "1099",
+          "falhas": []
+        },
+        {
+          "seed": "1100",
+          "falhas": []
+        }
+      ]
+    },
+    "iteration3:report-384-1": {
+      "aprovadas": 73,
+      "falhas": {
+        "M09": 1,
+        "M07": 10,
+        "M03": 8,
+        "M08": 3,
+        "M02": 4,
+        "M01": 2
+      },
+      "seeds": [
+        {
+          "seed": "1",
+          "falhas": []
+        },
+        {
+          "seed": "2",
+          "falhas": []
+        },
+        {
+          "seed": "3",
+          "falhas": []
+        },
+        {
+          "seed": "4",
+          "falhas": [
+            "M09"
+          ]
+        },
+        {
+          "seed": "5",
+          "falhas": []
+        },
+        {
+          "seed": "6",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "7",
+          "falhas": []
+        },
+        {
+          "seed": "8",
+          "falhas": []
+        },
+        {
+          "seed": "9",
+          "falhas": []
+        },
+        {
+          "seed": "10",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "11",
+          "falhas": []
+        },
+        {
+          "seed": "12",
+          "falhas": []
+        },
+        {
+          "seed": "13",
+          "falhas": []
+        },
+        {
+          "seed": "14",
+          "falhas": []
+        },
+        {
+          "seed": "15",
+          "falhas": []
+        },
+        {
+          "seed": "16",
+          "falhas": []
+        },
+        {
+          "seed": "17",
+          "falhas": [
+            "M07",
+            "M08"
+          ]
+        },
+        {
+          "seed": "18",
+          "falhas": []
+        },
+        {
+          "seed": "19",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "20",
+          "falhas": [
+            "M02"
+          ]
+        },
+        {
+          "seed": "21",
+          "falhas": []
+        },
+        {
+          "seed": "22",
+          "falhas": []
+        },
+        {
+          "seed": "23",
+          "falhas": []
+        },
+        {
+          "seed": "24",
+          "falhas": []
+        },
+        {
+          "seed": "25",
+          "falhas": []
+        },
+        {
+          "seed": "26",
+          "falhas": []
+        },
+        {
+          "seed": "27",
+          "falhas": []
+        },
+        {
+          "seed": "28",
+          "falhas": []
+        },
+        {
+          "seed": "29",
+          "falhas": []
+        },
+        {
+          "seed": "30",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "31",
+          "falhas": []
+        },
+        {
+          "seed": "32",
+          "falhas": []
+        },
+        {
+          "seed": "33",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "34",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "35",
+          "falhas": []
+        },
+        {
+          "seed": "36",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "37",
+          "falhas": []
+        },
+        {
+          "seed": "38",
+          "falhas": []
+        },
+        {
+          "seed": "39",
+          "falhas": []
+        },
+        {
+          "seed": "40",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "41",
+          "falhas": []
+        },
+        {
+          "seed": "42",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "43",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "44",
+          "falhas": []
+        },
+        {
+          "seed": "45",
+          "falhas": []
+        },
+        {
+          "seed": "46",
+          "falhas": []
+        },
+        {
+          "seed": "47",
+          "falhas": []
+        },
+        {
+          "seed": "48",
+          "falhas": []
+        },
+        {
+          "seed": "49",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "50",
+          "falhas": []
+        },
+        {
+          "seed": "51",
+          "falhas": [
+            "M02"
+          ]
+        },
+        {
+          "seed": "52",
+          "falhas": []
+        },
+        {
+          "seed": "53",
+          "falhas": []
+        },
+        {
+          "seed": "54",
+          "falhas": []
+        },
+        {
+          "seed": "55",
+          "falhas": []
+        },
+        {
+          "seed": "56",
+          "falhas": []
+        },
+        {
+          "seed": "57",
+          "falhas": []
+        },
+        {
+          "seed": "58",
+          "falhas": []
+        },
+        {
+          "seed": "59",
+          "falhas": []
+        },
+        {
+          "seed": "60",
+          "falhas": []
+        },
+        {
+          "seed": "61",
+          "falhas": []
+        },
+        {
+          "seed": "62",
+          "falhas": []
+        },
+        {
+          "seed": "63",
+          "falhas": []
+        },
+        {
+          "seed": "64",
+          "falhas": []
+        },
+        {
+          "seed": "65",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "66",
+          "falhas": []
+        },
+        {
+          "seed": "67",
+          "falhas": []
+        },
+        {
+          "seed": "68",
+          "falhas": []
+        },
+        {
+          "seed": "69",
+          "falhas": []
+        },
+        {
+          "seed": "70",
+          "falhas": []
+        },
+        {
+          "seed": "71",
+          "falhas": []
+        },
+        {
+          "seed": "72",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "73",
+          "falhas": []
+        },
+        {
+          "seed": "74",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "75",
+          "falhas": [
+            "M02"
+          ]
+        },
+        {
+          "seed": "76",
+          "falhas": [
+            "M01"
+          ]
+        },
+        {
+          "seed": "77",
+          "falhas": []
+        },
+        {
+          "seed": "78",
+          "falhas": []
+        },
+        {
+          "seed": "79",
+          "falhas": []
+        },
+        {
+          "seed": "80",
+          "falhas": []
+        },
+        {
+          "seed": "81",
+          "falhas": []
+        },
+        {
+          "seed": "82",
+          "falhas": []
+        },
+        {
+          "seed": "83",
+          "falhas": []
+        },
+        {
+          "seed": "84",
+          "falhas": []
+        },
+        {
+          "seed": "85",
+          "falhas": [
+            "M01"
+          ]
+        },
+        {
+          "seed": "86",
+          "falhas": []
+        },
+        {
+          "seed": "87",
+          "falhas": [
+            "M02"
+          ]
+        },
+        {
+          "seed": "88",
+          "falhas": []
+        },
+        {
+          "seed": "89",
+          "falhas": []
+        },
+        {
+          "seed": "90",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "91",
+          "falhas": []
+        },
+        {
+          "seed": "92",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "93",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "94",
+          "falhas": []
+        },
+        {
+          "seed": "95",
+          "falhas": []
+        },
+        {
+          "seed": "96",
+          "falhas": []
+        },
+        {
+          "seed": "97",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "98",
+          "falhas": []
+        },
+        {
+          "seed": "99",
+          "falhas": []
+        },
+        {
+          "seed": "100",
+          "falhas": [
+            "M07"
+          ]
+        }
+      ]
+    },
+    "iteration3:report-384-1001": {
+      "aprovadas": 67,
+      "falhas": {
+        "M03": 15,
+        "M07": 8,
+        "M01": 4,
+        "M08": 11,
+        "M09": 2,
+        "A03": 1,
+        "M10": 1
+      },
+      "seeds": [
+        {
+          "seed": "1001",
+          "falhas": []
+        },
+        {
+          "seed": "1002",
+          "falhas": []
+        },
+        {
+          "seed": "1003",
+          "falhas": [
+            "M03",
+            "M07"
+          ]
+        },
+        {
+          "seed": "1004",
+          "falhas": []
+        },
+        {
+          "seed": "1005",
+          "falhas": []
+        },
+        {
+          "seed": "1006",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1007",
+          "falhas": [
+            "M01",
+            "M08"
+          ]
+        },
+        {
+          "seed": "1008",
+          "falhas": []
+        },
+        {
+          "seed": "1009",
+          "falhas": []
+        },
+        {
+          "seed": "1010",
+          "falhas": []
+        },
+        {
+          "seed": "1011",
+          "falhas": []
+        },
+        {
+          "seed": "1012",
+          "falhas": []
+        },
+        {
+          "seed": "1013",
+          "falhas": []
+        },
+        {
+          "seed": "1014",
+          "falhas": []
+        },
+        {
+          "seed": "1015",
+          "falhas": []
+        },
+        {
+          "seed": "1016",
+          "falhas": []
+        },
+        {
+          "seed": "1017",
+          "falhas": [
+            "M03",
+            "M08"
+          ]
+        },
+        {
+          "seed": "1018",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "1019",
+          "falhas": []
+        },
+        {
+          "seed": "1020",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "1021",
+          "falhas": []
+        },
+        {
+          "seed": "1022",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "1023",
+          "falhas": []
+        },
+        {
+          "seed": "1024",
+          "falhas": [
+            "M01",
+            "M08"
+          ]
+        },
+        {
+          "seed": "1025",
+          "falhas": []
+        },
+        {
+          "seed": "1026",
+          "falhas": []
+        },
+        {
+          "seed": "1027",
+          "falhas": []
+        },
+        {
+          "seed": "1028",
+          "falhas": []
+        },
+        {
+          "seed": "1029",
+          "falhas": []
+        },
+        {
+          "seed": "1030",
+          "falhas": []
+        },
+        {
+          "seed": "1031",
+          "falhas": []
+        },
+        {
+          "seed": "1032",
+          "falhas": []
+        },
+        {
+          "seed": "1033",
+          "falhas": [
+            "M03",
+            "M08"
+          ]
+        },
+        {
+          "seed": "1034",
+          "falhas": []
+        },
+        {
+          "seed": "1035",
+          "falhas": []
+        },
+        {
+          "seed": "1036",
+          "falhas": []
+        },
+        {
+          "seed": "1037",
+          "falhas": []
+        },
+        {
+          "seed": "1038",
+          "falhas": []
+        },
+        {
+          "seed": "1039",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1040",
+          "falhas": []
+        },
+        {
+          "seed": "1041",
+          "falhas": []
+        },
+        {
+          "seed": "1042",
+          "falhas": []
+        },
+        {
+          "seed": "1043",
+          "falhas": []
+        },
+        {
+          "seed": "1044",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "1045",
+          "falhas": []
+        },
+        {
+          "seed": "1046",
+          "falhas": []
+        },
+        {
+          "seed": "1047",
+          "falhas": [
+            "M01"
+          ]
+        },
+        {
+          "seed": "1048",
+          "falhas": []
+        },
+        {
+          "seed": "1049",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "1050",
+          "falhas": []
+        },
+        {
+          "seed": "1051",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "1052",
+          "falhas": []
+        },
+        {
+          "seed": "1053",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "1054",
+          "falhas": []
+        },
+        {
+          "seed": "1055",
+          "falhas": []
+        },
+        {
+          "seed": "1056",
+          "falhas": []
+        },
+        {
+          "seed": "1057",
+          "falhas": []
+        },
+        {
+          "seed": "1058",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "1059",
+          "falhas": []
+        },
+        {
+          "seed": "1060",
+          "falhas": [
+            "M07",
+            "M09"
+          ]
+        },
+        {
+          "seed": "1061",
+          "falhas": []
+        },
+        {
+          "seed": "1062",
+          "falhas": []
+        },
+        {
+          "seed": "1063",
+          "falhas": [
+            "M03",
+            "M08"
+          ]
+        },
+        {
+          "seed": "1064",
+          "falhas": []
+        },
+        {
+          "seed": "1065",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "1066",
+          "falhas": []
+        },
+        {
+          "seed": "1067",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1068",
+          "falhas": []
+        },
+        {
+          "seed": "1069",
+          "falhas": []
+        },
+        {
+          "seed": "1070",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1071",
+          "falhas": []
+        },
+        {
+          "seed": "1072",
+          "falhas": []
+        },
+        {
+          "seed": "1073",
+          "falhas": []
+        },
+        {
+          "seed": "1074",
+          "falhas": []
+        },
+        {
+          "seed": "1075",
+          "falhas": []
+        },
+        {
+          "seed": "1076",
+          "falhas": []
+        },
+        {
+          "seed": "1077",
+          "falhas": [
+            "M01",
+            "M03"
+          ]
+        },
+        {
+          "seed": "1078",
+          "falhas": [
+            "M09"
+          ]
+        },
+        {
+          "seed": "1079",
+          "falhas": []
+        },
+        {
+          "seed": "1080",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "1081",
+          "falhas": []
+        },
+        {
+          "seed": "1082",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "1083",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "1084",
+          "falhas": []
+        },
+        {
+          "seed": "1085",
+          "falhas": []
+        },
+        {
+          "seed": "1086",
+          "falhas": []
+        },
+        {
+          "seed": "1087",
+          "falhas": []
+        },
+        {
+          "seed": "1088",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1089",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "1090",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "1091",
+          "falhas": []
+        },
+        {
+          "seed": "1092",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "1093",
+          "falhas": []
+        },
+        {
+          "seed": "1094",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1095",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "1096",
+          "falhas": []
+        },
+        {
+          "seed": "1097",
+          "falhas": []
+        },
+        {
+          "seed": "1098",
+          "falhas": [
+            "M03",
+            "M08"
+          ]
+        },
+        {
+          "seed": "1099",
+          "falhas": []
+        },
+        {
+          "seed": "1100",
+          "falhas": []
+        }
+      ]
+    },
+    "final:report-384-1": {
+      "aprovadas": 77,
+      "falhas": {
+        "M08": 3,
+        "M07": 12,
+        "A03": 5,
+        "M02": 4,
+        "M09": 1,
+        "M10": 2
+      },
+      "seeds": [
+        {
+          "seed": "1",
+          "falhas": []
+        },
+        {
+          "seed": "2",
+          "falhas": []
+        },
+        {
+          "seed": "3",
+          "falhas": []
+        },
+        {
+          "seed": "4",
+          "falhas": []
+        },
+        {
+          "seed": "5",
+          "falhas": []
+        },
+        {
+          "seed": "6",
+          "falhas": []
+        },
+        {
+          "seed": "7",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "8",
+          "falhas": []
+        },
+        {
+          "seed": "9",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "10",
+          "falhas": []
+        },
+        {
+          "seed": "11",
+          "falhas": []
+        },
+        {
+          "seed": "12",
+          "falhas": []
+        },
+        {
+          "seed": "13",
+          "falhas": []
+        },
+        {
+          "seed": "14",
+          "falhas": []
+        },
+        {
+          "seed": "15",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "16",
+          "falhas": []
+        },
+        {
+          "seed": "17",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "18",
+          "falhas": []
+        },
+        {
+          "seed": "19",
+          "falhas": []
+        },
+        {
+          "seed": "20",
+          "falhas": [
+            "A03",
+            "M02"
+          ]
+        },
+        {
+          "seed": "21",
+          "falhas": []
+        },
+        {
+          "seed": "22",
+          "falhas": []
+        },
+        {
+          "seed": "23",
+          "falhas": []
+        },
+        {
+          "seed": "24",
+          "falhas": []
+        },
+        {
+          "seed": "25",
+          "falhas": []
+        },
+        {
+          "seed": "26",
+          "falhas": []
+        },
+        {
+          "seed": "27",
+          "falhas": []
+        },
+        {
+          "seed": "28",
+          "falhas": []
+        },
+        {
+          "seed": "29",
+          "falhas": []
+        },
+        {
+          "seed": "30",
+          "falhas": []
+        },
+        {
+          "seed": "31",
+          "falhas": []
+        },
+        {
+          "seed": "32",
+          "falhas": []
+        },
+        {
+          "seed": "33",
+          "falhas": []
+        },
+        {
+          "seed": "34",
+          "falhas": []
+        },
+        {
+          "seed": "35",
+          "falhas": []
+        },
+        {
+          "seed": "36",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "37",
+          "falhas": []
+        },
+        {
+          "seed": "38",
+          "falhas": []
+        },
+        {
+          "seed": "39",
+          "falhas": []
+        },
+        {
+          "seed": "40",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "41",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "42",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "43",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "44",
+          "falhas": []
+        },
+        {
+          "seed": "45",
+          "falhas": []
+        },
+        {
+          "seed": "46",
+          "falhas": []
+        },
+        {
+          "seed": "47",
+          "falhas": []
+        },
+        {
+          "seed": "48",
+          "falhas": []
+        },
+        {
+          "seed": "49",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "50",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "51",
+          "falhas": [
+            "M02",
+            "M09"
+          ]
+        },
+        {
+          "seed": "52",
+          "falhas": []
+        },
+        {
+          "seed": "53",
+          "falhas": []
+        },
+        {
+          "seed": "54",
+          "falhas": []
+        },
+        {
+          "seed": "55",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "56",
+          "falhas": []
+        },
+        {
+          "seed": "57",
+          "falhas": []
+        },
+        {
+          "seed": "58",
+          "falhas": []
+        },
+        {
+          "seed": "59",
+          "falhas": []
+        },
+        {
+          "seed": "60",
+          "falhas": []
+        },
+        {
+          "seed": "61",
+          "falhas": []
+        },
+        {
+          "seed": "62",
+          "falhas": []
+        },
+        {
+          "seed": "63",
+          "falhas": []
+        },
+        {
+          "seed": "64",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "65",
+          "falhas": []
+        },
+        {
+          "seed": "66",
+          "falhas": []
+        },
+        {
+          "seed": "67",
+          "falhas": []
+        },
+        {
+          "seed": "68",
+          "falhas": []
+        },
+        {
+          "seed": "69",
+          "falhas": []
+        },
+        {
+          "seed": "70",
+          "falhas": []
+        },
+        {
+          "seed": "71",
+          "falhas": []
+        },
+        {
+          "seed": "72",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "73",
+          "falhas": []
+        },
+        {
+          "seed": "74",
+          "falhas": []
+        },
+        {
+          "seed": "75",
+          "falhas": [
+            "A03",
+            "M02"
+          ]
+        },
+        {
+          "seed": "76",
+          "falhas": []
+        },
+        {
+          "seed": "77",
+          "falhas": []
+        },
+        {
+          "seed": "78",
+          "falhas": []
+        },
+        {
+          "seed": "79",
+          "falhas": []
+        },
+        {
+          "seed": "80",
+          "falhas": []
+        },
+        {
+          "seed": "81",
+          "falhas": []
+        },
+        {
+          "seed": "82",
+          "falhas": []
+        },
+        {
+          "seed": "83",
+          "falhas": []
+        },
+        {
+          "seed": "84",
+          "falhas": []
+        },
+        {
+          "seed": "85",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "86",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "87",
+          "falhas": [
+            "M02",
+            "M08"
+          ]
+        },
+        {
+          "seed": "88",
+          "falhas": []
+        },
+        {
+          "seed": "89",
+          "falhas": []
+        },
+        {
+          "seed": "90",
+          "falhas": []
+        },
+        {
+          "seed": "91",
+          "falhas": []
+        },
+        {
+          "seed": "92",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "93",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "94",
+          "falhas": []
+        },
+        {
+          "seed": "95",
+          "falhas": []
+        },
+        {
+          "seed": "96",
+          "falhas": []
+        },
+        {
+          "seed": "97",
+          "falhas": []
+        },
+        {
+          "seed": "98",
+          "falhas": []
+        },
+        {
+          "seed": "99",
+          "falhas": []
+        },
+        {
+          "seed": "100",
+          "falhas": [
+            "M07"
+          ]
+        }
+      ]
+    },
+    "final:report-384-1001": {
+      "aprovadas": 72,
+      "falhas": {
+        "A03": 5,
+        "M07": 15,
+        "M08": 2,
+        "M01": 2,
+        "M10": 3,
+        "M03": 2,
+        "M09": 1
+      },
+      "seeds": [
+        {
+          "seed": "1001",
+          "falhas": []
+        },
+        {
+          "seed": "1002",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "1003",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1004",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "1005",
+          "falhas": []
+        },
+        {
+          "seed": "1006",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1007",
+          "falhas": [
+            "M01"
+          ]
+        },
+        {
+          "seed": "1008",
+          "falhas": []
+        },
+        {
+          "seed": "1009",
+          "falhas": []
+        },
+        {
+          "seed": "1010",
+          "falhas": []
+        },
+        {
+          "seed": "1011",
+          "falhas": []
+        },
+        {
+          "seed": "1012",
+          "falhas": []
+        },
+        {
+          "seed": "1013",
+          "falhas": []
+        },
+        {
+          "seed": "1014",
+          "falhas": []
+        },
+        {
+          "seed": "1015",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "1016",
+          "falhas": []
+        },
+        {
+          "seed": "1017",
+          "falhas": []
+        },
+        {
+          "seed": "1018",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "1019",
+          "falhas": []
+        },
+        {
+          "seed": "1020",
+          "falhas": []
+        },
+        {
+          "seed": "1021",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "1022",
+          "falhas": []
+        },
+        {
+          "seed": "1023",
+          "falhas": []
+        },
+        {
+          "seed": "1024",
+          "falhas": [
+            "M01"
+          ]
+        },
+        {
+          "seed": "1025",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "1026",
+          "falhas": []
+        },
+        {
+          "seed": "1027",
+          "falhas": []
+        },
+        {
+          "seed": "1028",
+          "falhas": []
+        },
+        {
+          "seed": "1029",
+          "falhas": []
+        },
+        {
+          "seed": "1030",
+          "falhas": []
+        },
+        {
+          "seed": "1031",
+          "falhas": []
+        },
+        {
+          "seed": "1032",
+          "falhas": []
+        },
+        {
+          "seed": "1033",
+          "falhas": [
+            "M03",
+            "M08"
+          ]
+        },
+        {
+          "seed": "1034",
+          "falhas": []
+        },
+        {
+          "seed": "1035",
+          "falhas": []
+        },
+        {
+          "seed": "1036",
+          "falhas": []
+        },
+        {
+          "seed": "1037",
+          "falhas": []
+        },
+        {
+          "seed": "1038",
+          "falhas": []
+        },
+        {
+          "seed": "1039",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1040",
+          "falhas": []
+        },
+        {
+          "seed": "1041",
+          "falhas": []
+        },
+        {
+          "seed": "1042",
+          "falhas": []
+        },
+        {
+          "seed": "1043",
+          "falhas": []
+        },
+        {
+          "seed": "1044",
+          "falhas": []
+        },
+        {
+          "seed": "1045",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1046",
+          "falhas": []
+        },
+        {
+          "seed": "1047",
+          "falhas": []
+        },
+        {
+          "seed": "1048",
+          "falhas": []
+        },
+        {
+          "seed": "1049",
+          "falhas": []
+        },
+        {
+          "seed": "1050",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1051",
+          "falhas": []
+        },
+        {
+          "seed": "1052",
+          "falhas": [
+            "M09"
+          ]
+        },
+        {
+          "seed": "1053",
+          "falhas": []
+        },
+        {
+          "seed": "1054",
+          "falhas": []
+        },
+        {
+          "seed": "1055",
+          "falhas": []
+        },
+        {
+          "seed": "1056",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1057",
+          "falhas": []
+        },
+        {
+          "seed": "1058",
+          "falhas": []
+        },
+        {
+          "seed": "1059",
+          "falhas": []
+        },
+        {
+          "seed": "1060",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1061",
+          "falhas": []
+        },
+        {
+          "seed": "1062",
+          "falhas": []
+        },
+        {
+          "seed": "1063",
+          "falhas": []
+        },
+        {
+          "seed": "1064",
+          "falhas": []
+        },
+        {
+          "seed": "1065",
+          "falhas": [
+            "M03",
+            "M07"
+          ]
+        },
+        {
+          "seed": "1066",
+          "falhas": []
+        },
+        {
+          "seed": "1067",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1068",
+          "falhas": []
+        },
+        {
+          "seed": "1069",
+          "falhas": []
+        },
+        {
+          "seed": "1070",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1071",
+          "falhas": []
+        },
+        {
+          "seed": "1072",
+          "falhas": []
+        },
+        {
+          "seed": "1073",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1074",
+          "falhas": []
+        },
+        {
+          "seed": "1075",
+          "falhas": []
+        },
+        {
+          "seed": "1076",
+          "falhas": []
+        },
+        {
+          "seed": "1077",
+          "falhas": []
+        },
+        {
+          "seed": "1078",
+          "falhas": []
+        },
+        {
+          "seed": "1079",
+          "falhas": []
+        },
+        {
+          "seed": "1080",
+          "falhas": []
+        },
+        {
+          "seed": "1081",
+          "falhas": []
+        },
+        {
+          "seed": "1082",
+          "falhas": []
+        },
+        {
+          "seed": "1083",
+          "falhas": []
+        },
+        {
+          "seed": "1084",
+          "falhas": []
+        },
+        {
+          "seed": "1085",
+          "falhas": []
+        },
+        {
+          "seed": "1086",
+          "falhas": []
+        },
+        {
+          "seed": "1087",
+          "falhas": []
+        },
+        {
+          "seed": "1088",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1089",
+          "falhas": []
+        },
+        {
+          "seed": "1090",
+          "falhas": []
+        },
+        {
+          "seed": "1091",
+          "falhas": []
+        },
+        {
+          "seed": "1092",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1093",
+          "falhas": []
+        },
+        {
+          "seed": "1094",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1095",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "1096",
+          "falhas": []
+        },
+        {
+          "seed": "1097",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "1098",
+          "falhas": []
+        },
+        {
+          "seed": "1099",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "1100",
+          "falhas": [
+            "A03"
+          ]
+        }
+      ]
+    },
+    "final:report-768-2001": {
+      "aprovadas": 77,
+      "falhas": {
+        "M07": 7,
+        "M09": 6,
+        "A03": 4,
+        "M08": 3,
+        "M02": 3,
+        "M03": 2,
+        "M10": 1,
+        "M05": 2
+      },
+      "seeds": [
+        {
+          "seed": "2001",
+          "falhas": []
+        },
+        {
+          "seed": "2002",
+          "falhas": [
+            "M07",
+            "M09"
+          ]
+        },
+        {
+          "seed": "2003",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "2004",
+          "falhas": []
+        },
+        {
+          "seed": "2005",
+          "falhas": [
+            "M07",
+            "M09"
+          ]
+        },
+        {
+          "seed": "2006",
+          "falhas": []
+        },
+        {
+          "seed": "2007",
+          "falhas": []
+        },
+        {
+          "seed": "2008",
+          "falhas": []
+        },
+        {
+          "seed": "2009",
+          "falhas": []
+        },
+        {
+          "seed": "2010",
+          "falhas": []
+        },
+        {
+          "seed": "2011",
+          "falhas": []
+        },
+        {
+          "seed": "2012",
+          "falhas": []
+        },
+        {
+          "seed": "2013",
+          "falhas": []
+        },
+        {
+          "seed": "2014",
+          "falhas": []
+        },
+        {
+          "seed": "2015",
+          "falhas": []
+        },
+        {
+          "seed": "2016",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "2017",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "2018",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "2019",
+          "falhas": []
+        },
+        {
+          "seed": "2020",
+          "falhas": []
+        },
+        {
+          "seed": "2021",
+          "falhas": [
+            "M02"
+          ]
+        },
+        {
+          "seed": "2022",
+          "falhas": []
+        },
+        {
+          "seed": "2023",
+          "falhas": []
+        },
+        {
+          "seed": "2024",
+          "falhas": []
+        },
+        {
+          "seed": "2025",
+          "falhas": []
+        },
+        {
+          "seed": "2026",
+          "falhas": []
+        },
+        {
+          "seed": "2027",
+          "falhas": []
+        },
+        {
+          "seed": "2028",
+          "falhas": []
+        },
+        {
+          "seed": "2029",
+          "falhas": []
+        },
+        {
+          "seed": "2030",
+          "falhas": []
+        },
+        {
+          "seed": "2031",
+          "falhas": [
+            "M09"
+          ]
+        },
+        {
+          "seed": "2032",
+          "falhas": [
+            "M08"
+          ]
+        },
+        {
+          "seed": "2033",
+          "falhas": []
+        },
+        {
+          "seed": "2034",
+          "falhas": []
+        },
+        {
+          "seed": "2035",
+          "falhas": []
+        },
+        {
+          "seed": "2036",
+          "falhas": [
+            "M03",
+            "M08"
+          ]
+        },
+        {
+          "seed": "2037",
+          "falhas": []
+        },
+        {
+          "seed": "2038",
+          "falhas": []
+        },
+        {
+          "seed": "2039",
+          "falhas": []
+        },
+        {
+          "seed": "2040",
+          "falhas": [
+            "M10"
+          ]
+        },
+        {
+          "seed": "2041",
+          "falhas": []
+        },
+        {
+          "seed": "2042",
+          "falhas": []
+        },
+        {
+          "seed": "2043",
+          "falhas": [
+            "M02",
+            "M07"
+          ]
+        },
+        {
+          "seed": "2044",
+          "falhas": []
+        },
+        {
+          "seed": "2045",
+          "falhas": []
+        },
+        {
+          "seed": "2046",
+          "falhas": []
+        },
+        {
+          "seed": "2047",
+          "falhas": []
+        },
+        {
+          "seed": "2048",
+          "falhas": []
+        },
+        {
+          "seed": "2049",
+          "falhas": []
+        },
+        {
+          "seed": "2050",
+          "falhas": []
+        },
+        {
+          "seed": "2051",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "2052",
+          "falhas": []
+        },
+        {
+          "seed": "2053",
+          "falhas": [
+            "M07"
+          ]
+        },
+        {
+          "seed": "2054",
+          "falhas": []
+        },
+        {
+          "seed": "2055",
+          "falhas": []
+        },
+        {
+          "seed": "2056",
+          "falhas": []
+        },
+        {
+          "seed": "2057",
+          "falhas": []
+        },
+        {
+          "seed": "2058",
+          "falhas": [
+            "M09"
+          ]
+        },
+        {
+          "seed": "2059",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "2060",
+          "falhas": [
+            "M05"
+          ]
+        },
+        {
+          "seed": "2061",
+          "falhas": []
+        },
+        {
+          "seed": "2062",
+          "falhas": []
+        },
+        {
+          "seed": "2063",
+          "falhas": []
+        },
+        {
+          "seed": "2064",
+          "falhas": []
+        },
+        {
+          "seed": "2065",
+          "falhas": []
+        },
+        {
+          "seed": "2066",
+          "falhas": [
+            "M02"
+          ]
+        },
+        {
+          "seed": "2067",
+          "falhas": []
+        },
+        {
+          "seed": "2068",
+          "falhas": []
+        },
+        {
+          "seed": "2069",
+          "falhas": []
+        },
+        {
+          "seed": "2070",
+          "falhas": []
+        },
+        {
+          "seed": "2071",
+          "falhas": []
+        },
+        {
+          "seed": "2072",
+          "falhas": []
+        },
+        {
+          "seed": "2073",
+          "falhas": []
+        },
+        {
+          "seed": "2074",
+          "falhas": []
+        },
+        {
+          "seed": "2075",
+          "falhas": [
+            "A03",
+            "M05"
+          ]
+        },
+        {
+          "seed": "2076",
+          "falhas": []
+        },
+        {
+          "seed": "2077",
+          "falhas": []
+        },
+        {
+          "seed": "2078",
+          "falhas": []
+        },
+        {
+          "seed": "2079",
+          "falhas": []
+        },
+        {
+          "seed": "2080",
+          "falhas": []
+        },
+        {
+          "seed": "2081",
+          "falhas": []
+        },
+        {
+          "seed": "2082",
+          "falhas": []
+        },
+        {
+          "seed": "2083",
+          "falhas": []
+        },
+        {
+          "seed": "2084",
+          "falhas": []
+        },
+        {
+          "seed": "2085",
+          "falhas": [
+            "A03"
+          ]
+        },
+        {
+          "seed": "2086",
+          "falhas": []
+        },
+        {
+          "seed": "2087",
+          "falhas": [
+            "M09"
+          ]
+        },
+        {
+          "seed": "2088",
+          "falhas": []
+        },
+        {
+          "seed": "2089",
+          "falhas": []
+        },
+        {
+          "seed": "2090",
+          "falhas": []
+        },
+        {
+          "seed": "2091",
+          "falhas": []
+        },
+        {
+          "seed": "2092",
+          "falhas": [
+            "M03"
+          ]
+        },
+        {
+          "seed": "2093",
+          "falhas": []
+        },
+        {
+          "seed": "2094",
+          "falhas": []
+        },
+        {
+          "seed": "2095",
+          "falhas": []
+        },
+        {
+          "seed": "2096",
+          "falhas": []
+        },
+        {
+          "seed": "2097",
+          "falhas": [
+            "M09"
+          ]
+        },
+        {
+          "seed": "2098",
+          "falhas": []
+        },
+        {
+          "seed": "2099",
+          "falhas": []
+        },
+        {
+          "seed": "2100",
+          "falhas": []
+        }
+      ]
+    }
+  },
+  "clima_pareado": [
+    {
+      "seed": "1",
+      "latitudeContrast": 30.09496643816782,
+      "seaMax": 10.075082778930664,
+      "landMax": 4.884202480316162,
+      "warm": 18208,
+      "cold": 17808,
+      "coastMean": 0.14824265329005462,
+      "interiorMean": 0.011235870217590389,
+      "coastRainMean": 14.931520594490898
+    },
+    {
+      "seed": "2",
+      "latitudeContrast": 36.73718629225045,
+      "seaMax": 9.352689743041992,
+      "landMax": 4.281351208686829,
+      "warm": 19597,
+      "cold": 19740,
+      "coastMean": 0.1600746519678294,
+      "interiorMean": 0.004032581336178344,
+      "coastRainMean": 14.75074967738976
+    },
+    {
+      "seed": "3",
+      "latitudeContrast": 34.72559122904851,
+      "seaMax": 11.97948932647705,
+      "landMax": 6.328478932380676,
+      "warm": 17951,
+      "cold": 18818,
+      "coastMean": 0.1628983076074025,
+      "interiorMean": 0.004818783267284519,
+      "coastRainMean": 15.94948768975207
+    },
+    {
+      "seed": "4",
+      "latitudeContrast": 41.15472396053702,
+      "seaMax": 13.696446895599365,
+      "landMax": 3.908348560333252,
+      "warm": 20186,
+      "cold": 19236,
+      "coastMean": 0.14541840378681326,
+      "interiorMean": 0.00463632106775821,
+      "coastRainMean": 15.611510347433295
+    },
+    {
+      "seed": "5",
+      "latitudeContrast": 34.90763131848957,
+      "seaMax": 9.956062316894531,
+      "landMax": 5.24906063079834,
+      "warm": 19657,
+      "cold": 20712,
+      "coastMean": 0.14968653462305223,
+      "interiorMean": 0.004682289321981667,
+      "coastRainMean": 15.934552230031539
+    },
+    {
+      "seed": "6",
+      "latitudeContrast": 33.16875728241827,
+      "seaMax": 11.305469512939453,
+      "landMax": 4.3130528926849365,
+      "warm": 18886,
+      "cold": 19659,
+      "coastMean": 0.13191853370991954,
+      "interiorMean": 0.0030351714848311693,
+      "coastRainMean": 14.212449096586171
+    },
+    {
+      "seed": "7",
+      "latitudeContrast": 36.04922198145721,
+      "seaMax": 9.603137969970703,
+      "landMax": 3.9924697875976562,
+      "warm": 19588,
+      "cold": 20409,
+      "coastMean": 0.13284451991489696,
+      "interiorMean": 0.011862356424839925,
+      "coastRainMean": 12.916469224508612
+    },
+    {
+      "seed": "8",
+      "latitudeContrast": 30.98125120400852,
+      "seaMax": 10.811115264892578,
+      "landMax": 3.594104290008545,
+      "warm": 20183,
+      "cold": 19478,
+      "coastMean": 0.13555668990720035,
+      "interiorMean": 0.003067206915509414,
+      "coastRainMean": 13.529442380981024
+    },
+    {
+      "seed": "9",
+      "latitudeContrast": 38.510197876942584,
+      "seaMax": 10.614923477172852,
+      "landMax": 3.970623731613159,
+      "warm": 18420,
+      "cold": 18855,
+      "coastMean": 0.11706707368311918,
+      "interiorMean": 0.011232648259961876,
+      "coastRainMean": 12.861310989502444
+    },
+    {
+      "seed": "10",
+      "latitudeContrast": 38.0312906614319,
+      "seaMax": 12.494930267333984,
+      "landMax": 5.6850892305374146,
+      "warm": 18369,
+      "cold": 19641,
+      "coastMean": 0.12446644465259638,
+      "interiorMean": 0.004925480339456218,
+      "coastRainMean": 13.90271056910512
+    },
+    {
+      "seed": "11",
+      "latitudeContrast": 38.45544298209825,
+      "seaMax": 11.646051406860352,
+      "landMax": 6.2855271100997925,
+      "warm": 18806,
+      "cold": 19529,
+      "coastMean": 0.15040482815945666,
+      "interiorMean": 0.0036159506303844176,
+      "coastRainMean": 13.160060827462864
+    },
+    {
+      "seed": "12",
+      "latitudeContrast": 32.88893319280388,
+      "seaMax": 9.734028816223145,
+      "landMax": 4.524345874786377,
+      "warm": 18778,
+      "cold": 18564,
+      "coastMean": 0.11286906346821024,
+      "interiorMean": 0.0019468631304509648,
+      "coastRainMean": 12.65745690067535
+    },
+    {
+      "seed": "13",
+      "latitudeContrast": 37.25905253138917,
+      "seaMax": 9.988216400146484,
+      "landMax": 4.756514072418213,
+      "warm": 19414,
+      "cold": 19428,
+      "coastMean": 0.12392933998755039,
+      "interiorMean": 0.009172970286490004,
+      "coastRainMean": 12.580561152675696
+    },
+    {
+      "seed": "14",
+      "latitudeContrast": 37.23235379436791,
+      "seaMax": 7.679606914520264,
+      "landMax": 4.102293968200684,
+      "warm": 18705,
+      "cold": 19803,
+      "coastMean": 0.12383695273932337,
+      "interiorMean": 0.0033764823621282537,
+      "coastRainMean": 12.83507527517853
+    },
+    {
+      "seed": "15",
+      "latitudeContrast": 35.79217804847677,
+      "seaMax": 8.426243782043457,
+      "landMax": 3.2839670181274414,
+      "warm": 18705,
+      "cold": 19328,
+      "coastMean": 0.1030528831089465,
+      "interiorMean": 0.0029792906482106877,
+      "coastRainMean": 10.713472366165123
+    },
+    {
+      "seed": "16",
+      "latitudeContrast": 32.72969753335919,
+      "seaMax": 8.784682273864746,
+      "landMax": 3.363414764404297,
+      "warm": 20164,
+      "cold": 19772,
+      "coastMean": 0.13398249688575614,
+      "interiorMean": 0.0011305817551662937,
+      "coastRainMean": 13.703417923477852
+    },
+    {
+      "seed": "17",
+      "latitudeContrast": 35.664961295278644,
+      "seaMax": 9.606786727905273,
+      "landMax": 3.9636054039001465,
+      "warm": 17798,
+      "cold": 18073,
+      "coastMean": 0.15837444724967528,
+      "interiorMean": 0.019462608958846606,
+      "coastRainMean": 16.165555771896297
+    },
+    {
+      "seed": "18",
+      "latitudeContrast": 36.10186015013443,
+      "seaMax": 12.252866484224796,
+      "landMax": 5.1589895486831665,
+      "warm": 18821,
+      "cold": 19363,
+      "coastMean": 0.118038781324932,
+      "interiorMean": 0.018497895733503765,
+      "coastRainMean": 12.598069838142242
+    },
+    {
+      "seed": "19",
+      "latitudeContrast": 34.69479804403268,
+      "seaMax": 12.350616455078125,
+      "landMax": 4.278588771820068,
+      "warm": 19919,
+      "cold": 18853,
+      "coastMean": 0.09179454312442624,
+      "interiorMean": 0.010536008729956093,
+      "coastRainMean": 11.59338860396683
+    },
+    {
+      "seed": "20",
+      "latitudeContrast": 36.309967813114255,
+      "seaMax": 10.966859817504883,
+      "landMax": 4.452033042907715,
+      "warm": 19895,
+      "cold": 18649,
+      "coastMean": 0.14005104690141248,
+      "interiorMean": 0.009327452230199536,
+      "coastRainMean": 13.307198276749029
+    },
+    {
+      "seed": "21",
+      "latitudeContrast": 38.540306681557965,
+      "seaMax": 10.139473915100098,
+      "landMax": 5.021501898765564,
+      "warm": 19220,
+      "cold": 18175,
+      "coastMean": 0.15486434620534564,
+      "interiorMean": 0.00696735950152333,
+      "coastRainMean": 15.863211647948724
+    },
+    {
+      "seed": "22",
+      "latitudeContrast": 33.69844536476618,
+      "seaMax": 9.542561650276184,
+      "landMax": 3.028019666671753,
+      "warm": 18579,
+      "cold": 20211,
+      "coastMean": 0.1069035620973018,
+      "interiorMean": 0.005762431889395644,
+      "coastRainMean": 12.718864107529846
+    },
+    {
+      "seed": "23",
+      "latitudeContrast": 34.090077231291154,
+      "seaMax": 9.65913200378418,
+      "landMax": 5.013202905654907,
+      "warm": 17665,
+      "cold": 17713,
+      "coastMean": 0.1704130966465193,
+      "interiorMean": 0.028446664555729473,
+      "coastRainMean": 15.504197069188258
+    },
+    {
+      "seed": "24",
+      "latitudeContrast": 35.72332986659965,
+      "seaMax": 9.812281489372253,
+      "landMax": 5.987482070922852,
+      "warm": 17515,
+      "cold": 17310,
+      "coastMean": 0.1304349629937152,
+      "interiorMean": 0.007800319850854105,
+      "coastRainMean": 14.567750133485285
+    },
+    {
+      "seed": "25",
+      "latitudeContrast": 30.41356276944059,
+      "seaMax": 10.088834762573242,
+      "landMax": 3.272989273071289,
+      "warm": 19192,
+      "cold": 19237,
+      "coastMean": 0.10702747958550367,
+      "interiorMean": 0.001841688362678679,
+      "coastRainMean": 11.736113388493042
+    },
+    {
+      "seed": "26",
+      "latitudeContrast": 39.05511907112801,
+      "seaMax": 10.157071113586426,
+      "landMax": 3.758760929107666,
+      "warm": 19621,
+      "cold": 19799,
+      "coastMean": 0.18308681911746452,
+      "interiorMean": 0.011850622355836709,
+      "coastRainMean": 17.570914312084117
+    },
+    {
+      "seed": "27",
+      "latitudeContrast": 32.156314671765905,
+      "seaMax": 9.790178298950195,
+      "landMax": 3.0662284195423126,
+      "warm": 19270,
+      "cold": 19598,
+      "coastMean": 0.11319676265922213,
+      "interiorMean": 0.007740335426344001,
+      "coastRainMean": 12.342403804387265
+    },
+    {
+      "seed": "28",
+      "latitudeContrast": 35.9856679276763,
+      "seaMax": 11.707845687866211,
+      "landMax": 5.273027420043945,
+      "warm": 18055,
+      "cold": 19378,
+      "coastMean": 0.14606039412680727,
+      "interiorMean": 0.005559405597354488,
+      "coastRainMean": 15.602178907827726
+    },
+    {
+      "seed": "29",
+      "latitudeContrast": 32.46261529638992,
+      "seaMax": 7.494375467300415,
+      "landMax": 3.0049877166748047,
+      "warm": 19230,
+      "cold": 18008,
+      "coastMean": 0.10464045649872002,
+      "interiorMean": 0.003353818452427832,
+      "coastRainMean": 10.180619711439515
+    },
+    {
+      "seed": "30",
+      "latitudeContrast": 34.727956510124685,
+      "seaMax": 9.733798027038574,
+      "landMax": 3.7616331577301025,
+      "warm": 17773,
+      "cold": 18997,
+      "coastMean": 0.13793293098389453,
+      "interiorMean": 0.01147272639640453,
+      "coastRainMean": 14.797514593723974
+    },
+    {
+      "seed": "31",
+      "latitudeContrast": 39.549882789030896,
+      "seaMax": 9.266993522644043,
+      "landMax": 3.374440908432007,
+      "warm": 20679,
+      "cold": 19734,
+      "coastMean": 0.1388563870968737,
+      "interiorMean": 0.007434903676767135,
+      "coastRainMean": 13.556177323629614
+    },
+    {
+      "seed": "32",
+      "latitudeContrast": 37.4078103846314,
+      "seaMax": 10.638921737670898,
+      "landMax": 4.1678853034973145,
+      "warm": 18318,
+      "cold": 19556,
+      "coastMean": 0.12384580530139878,
+      "interiorMean": 0.009580703440791434,
+      "coastRainMean": 13.469857733382012
+    },
+    {
+      "seed": "33",
+      "latitudeContrast": 34.55580031524569,
+      "seaMax": 9.940224647521973,
+      "landMax": 4.440208435058594,
+      "warm": 19908,
+      "cold": 19813,
+      "coastMean": 0.13026857976210499,
+      "interiorMean": 0.008806442240669801,
+      "coastRainMean": 14.411884323936228
+    },
+    {
+      "seed": "34",
+      "latitudeContrast": 34.639108386538986,
+      "seaMax": 9.609354019165039,
+      "landMax": 4.67928409576416,
+      "warm": 19357,
+      "cold": 19317,
+      "coastMean": 0.1650919439433772,
+      "interiorMean": 0.008146821099453095,
+      "coastRainMean": 16.455624290833747
+    },
+    {
+      "seed": "35",
+      "latitudeContrast": 35.98707088451695,
+      "seaMax": 8.271905899047852,
+      "landMax": 3.214824676513672,
+      "warm": 19449,
+      "cold": 19744,
+      "coastMean": 0.10738426568375149,
+      "interiorMean": 0.0056414786122844255,
+      "coastRainMean": 10.713598569837421
+    },
+    {
+      "seed": "36",
+      "latitudeContrast": 37.250604658107584,
+      "seaMax": 10.25297737121582,
+      "landMax": 5.616243362426758,
+      "warm": 17993,
+      "cold": 19128,
+      "coastMean": 0.15388921208061904,
+      "interiorMean": 0.008872616848780903,
+      "coastRainMean": 15.189478074611797
+    },
+    {
+      "seed": "37",
+      "latitudeContrast": 36.33182958906494,
+      "seaMax": 11.191102981567383,
+      "landMax": 5.773629665374756,
+      "warm": 18722,
+      "cold": 20406,
+      "coastMean": 0.15467975022740027,
+      "interiorMean": 0.007584807854415714,
+      "coastRainMean": 15.822125415160292
+    },
+    {
+      "seed": "38",
+      "latitudeContrast": 34.600451471117964,
+      "seaMax": 8.259699940681458,
+      "landMax": 4.59920859336853,
+      "warm": 17334,
+      "cold": 19343,
+      "coastMean": 0.12725841277680722,
+      "interiorMean": 0.006066877684939005,
+      "coastRainMean": 13.092152569268508
+    },
+    {
+      "seed": "39",
+      "latitudeContrast": 33.56194649876518,
+      "seaMax": 12.73643970489502,
+      "landMax": 5.281708478927612,
+      "warm": 18933,
+      "cold": 18879,
+      "coastMean": 0.1410911710650658,
+      "interiorMean": 0.004796159170450732,
+      "coastRainMean": 13.841502501034066
+    },
+    {
+      "seed": "40",
+      "latitudeContrast": 36.25157336953214,
+      "seaMax": 12.515522003173828,
+      "landMax": 6.630177438259125,
+      "warm": 19127,
+      "cold": 18813,
+      "coastMean": 0.11875131224646872,
+      "interiorMean": 0.001781416551264229,
+      "coastRainMean": 12.780854693332932
+    },
+    {
+      "seed": "41",
+      "latitudeContrast": 33.00689717532231,
+      "seaMax": 9.720568656921387,
+      "landMax": 6.263480186462402,
+      "warm": 18573,
+      "cold": 18958,
+      "coastMean": 0.14508812876638105,
+      "interiorMean": 0.00624022024398646,
+      "coastRainMean": 14.334878930473579
+    },
+    {
+      "seed": "42",
+      "latitudeContrast": 37.91043704115076,
+      "seaMax": 11.194131851196289,
+      "landMax": 5.692902088165283,
+      "warm": 18701,
+      "cold": 19979,
+      "coastMean": 0.1524535753852126,
+      "interiorMean": 0.013373549740573247,
+      "coastRainMean": 13.499809228934645
+    },
+    {
+      "seed": "43",
+      "latitudeContrast": 38.088640315077335,
+      "seaMax": 10.544981956481934,
+      "landMax": 5.260786056518555,
+      "warm": 16714,
+      "cold": 18427,
+      "coastMean": 0.13923197750397742,
+      "interiorMean": 0.008959297285916568,
+      "coastRainMean": 15.02380524126482
+    },
+    {
+      "seed": "44",
+      "latitudeContrast": 38.89351279854618,
+      "seaMax": 10.892910957336426,
+      "landMax": 5.529876351356506,
+      "warm": 18499,
+      "cold": 21758,
+      "coastMean": 0.17145484979233291,
+      "interiorMean": 0.0021337426914676866,
+      "coastRainMean": 17.258324547496905
+    },
+    {
+      "seed": "45",
+      "latitudeContrast": 40.12370798431415,
+      "seaMax": 12.68680477142334,
+      "landMax": 5.805150985717773,
+      "warm": 19125,
+      "cold": 19548,
+      "coastMean": 0.1516767869132765,
+      "interiorMean": 0.02590621782304535,
+      "coastRainMean": 16.26321781251967
+    },
+    {
+      "seed": "46",
+      "latitudeContrast": 35.13346345305388,
+      "seaMax": 12.571304321289062,
+      "landMax": 5.712196111679077,
+      "warm": 18727,
+      "cold": 19616,
+      "coastMean": 0.13199855306591507,
+      "interiorMean": 0.007000921256672352,
+      "coastRainMean": 13.197449513641802
+    },
+    {
+      "seed": "47",
+      "latitudeContrast": 33.549016518667095,
+      "seaMax": 8.297621726989746,
+      "landMax": 4.068496227264404,
+      "warm": 19430,
+      "cold": 19430,
+      "coastMean": 0.12316487515661316,
+      "interiorMean": 0.005942527745669051,
+      "coastRainMean": 11.648060905547396
+    },
+    {
+      "seed": "48",
+      "latitudeContrast": 37.24303743745227,
+      "seaMax": 11.272477149963379,
+      "landMax": 7.190371602773666,
+      "warm": 19798,
+      "cold": 19766,
+      "coastMean": 0.1633984559233478,
+      "interiorMean": 0.01620318647719055,
+      "coastRainMean": 16.40187849439266
+    },
+    {
+      "seed": "49",
+      "latitudeContrast": 31.44099570070233,
+      "seaMax": 10.514385223388672,
+      "landMax": 3.5637035369873047,
+      "warm": 20589,
+      "cold": 18768,
+      "coastMean": 0.12700132785382806,
+      "interiorMean": 0.003405554726877819,
+      "coastRainMean": 12.971710783151803
+    },
+    {
+      "seed": "50",
+      "latitudeContrast": 32.962740317314946,
+      "seaMax": 10.256574630737305,
+      "landMax": 4.439117938280106,
+      "warm": 20032,
+      "cold": 18739,
+      "coastMean": 0.11156448335115764,
+      "interiorMean": 0.003955771210195053,
+      "coastRainMean": 11.471397423000264
+    },
+    {
+      "seed": "51",
+      "latitudeContrast": 39.617967422673125,
+      "seaMax": 9.540316939353943,
+      "landMax": 5.449699401855469,
+      "warm": 19474,
+      "cold": 19740,
+      "coastMean": 0.14128735695259168,
+      "interiorMean": 0.0075208622498618306,
+      "coastRainMean": 12.957847780307928
+    },
+    {
+      "seed": "52",
+      "latitudeContrast": 38.3671076534094,
+      "seaMax": 9.978429794311523,
+      "landMax": 4.782064437866211,
+      "warm": 20253,
+      "cold": 18826,
+      "coastMean": 0.1079051373310075,
+      "interiorMean": 0.0013500530547570471,
+      "coastRainMean": 11.893430556948685
+    },
+    {
+      "seed": "53",
+      "latitudeContrast": 34.277275802040485,
+      "seaMax": 11.546412706375122,
+      "landMax": 5.73077392578125,
+      "warm": 18161,
+      "cold": 20686,
+      "coastMean": 0.1798375710620696,
+      "interiorMean": 0.0132629174744498,
+      "coastRainMean": 15.755916181451155
+    },
+    {
+      "seed": "54",
+      "latitudeContrast": 34.88488300938586,
+      "seaMax": 9.261786460876465,
+      "landMax": 3.711498737335205,
+      "warm": 18866,
+      "cold": 17700,
+      "coastMean": 0.10121118874900202,
+      "interiorMean": 0.0024568977077145085,
+      "coastRainMean": 10.842882052276638
+    },
+    {
+      "seed": "55",
+      "latitudeContrast": 33.42687207213265,
+      "seaMax": 8.871919631958008,
+      "landMax": 4.300357162952423,
+      "warm": 18278,
+      "cold": 20415,
+      "coastMean": 0.1172935726600057,
+      "interiorMean": 0.0010761432815509508,
+      "coastRainMean": 11.684723431003507
+    },
+    {
+      "seed": "56",
+      "latitudeContrast": 33.73744346424644,
+      "seaMax": 9.742009282112122,
+      "landMax": 3.5323400497436523,
+      "warm": 18742,
+      "cold": 19027,
+      "coastMean": 0.10784717549722168,
+      "interiorMean": 0.007701959570518649,
+      "coastRainMean": 11.147636177153691
+    },
+    {
+      "seed": "57",
+      "latitudeContrast": 38.93084401629382,
+      "seaMax": 9.348978042602539,
+      "landMax": 3.8512187004089355,
+      "warm": 19129,
+      "cold": 19114,
+      "coastMean": 0.12221545317117441,
+      "interiorMean": 0.00592542491275695,
+      "coastRainMean": 12.846171693441875
+    },
+    {
+      "seed": "58",
+      "latitudeContrast": 43.142006573896936,
+      "seaMax": 10.38591480255127,
+      "landMax": 4.074916839599609,
+      "warm": 21134,
+      "cold": 20037,
+      "coastMean": 0.16291421444267057,
+      "interiorMean": 0.006791907696347487,
+      "coastRainMean": 15.443367200119607
+    },
+    {
+      "seed": "59",
+      "latitudeContrast": 31.593582398913842,
+      "seaMax": 10.560920715332031,
+      "landMax": 4.79350209236145,
+      "warm": 17458,
+      "cold": 19227,
+      "coastMean": 0.11201024802886982,
+      "interiorMean": 0.0030285165595348687,
+      "coastRainMean": 10.877221772412453
+    },
+    {
+      "seed": "60",
+      "latitudeContrast": 34.70419746514305,
+      "seaMax": 10.732319831848145,
+      "landMax": 4.5530173778533936,
+      "warm": 19388,
+      "cold": 18765,
+      "coastMean": 0.12486776979459754,
+      "interiorMean": 0.0085774224305784,
+      "coastRainMean": 13.529458391851712
+    },
+    {
+      "seed": "61",
+      "latitudeContrast": 32.42419288725276,
+      "seaMax": 9.863340377807617,
+      "landMax": 3.6751437187194824,
+      "warm": 17711,
+      "cold": 19979,
+      "coastMean": 0.09623850570565846,
+      "interiorMean": 0.008775079779059631,
+      "coastRainMean": 10.568640609988364
+    },
+    {
+      "seed": "62",
+      "latitudeContrast": 32.00265373649193,
+      "seaMax": 9.811201095581055,
+      "landMax": 5.108403578400612,
+      "warm": 18747,
+      "cold": 19410,
+      "coastMean": 0.12541431081179238,
+      "interiorMean": 0.0010778020920017232,
+      "coastRainMean": 12.826199680889935
+    },
+    {
+      "seed": "63",
+      "latitudeContrast": 35.49763598214217,
+      "seaMax": 8.50522494316101,
+      "landMax": 5.353416562080383,
+      "warm": 18930,
+      "cold": 20206,
+      "coastMean": 0.15373935447743062,
+      "interiorMean": 0.009553846769764103,
+      "coastRainMean": 14.343815450593242
+    },
+    {
+      "seed": "64",
+      "latitudeContrast": 37.850074052431985,
+      "seaMax": 9.798746109008789,
+      "landMax": 5.014405012130737,
+      "warm": 20293,
+      "cold": 19950,
+      "coastMean": 0.1727527583805478,
+      "interiorMean": 0.005668680152748417,
+      "coastRainMean": 16.548885178078134
+    },
+    {
+      "seed": "65",
+      "latitudeContrast": 37.47503864277864,
+      "seaMax": 9.695034980773926,
+      "landMax": 4.561107635498047,
+      "warm": 18500,
+      "cold": 20780,
+      "coastMean": 0.16173989408744704,
+      "interiorMean": 0.004504634449326342,
+      "coastRainMean": 17.233064609549274
+    },
+    {
+      "seed": "66",
+      "latitudeContrast": 36.747832903956976,
+      "seaMax": 11.189465522766113,
+      "landMax": 3.7044944763183594,
+      "warm": 17945,
+      "cold": 18126,
+      "coastMean": 0.11068081476613298,
+      "interiorMean": 0.005570536516463159,
+      "coastRainMean": 12.142473937196916
+    },
+    {
+      "seed": "67",
+      "latitudeContrast": 34.36568009372176,
+      "seaMax": 11.085939407348633,
+      "landMax": 5.933105945587158,
+      "warm": 19520,
+      "cold": 19416,
+      "coastMean": 0.12991154802681273,
+      "interiorMean": 0.012530533720222581,
+      "coastRainMean": 13.118117228312244
+    },
+    {
+      "seed": "68",
+      "latitudeContrast": 32.83391778275393,
+      "seaMax": 7.691277503967285,
+      "landMax": 2.7369699478149414,
+      "warm": 18623,
+      "cold": 19386,
+      "coastMean": 0.13182054627639073,
+      "interiorMean": 0.004686614732415711,
+      "coastRainMean": 13.244015718951708
+    },
+    {
+      "seed": "69",
+      "latitudeContrast": 38.35314816056857,
+      "seaMax": 10.116353034973145,
+      "landMax": 4.21600615978241,
+      "warm": 19844,
+      "cold": 17771,
+      "coastMean": 0.18252977483490831,
+      "interiorMean": 0.0024244589298013063,
+      "coastRainMean": 16.24700202678197
+    },
+    {
+      "seed": "70",
+      "latitudeContrast": 33.71922194243148,
+      "seaMax": 9.244760513305664,
+      "landMax": 4.169725000858307,
+      "warm": 18319,
+      "cold": 18626,
+      "coastMean": 0.10436892150402417,
+      "interiorMean": 0.0022239024773924596,
+      "coastRainMean": 10.900640108075716
+    },
+    {
+      "seed": "71",
+      "latitudeContrast": 41.17802255809569,
+      "seaMax": 9.679541826248169,
+      "landMax": 3.9608291387557983,
+      "warm": 18965,
+      "cold": 19151,
+      "coastMean": 0.11867750572698324,
+      "interiorMean": 0.00621160128820498,
+      "coastRainMean": 12.81376329717575
+    },
+    {
+      "seed": "72",
+      "latitudeContrast": 39.262661959804426,
+      "seaMax": 11.208319664001465,
+      "landMax": 5.040812015533447,
+      "warm": 18349,
+      "cold": 19490,
+      "coastMean": 0.153942548079592,
+      "interiorMean": 0.0032854882481778216,
+      "coastRainMean": 15.117041968716029
+    },
+    {
+      "seed": "73",
+      "latitudeContrast": 29.6165364445335,
+      "seaMax": 10.46653938293457,
+      "landMax": 3.651189088821411,
+      "warm": 20125,
+      "cold": 19297,
+      "coastMean": 0.11147890244264393,
+      "interiorMean": 0.003218329258481354,
+      "coastRainMean": 11.076683519524096
+    },
+    {
+      "seed": "74",
+      "latitudeContrast": 37.214006464752835,
+      "seaMax": 9.994004607200623,
+      "landMax": 3.302886962890625,
+      "warm": 20740,
+      "cold": 17916,
+      "coastMean": 0.13146235277371865,
+      "interiorMean": 0.009487758473539849,
+      "coastRainMean": 13.79054773251029
+    },
+    {
+      "seed": "75",
+      "latitudeContrast": 35.93103786094092,
+      "seaMax": 11.846536874771118,
+      "landMax": 6.343726634979248,
+      "warm": 19431,
+      "cold": 19362,
+      "coastMean": 0.18063859307316388,
+      "interiorMean": 0.00930771273136228,
+      "coastRainMean": 18.19810362943286
+    },
+    {
+      "seed": "76",
+      "latitudeContrast": 34.711047371546464,
+      "seaMax": 9.991159677505493,
+      "landMax": 4.04141640663147,
+      "warm": 17883,
+      "cold": 20541,
+      "coastMean": 0.1414748778543153,
+      "interiorMean": 0.0012871479664820324,
+      "coastRainMean": 14.686313218576707
+    },
+    {
+      "seed": "77",
+      "latitudeContrast": 36.68667349039873,
+      "seaMax": 9.623631477355957,
+      "landMax": 3.595635414123535,
+      "warm": 19506,
+      "cold": 20911,
+      "coastMean": 0.1267333282968432,
+      "interiorMean": 0.003719400616367671,
+      "coastRainMean": 12.16757871423449
+    },
+    {
+      "seed": "78",
+      "latitudeContrast": 33.98595981970061,
+      "seaMax": 8.737833976745605,
+      "landMax": 4.237939953804016,
+      "warm": 19710,
+      "cold": 18946,
+      "coastMean": 0.1248197429633399,
+      "interiorMean": 0.012306856717856727,
+      "coastRainMean": 13.371858587123715
+    },
+    {
+      "seed": "79",
+      "latitudeContrast": 37.147670625688306,
+      "seaMax": 8.805895805358887,
+      "landMax": 4.193506240844727,
+      "warm": 18857,
+      "cold": 19044,
+      "coastMean": 0.12386725586174313,
+      "interiorMean": 0.006239921711946852,
+      "coastRainMean": 11.932852784542382
+    },
+    {
+      "seed": "80",
+      "latitudeContrast": 34.70941910857487,
+      "seaMax": 9.932674407958984,
+      "landMax": 4.884207010269165,
+      "warm": 19683,
+      "cold": 19465,
+      "coastMean": 0.12756766525074723,
+      "interiorMean": 0.007039350013451455,
+      "coastRainMean": 13.038022110701633
+    },
+    {
+      "seed": "81",
+      "latitudeContrast": 34.13825501134632,
+      "seaMax": 10.587828516960144,
+      "landMax": 4.960481643676758,
+      "warm": 19407,
+      "cold": 20883,
+      "coastMean": 0.115363640606064,
+      "interiorMean": 0.0016838978384142724,
+      "coastRainMean": 13.325031488688833
+    },
+    {
+      "seed": "82",
+      "latitudeContrast": 33.545871063074294,
+      "seaMax": 11.164168357849121,
+      "landMax": 4.479791879653931,
+      "warm": 19663,
+      "cold": 17915,
+      "coastMean": 0.13561787553571075,
+      "interiorMean": 0.005784427909993255,
+      "coastRainMean": 14.660720026336474
+    },
+    {
+      "seed": "83",
+      "latitudeContrast": 36.02294100737479,
+      "seaMax": 12.150539636611938,
+      "landMax": 5.818337917327881,
+      "warm": 17247,
+      "cold": 19305,
+      "coastMean": 0.1886402277926277,
+      "interiorMean": 0.0034130407934677433,
+      "coastRainMean": 18.635728084571028
+    },
+    {
+      "seed": "84",
+      "latitudeContrast": 35.39064785428391,
+      "seaMax": 10.351316452026367,
+      "landMax": 4.966699600219727,
+      "warm": 17595,
+      "cold": 20489,
+      "coastMean": 0.1390945744296079,
+      "interiorMean": 0.005846420957113779,
+      "coastRainMean": 13.961327524543428
+    },
+    {
+      "seed": "85",
+      "latitudeContrast": 37.16078250909024,
+      "seaMax": 12.39132308959961,
+      "landMax": 5.476823210716248,
+      "warm": 16368,
+      "cold": 20045,
+      "coastMean": 0.14387104183033317,
+      "interiorMean": 0.00565200163845651,
+      "coastRainMean": 15.05976583743735
+    },
+    {
+      "seed": "86",
+      "latitudeContrast": 37.75606284025099,
+      "seaMax": 11.43832278251648,
+      "landMax": 4.07765007019043,
+      "warm": 19308,
+      "cold": 20251,
+      "coastMean": 0.13959206528007126,
+      "interiorMean": 0.005769539173889946,
+      "coastRainMean": 13.926765850190954
+    },
+    {
+      "seed": "87",
+      "latitudeContrast": 37.17327018608395,
+      "seaMax": 10.892946243286133,
+      "landMax": 4.441139221191406,
+      "warm": 18902,
+      "cold": 20893,
+      "coastMean": 0.1549552673186331,
+      "interiorMean": 0.0032807626086759486,
+      "coastRainMean": 16.081934925344903
+    },
+    {
+      "seed": "88",
+      "latitudeContrast": 34.715828985877025,
+      "seaMax": 9.421534538269043,
+      "landMax": 2.9004619121551514,
+      "warm": 20339,
+      "cold": 18852,
+      "coastMean": 0.09186043123585404,
+      "interiorMean": 0.004249123603770729,
+      "coastRainMean": 8.729791507157781
+    },
+    {
+      "seed": "89",
+      "latitudeContrast": 32.57279791629699,
+      "seaMax": 11.982245445251465,
+      "landMax": 4.7633682787418365,
+      "warm": 18354,
+      "cold": 19220,
+      "coastMean": 0.13151843799963295,
+      "interiorMean": 0.01074413444229822,
+      "coastRainMean": 13.651416565258364
+    },
+    {
+      "seed": "90",
+      "latitudeContrast": 33.565543340346416,
+      "seaMax": 10.468332290649414,
+      "landMax": 4.179799556732178,
+      "warm": 20566,
+      "cold": 19096,
+      "coastMean": 0.13617540452548177,
+      "interiorMean": 0.010511814510590014,
+      "coastRainMean": 13.256522404197286
+    },
+    {
+      "seed": "91",
+      "latitudeContrast": 37.141425696393576,
+      "seaMax": 9.451708197593689,
+      "landMax": 4.350571632385254,
+      "warm": 18480,
+      "cold": 18146,
+      "coastMean": 0.13089014242913824,
+      "interiorMean": 0.006695717489828849,
+      "coastRainMean": 14.099755570978784
+    },
+    {
+      "seed": "92",
+      "latitudeContrast": 38.43768834502212,
+      "seaMax": 9.048748970031738,
+      "landMax": 3.857728600502014,
+      "warm": 17757,
+      "cold": 19158,
+      "coastMean": 0.10229994996763118,
+      "interiorMean": 0.0011046900593562367,
+      "coastRainMean": 10.94671319378761
+    },
+    {
+      "seed": "93",
+      "latitudeContrast": 35.45352617337664,
+      "seaMax": 10.935454368591309,
+      "landMax": 5.710717976093292,
+      "warm": 17410,
+      "cold": 19596,
+      "coastMean": 0.14865520420442124,
+      "interiorMean": 0.0032263825313326275,
+      "coastRainMean": 15.507088027242347
+    },
+    {
+      "seed": "94",
+      "latitudeContrast": 29.595310630370278,
+      "seaMax": 11.286467015743256,
+      "landMax": 5.187577053904533,
+      "warm": 19229,
+      "cold": 18970,
+      "coastMean": 0.13737885388322113,
+      "interiorMean": 0.0010728207056188782,
+      "coastRainMean": 14.3364935439154
+    },
+    {
+      "seed": "95",
+      "latitudeContrast": 34.335935272400704,
+      "seaMax": 10.318178176879883,
+      "landMax": 5.73345685005188,
+      "warm": 19133,
+      "cold": 19107,
+      "coastMean": 0.13251295884091627,
+      "interiorMean": 0.00430262640630617,
+      "coastRainMean": 12.435525982504958
+    },
+    {
+      "seed": "96",
+      "latitudeContrast": 34.59965232718299,
+      "seaMax": 10.306718826293945,
+      "landMax": 3.7124258279800415,
+      "warm": 20785,
+      "cold": 18841,
+      "coastMean": 0.10970002108167572,
+      "interiorMean": 0.003365972502388401,
+      "coastRainMean": 11.263491392322322
+    },
+    {
+      "seed": "97",
+      "latitudeContrast": 38.32745470540708,
+      "seaMax": 11.803516387939453,
+      "landMax": 4.202905535697937,
+      "warm": 20171,
+      "cold": 19154,
+      "coastMean": 0.13849699550089423,
+      "interiorMean": 0.006740465363285036,
+      "coastRainMean": 15.010271160603294
+    },
+    {
+      "seed": "98",
+      "latitudeContrast": 33.776572456563066,
+      "seaMax": 12.49619197845459,
+      "landMax": 4.279564380645752,
+      "warm": 18350,
+      "cold": 19192,
+      "coastMean": 0.12440391093822004,
+      "interiorMean": 0.004577803985092266,
+      "coastRainMean": 14.400179359443227
+    },
+    {
+      "seed": "99",
+      "latitudeContrast": 36.00704903017088,
+      "seaMax": 10.230390548706055,
+      "landMax": 3.7521772384643555,
+      "warm": 18977,
+      "cold": 20472,
+      "coastMean": 0.139827638534204,
+      "interiorMean": 0.004098289669375515,
+      "coastRainMean": 14.709797457098645
+    },
+    {
+      "seed": "100",
+      "latitudeContrast": 31.576012802394608,
+      "seaMax": 9.365059614181519,
+      "landMax": 4.16669636964798,
+      "warm": 16656,
+      "cold": 20020,
+      "coastMean": 0.12355923595282793,
+      "interiorMean": 0.011460068910206159,
+      "coastRainMean": 12.524593350597987
+    }
+  ]
+}

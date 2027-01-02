@@ -17,7 +17,7 @@ canvas{width:100%;display:block;cursor:crosshair;touch-action:none}#box{overflow
 #grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:12px 0}#grid img{width:100%;display:block;margin-bottom:6px}button:disabled{opacity:.55}
 @media(max-width:800px){section{display:flex;flex-direction:column}aside{display:grid;grid-template-columns:1fr 1fr;gap:10px}aside h3,aside p{grid-column:1/-1}main{padding:12px}article{padding:10px}header .right{margin:0}}
 </style><main>
-<header><span class="logo">◉</span><h1>WorldGenesis</h1><span class="tag">Atlas climático · 0.3</span><span class="right dim">Offline &nbsp; / &nbsp; Adaptador experimental para NeoForge 1.21.1</span></header>
+<header><span class="logo">◉</span><h1>WorldGenesis</h1><span class="tag">Atlas climático · 0.3.2</span><span class="right dim">Offline &nbsp; / &nbsp; Adaptador experimental para NeoForge 1.21.1</span></header>
 <section><aside><h3>01 &nbsp; Planeta</h3>
 <div><label for="seed">Seed</label><input type="number" id="seed" min="0" max="4294967295" value="11"></div>
 <div><label for="preset">Perfil</label><select id="preset"><option>Terrestre</option><option>Pangeia</option><option>Arquipélago</option><option>Glacial</option><option>Árido</option><option>Oceânico</option><option>Tropical</option><option>Personalizado</option></select></div>
@@ -25,14 +25,14 @@ canvas{width:100%;display:block;cursor:crosshair;touch-action:none}#box{overflow
 <button id="draw" class="primary">Gerar planeta</button><button id="random" style="margin-top:8px">Sortear seed</button>
 <p class="dim">Cilindro · oeste e leste conectados. Lotes em 384 × 192. Alta resolução pode levar alguns segundos. Os valores são estimativas anuais.</p>
 </aside><div style="min-width:0"><nav id="layers"></nav><article>
-<div class="row" style="margin-bottom:10px"><b id="title"></b><small id="subtitle"></small><span class="right"></span><button id="minus">−</button><button id="reset">1×</button><button id="plus">+</button><button id="png">PNG</button><button class="primary" id="mod">Exportar WGA</button><button id="json">Atlas JSON</button></div>
+<div class="row" style="margin-bottom:10px"><b id="title"></b><small id="subtitle"></small><span class="right"></span><button id="minus">−</button><button id="reset">1×</button><button id="plus">+</button><button id="png">PNG</button><button class="primary" id="mod">Exportar WGA.gz</button><button id="json">Atlas JSON</button></div>
 <select id="filter" style="margin-bottom:10px;width:100%" aria-label="Destacar bioma"></select><div id="box"><canvas id="map" width="1152" height="576"></canvas></div>
 <p id="note" class="dim"></p><div id="legend" class="row"></div><div id="info"></div>
 <div class="row"><button id="pin">Fixar referência</button><button id="diff" disabled>Ver diferenças</button><small id="comparison">Compare duas geografias na mesma grade.</small></div>
 </article><div id="stats"></div></div></section>
 <details><summary>Antes e depois · 0.2 à esquerda e 0.3 à direita</summary><p id="vers" class="dim"></p><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><canvas style="cursor:default" id="oldMap" width="768" height="384"></canvas><canvas style="cursor:default" id="newMap" width="768" height="384"></canvas></div></details>
 <details><summary id="classes"></summary><table id="inventory"></table></details>
-<details><summary>Usar no Minecraft · instalação de teste isolada</summary><p>O botão Exportar WGA salva o atlas ativo. Renomeie o arquivo para active.wga na pasta config/worldgenesis da instância de teste. Leia as instruções do pacote antes de ativar o JAR. O mapa vale para todos os mundos UltraTerraForged dessa instância. Crie somente mundos novos. O Minecraft ainda não foi validado.</p></details><div class="row"><button id="hundred">Rodar 100 seeds</button><button id="batch">Comparar 20 seeds</button><button id="report">Baixar relatório</button><button id="load">Abrir atlas JSON</button><input type="file" hidden id="file" accept=".json"><span id="msg" class="dim"></span></div><div id="grid"></div>
+<details><summary>Usar no Minecraft · instalação de teste isolada</summary><p>O botão Exportar WGA.gz salva o atlas compactado. Renomear para active.wga.gz na pasta config/worldgenesis de uma instância de teste, substituindo o atlas anterior. Criar mundo novo com a seed numérica correspondente e preset Adamar. O mapa vale para todos os mundos UltraTerraForged dessa instância; a ponte 0.3.1 foi testada com a seed 11. Não abrir saves antigos. As novas geografias ainda precisam de teste dentro do jogo.</p></details><div class="row"><button id="hundred">Rodar 100 seeds</button><button id="batch">Comparar 20 seeds</button><button id="report">Baixar relatório</button><button id="load">Abrir atlas JSON</button><input type="file" hidden id="file" accept=".json"><span id="msg" class="dim"></span></div><div id="grid"></div>
 <details open><summary id="summary"></summary><table id="results"></table></details>
 <details><summary>16 verificações pendentes · integração, simulação e jogo</summary><table id="todo"></table></details>
 <details><summary>Como interpretar as camadas e os limites</summary><p>O atlas representa um modelo experimental. Não reproduz a seed do UltraTerraForged. As massas crescem em ramificações de tamanhos diferentes. As duas versões usam 51 classes. Mesmo número de seed não implica o mesmo continente. O seletor destaca uma classe no mapa superior. Placas são regiões de proximidade, sem movimento físico. As correntes estimam giros conforme a distância à costa. As classes de geologia e vegetação são hipóteses. A água em depressões é classificada por profundidade de preenchimento. O vapor é transportado nas duas direções do vento, com perda orográfica. O gelo é um limiar térmico. Os rios usam fluxo acumulado sem escala de vazão real.</p><p>As metas de aceitação são propostas para o perfil terrestre. Outros perfis podem falhar deliberadamente. A área é contada em células, com vizinhança de quatro lados. Arraste o mapa ampliado para navegar. A camada de diferenças usa a união das terras como denominador. A exportação traz os dados de todas as camadas. O JSON é específico da versão 0.3 até 768 × 384. Não é um save do Minecraft. M01–M12 são indicadores de desenho, sem calibração terrestre. Correntes e gelo não são previsões físicas.</p></details>
@@ -473,7 +473,7 @@ function classify(a,i){
 }
 
 // Annual two-dimensional transport. All lateral neighbours wrap in longitude.
-function climate(a,weather,weather2,gyre,oceanHeat,coast){
+function climate(a,weather,weather2,gyre,oceanHeat,coast,oceanTransport=true){
  const {w,h,height:z,temp,rain,currentX:u,currentY:v,windX:wx,windY:wy,distance,c}=a,n=w*h,r=w/384
  const plane=()=>new Float32Array(n),base=plane(),psi=plane(),evap=plane(),lift=plane(),source=plane()
  let A=plane(),B=plane()
@@ -489,7 +489,7 @@ function climate(a,weather,weather2,gyre,oceanHeat,coast){
   if(z[i]<=0){
    const scale=1-Math.exp(-(distance[i]-1)/(15*r))
    psi[i]=scale*17*r*(Math.sin(2*Math.PI*lat+.75*meander)+.48*broad+.24*finer)*Math.min(1,(1-t)*12)
-  }else base[i]-=d*(6*t-2)
+  }else base[i]+=d*(4.5-14*t*t)
   source[i]=(.45+1.02*Math.exp(-43*phase*phase)+.46*Math.exp(-44*(Math.abs(phase)-.59)**2))*(1+.24*mid+.21*meander+.17*finer+.11*coast(x,y))
  }
  const left=i=>i%w?i-1:i+w-1,right=i=>i%w===w-1?i-w+1:i+1
@@ -514,10 +514,10 @@ function climate(a,weather,weather2,gyre,oceanHeat,coast){
  }
  stencil(u,v,true)
  A.set(base)
- for(let pass=0;pass<22*r;pass++){
+ for(let pass=0;pass<(oceanTransport?32*r:0);pass++){
   for(let i=0;i<n;i++)if(z[i]<=0){
    const p=A[i],adv=p+fx[i]*(A[ix[i]]-p)+fy[i]*(A[iy[i]]-p)
-   B[i]=adv+(base[i]-adv)*(.05/r)
+   B[i]=adv+(base[i]-adv)*(.035/r)
   }
   ;[A,B]=[B,A]
  }
@@ -526,7 +526,7 @@ function climate(a,weather,weather2,gyre,oceanHeat,coast){
   A[i]=a.anomaly[i]
  }
  stencil(wx,wy,false)
- for(let pass=0;pass<21*r;pass++){
+ for(let pass=0;pass<27*r;pass++){
   for(let i=0;i<n;i++){
    const p=A[i]
    B[i]=z[i]<=0?a.anomaly[i]:(p+fx[i]*(A[ix[i]]-p)+fy[i]*(A[iy[i]]-p))*(1-.09/r)
@@ -562,8 +562,8 @@ function climate(a,weather,weather2,gyre,oceanHeat,coast){
 }
 
 const defaults={seed:11,sea:71,count:7,heat:0,wet:100,relief:100}
-function generate(c,w=384){
- const res=w/384,start=performance.now(),h=w/2,n=w*h,a={version:'wg-0.3',w,h,c:{...c}}
+function generate(c,w=384,{oceanTransport=true}={}){
+ const res=w/384,start=performance.now(),h=w/2,n=w*h,a={version:'wg-0.3',revision:'0.3.2',w,h,c:{...c}}
  for(const k of fields)a[k]=new Float32Array(n)
  let state=Number(c.seed)>>>0
  function rand(){state=(Math.imul(state,1664525)+1013904223)>>>0;return state/4294967296}
@@ -582,7 +582,7 @@ function generate(c,w=384){
  // Distances are in units of the north-south extent. X has period two.
  const radius=Math.sqrt(2*(1-c.sea/100)/(Math.PI*c.count))
  const roots=[]
- const widths=Array.from({length:c.count},(_,i)=>.65+1.21*Math.pow(1-i/c.count,3)*(.85+.3*rand())+.13*rand())
+ const widths=Array.from({length:c.count},(_,i)=>.65+1.35*Math.pow(1-i/c.count,3)*(.85+.3*rand())+.13*rand())
  for(let k=0;k<c.count;k++){
   let best=-1,p
   const r=radius*widths[k]
@@ -637,7 +637,7 @@ function generate(c,w=384){
    const d=Math.hypot(2*wrap(X-plates[j][0]),Y-plates[j][1])
    if(d<first){second=first;first=d;a.plate[i]=j}else if(d<second)second=d
   }
-  mount[i]=Math.exp(-20*(second-first))*(1-.78*Math.abs(ridge(x,y)))
+  mount[i]=Math.exp(-17*(second-first))*(1-.78*Math.abs(ridge(x,y)))
   const bay=Math.max(0,shelf(x,y)-.26)
   raw[i]=.52*top+.059*coast(x,y)+.021*rough(x,y)+.014*fine(x,y)-.18*Math.exp(-11*(top-next))-.192*bay+.006*micro(x,y)+.002*micro2(x,y)
   a.rock[i]=rock(x,y)
@@ -738,7 +738,7 @@ function generate(c,w=384){
   while(head<tail)for(const j of adj(fifo[head++]))if(z[j]<=0&&!seen[j]){fifo[tail++]=j;seen[j]=1}
   if(tail<n*.15)for(let j=0;j<tail;j++)a.inland[fifo[j]]=tail>=15*res*res?1:2
  }
- climate(a,weather,weather2,gyre,oceanHeat,coast)
+ climate(a,weather,weather2,gyre,oceanHeat,coast,oceanTransport)
  for(let j=order.length-1;j>=0;j--){let i=order[j];if(D[i]>=0)a.flow[D[i]]+=a.flow[i]}
  for(let i=0;i<n;i++)a.biome[i]=classify(a,i)
  a.ms=performance.now()-start
@@ -768,6 +768,12 @@ function atlas(a){
  for(let i=0;i<cursor;i++)crc=(crc>>>8)^table[(crc^data[i])&255]
  view.setUint32(cursor,~crc)
  return data
+}
+
+// Browser and Node share the exact WGA3 gzip exporter.
+async function compressedAtlas(a){
+ const stream=new Blob([atlas(a)]).stream().pipeThrough(new CompressionStream("gzip"));
+ return new Response(stream).blob();
 }
 
 const $=id=>document.getElementById(id),canvas=$('map')
@@ -916,7 +922,7 @@ $('json').onclick=()=>{
  if(current.w===1536){$('msg').textContent='Para alta resolução use o formato WGA. O JSON é limitado a 768 × 384.';return}
  exportData(current,'atlas')
 }
-$('mod').onclick=()=>{const url=URL.createObjectURL(new Blob([atlas(current)],{type:'application/octet-stream'}));save(url,'active.wga');setTimeout(()=>URL.revokeObjectURL(url),5000)}
+$('mod').onclick=async()=>{const a=current;try{const blob=await compressedAtlas(a);const url=URL.createObjectURL(blob);const b=document.createElement('a');b.href=url;b.download='WG-'+a.c.seed+'-active.wga.gz';b.click();setTimeout(()=>URL.revokeObjectURL(url),5000)}catch(e){$('msg').textContent='Não foi possível compactar o atlas: '+e.message}}
 $('report').onclick=()=>exportData({version:current.version,config:current.c,tests,pending,batch},'relatorio')
 $('load').onclick=()=>$('file').click()
 $('file').onchange=async()=>{

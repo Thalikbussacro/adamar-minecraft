@@ -1,5 +1,15 @@
 # Medidas
 
+## 02/01/2027. WorldGenesis 0.3.2
+
+| Amostra | 0.3.1 | 0.3.2 |
+| --- | --- | --- |
+| 384, seeds 1–100 | 67/100 | 77/100 |
+| 384, seeds 1001–1100 | 60/100 | 72/100 |
+| 768, seeds 2001–2100 | 77/100 | 77/100 |
+
+Clima pareado: 100/100, latitude predominante, influência costeira comprovada dentro do modelo. [Dados](apoio/worldgenesis/rodada-02.json).
+
 ## 02/01/2027. Ensaio local WorldGenesis
 
 Java 21 compilou a ponte. Passaram os testes de CRC, leitura, origem, interpolação, periodicidade e extensão polar nas três resoluções. Na grade 384, 67 das 100 seeds passaram nos 27 critérios. Ver [falhas por seed](../packs/worldgenesis/fonte/resultados.json). O teste local do instalador parou na resolução DNS de api.curseforge.com.

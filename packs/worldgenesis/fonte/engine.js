@@ -1,6 +1,6 @@
 const defaults={seed:11,sea:71,count:7,heat:0,wet:100,relief:100}
-function generate(c,w=384){
- const res=w/384,start=performance.now(),h=w/2,n=w*h,a={version:'wg-0.3',w,h,c:{...c}}
+function generate(c,w=384,{oceanTransport=true}={}){
+ const res=w/384,start=performance.now(),h=w/2,n=w*h,a={version:'wg-0.3',revision:'0.3.2',w,h,c:{...c}}
  for(const k of fields)a[k]=new Float32Array(n)
  let state=Number(c.seed)>>>0
  function rand(){state=(Math.imul(state,1664525)+1013904223)>>>0;return state/4294967296}
@@ -19,7 +19,7 @@ function generate(c,w=384){
  // Distances are in units of the north-south extent. X has period two.
  const radius=Math.sqrt(2*(1-c.sea/100)/(Math.PI*c.count))
  const roots=[]
- const widths=Array.from({length:c.count},(_,i)=>.65+1.21*Math.pow(1-i/c.count,3)*(.85+.3*rand())+.13*rand())
+ const widths=Array.from({length:c.count},(_,i)=>.65+1.35*Math.pow(1-i/c.count,3)*(.85+.3*rand())+.13*rand())
  for(let k=0;k<c.count;k++){
   let best=-1,p
   const r=radius*widths[k]
@@ -74,7 +74,7 @@ function generate(c,w=384){
    const d=Math.hypot(2*wrap(X-plates[j][0]),Y-plates[j][1])
    if(d<first){second=first;first=d;a.plate[i]=j}else if(d<second)second=d
   }
-  mount[i]=Math.exp(-20*(second-first))*(1-.78*Math.abs(ridge(x,y)))
+  mount[i]=Math.exp(-17*(second-first))*(1-.78*Math.abs(ridge(x,y)))
   const bay=Math.max(0,shelf(x,y)-.26)
   raw[i]=.52*top+.059*coast(x,y)+.021*rough(x,y)+.014*fine(x,y)-.18*Math.exp(-11*(top-next))-.192*bay+.006*micro(x,y)+.002*micro2(x,y)
   a.rock[i]=rock(x,y)
@@ -175,7 +175,7 @@ function generate(c,w=384){
   while(head<tail)for(const j of adj(fifo[head++]))if(z[j]<=0&&!seen[j]){fifo[tail++]=j;seen[j]=1}
   if(tail<n*.15)for(let j=0;j<tail;j++)a.inland[fifo[j]]=tail>=15*res*res?1:2
  }
- climate(a,weather,weather2,gyre,oceanHeat,coast)
+ climate(a,weather,weather2,gyre,oceanHeat,coast,oceanTransport)
  for(let j=order.length-1;j>=0;j--){let i=order[j];if(D[i]>=0)a.flow[D[i]]+=a.flow[i]}
  for(let i=0;i<n;i++)a.biome[i]=classify(a,i)
  a.ms=performance.now()-start

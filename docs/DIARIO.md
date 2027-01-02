@@ -1,5 +1,9 @@
 # Diário das rodadas
 
+## WorldGenesis 0.3.2. 02/01/2027
+
+- Três candidatos, 200 seeds por candidato, critérios preservados. Selecionado 77/100 e 72/100; terceira amostra 768, 77/100. Atlas atualizado, compilação e comparação pareada OK localmente. CI de jogo solicitada nesta rodada. Ver [evidências](WORLDGENESIS.md).
+
 ## WorldGenesis 0.3.1. 02/01/2027
 
 - Compilação e 100 seeds conferidas na CI. 67/100 passaram por todos os critérios.

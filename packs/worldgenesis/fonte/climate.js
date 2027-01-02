@@ -1,5 +1,5 @@
 // Annual two-dimensional transport. All lateral neighbours wrap in longitude.
-function climate(a,weather,weather2,gyre,oceanHeat,coast){
+function climate(a,weather,weather2,gyre,oceanHeat,coast,oceanTransport=true){
  const {w,h,height:z,temp,rain,currentX:u,currentY:v,windX:wx,windY:wy,distance,c}=a,n=w*h,r=w/384
  const plane=()=>new Float32Array(n),base=plane(),psi=plane(),evap=plane(),lift=plane(),source=plane()
  let A=plane(),B=plane()
@@ -15,7 +15,7 @@ function climate(a,weather,weather2,gyre,oceanHeat,coast){
   if(z[i]<=0){
    const scale=1-Math.exp(-(distance[i]-1)/(15*r))
    psi[i]=scale*17*r*(Math.sin(2*Math.PI*lat+.75*meander)+.48*broad+.24*finer)*Math.min(1,(1-t)*12)
-  }else base[i]-=d*(6*t-2)
+  }else base[i]+=d*(4.5-14*t*t)
   source[i]=(.45+1.02*Math.exp(-43*phase*phase)+.46*Math.exp(-44*(Math.abs(phase)-.59)**2))*(1+.24*mid+.21*meander+.17*finer+.11*coast(x,y))
  }
  const left=i=>i%w?i-1:i+w-1,right=i=>i%w===w-1?i-w+1:i+1
@@ -40,10 +40,10 @@ function climate(a,weather,weather2,gyre,oceanHeat,coast){
  }
  stencil(u,v,true)
  A.set(base)
- for(let pass=0;pass<22*r;pass++){
+ for(let pass=0;pass<(oceanTransport?32*r:0);pass++){
   for(let i=0;i<n;i++)if(z[i]<=0){
    const p=A[i],adv=p+fx[i]*(A[ix[i]]-p)+fy[i]*(A[iy[i]]-p)
-   B[i]=adv+(base[i]-adv)*(.05/r)
+   B[i]=adv+(base[i]-adv)*(.035/r)
   }
   ;[A,B]=[B,A]
  }
@@ -52,7 +52,7 @@ function climate(a,weather,weather2,gyre,oceanHeat,coast){
   A[i]=a.anomaly[i]
  }
  stencil(wx,wy,false)
- for(let pass=0;pass<21*r;pass++){
+ for(let pass=0;pass<27*r;pass++){
   for(let i=0;i<n;i++){
    const p=A[i]
    B[i]=z[i]<=0?a.anomaly[i]:(p+fx[i]*(A[ix[i]]-p)+fy[i]*(A[iy[i]]-p))*(1-.09/r)

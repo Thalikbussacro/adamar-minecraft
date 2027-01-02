@@ -22,3 +22,9 @@ function atlas(a){
  view.setUint32(cursor,~crc)
  return data
 }
+
+// Browser and Node share the exact WGA3 gzip exporter.
+async function compressedAtlas(a){
+ const stream=new Blob([atlas(a)]).stream().pipeThrough(new CompressionStream("gzip"));
+ return new Response(stream).blob();
+}

@@ -1,1 +1,1 @@
-1: WorldGenesis 0.3.1, WGA3 384, spawn WORLD_ORIGIN
+2: núcleo 0.3.2, ponte WorldGenesis 0.3.1, WGA3 384, seed "11", spawn WORLD_ORIGIN
