@@ -47,3 +47,17 @@ O experimento com advecção oceânica ligada e desligada em 100 seeds, relevo e
 [Comparação visual seed 11](apoio/worldgenesis/rodada-02-seed11.jpg) | [seed 75](apoio/worldgenesis/rodada-02-seed75.jpg). Renderizadas offline diretamente dos campos, não screenshots do Minecraft. Foram inspecionadas também as seeds 6 e 1002. A resolução 1536 da seed 11 passou na validação estrutural Java, mas levou 4,2 s, fora da meta temporal de 2 s.
 
 Pack experimental 0.3.2, adaptador Java 0.3.1 inalterado. Atlas regenerado da seed "11", versão de mundo 2. A prévia exporta diretamente gzip, evitando a instrução antiga de arquivo não compactado que não substituía o atlas por padrão. O helper compartilhado passou em Node, e a saída descompactada é idêntica ao atlas entregue. O Chromium local não iniciou por ausência do executável; NÃO TESTEI a interação no navegador nesta rodada. Compilação Java, validação de manifesto e leitura das 3 resoluções passaram localmente. CI de jogo da nova rodada deve comprovar a nova geografia. As evidências anteriores são específicas de 0.3.1; não reutilizar como prova de 0.3.2. Atlas por save, parâmetros internos, hidrologia real, estações e topologia física seguem pendentes.
+
+### Diagnósticos suplementares
+
+[CI núcleo 0.3.2](https://github.com/Thalikbussacro/adamar-minecraft/actions/runs/53318401956) concluída com sucesso. O log confirma os 77/100, teste climático pareado, exportação gzip idêntica ao atlas, compilação e verificação WGA3. [CI jogo 0.3.2](https://github.com/Thalikbussacro/adamar-minecraft/actions/runs/53318401873) iniciada; montagem passou, demais trabalhos ainda em execução no registro.
+
+- [Diagnóstico de correntes (código)](apoio/worldgenesis/diagnostico-correntes.cjs), [dados de 100 seeds por versão](apoio/worldgenesis/diagnostico-correntes-dados.json). Testado contra campo uniforme de duas faixas e tabuleiro alternado. A mediana de componentes frios caiu de 48 para 47, quentes permaneceu 48. A fração mediana da maior anomalia fria passou de 16,93% para 19,78%, a quente de 16,25% para 18,20%. Mudança angular média mediana passou de 6,66° para 6,83°; a continuidade das direções não melhorou. Medidas preliminares, sem limiar climático calibrado.
+- [Teste de parâmetros (código)](apoio/worldgenesis/test-parametros.cjs), [dados de 100 perfis](apoio/worldgenesis/parametros.json). Cobertura dos limites dos controles, seeds 0 e 4294967295, repetição determinística, origem seca, exportação WGA e seis invariantes (A01, A02, A07, A08, A09, A10): 100/100. A03 falhou em 29 perfis, A05 em 34 e A04 em 4. A05 e A04 podem ser esperadas em perfis deliberadamente quentes ou de continente único. A03 é um problema real da configuração: com 91% de oceano, vinte massas de ao menos 0,5% do mapa são impossíveis. O HTML precisa advertir sobre combinações inviáveis; não mudar o critério terrestre para esconder falhas. O formato WGA3 ainda limita a seed a 32 bits, não a toda a faixa de 64 bits do Minecraft.
+
+Reprodução a partir da raiz, Node 24:
+
+    node docs/apoio/worldgenesis/diagnostico-correntes.cjs packs/worldgenesis/fonte/core.cjs /tmp/diagnostico-correntes.json
+    node docs/apoio/worldgenesis/test-parametros.cjs packs/worldgenesis/fonte/core.cjs /tmp/parametros.json
+
+Os diagnósticos ficam em documentação de apoio nesta rodada, sem alteração do núcleo durante os testes de jogo. Incorporar ao workflow após calibração das metas.
