@@ -5,7 +5,7 @@ Passo a passo para o dono olhar o pack dentro do jogo. Serve para o que o teste 
 **Situação deste roteiro**
 
 - O passo do instalador (baixar os mods pelo endereço do pack) foi testado num Windows limpo pelo teste automático, em 01/01/2027, com o pack a inteiro: 51 mods de cliente, 161 MB, pacote de recursos e shader incluídos. A primeira instalação levou 8 segundos na máquina de teste, e a abertura seguinte não baixa nada de novo.
-- Os cliques dentro do Prism Launcher seguem como **NÃO TESTEI**. São o caminho normal do Prism com packwiz. O que sair diferente deve ser anotado em `docs/PROBLEMAS.md`.
+- Os cliques dentro do Prism Launcher seguem como **NÃO TESTEI**. São o caminho normal do Prism com packwiz. O que sair diferente deve ser anotado em `docs/PROBLEMAS.md`. Os nomes dos campos das abas "Java" e "Comandos personalizados" foram acertados em 01/01/2027 pelas telas do Prism do dono.
 
 ## O que é preciso
 
@@ -39,15 +39,16 @@ Cada pack vira uma instância separada no Prism.
 1. Baixar o arquivo `packwiz-installer-bootstrap.jar` em <https://github.com/packwiz/packwiz-installer-bootstrap/releases>.
 2. No Prism, clicar na instância com o botão direito e escolher "Pasta". Entrar na pasta `minecraft` (em algumas versões aparece como `.minecraft`). Copiar o arquivo `.jar` para dentro dela.
 3. Clicar na instância com o botão direito e escolher "Editar". Abrir "Configurações" e a aba "Comandos personalizados".
-4. Marcar "Comandos personalizados". No campo "Comando de pré-lançamento", colar a linha abaixo:
+4. Marcar "Sobrescrever Configurações Globais". No campo **"Comandos de Pré-Inicialização"**, colar a linha abaixo. Nas versões novas do Prism existe também um campo "Comandos de Pré-Carregamento", logo acima: esse fica vazio. Em versões antigas o campo certo se chama "Comando de pré-lançamento".
 
    ```
    "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/Thalikbussacro/adamar-minecraft/main/packs/a/pack.toml
    ```
 
-5. Na mesma tela de configurações, aba "Java":
-   - marcar "Memória" e pôr o máximo em 8192 MB;
-   - marcar "Argumentos do Java" e colar `-XX:+UseZGC -XX:+ZGenerational`. É a recomendação do Distant Horizons para o jogo não engasgar. Sem isso ele avisa no chat a cada entrada.
+5. Na mesma tela de configurações, aba "Java". A aba tem três blocos, e cada coisa vai no seu:
+   - "Instalação do Java", com o campo "Executável Java": deixar **desmarcado**. Esse campo é o caminho do programa Java, não recebe argumento. Desmarcado, o Prism escolhe o Java sozinho;
+   - "Memória": marcar e pôr "Uso Máximo de Memória" em 8192 MiB;
+   - "Argumentos Java": marcar e colar, na caixa grande, `-XX:+UseZGC -XX:+ZGenerational`. É a recomendação do Distant Horizons para o jogo não engasgar. Sem isso ele avisa no chat a cada entrada.
 6. Fechar e iniciar a instância. Uma janela pequena baixa os mods. Depois o jogo abre.
 
 A cada vez que a instância abre, o instalador confere o pack e baixa o que mudou. Não é preciso baixar mod nenhum à mão.
