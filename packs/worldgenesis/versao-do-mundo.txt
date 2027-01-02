@@ -1,0 +1,1 @@
+1: WorldGenesis 0.3.1, WGA3 384, spawn WORLD_ORIGIN

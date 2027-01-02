@@ -1,5 +1,10 @@
 # Decisões
 
+## 02/01/2027. WorldGenesis experimental
+
+Usar [WorldGenesis 0.3.1](../packs/worldgenesis/README.md), código próprio com direitos reservados conforme neoforge.mods.toml. Manter [UltraTerraForged 1.0.5](https://github.com/Pandaismyname1/ultraterraforged/blob/1.0.5+1.21.1/LICENSE) como dependência MIT, sem incorporar suas classes. Testar o atlas e o início da busca de spawn na origem sem alterar o preset de a.
+
+
 Uma entrada por decisão, da mais nova para a mais antiga.
 
 ## 01/01/2027. Continentes: só parâmetro por agora, e pausa

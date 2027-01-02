@@ -1,0 +1,13 @@
+# Arquivos de controle que não vão para o jogador
+.git/**
+*.md
+ordem.txt
+aplicadas.json
+servidor.env
+observar.txt
+descricao.txt
+versao-do-mundo.txt
+copiar-do-servidor.txt
+copiar-do-cliente.txt
+
+fonte/**

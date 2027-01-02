@@ -13,3 +13,6 @@ n5 mundo-13
 n6 mundo-11
 # Referência: o terreno reserva (Tectonic), em que o continente sai de ruído e não de células.
 bt mundo-11
+# Ensaios da variante, mantendo todos os testes existentes.
+worldgenesis servidor
+worldgenesis cliente

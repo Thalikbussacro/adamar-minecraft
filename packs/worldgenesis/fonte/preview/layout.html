@@ -1,0 +1,42 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WorldGenesis • Atlas de validação</title>
+<style>
+*{box-sizing:border-box}body{background:#0a131b;color:#e6eee9;font:14px/1.45 system-ui;margin:0}main{max-width:1570px;margin:auto;padding:20px 3vw}
+header,.row,nav,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{padding-bottom:18px;border-bottom:1px solid #2a3b44;margin-bottom:18px}b{font-weight:620}
+.logo{color:#9ce3cf;font-size:28px}h1{font:normal 26px Georgia;margin:0 14px 0 0}small,.dim,footer{color:#9fb5c1;font-size:12px}
+.tag,h3{color:#97d8c8;letter-spacing:1.7px;text-transform:uppercase;font-size:11px}h3{margin:0 0 15px}.right{margin-left:auto}
+section{display:grid;grid-template-columns:220px minmax(0,1fr);gap:20px}aside,article,details{border:1px solid #283b47;background:#101e29;border-radius:12px;padding:16px}
+button,select,input{font:inherit;color:inherit;background:#192c39;border:1px solid #34505e;border-radius:7px;padding:7px 10px;min-width:0}button,select{cursor:pointer}button:hover,button.active{border-color:#84d9c3;color:#aef1df}button.active{background:#1a4143}
+.primary{background:#98dec4;color:#0d2924;border:0;font-weight:650}.primary:hover{background:#bcf7e4;color:#102d28}
+aside input,aside select,aside button{width:100%}input[type=range]{padding:0;accent-color:#94dbc6;margin:8px 0}aside label{display:block;color:#c0d2d9;font-size:13px;margin:13px 0 5px}output{float:right;color:#9ae2c9}
+nav{gap:5px;margin:0 0 10px}nav button{font-size:13px;padding:6px 10px}
+canvas{width:100%;display:block;cursor:crosshair;touch-action:none}#box{overflow:hidden;border-radius:7px;position:relative;background:#102538}#box canvas{transform-origin:0 0}
+#legend{font-size:12px;gap:6px 12px;margin:10px 0 0;color:#c2d3d9}i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
+#info{font:12px monospace;color:#bad7df;margin:9px 0;min-height:16px}#stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px;margin:14px 0}
+#stats div{background:#142530;border-radius:9px;padding:11px}strong{display:block;font-size:19px;font-weight:540}details{margin:9px 0;padding:12px 16px}summary{cursor:pointer}table{width:100%;border-collapse:collapse;font-size:13px}td{padding:8px 3px;border-bottom:1px solid #273940}.ok{color:#91debc}.bad{color:#ffb576}footer{margin:18px 0}
+#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:12px 0}#grid img{width:100%;display:block;margin-bottom:6px}button:disabled{opacity:.55}
+@media(max-width:800px){section{display:flex;flex-direction:column}aside{display:grid;grid-template-columns:1fr 1fr;gap:10px}aside h3,aside p{grid-column:1/-1}main{padding:12px}article{padding:10px}header .right{margin:0}}
+</style><main>
+<header><span class="logo">◉</span><h1>WorldGenesis</h1><span class="tag">Atlas climático · 0.3</span><span class="right dim">Offline &nbsp; / &nbsp; Adaptador experimental para NeoForge 1.21.1</span></header>
+<section><aside><h3>01 &nbsp; Planeta</h3>
+<div><label for="seed">Seed</label><input type="number" id="seed" min="0" max="4294967295" value="11"></div>
+<div><label for="preset">Perfil</label><select id="preset"><option>Terrestre</option><option>Pangeia</option><option>Arquipélago</option><option>Glacial</option><option>Árido</option><option>Oceânico</option><option>Tropical</option><option>Personalizado</option></select></div>
+<div><label for="resolution">Resolução da simulação</label><select id="resolution"><option value="384">384 × 192 · rápida</option><option selected value="768">768 × 384 · padrão</option><option value="1536">1536 × 768 · alta</option></select></div><div id="params" style="display:contents"></div>
+<button id="draw" class="primary">Gerar planeta</button><button id="random" style="margin-top:8px">Sortear seed</button>
+<p class="dim">Cilindro · oeste e leste conectados. Lotes em 384 × 192. Alta resolução pode levar alguns segundos. Os valores são estimativas anuais.</p>
+</aside><div style="min-width:0"><nav id="layers"></nav><article>
+<div class="row" style="margin-bottom:10px"><b id="title"></b><small id="subtitle"></small><span class="right"></span><button id="minus">−</button><button id="reset">1×</button><button id="plus">+</button><button id="png">PNG</button><button class="primary" id="mod">Exportar WGA</button><button id="json">Atlas JSON</button></div>
+<select id="filter" style="margin-bottom:10px;width:100%" aria-label="Destacar bioma"></select><div id="box"><canvas id="map" width="1152" height="576"></canvas></div>
+<p id="note" class="dim"></p><div id="legend" class="row"></div><div id="info"></div>
+<div class="row"><button id="pin">Fixar referência</button><button id="diff" disabled>Ver diferenças</button><small id="comparison">Compare duas geografias na mesma grade.</small></div>
+</article><div id="stats"></div></div></section>
+<details><summary>Antes e depois · 0.2 à esquerda e 0.3 à direita</summary><p id="vers" class="dim"></p><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><canvas style="cursor:default" id="oldMap" width="768" height="384"></canvas><canvas style="cursor:default" id="newMap" width="768" height="384"></canvas></div></details>
+<details><summary id="classes"></summary><table id="inventory"></table></details>
+<details><summary>Usar no Minecraft · instalação de teste isolada</summary><p>O botão Exportar WGA salva o atlas ativo. Renomeie o arquivo para active.wga na pasta config/worldgenesis da instância de teste. Leia as instruções do pacote antes de ativar o JAR. O mapa vale para todos os mundos UltraTerraForged dessa instância. Crie somente mundos novos. O Minecraft ainda não foi validado.</p></details><div class="row"><button id="hundred">Rodar 100 seeds</button><button id="batch">Comparar 20 seeds</button><button id="report">Baixar relatório</button><button id="load">Abrir atlas JSON</button><input type="file" hidden id="file" accept=".json"><span id="msg" class="dim"></span></div><div id="grid"></div>
+<details open><summary id="summary"></summary><table id="results"></table></details>
+<details><summary>16 verificações pendentes · integração, simulação e jogo</summary><table id="todo"></table></details>
+<details><summary>Como interpretar as camadas e os limites</summary><p>O atlas representa um modelo experimental. Não reproduz a seed do UltraTerraForged. As massas crescem em ramificações de tamanhos diferentes. As duas versões usam 51 classes. Mesmo número de seed não implica o mesmo continente. O seletor destaca uma classe no mapa superior. Placas são regiões de proximidade, sem movimento físico. As correntes estimam giros conforme a distância à costa. As classes de geologia e vegetação são hipóteses. A água em depressões é classificada por profundidade de preenchimento. O vapor é transportado nas duas direções do vento, com perda orográfica. O gelo é um limiar térmico. Os rios usam fluxo acumulado sem escala de vazão real.</p><p>As metas de aceitação são propostas para o perfil terrestre. Outros perfis podem falhar deliberadamente. A área é contada em células, com vizinhança de quatro lados. Arraste o mapa ampliado para navegar. A camada de diferenças usa a união das terras como denominador. A exportação traz os dados de todas as camadas. O JSON é específico da versão 0.3 até 768 × 384. Não é um save do Minecraft. M01–M12 são indicadores de desenho, sem calibração terrestre. Correntes e gelo não são previsões físicas.</p></details>
+<footer>WorldGenesis &nbsp; / &nbsp; 02 jan 2027 &nbsp; · &nbsp; GPT / OpenAI &nbsp; · &nbsp; Sem telemetria ou rede</footer></main>
+<script>
+/*CODE*/
+</script></html>

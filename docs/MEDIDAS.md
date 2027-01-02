@@ -1,5 +1,10 @@
 # Medidas
 
+## 02/01/2027. Ensaio local WorldGenesis
+
+Java 21 compilou a ponte. Passaram os testes de CRC, leitura, origem, interpolação, periodicidade e extensão polar nas três resoluções. Na grade 384, 67 das 100 seeds passaram nos 27 critérios. Ver [falhas por seed](../packs/worldgenesis/fonte/resultados.json). O teste local do instalador parou na resolução DNS de api.curseforge.com.
+
+
 Resultado das conferências, por versão do pack. Seed sempre como texto, entre aspas.
 
 | Data | Commit | Camadas | Servidor | Cliente | Observação |

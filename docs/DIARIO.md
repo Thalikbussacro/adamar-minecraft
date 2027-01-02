@@ -1,5 +1,10 @@
 # Diário das rodadas
 
+## 02/01/2027. Integração WorldGenesis
+
+Criada variante de a com adaptador 0.3.1 e atlas fixo da seed "11". Rodada anterior 35 conferida no ramo de relatórios, seis resultados OK. Verificar o cliente e o servidor da nova variante separadamente.
+
+
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
 ## Rodada 35. 01/01/2027 21:50

@@ -1,5 +1,5 @@
 {
-  "onde": "**Em pausa, a pedido do dono, desde 01/01/2027 às 21h45. O pack a está pronto e o dono vai rodá-lo no computador dele.** O que ficou provado da direção nova: o mundo em toro fecha na emenda com o terreno do pack, a lista de corte de biomas funciona sem mod, o clima do pack segue a latitude, e a quantidade de continentes sai por parâmetro. Decisões do dono: todos os biomas do jogo ficam, cerca de sete continentes, arranjo só por parâmetro por agora, mundo grande depois. O tempo por região (LocalizedWeather) está no pack c, de teste, por um travamento ao fechar o mundo em oito entradas. Vento visível, horizonte em segundos e vegetação refeita também estão em packs de teste. Pesquisa e resultados em `docs/MUNDO_VIVO.md`. Adaptação ao cenário em `docs/ADAPTACAO.md`. Nada foi jogado ainda.",
+  "onde": "**WorldGenesis experimental retomado em 02/01/2027.** A validação ocorre em variante separada. **Em pausa, a pedido do dono, desde 01/01/2027 às 21h45. O pack a está pronto e o dono vai rodá-lo no computador dele.** O que ficou provado da direção nova: o mundo em toro fecha na emenda com o terreno do pack, a lista de corte de biomas funciona sem mod, o clima do pack segue a latitude, e a quantidade de continentes sai por parâmetro. Decisões do dono: todos os biomas do jogo ficam, cerca de sete continentes, arranjo só por parâmetro por agora, mundo grande depois. O tempo por região (LocalizedWeather) está no pack c, de teste, por um travamento ao fechar o mundo em oito entradas. Vento visível, horizonte em segundos e vegetação refeita também estão em packs de teste. Pesquisa e resultados em `docs/MUNDO_VIVO.md`. Adaptação ao cenário em `docs/ADAPTACAO.md`. Nada foi jogado ainda.",
   "camadas": [
     [
       "c1-desempenho",
@@ -142,6 +142,7 @@
   ],
   "ultima": "Rodada 35 enviada e não lida: planeta n5 em três seeds, n6 e um planeta de referência com o terreno reserva. Os relatórios ficam no ramo `ci-relatorios`, pasta do commit `8a6d27a`. Rodada 34: sete continentes saem por parâmetro, de tamanhos parecidos. Rodada 33: o pack a passou em servidor, cliente, chuva e noite.",
   "proximos": [
+    "Validar o pack WorldGenesis na CI, comparar a geração de terreno e verificar o spawn antes de promover a variante.",
     "Receber o retorno do dono sobre o pack a dentro do jogo, pelo roteiro de 15 minutos do `docs/JOGAR.md`.",
     "Ao retomar o mundo: ler a rodada 35, escolher arranjo de continentes e seed com o dono, depois o tamanho do mundo.",
     "Pôr de pé o mod de dados do pack, com o tipo de mundo (forma, tamanho e continentes) como primeiro uso.",

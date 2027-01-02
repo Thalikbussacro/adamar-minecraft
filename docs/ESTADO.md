@@ -1,10 +1,10 @@
 # Painel do projeto
 
-Atualizado em 01/01/2027 22:02, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
+Atualizado em 02/01/2027 10:19, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
 
 ## Onde estamos
 
-**Em pausa, a pedido do dono, desde 01/01/2027 às 21h45. O pack a está pronto e o dono vai rodá-lo no computador dele.** O que ficou provado da direção nova: o mundo em toro fecha na emenda com o terreno do pack, a lista de corte de biomas funciona sem mod, o clima do pack segue a latitude, e a quantidade de continentes sai por parâmetro. Decisões do dono: todos os biomas do jogo ficam, cerca de sete continentes, arranjo só por parâmetro por agora, mundo grande depois. O tempo por região (LocalizedWeather) está no pack c, de teste, por um travamento ao fechar o mundo em oito entradas. Vento visível, horizonte em segundos e vegetação refeita também estão em packs de teste. Pesquisa e resultados em `docs/MUNDO_VIVO.md`. Adaptação ao cenário em `docs/ADAPTACAO.md`. Nada foi jogado ainda.
+**WorldGenesis experimental retomado em 02/01/2027.** A validação ocorre em variante separada. **Em pausa, a pedido do dono, desde 01/01/2027 às 21h45. O pack a está pronto e o dono vai rodá-lo no computador dele.** O que ficou provado da direção nova: o mundo em toro fecha na emenda com o terreno do pack, a lista de corte de biomas funciona sem mod, o clima do pack segue a latitude, e a quantidade de continentes sai por parâmetro. Decisões do dono: todos os biomas do jogo ficam, cerca de sete continentes, arranjo só por parâmetro por agora, mundo grande depois. O tempo por região (LocalizedWeather) está no pack c, de teste, por um travamento ao fechar o mundo em oito entradas. Vento visível, horizonte em segundos e vegetação refeita também estão em packs de teste. Pesquisa e resultados em `docs/MUNDO_VIVO.md`. Adaptação ao cenário em `docs/ADAPTACAO.md`. Nada foi jogado ainda.
 
 ## Situação das camadas
 
@@ -42,12 +42,13 @@ Rodada 35 enviada e não lida: planeta n5 em três seeds, n6 e um planeta de ref
 
 ## Próximos passos
 
-1. Receber o retorno do dono sobre o pack a dentro do jogo, pelo roteiro de 15 minutos do `docs/JOGAR.md`.
-2. Ao retomar o mundo: ler a rodada 35, escolher arranjo de continentes e seed com o dono, depois o tamanho do mundo.
-3. Pôr de pé o mod de dados do pack, com o tipo de mundo (forma, tamanho e continentes) como primeiro uso.
-4. Levar o vento (Windy) para a base e decidir sobre o horizonte pelo ruído e a vegetação refeita depois de o dono ver no jogo.
-5. Repetir o teste do clima vivo antes de voltar a pôr no pack a (problema 35).
-6. Criaturas, armas, ofícios e estruturas ficam para depois, por pedido do dono.
+1. Validar o pack WorldGenesis na CI, comparar a geração de terreno e verificar o spawn antes de promover a variante.
+2. Receber o retorno do dono sobre o pack a dentro do jogo, pelo roteiro de 15 minutos do `docs/JOGAR.md`.
+3. Ao retomar o mundo: ler a rodada 35, escolher arranjo de continentes e seed com o dono, depois o tamanho do mundo.
+4. Pôr de pé o mod de dados do pack, com o tipo de mundo (forma, tamanho e continentes) como primeiro uso.
+5. Levar o vento (Windy) para a base e decidir sobre o horizonte pelo ruído e a vegetação refeita depois de o dono ver no jogo.
+6. Repetir o teste do clima vivo antes de voltar a pôr no pack a (problema 35).
+7. Criaturas, armas, ofícios e estruturas ficam para depois, por pedido do dono.
 
 ## Depende do dono
 

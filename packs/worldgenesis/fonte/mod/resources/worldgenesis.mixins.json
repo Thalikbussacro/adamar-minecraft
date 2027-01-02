@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8.7","package":"wg.mixins","compatibilityLevel":"JAVA_21","mixins":["AtlasMixin"],"injectors":{"defaultRequire":1}}

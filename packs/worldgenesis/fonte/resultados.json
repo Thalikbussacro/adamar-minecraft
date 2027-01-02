@@ -1,0 +1,473 @@
+[
+ {
+  "seed": "1",
+  "falhas": []
+ },
+ {
+  "seed": "2",
+  "falhas": [
+   "M02"
+  ]
+ },
+ {
+  "seed": "3",
+  "falhas": []
+ },
+ {
+  "seed": "4",
+  "falhas": [
+   "M09"
+  ]
+ },
+ {
+  "seed": "5",
+  "falhas": []
+ },
+ {
+  "seed": "6",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "7",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "8",
+  "falhas": []
+ },
+ {
+  "seed": "9",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "10",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "11",
+  "falhas": []
+ },
+ {
+  "seed": "12",
+  "falhas": []
+ },
+ {
+  "seed": "13",
+  "falhas": []
+ },
+ {
+  "seed": "14",
+  "falhas": []
+ },
+ {
+  "seed": "15",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "16",
+  "falhas": []
+ },
+ {
+  "seed": "17",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "18",
+  "falhas": []
+ },
+ {
+  "seed": "19",
+  "falhas": []
+ },
+ {
+  "seed": "20",
+  "falhas": [
+   "M02"
+  ]
+ },
+ {
+  "seed": "21",
+  "falhas": []
+ },
+ {
+  "seed": "22",
+  "falhas": []
+ },
+ {
+  "seed": "23",
+  "falhas": []
+ },
+ {
+  "seed": "24",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "25",
+  "falhas": []
+ },
+ {
+  "seed": "26",
+  "falhas": []
+ },
+ {
+  "seed": "27",
+  "falhas": []
+ },
+ {
+  "seed": "28",
+  "falhas": []
+ },
+ {
+  "seed": "29",
+  "falhas": []
+ },
+ {
+  "seed": "30",
+  "falhas": []
+ },
+ {
+  "seed": "31",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "32",
+  "falhas": []
+ },
+ {
+  "seed": "33",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "34",
+  "falhas": []
+ },
+ {
+  "seed": "35",
+  "falhas": []
+ },
+ {
+  "seed": "36",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "37",
+  "falhas": []
+ },
+ {
+  "seed": "38",
+  "falhas": []
+ },
+ {
+  "seed": "39",
+  "falhas": []
+ },
+ {
+  "seed": "40",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "41",
+  "falhas": []
+ },
+ {
+  "seed": "42",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "43",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "44",
+  "falhas": []
+ },
+ {
+  "seed": "45",
+  "falhas": []
+ },
+ {
+  "seed": "46",
+  "falhas": []
+ },
+ {
+  "seed": "47",
+  "falhas": []
+ },
+ {
+  "seed": "48",
+  "falhas": [
+   "M10"
+  ]
+ },
+ {
+  "seed": "49",
+  "falhas": []
+ },
+ {
+  "seed": "50",
+  "falhas": []
+ },
+ {
+  "seed": "51",
+  "falhas": [
+   "M02"
+  ]
+ },
+ {
+  "seed": "52",
+  "falhas": []
+ },
+ {
+  "seed": "53",
+  "falhas": []
+ },
+ {
+  "seed": "54",
+  "falhas": []
+ },
+ {
+  "seed": "55",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "56",
+  "falhas": []
+ },
+ {
+  "seed": "57",
+  "falhas": []
+ },
+ {
+  "seed": "58",
+  "falhas": []
+ },
+ {
+  "seed": "59",
+  "falhas": []
+ },
+ {
+  "seed": "60",
+  "falhas": []
+ },
+ {
+  "seed": "61",
+  "falhas": []
+ },
+ {
+  "seed": "62",
+  "falhas": []
+ },
+ {
+  "seed": "63",
+  "falhas": []
+ },
+ {
+  "seed": "64",
+  "falhas": [
+   "M10"
+  ]
+ },
+ {
+  "seed": "65",
+  "falhas": [
+   "M03"
+  ]
+ },
+ {
+  "seed": "66",
+  "falhas": []
+ },
+ {
+  "seed": "67",
+  "falhas": []
+ },
+ {
+  "seed": "68",
+  "falhas": []
+ },
+ {
+  "seed": "69",
+  "falhas": []
+ },
+ {
+  "seed": "70",
+  "falhas": []
+ },
+ {
+  "seed": "71",
+  "falhas": []
+ },
+ {
+  "seed": "72",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "73",
+  "falhas": []
+ },
+ {
+  "seed": "74",
+  "falhas": [
+   "M03"
+  ]
+ },
+ {
+  "seed": "75",
+  "falhas": [
+   "A03",
+   "M02",
+   "M07"
+  ]
+ },
+ {
+  "seed": "76",
+  "falhas": []
+ },
+ {
+  "seed": "77",
+  "falhas": []
+ },
+ {
+  "seed": "78",
+  "falhas": []
+ },
+ {
+  "seed": "79",
+  "falhas": [
+   "M09",
+   "M10"
+  ]
+ },
+ {
+  "seed": "80",
+  "falhas": []
+ },
+ {
+  "seed": "81",
+  "falhas": []
+ },
+ {
+  "seed": "82",
+  "falhas": []
+ },
+ {
+  "seed": "83",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "84",
+  "falhas": []
+ },
+ {
+  "seed": "85",
+  "falhas": [
+   "M07",
+   "M10"
+  ]
+ },
+ {
+  "seed": "86",
+  "falhas": []
+ },
+ {
+  "seed": "87",
+  "falhas": [
+   "M01",
+   "M02"
+  ]
+ },
+ {
+  "seed": "88",
+  "falhas": []
+ },
+ {
+  "seed": "89",
+  "falhas": []
+ },
+ {
+  "seed": "90",
+  "falhas": [
+   "M03"
+  ]
+ },
+ {
+  "seed": "91",
+  "falhas": []
+ },
+ {
+  "seed": "92",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "93",
+  "falhas": [
+   "M07"
+  ]
+ },
+ {
+  "seed": "94",
+  "falhas": []
+ },
+ {
+  "seed": "95",
+  "falhas": []
+ },
+ {
+  "seed": "96",
+  "falhas": []
+ },
+ {
+  "seed": "97",
+  "falhas": [
+   "M08"
+  ]
+ },
+ {
+  "seed": "98",
+  "falhas": []
+ },
+ {
+  "seed": "99",
+  "falhas": []
+ },
+ {
+  "seed": "100",
+  "falhas": [
+   "M07"
+  ]
+ }
+]

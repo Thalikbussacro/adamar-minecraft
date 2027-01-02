@@ -1,0 +1,966 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WorldGenesis • Atlas de validação</title>
+<style>
+*{box-sizing:border-box}body{background:#0a131b;color:#e6eee9;font:14px/1.45 system-ui;margin:0}main{max-width:1570px;margin:auto;padding:20px 3vw}
+header,.row,nav,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{padding-bottom:18px;border-bottom:1px solid #2a3b44;margin-bottom:18px}b{font-weight:620}
+.logo{color:#9ce3cf;font-size:28px}h1{font:normal 26px Georgia;margin:0 14px 0 0}small,.dim,footer{color:#9fb5c1;font-size:12px}
+.tag,h3{color:#97d8c8;letter-spacing:1.7px;text-transform:uppercase;font-size:11px}h3{margin:0 0 15px}.right{margin-left:auto}
+section{display:grid;grid-template-columns:220px minmax(0,1fr);gap:20px}aside,article,details{border:1px solid #283b47;background:#101e29;border-radius:12px;padding:16px}
+button,select,input{font:inherit;color:inherit;background:#192c39;border:1px solid #34505e;border-radius:7px;padding:7px 10px;min-width:0}button,select{cursor:pointer}button:hover,button.active{border-color:#84d9c3;color:#aef1df}button.active{background:#1a4143}
+.primary{background:#98dec4;color:#0d2924;border:0;font-weight:650}.primary:hover{background:#bcf7e4;color:#102d28}
+aside input,aside select,aside button{width:100%}input[type=range]{padding:0;accent-color:#94dbc6;margin:8px 0}aside label{display:block;color:#c0d2d9;font-size:13px;margin:13px 0 5px}output{float:right;color:#9ae2c9}
+nav{gap:5px;margin:0 0 10px}nav button{font-size:13px;padding:6px 10px}
+canvas{width:100%;display:block;cursor:crosshair;touch-action:none}#box{overflow:hidden;border-radius:7px;position:relative;background:#102538}#box canvas{transform-origin:0 0}
+#legend{font-size:12px;gap:6px 12px;margin:10px 0 0;color:#c2d3d9}i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
+#info{font:12px monospace;color:#bad7df;margin:9px 0;min-height:16px}#stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px;margin:14px 0}
+#stats div{background:#142530;border-radius:9px;padding:11px}strong{display:block;font-size:19px;font-weight:540}details{margin:9px 0;padding:12px 16px}summary{cursor:pointer}table{width:100%;border-collapse:collapse;font-size:13px}td{padding:8px 3px;border-bottom:1px solid #273940}.ok{color:#91debc}.bad{color:#ffb576}footer{margin:18px 0}
+#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:12px 0}#grid img{width:100%;display:block;margin-bottom:6px}button:disabled{opacity:.55}
+@media(max-width:800px){section{display:flex;flex-direction:column}aside{display:grid;grid-template-columns:1fr 1fr;gap:10px}aside h3,aside p{grid-column:1/-1}main{padding:12px}article{padding:10px}header .right{margin:0}}
+</style><main>
+<header><span class="logo">◉</span><h1>WorldGenesis</h1><span class="tag">Atlas climático · 0.3</span><span class="right dim">Offline &nbsp; / &nbsp; Adaptador experimental para NeoForge 1.21.1</span></header>
+<section><aside><h3>01 &nbsp; Planeta</h3>
+<div><label for="seed">Seed</label><input type="number" id="seed" min="0" max="4294967295" value="11"></div>
+<div><label for="preset">Perfil</label><select id="preset"><option>Terrestre</option><option>Pangeia</option><option>Arquipélago</option><option>Glacial</option><option>Árido</option><option>Oceânico</option><option>Tropical</option><option>Personalizado</option></select></div>
+<div><label for="resolution">Resolução da simulação</label><select id="resolution"><option value="384">384 × 192 · rápida</option><option selected value="768">768 × 384 · padrão</option><option value="1536">1536 × 768 · alta</option></select></div><div id="params" style="display:contents"></div>
+<button id="draw" class="primary">Gerar planeta</button><button id="random" style="margin-top:8px">Sortear seed</button>
+<p class="dim">Cilindro · oeste e leste conectados. Lotes em 384 × 192. Alta resolução pode levar alguns segundos. Os valores são estimativas anuais.</p>
+</aside><div style="min-width:0"><nav id="layers"></nav><article>
+<div class="row" style="margin-bottom:10px"><b id="title"></b><small id="subtitle"></small><span class="right"></span><button id="minus">−</button><button id="reset">1×</button><button id="plus">+</button><button id="png">PNG</button><button class="primary" id="mod">Exportar WGA</button><button id="json">Atlas JSON</button></div>
+<select id="filter" style="margin-bottom:10px;width:100%" aria-label="Destacar bioma"></select><div id="box"><canvas id="map" width="1152" height="576"></canvas></div>
+<p id="note" class="dim"></p><div id="legend" class="row"></div><div id="info"></div>
+<div class="row"><button id="pin">Fixar referência</button><button id="diff" disabled>Ver diferenças</button><small id="comparison">Compare duas geografias na mesma grade.</small></div>
+</article><div id="stats"></div></div></section>
+<details><summary>Antes e depois · 0.2 à esquerda e 0.3 à direita</summary><p id="vers" class="dim"></p><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><canvas style="cursor:default" id="oldMap" width="768" height="384"></canvas><canvas style="cursor:default" id="newMap" width="768" height="384"></canvas></div></details>
+<details><summary id="classes"></summary><table id="inventory"></table></details>
+<details><summary>Usar no Minecraft · instalação de teste isolada</summary><p>O botão Exportar WGA salva o atlas ativo. Renomeie o arquivo para active.wga na pasta config/worldgenesis da instância de teste. Leia as instruções do pacote antes de ativar o JAR. O mapa vale para todos os mundos UltraTerraForged dessa instância. Crie somente mundos novos. O Minecraft ainda não foi validado.</p></details><div class="row"><button id="hundred">Rodar 100 seeds</button><button id="batch">Comparar 20 seeds</button><button id="report">Baixar relatório</button><button id="load">Abrir atlas JSON</button><input type="file" hidden id="file" accept=".json"><span id="msg" class="dim"></span></div><div id="grid"></div>
+<details open><summary id="summary"></summary><table id="results"></table></details>
+<details><summary>16 verificações pendentes · integração, simulação e jogo</summary><table id="todo"></table></details>
+<details><summary>Como interpretar as camadas e os limites</summary><p>O atlas representa um modelo experimental. Não reproduz a seed do UltraTerraForged. As massas crescem em ramificações de tamanhos diferentes. As duas versões usam 51 classes. Mesmo número de seed não implica o mesmo continente. O seletor destaca uma classe no mapa superior. Placas são regiões de proximidade, sem movimento físico. As correntes estimam giros conforme a distância à costa. As classes de geologia e vegetação são hipóteses. A água em depressões é classificada por profundidade de preenchimento. O vapor é transportado nas duas direções do vento, com perda orográfica. O gelo é um limiar térmico. Os rios usam fluxo acumulado sem escala de vazão real.</p><p>As metas de aceitação são propostas para o perfil terrestre. Outros perfis podem falhar deliberadamente. A área é contada em células, com vizinhança de quatro lados. Arraste o mapa ampliado para navegar. A camada de diferenças usa a união das terras como denominador. A exportação traz os dados de todas as camadas. O JSON é específico da versão 0.3 até 768 × 384. Não é um save do Minecraft. M01–M12 são indicadores de desenho, sem calibração terrestre. Correntes e gelo não são previsões físicas.</p></details>
+<footer>WorldGenesis &nbsp; / &nbsp; 02 jan 2027 &nbsp; · &nbsp; GPT / OpenAI &nbsp; · &nbsp; Sem telemetria ou rede</footer></main>
+<script>
+// Contrato independente do gerador. Uma amostra por célula, do norte ao sul.
+const fields=['height','temp','rain','windX','windY','currentX','currentY','flow','down','biome','ice','plate','anomaly']
+const pending=[
+ ['G01','Relevo local • comparar a costa do atlas com 1.000 colunas do UltraTerraForged, excluindo a faixa costeira de uma célula. Proposta ≥95% de acordo.'],
+ ['G02','Rios • percorrer a rede no mundo e conferir foz, pontes e margens com Streams Reflowing. Sem degraus ascendentes em água corrente.'],
+ ['G03','Exotic Worlds • cruzar a emenda nos dois sentidos, a pé e de barco. Conferir altura, bioma, estruturas e entidades.'],
+ ['G04','Biomas • conferir IDs reais e tags no servidor, incluindo biomas de terceiros, exclusões e fallback.'],
+ ['G05','Clima mensal • comparar 12 meses nos dois hemisférios com Serene Seasons e Cold Sweat. Inverter máximas e mínimas, testar extremos e congelamento.'],
+ ['G06','Correntes • comparar deslocamento do barco e objetos com e sem corrente. Verificar advecção de calor costeiro.'],
+ ['G07','Criação • alterar seed e preset, selecionar spawn, entrar e reabrir. Conferir seed, posição segura e versão do atlas.'],
+ ['G08','Tempo • medir 20 partidas frias em máquina documentada. Metas propostas de p95 até 15 s para atlas final e 30 s para entrar.'],
+ ['G09','Horizonte • comparar costa e relevo real com LOD do Distant Horizons antes e depois de explorar. Repetir com Iris e shader.'],
+ ['G10','Servidor • conferir igualdade de atlas entre cliente, servidor, reinício e geração em ordem diferente. Rejeitar versão incompatível.'],
+ ['G11','Geologia • validar colisão, subducção, riftes, vulcões e minérios contra mapas de referência sintéticos.'],
+ ['G12','Hidrologia • comparar bacias, volume, lagos e deltas com casos conhecidos. Testar seca e chuva artificial.'],
+ ['G13','Topologia • validar toro opcional com norte e sul periódicos e cilindro com polos separados.'],
+ ['G14','Interface e API • verificar integração NeoForge, contrato Java, presets JSON, migração de saves e outro adaptador.'],
+ ['G15','Ecologia • conferir influência de altitude, correntes e sombra de chuva com ensaios A/B em relevo fixo.'],
+ ['G16','Conteúdo • revisar manualmente os 20 mapas, corredores de navegação, formas repetidas, escalas de estepes e rios no jogo.']
+]
+function check(a){
+ const {w,h,c}=a,n=w*h, rows=[]
+ function test(id,label,ok,value){rows.push({id,label,ok:!!ok,value:String(value)})}
+ const valid=Number.isInteger(w)&&Number.isInteger(h)&&w>=16&&h>=8&&n<=2000000&&c&&Number.isFinite(c.sea)&&Number.isInteger(c.count)&&fields.every(k=>a[k]?.length===n&&a[k].every(Number.isFinite))
+ test('A01','Dimensões e campos finitos',valid,valid?w+' × '+h:'atlas inválido')
+ if(!valid)return rows
+ let land=0,wet=0,bad=0,polar=0,ice=0,eq=0,ne=0,ends=0,step=0,seam=0,north=0,south=0
+ const seen=new Uint8Array(n),size=[],q=new Int32Array(n),dx=(i,j)=>Math.min(Math.abs(i%w-j%w),w-Math.abs(i%w-j%w))
+ for(let i=0;i<n;i++){
+  const x=i%w,y=i/w|0,z=a.height[i],d=a.down[i],lat=Math.abs((y+.5)/h*2-1)
+  if(z>0)land++
+  if(a.rain[i]<0||a.flow[i]<0||![0,1].includes(a.ice[i])||!Number.isInteger(a.biome[i])||a.biome[i]<0||a.biome[i]>(a.version==='wg-0.3'?50:11)||!Number.isInteger(a.plate[i])||a.plate[i]<0)bad++
+  if(lat>.85){polar++;ice+=a.ice[i];if(a.ice[i])y<h/2?north++:south++}
+  if(lat<.15){eq+=a.temp[i];ne++}
+  if(z>0&&(a.currentX[i]||a.currentY[i]))wet++
+  if(z<=0?d!==-1:(!Number.isInteger(d)||d<0||d>=n||dx(i,d)+Math.abs(y-(d/w|0))!==1||a.height[d]>=z||a.flow[d]+.01<a.flow[i]))ends++
+  if(x)step+=Math.abs(z-a.height[i-1]);else seam+=Math.abs(z-a.height[i+w-1])
+  if(z<=0||seen[i])continue
+  let head=0,tail=1;q[0]=i;seen[i]=1
+  while(head<tail){
+   const j=q[head++],u=j%w
+   for(const k of [j-w,j+w,u?j-1:j+w-1,u===w-1?j-w+1:j+1])if(k>=0&&k<n&&!seen[k]&&a.height[k]>0){seen[k]=1;q[tail++]=k}
+  }
+  if(tail>=n*.005)size.push(tail)
+ }
+ size.sort((x,y)=>y-x)
+ const sea=100*(1-land/n),ratio=size.length>1?size[0]/size.at(-1):0,edge=seam*(w-1)/Math.max(step,1e-9)
+ test('A02','Oceano • alvo ±1 ponto percentual',Math.abs(sea-c.sea)<=1,sea.toFixed(1)+'%')
+ test('A03','Massas ≥0,5% do mapa • alvo ±1',size.length>0&&Math.abs(size.length-c.count)<=1,size.length+' / '+c.count)
+ test('A04','Maior / menor massa ≥2',ratio>=2,ratio.toFixed(1)+'×')
+ test('A05','Gelo nos dois polos • cobertura conjunta ≥40%',north&&south&&ice>=polar*.4,Math.round(100*ice/polar)+'%')
+ test('A06','Equador mais quente que ambos os extremos',eq/ne>Math.max(...[0,n-w].map(j=>a.temp.slice(j,j+w).reduce((s,t)=>s+t,0)/w)),(eq/ne).toFixed(1)+' °C')
+ test('A07','Drenagem vizinha, descendente e sem perda',!ends,ends+' erros')
+ test('A08','Correntes apenas no mar',!wet,wet+' erros')
+ test('A09','Domínios de chuva, fluxo, gelo, bioma e placa',!bad,bad+' erros')
+ test('A10','Salto médio na emenda ≤3× o interior',edge<=3,edge.toFixed(2)+'×')
+ test('A11','Prévia em até 2 segundos',a.ms>=0&&a.ms<=2000,Math.round(a.ms)+' ms')
+ return rows
+}
+function compare(a,b){
+ if(a.w!==b.w||a.h!==b.h)throw Error('Resoluções diferentes')
+ let diff=0,union=0,identical=true
+ for(let i=0;i<a.height.length;i++){const x=a.height[i]>0,y=b.height[i]>0;diff+=x!==y;union+=x||y}
+ for(const k of fields)if(a[k].some((v,i)=>v!==b[k][i]))identical=false
+ return {identical,change:diff/Math.max(1,union)}
+}
+
+// Independent coarse-scale morphology, measured on the wet/dry grid.
+function metrics(a){
+ const {height:z,w,h}=a,n=w*h,land=new Uint8Array(n),ids=new Set(),newer=a.version==='wg-0.3'
+ let dry=0,seaIce=0,forest=0,alpine=0,turn=0,wet=0,impact=0,variance=0
+ for(let y=0;y<h;y++){
+  let sum=0,sq=0
+  for(let i=y*w;i<(y+1)*w;i++){
+   sum+=a.temp[i];sq+=a.temp[i]**2
+   if(z[i]>0){
+    land[i]=1;dry++
+    if(newer?forests.has(a.biome[i]):[4,7,10].includes(a.biome[i])){forest++;ids.add(a.biome[i])}
+    alpine+=z[i]>=2000
+   }else{
+    seaIce+=a.ice[i]
+    let u=a.currentX[i],v=a.currentY[i],x=i%w
+    if(Math.hypot(u,v)>.03){
+     wet++;turn+=Math.abs(v)>.17
+     const j=u<0?(x?i-1:i+w-1):(x===w-1?i-w+1:i+1)
+     if((u!==0&&z[j]>0)||(v!==0&&z[v<0?i-w:i+w]>0))impact++
+    }
+   }
+  }
+  variance+=Math.sqrt(Math.max(0,sq/w-(sum/w)**2))/h
+ }
+ // Compare opposite points at 8 cells. A thin strip of land or sheltered water is a proxy.
+ let neck=0,bay=0,largest=0,inland=0,mountains=0,round=0
+ const size=[],q=new Int32Array(n),seen=new Uint8Array(n)
+ const delta=8*w/384
+ for(let i=0;i<n;i++){
+  const x=i%w,y=i/w|0
+  const left=i+(x<delta?w:0)-delta,right=i-(x>=w-delta?w:0)+delta
+  if((land[left]!==land[i]&&land[right]!==land[i])||(y>=delta&&y<h-delta&&land[i-w*delta]!==land[i]&&land[i+w*delta]!==land[i]))land[i]?neck++:bay++
+  if(seen[i])continue
+  let head=0,end=1,per=0;q[0]=i;seen[i]=1
+  while(head<end){
+   const j=q[head++],u=j%w
+   for(let k of [j-w,j+w,u?j-1:j+w-1,u===w-1?j-w+1:j+1]){
+    if(land[j]!==land[k])per++
+    else if(!seen[k]){seen[k]=1;q[end++]=k}
+   }
+  }
+  if(land[i]&&end>=n*.005){
+   size.push(end)
+   if(end>largest){largest=end;round=4*Math.PI*end/(per*per)}
+  }else if(!land[i]&&end>=15*(w/384)**2&&end<n*.15)inland++
+ }
+ seen.fill(0)
+ for(let i=0;i<n;i++)if(!seen[i]&&z[i]>=2000){
+  let head=0,end=1;q[0]=i;seen[i]=1
+  while(head<end){
+   const j=q[head++],u=j%w
+   for(let k of [j-w,j+w,u?j-1:j+w-1,u===w-1?j-w+1:j+1])if(!seen[k]&&z[k]>=2000){seen[k]=1;q[end++]=k}
+  }
+  mountains=Math.max(mountains,end)
+ }
+ const edges=[]
+ for(let x=0;x<w;x++)for(let sign of [1,-1]){
+  let y=0
+  while(y<h/2&&a.ice[(sign>0?y:h-1-y)*w+x])y++
+  edges.push(y)
+ }
+ const avg=edges.reduce((x,y)=>x+y,0)/edges.length
+ return {masses:size.length,main:100*largest/dry,round,neck:100*neck/dry,bay:100*bay/(n-dry),inland,ice:100*seaIce/n,
+  polarSD:384/w*Math.sqrt(edges.reduce((s,x)=>s+(x-avg)**2,0)/edges.length),forest:100*forest/dry,types:ids.size,thermal:variance,
+  high:100*alpine/dry,mountains:mountains*(384/w)**2,impact:100*impact/Math.max(1,wet),turn:100*turn/Math.max(1,wet),classes:new Set(a.biome).size}
+}
+function audit(a){
+ const v=metrics(a)
+ const rows=[
+ ['M01','Circularidade digital da maior massa ≤0,21',v.round<=.21,v.round],
+ ['M02','Maior continente ≥25% da terra',v.main>=25,v.main],
+ ['M03','Terras estreitas ≥6% da terra',v.neck>=6,v.neck],
+ ['M04','Variação das frentes de gelo ≥4 células',v.polarSD>=4,v.polarSD],
+ ['M05','Gelo marinho entre 2% e 14% do planeta',v.ice>=2&&v.ice<=14,v.ice],
+ ['M06','Florestas ≥15% da terra e ≥6 classes',v.forest>=15&&v.types>=6,v.forest.toFixed(1)+'% / '+v.types],
+ ['M07','Variação térmica por latitude ≥5 °C',v.thermal>=5,v.thermal],
+ ['M08','Águas estreitas ≥1,4% da água',v.bay>=1.4,v.bay],
+ ['M09','Bacia interna de pelo menos 15 células equivalentes',v.inland>0,v.inland],
+ ['M10','Relevo contínuo ≥300 células equivalentes acima de 2.000 m',v.mountains>=300,v.mountains],
+ ['M11','Correntes sem componente contra terra e ≥20% com desvio N–S',v.impact===0&&v.turn>=20,v.impact.toFixed(1)+'% / '+v.turn.toFixed(1)+'%'],
+ ['M12','Pelo menos 42 classes no perfil terrestre',v.classes>=42,v.classes]
+ ]
+ return rows.map(([id,label,ok,value])=>({id,label,ok,value:typeof value==='number'?+value.toFixed(3):value}))
+}
+function thermalTests(a){
+ let cold=0,warm=0,err=0,rain=0,wet=0
+ for(let i=0;i<a.height.length;i++){
+  if(a.height[i]<=0){wet++;cold+=a.anomaly[i]<-.5;warm+=a.anomaly[i]>.5}
+  else{rain+=a.rain[i];err+=a.anomaly[i]!==0}
+ }
+ const mm=rain/(a.height.length-wet)
+ return [['C01','Aquecimento em ≥1% do mar',warm>=.01*wet,warm],['C02','Resfriamento em ≥1% do mar',cold>=.01*wet,cold],['C03','Anomalia oceânica restrita ao mar',err===0,err],['C04','Média terrestre entre 400 e 1.600 mm/ano',mm>=400&&mm<=1600,Math.round(mm)]].map(([id,label,ok,value])=>({id,label,ok,value}))
+}
+
+const oldDefaults={seed:11,sea:71,count:7,heat:0,wet:100,relief:100}
+function legacy(c,w=384){
+ const start=performance.now(),h=w/2,n=w*h,a={version:'wg-0.2',w,h,c:{...c}}
+ for(const k of fields.filter(f=>f!=='anomaly'))a[k]=new Float64Array(n)
+ let state=Number(c.seed)>>>0
+ function rand(){state=(Math.imul(state,1664525)+1013904223)>>>0;return state/4294967296}
+ const mix=(x,y,t)=>x+(y-x)*t,s=t=>t*t*(3-2*t),wrap=x=>x-Math.floor(x+.5)
+ function noise(f){
+  const g=Float64Array.from({length:f*(f+2)},()=>rand()*2-1)
+  return (x,y)=>{
+   x=(x-Math.floor(x))*f;y=y*f/2
+   let u=Math.floor(x),v=Math.floor(y),j=v*f,t=s(x-u),r=(u+1)%f
+   return mix(mix(g[j+u],g[j+r],t),mix(g[j+f+u],g[j+f+r],t),s(y-v))
+  }
+ }
+ const [nx,ny,coast,rough,fine,ridge,weather]=[10,12,24,54,120,36,8].map(noise)
+ const plates=Array.from({length:16},()=>[rand(),rand()])
+ // Each nucleus grows asymmetric fragments on a branching spine.
+ // Distances are in units of the north-south extent. X has period two.
+ const radius=Math.sqrt(2*(1-c.sea/100)/(Math.PI*c.count))
+ const roots=[]
+ const widths=Array.from({length:c.count},(_,i)=>.65+1.21*Math.pow(1-i/c.count,3)*(.85+.3*rand())+.13*rand())
+ for(let k=0;k<c.count;k++){
+  let best=-1,p
+  const r=radius*widths[k]
+  for(let j=0;j<48;j++){
+   const x=rand(),y=.09+.82*rand()
+   const score=Math.min(4,...roots.map(t=>Math.hypot(2*wrap(x-t.x),y-t.y)/(r+t.r)))
+   if(score>best){best=score;p={x,y}}
+   if(score>2.45)break
+  }
+  const pieces=[],angle=rand()*Math.PI*2
+  roots.push({...p,r,pieces,angle})
+  function add(u,v,size,ang,stretch){
+   pieces.push({u,v,rr:size*size,xx:Math.cos(ang)/stretch,xy:Math.sin(ang)/stretch})
+  }
+  add(0,0,.58,angle,1.39)
+  const arms=2+Math.floor(3*rand())
+  for(let j=0;j<arms;j++){
+   let u=0,v=0,t=angle+j*2*Math.PI/arms+(rand()-.5)*1.2
+   const steps=2+Math.floor(4*rand())+(j===0?1:0)
+   for(let l=0;l<steps;l++){
+    t+=(rand()-.5)*1.65
+    u+=.335*Math.cos(t);v+=.335*Math.sin(t)
+    add(u,v,(.485-.044*l)*(.75+.34*rand()),t,1.48)
+   }
+  }
+ }
+ a.rock=new Float64Array(n)
+ const shelf=noise(18),rock=noise(28),weather2=noise(6),oceanHeat=noise(14),gyre=noise(7)
+ const raw=new Float64Array(n),mount=new Float64Array(n)
+ for(let i=0;i<n;i++){
+  const x=(i%w+.5)/w,y=((i/w|0)+.5)/h,X=x+.032*nx(x,y)+.007*rough(x,y),Y=y+.061*ny(x,y)+.011*fine(x,y)
+  let first=10,second=10,top=-9,next=-9
+  for(const p of roots){
+   const dx=wrap(X-p.x)*2/p.r,dy=(Y-p.y)/p.r
+   if(dx*dx+dy*dy>16)continue
+   let val=-8
+   for(const b of p.pieces){
+    const u=dx-b.u,v=dy-b.v
+    const f=b.rr-u*u-v*v+(b.xx*u+b.xy*v)**2
+    if(f>val)val=f
+   }
+   // Broad inland basin plus an open gulf between two spines.
+   if(p===roots[0]&&c.count>1){
+    const ca=Math.cos(p.angle),sa=Math.sin(p.angle),along=dx*ca+dy*sa,across=dy*ca-dx*sa
+    const basin=(along+.19)**2+2.15*(across-.05)**2
+    val=Math.min(val,3.9*basin-.19-.08*Math.sin(p.angle*5))
+   }
+   if(val>top){next=top;top=val}else if(val>next)next=val
+  }
+  for(let j=0;j<plates.length;j++){
+   const d=Math.hypot(2*wrap(X-plates[j][0]),Y-plates[j][1])
+   if(d<first){second=first;first=d;a.plate[i]=j}else if(d<second)second=d
+  }
+  mount[i]=Math.exp(-20*(second-first))*(1-.78*Math.abs(ridge(x,y)))
+  const bay=Math.max(0,shelf(x,y)-.26)
+  raw[i]=.52*top+.059*coast(x,y)+.021*rough(x,y)+.014*fine(x,y)-.18*Math.exp(-11*(top-next))-.192*bay
+  a.rock[i]=rock(x,y)
+ }
+ const cut=raw.slice().sort()[Math.floor(n*c.sea/100)]
+ for(const k of ['distance','pool','slope','inland'])a[k]=new Float64Array(n)
+ const queue=[],z=a.height,D=a.down
+ // Preenchimento de depressões por fronteira mínima. A fila contém índices de células.
+ function push(j){
+  let k=queue.length
+  while(k){let p=(k-1)>>1;if(z[queue[p]]<=z[j])break;queue[k]=queue[p];k=p}
+  queue[k]=j
+ }
+ function pop(){
+  let top=queue[0],last=queue.pop(),k=0
+  if(queue.length){
+   while(k*2+1<queue.length){
+    let p=k*2+1;if(p+1<queue.length&&z[queue[p+1]]<z[queue[p]])p++
+    if(z[last]<=z[queue[p]])break
+    queue[k]=queue[p];k=p
+   }
+   queue[k]=last
+  }
+  return top
+ }
+ D.fill(-2)
+ for(let i=0;i<n;i++){
+  const d=raw[i]-cut
+  z[i]=d>0?(d*3150+Math.min(1,d*18)*mount[i]*4450)*c.relief/100:Math.tanh(d*1.8)*(3850+710*gyre((i%w+.5)/w,((i/w|0)+.5)/h))
+  if(d<=0)D[i]=-1
+ }
+ function adj(i){const u=i%w;return [i-w,i+w,u?i-1:i+w-1,u===w-1?i-w+1:i+1]}
+ // Repair shallow cuts only when a major fragment exceeds the requested count.
+ // Search for nearby major fragments; never cross a deep strait.
+ const labels=new Int32Array(n),work=new Int32Array(n),groups=[]
+ for(let i=0;i<n;i++)if(z[i]>0&&!labels[i]){
+  const id=groups.length+1;let head=0,tail=1
+  labels[i]=id;work[0]=i
+  while(head<tail)for(const j of adj(work[head++]))if(!labels[j]&&z[j]>0){labels[j]=id;work[tail++]=j}
+  groups.push({id,cells:work.slice(0,tail)})
+ }
+ const main=groups.filter(g=>g.cells.length>=.005*n).sort((a,b)=>b.cells.length-a.cells.length)
+ for(let iter=main.length;iter>c.count;iter--){
+  const prev=new Int32Array(n),depth=new Uint8Array(n)
+  let head=0,tail=0,from=-1,to=-1
+  for(const g of main)for(const i of g.cells)work[tail++]=i
+  while(head<tail&&from<0){
+   const i=work[head++]
+   for(const j of adj(i)){
+    if(!(j>=0&&j<n)||labels[i]===labels[j])continue
+    if(labels[j]&&main.some(g=>g.id===labels[j])&&depth[i]+depth[j]<=7){from=i;to=j;break}
+    if(!labels[j]&&depth[i]<4&&z[j]>-510){
+     labels[j]=labels[i];prev[j]=i;depth[j]=depth[i]+1;work[tail++]=j
+    }
+   }
+  }
+  if(from<0)break
+  // Rerun component labelling after each join to account for third neighbours.
+  for(let j of [from,to])while(depth[j]){
+   z[j]=22+depth[j]*3;D[j]=-2
+   for(const k of adj(j))if(z[k]<=0&&z[k]>-185){z[k]=7;D[k]=-2}
+   j=prev[j]
+  }
+  labels.fill(0);main.length=0;let id=0
+  for(let i=0;i<n;i++)if(z[i]>0&&!labels[i]){
+   let start=0,end=1;work[0]=i;labels[i]=++id
+   while(start<end)for(const j of adj(work[start++]))if(!labels[j]&&z[j]>0){labels[j]=id;work[end++]=j}
+   if(end>=n*.005)main.push({id,cells:work.slice(0,end)})
+  }
+  if(main.length<=c.count)break
+ }
+ for(let i=0;i<n;i++)if(z[i]<=0&&adj(i).some(j=>z[j]>0))push(i)
+ const order=[],base=z.slice()
+ while(queue.length){
+  let i=pop();order.push(i)
+  for(let j of adj(i))if(D[j]===-2){D[j]=i;z[j]=Math.max(z[j],z[i]+.01);push(j)}
+ }
+ // Coastal distance on both sides and enclosed water components.
+ const fifo=new Int32Array(n),dist=a.distance
+ let head=0,tail=0
+ for(let i=0;i<n;i++){
+  a.pool[i]=z[i]-base[i]
+  let slope=0,shore=false
+  for(const j of adj(i))if(j>=0&&j<n){
+   if((z[j]>0)!==(z[i]>0))shore=true
+   slope=Math.max(slope,Math.abs(z[i]-z[j]))
+  }
+  a.slope[i]=slope
+  if(shore){fifo[tail++]=i;dist[i]=1}
+ }
+ while(head<tail){
+  const i=fifo[head++]
+  for(const j of adj(i))if(dist[j]===0){fifo[tail++]=j;dist[j]=dist[i]+1}
+ }
+ const seen=new Uint8Array(n)
+ for(let i=0;i<n;i++)if(z[i]<=0&&!seen[i]){
+  head=0;tail=1;fifo[0]=i;seen[i]=1
+  while(head<tail)for(const j of adj(fifo[head++]))if(z[j]<=0&&!seen[j]){fifo[tail++]=j;seen[j]=1}
+  if(tail<n*.15)for(let j=0;j<tail;j++)a.inland[fifo[j]]=tail>=15?1:2
+ }
+ // Coastal gyres: differentiate a stream function with zero value at shores.
+ const psi=new Float64Array(n),temp=a.temp,wet=new Float64Array(n)
+ for(let i=0;i<n;i++){
+  const x=(i%w+.5)/w,v=((i/w|0)+.5)/h,lat=2*v-1,t=Math.abs(lat),land=z[i]>0
+  const drift=weather2(x,v),local=weather(x,v)
+  const belt=-Math.cos(2*Math.PI*(t+.06*local))
+  a.windX[i]=belt+.28*drift;a.windY[i]=.35*Math.sin(lat*10)+.52*local
+  if(!land)psi[i]=Math.min(13,dist[i]-1)*(Math.sin(2*Math.PI*lat)+.62*drift+.52*gyre(x,v))*Math.min(1,(1-t)*12)
+  temp[i]=28+c.heat-43*t**2.25+local*6+drift*7+oceanHeat(x,v)*5+gyre(x,v)*6+nx(x,v)*3+.001*Math.min(0,z[i])*.22-Math.max(0,z[i])*.0059
+  wet[i]=1+.47*local+.29*coast(x,v)+.23*drift
+ }
+ const transport=temp.slice()
+ for(let i=0;i<n;i++)if(z[i]<=0){
+  const [up,dn,left,right]=adj(i)
+  let u=((psi[dn]||0)-(psi[up]||0))/2,v=(psi[left]-psi[right])/2
+  if(z[u<0?left:right]>0)u=0
+  if(!(z[v<0?up:dn]<=0))v=0
+  const speed=Math.max(1,Math.hypot(u,v))
+  a.currentX[i]=u/speed;a.currentY[i]=v/speed
+  transport[i]+=Math.sign(i-n/2)*v/speed*6
+ }
+ for(let y=0;y<h;y++){
+  const v=(y+.5)/h,lat=2*v-1,t=Math.abs(lat),dir=t<.30||t>.69?-1:1
+  let humidity=.5,marine=0
+  for(let j=0;j<w*2;j++){
+   const x=dir>0?j%w:w-1-j%w,i=y*w+x,u=(x+.5)/w,e=Math.max(z[i],0),sea=z[i]<=0
+   const rise=Math.max(0,e-Math.max(0,z[y*w+(x-dir+w)%w]))
+   if(sea){humidity+=.24*(1-humidity);marine=transport[i]-temp[i]}else marine*=.88
+   const band=t+.087*weather(u,v)+.06*ny(u,v)
+   const rain=humidity*(.58+1.42*Math.exp(-56*band*band)+.69*Math.exp(-32*(band-.55)**2)+Math.min(2.4,rise/340))
+   if(!sea)humidity=Math.max(.06,humidity-Math.min(.31,rain*.018))
+   if(j<w)continue
+   temp[i]+=marine
+   const mm=c.wet*11.6*rain*wet[i]*(1-.56*t**3)
+   a.rain[i]=mm;a.flow[i]=sea?0:mm
+   a.ice[i]=+(temp[i]<(sea?-5:-8))
+  }
+ }
+ for(let j=order.length-1;j>=0;j--){let i=order[j];if(D[i]>=0)a.flow[D[i]]+=a.flow[i]}
+ for(let i=0;i<n;i++)a.biome[i]=classify(a,i)
+ a.ms=performance.now()-start
+ return a
+}
+
+// ID, grupo e símbolo cartográfico estáveis em wg-0.2.
+const catalog=[
+ ['Polar','Calota polar|Deserto polar|Geleira|Tundra','ffffff e2e6ec c5e6f2 a8af9a'],
+ ['Subpolar','Taiga|Floresta boreal|Tundra arbustiva','3c6861 254f47 899e80'],
+ ['Temperado','Floresta decídua|Floresta mista|Floresta de coníferas|Pradaria','598e43 387443 296156 98b961'],
+ ['Mediterrâneo','Bosque mediterrâneo|Matagal seco','919c4a b5af6a'],
+ ['Continental','Estepe fria|Estepe quente|Campos secos','bdaf7a cda650 d8c574'],
+ ['Árido','Deserto arenoso|Deserto rochoso|Deserto frio|Semideserto','f5ce85 b5835a d2c4a6 e4b36a'],
+ ['Tropical','Selva|Floresta tropical sazonal|Savana|Floresta seca','0c5740 188346 c4ad4e 82903f'],
+ ['Altitude','Floresta montana|Campo alpino|Pico rochoso|Pico nevado','255943 9aab83 87776f eaf5ff'],
+ ['Úmido','Pântano|Brejo|Turfeira|Manguezal','446e51 72a478 675a4a 116c62'],
+ ['Costa','Praia|Costa rochosa|Falésia|Dunas|Estuário','efdb9a 887d73 615556 e4bf74 60a89e'],
+ ['Marinho','Oceano tropical|Oceano temperado|Oceano frio|Oceano congelado|Oceano profundo|Recife','1a6885 24567b 365979 b8e0f0 103652 49c4b5'],
+ ['Fluvial','Rio|Lago|Delta|Planície de inundação','429edd 4886bc 62aa82 7dba71'],
+ ['Geológico','Região vulcânica|Terreno cárstico|Salina','8b4c39 749b8a e8ddcd'],
+ ['Interior','Mar interior','387496']
+]
+const names=catalog.flatMap(row=>row[1].split('|')),palette=catalog.flatMap(row=>row[2].split(' '))
+const forests=new Set([4,5,7,8,9,11,20,21,23,24,31])
+function classify(a,i){
+ const t=a.temp[i],p=a.rain[i],z=a.height[i],r=a.flow[i],s=a.slope[i],coast=a.distance[i]===1,g=a.rock[i],pool=a.pool[i]
+ if(z<=0){
+  if(a.ice[i])return 40
+  if(a.inland[i])return a.inland[i]===1?50:44
+  if(t>22&&z>-85&&g>.01&&r<4500)return 42
+  return z< -1600?41:t>=21?37:t>=9?38:39
+ }
+ if(a.ice[i])return z>1900?2:0
+ if(z>2600||z>1550&&t<2)return t<.5?27:26
+ if(z>1000&&g>.62&&s>100)return 47
+ if(t< -3&&p<240)return 1
+ if(pool>32)return p<270&&t>8?49:44
+ if(coast&&r>12500)return s<95&&p>520?45:36
+ if(r>32000)return 43
+ if(t<1)return 3
+ if(coast&&z<210){
+  if(t>21&&p>1250&&s<85)return 31
+  return s>190?34:s>95?33:p<410?35:32
+ }
+ if(z>1450)return t<7?25:p>590?24:26
+ if(r>10000&&s<85)return 46 // floodplain
+ if(s<65&&p>920&&(pool>1||r>4500))return t<9?30:p>1650?28:29
+ if(g<-.53&&p>850&&s>50)return 48
+ if(t<6)return p<420?6:p<790?4:5
+ if(p<215)return t<12?18:s>83?17:16
+ if(p<335)return 19
+ if(p<575)return t<13?13:t>21?14:15
+ if(t>21)return p>1760?20:p>1100?21:p>850?23:22
+ if(t>14&&a.distance[i]<14*a.w/384&&p<910)return p>745?11:12
+ if(p<775)return 10
+ return t<10?9:t<15?8:7
+}
+
+// Annual two-dimensional transport. All lateral neighbours wrap in longitude.
+function climate(a,weather,weather2,gyre,oceanHeat,coast){
+ const {w,h,height:z,temp,rain,currentX:u,currentY:v,windX:wx,windY:wy,distance,c}=a,n=w*h,r=w/384
+ const plane=()=>new Float32Array(n),base=plane(),psi=plane(),evap=plane(),lift=plane(),source=plane()
+ let A=plane(),B=plane()
+ for(let i=0;i<n;i++){
+  const x=(i%w+.5)/w,y=((i/w|0)+.5)/h,lat=2*y-1,t=Math.abs(lat)
+  const broad=weather2(x,y),mid=weather(x,y),meander=gyre(x,y),finer=oceanHeat(x,y)
+  const phase=lat+.078*mid+.063*meander+.025*finer
+  wx[i]=-Math.cos(2.65*Math.PI*phase)+.29*broad
+  wy[i]=-.47*Math.sin(3.1*Math.PI*phase)+.5*mid+.26*finer
+  const d=Math.min(1,distance[i]/(28*r))
+  // Heat budget at sea level. No seafloor depth term.
+  base[i]=28+c.heat-45*t**2.18+mid*3.4+broad*7.25+meander*4.3+finer*1.7+(z[i]>0?1:.45)*(broad*2.5+meander*1.5)
+  if(z[i]<=0){
+   const scale=1-Math.exp(-(distance[i]-1)/(15*r))
+   psi[i]=scale*17*r*(Math.sin(2*Math.PI*lat+.75*meander)+.48*broad+.24*finer)*Math.min(1,(1-t)*12)
+  }else base[i]-=d*(6*t-2)
+  source[i]=(.45+1.02*Math.exp(-43*phase*phase)+.46*Math.exp(-44*(Math.abs(phase)-.59)**2))*(1+.24*mid+.21*meander+.17*finer+.11*coast(x,y))
+ }
+ const left=i=>i%w?i-1:i+w-1,right=i=>i%w===w-1?i-w+1:i+1
+ const up=i=>i<w?i:i-w,down=i=>i>=n-w?i:i+w
+ for(let i=0;i<n;i++)if(z[i]<=0&&!a.inland[i]){
+  let dx=(psi[down(i)]-psi[up(i)])*.5,dy=(psi[left(i)]-psi[right(i)])*.5
+  if(z[dx>0?right(i):left(i)]>0)dx=0
+  if(z[dy>0?down(i):up(i)]>0||i<w&&dy<0||i>=n-w&&dy>0)dy=0
+  const m=Math.max(1,Math.hypot(dx,dy))
+  u[i]=dx/m;v[i]=dy/m
+ }
+ // Upwind stencil, no import from dry cells in ocean pass.
+ const ix=new Int32Array(n),iy=new Int32Array(n),fx=plane(),fy=plane()
+ function stencil(dx,dy,ocean){
+  for(let i=0;i<n;i++){
+   const j=dx[i]>0?left(i):right(i),k=dy[i]>0?up(i):down(i)
+   const q=.94/Math.max(1,Math.abs(dx[i])+Math.abs(dy[i]))
+   ix[i]=j;iy[i]=k
+   fx[i]=ocean&&z[j]>0?0:q*Math.abs(dx[i])
+   fy[i]=ocean&&z[k]>0?0:q*Math.abs(dy[i])
+  }
+ }
+ stencil(u,v,true)
+ A.set(base)
+ for(let pass=0;pass<22*r;pass++){
+  for(let i=0;i<n;i++)if(z[i]<=0){
+   const p=A[i],adv=p+fx[i]*(A[ix[i]]-p)+fy[i]*(A[iy[i]]-p)
+   B[i]=adv+(base[i]-adv)*(.05/r)
+  }
+  ;[A,B]=[B,A]
+ }
+ for(let i=0;i<n;i++){
+  a.anomaly[i]=z[i]>0?0:A[i]-base[i]
+  A[i]=a.anomaly[i]
+ }
+ stencil(wx,wy,false)
+ for(let pass=0;pass<21*r;pass++){
+  for(let i=0;i<n;i++){
+   const p=A[i]
+   B[i]=z[i]<=0?a.anomaly[i]:(p+fx[i]*(A[ix[i]]-p)+fy[i]*(A[iy[i]]-p))*(1-.09/r)
+  }
+  ;[A,B]=[B,A]
+ }
+ for(let i=0;i<n;i++){
+  temp[i]=base[i]+A[i]-Math.max(0,z[i])*.0059
+  source[i]*=Math.min(1.3,Math.max(.68,1+A[i]*.065))
+  a.ice[i]=+(temp[i]<(z[i]<=0?-5:-8))
+  evap[i]=Math.max(.16,Math.min(1.14,.74+.014*temp[i]))
+  const rise=(Math.max(0,z[i])-Math.max(0,z[ix[i]]))*fx[i]+(Math.max(0,z[i])-Math.max(0,z[iy[i]]))*fy[i]
+  lift[i]=Math.min(1.4,Math.max(-.29,rise*r/460))
+ }
+ // Evaporation, advection and condensation. Retain a moisture floor for local recycling.
+ A.set(evap)
+ for(let pass=0;pass<68*r;pass++){
+  for(let i=0;i<n;i++){
+   let m=A[i]+fx[i]*(A[ix[i]]-A[i])+fy[i]*(A[iy[i]]-A[i])
+   m+=(evap[i]-m)*(z[i]<=0?.23:.007)/r
+   const rate=Math.max(.09,source[i]+lift[i])
+   B[i]=m*(1-.021*rate/r)
+  }
+  ;[A,B]=[B,A]
+ }
+ for(let i=0;i<n;i++)rain[i]=c.wet*16.8*A[i]*Math.max(.09,source[i]+lift[i])
+ // Diffuse only over a short neighbourhood, preserving coastal contrast.
+ for(let pass=0;pass<r;pass++){
+  for(let i=0;i<n;i++)B[i]=.5*rain[i]+.125*(rain[left(i)]+rain[right(i)]+rain[up(i)]+rain[down(i)])
+  rain.set(B)
+ }
+ for(let i=0;i<n;i++)a.flow[i]=z[i]>0?rain[i]/(r*r):0
+}
+
+const defaults={seed:11,sea:71,count:7,heat:0,wet:100,relief:100}
+function generate(c,w=384){
+ const res=w/384,start=performance.now(),h=w/2,n=w*h,a={version:'wg-0.3',w,h,c:{...c}}
+ for(const k of fields)a[k]=new Float32Array(n)
+ let state=Number(c.seed)>>>0
+ function rand(){state=(Math.imul(state,1664525)+1013904223)>>>0;return state/4294967296}
+ const mix=(x,y,t)=>x+(y-x)*t,s=t=>t*t*(3-2*t),wrap=x=>x-Math.floor(x+.5)
+ function noise(f){
+  const g=Float64Array.from({length:f*(f+2)},()=>rand()*2-1)
+  return (x,y)=>{
+   x=(x-Math.floor(x))*f;y=y*f/2
+   let u=Math.floor(x),v=Math.floor(y),j=v*f,t=s(x-u),r=(u+1)%f
+   return mix(mix(g[j+u],g[j+r],t),mix(g[j+f+u],g[j+f+r],t),s(y-v))
+  }
+ }
+ const [nx,ny,coast,rough,fine,ridge,weather]=[10,12,24,54,120,36,8].map(noise)
+ const plates=Array.from({length:16},()=>[rand(),rand()])
+ // Each nucleus grows asymmetric fragments on a branching spine.
+ // Distances are in units of the north-south extent. X has period two.
+ const radius=Math.sqrt(2*(1-c.sea/100)/(Math.PI*c.count))
+ const roots=[]
+ const widths=Array.from({length:c.count},(_,i)=>.65+1.21*Math.pow(1-i/c.count,3)*(.85+.3*rand())+.13*rand())
+ for(let k=0;k<c.count;k++){
+  let best=-1,p
+  const r=radius*widths[k]
+  for(let j=0;j<48;j++){
+   const x=rand(),y=.09+.82*rand()
+   const score=Math.min(4,...roots.map(t=>Math.hypot(2*wrap(x-t.x),y-t.y)/(r+t.r)))
+   if(score>best){best=score;p={x,y}}
+   if(score>2.45)break
+  }
+  const pieces=[],angle=rand()*Math.PI*2
+  roots.push({...p,r,pieces,angle})
+  function add(u,v,size,ang,stretch){
+   pieces.push({u,v,rr:size*size,xx:Math.cos(ang)/stretch,xy:Math.sin(ang)/stretch})
+  }
+  add(0,0,.58,angle,1.39)
+  const arms=2+Math.floor(3*rand())
+  for(let j=0;j<arms;j++){
+   let u=0,v=0,t=angle+j*2*Math.PI/arms+(rand()-.5)*1.2
+   const steps=2+Math.floor(4*rand())+(j===0?1:0)
+   for(let l=0;l<steps;l++){
+    t+=(rand()-.5)*1.65
+    u+=.335*Math.cos(t);v+=.335*Math.sin(t)
+    add(u,v,(.485-.044*l)*(.75+.34*rand()),t,1.48)
+   }
+  }
+ }
+ a.rock=new Float32Array(n)
+ const shelf=noise(18),rock=noise(28),weather2=noise(6),oceanHeat=noise(14),gyre=noise(7)
+ const micro=noise(238),micro2=noise(488)
+ const raw=new Float32Array(n),mount=new Float32Array(n)
+ for(let i=0;i<n;i++){
+  const x=(i%w+.5)/w,y=((i/w|0)+.5)/h,X=x+.032*nx(x,y)+.007*rough(x,y),Y=y+.061*ny(x,y)+.011*fine(x,y)
+  let first=10,second=10,top=-9,next=-9
+  for(const p of roots){
+   const dx=wrap(X-p.x)*2/p.r,dy=(Y-p.y)/p.r
+   if(dx*dx+dy*dy>16)continue
+   let val=-8
+   for(const b of p.pieces){
+    const u=dx-b.u,v=dy-b.v
+    const f=b.rr-u*u-v*v+(b.xx*u+b.xy*v)**2
+    if(f>val)val=f
+   }
+   // Broad inland basin plus an open gulf between two spines.
+   if(p===roots[0]&&c.count>1){
+    const ca=Math.cos(p.angle),sa=Math.sin(p.angle),along=dx*ca+dy*sa,across=dy*ca-dx*sa
+    const basin=(along+.19)**2+2.15*(across-.05)**2
+    val=Math.min(val,3.9*basin-.19-.08*Math.sin(p.angle*5))
+   }
+   if(val>top){next=top;top=val}else if(val>next)next=val
+  }
+  for(let j=0;j<plates.length;j++){
+   const d=Math.hypot(2*wrap(X-plates[j][0]),Y-plates[j][1])
+   if(d<first){second=first;first=d;a.plate[i]=j}else if(d<second)second=d
+  }
+  mount[i]=Math.exp(-20*(second-first))*(1-.78*Math.abs(ridge(x,y)))
+  const bay=Math.max(0,shelf(x,y)-.26)
+  raw[i]=.52*top+.059*coast(x,y)+.021*rough(x,y)+.014*fine(x,y)-.18*Math.exp(-11*(top-next))-.192*bay+.006*micro(x,y)+.002*micro2(x,y)
+  a.rock[i]=rock(x,y)
+ }
+ const cut=raw.slice().sort()[Math.floor(n*c.sea/100)]
+ for(const k of ['distance','pool','slope','inland'])a[k]=new Float32Array(n)
+ const queue=[],z=a.height,D=a.down
+ // Preenchimento de depressões por fronteira mínima. A fila contém índices de células.
+ function push(j){
+  let k=queue.length
+  while(k){let p=(k-1)>>1;if(z[queue[p]]<=z[j])break;queue[k]=queue[p];k=p}
+  queue[k]=j
+ }
+ function pop(){
+  let top=queue[0],last=queue.pop(),k=0
+  if(queue.length){
+   while(k*2+1<queue.length){
+    let p=k*2+1;if(p+1<queue.length&&z[queue[p+1]]<z[queue[p]])p++
+    if(z[last]<=z[queue[p]])break
+    queue[k]=queue[p];k=p
+   }
+   queue[k]=last
+  }
+  return top
+ }
+ D.fill(-2)
+ for(let i=0;i<n;i++){
+  const d=raw[i]-cut
+  z[i]=d>0?(d*3150+Math.min(1,d*18)*mount[i]*4450)*c.relief/100:Math.tanh(d*1.8)*(3850+710*gyre((i%w+.5)/w,((i/w|0)+.5)/h))
+  if(d<=0)D[i]=-1
+ }
+ function adj(i){const u=i%w;return [i-w,i+w,u?i-1:i+w-1,u===w-1?i-w+1:i+1]}
+ // Repair shallow cuts only when a major fragment exceeds the requested count.
+ // Search for nearby major fragments; never cross a deep strait.
+ const labels=new Int32Array(n),work=new Int32Array(n),groups=[]
+ for(let i=0;i<n;i++)if(z[i]>0&&!labels[i]){
+  const id=groups.length+1;let head=0,tail=1
+  labels[i]=id;work[0]=i
+  while(head<tail)for(const j of adj(work[head++]))if(!labels[j]&&z[j]>0){labels[j]=id;work[tail++]=j}
+  groups.push({id,cells:work.slice(0,tail)})
+ }
+ const main=groups.filter(g=>g.cells.length>=.005*n).sort((a,b)=>b.cells.length-a.cells.length)
+ for(let iter=main.length;iter>c.count;iter--){
+  const prev=new Int32Array(n),depth=new Uint8Array(n)
+  let head=0,tail=0,from=-1,to=-1
+  for(const g of main)for(const i of g.cells)work[tail++]=i
+  while(head<tail&&from<0){
+   const i=work[head++]
+   for(const j of adj(i)){
+    if(!(j>=0&&j<n)||labels[i]===labels[j])continue
+    if(labels[j]&&main.some(g=>g.id===labels[j])&&depth[i]+depth[j]<=7*res){from=i;to=j;break}
+    if(!labels[j]&&depth[i]<4*res&&z[j]>-510){
+     labels[j]=labels[i];prev[j]=i;depth[j]=depth[i]+1;work[tail++]=j
+    }
+   }
+  }
+  if(from<0)break
+  // Rerun component labelling after each join to account for third neighbours.
+  for(let j of [from,to])while(depth[j]){
+   z[j]=22+depth[j]*3;D[j]=-2
+   for(const k of adj(j))if(z[k]<=0&&z[k]>-185){z[k]=7;D[k]=-2}
+   j=prev[j]
+  }
+  labels.fill(0);main.length=0;let id=0
+  for(let i=0;i<n;i++)if(z[i]>0&&!labels[i]){
+   let start=0,end=1;work[0]=i;labels[i]=++id
+   while(start<end)for(const j of adj(work[start++]))if(!labels[j]&&z[j]>0){labels[j]=id;work[end++]=j}
+   if(end>=n*.005)main.push({id,cells:work.slice(0,end)})
+  }
+  if(main.length<=c.count)break
+ }
+ for(let i=0;i<n;i++)if(z[i]<=0&&adj(i).some(j=>z[j]>0))push(i)
+ const order=[],base=z.slice()
+ while(queue.length){
+  let i=pop();order.push(i)
+  for(let j of adj(i))if(D[j]===-2){D[j]=i;z[j]=Math.max(z[j],z[i]+.01);push(j)}
+ }
+ // Coastal distance on both sides and enclosed water components.
+ const fifo=new Int32Array(n),dist=a.distance
+ let head=0,tail=0
+ for(let i=0;i<n;i++){
+  a.pool[i]=z[i]-base[i]
+  let slope=0,shore=false
+  for(const j of adj(i))if(j>=0&&j<n){
+   if((z[j]>0)!==(z[i]>0))shore=true
+   slope=Math.max(slope,Math.abs(z[i]-z[j]))
+  }
+  a.slope[i]=slope*res
+  if(shore){fifo[tail++]=i;dist[i]=1}
+ }
+ while(head<tail){
+  const i=fifo[head++]
+  for(const j of adj(i))if(dist[j]===0){fifo[tail++]=j;dist[j]=dist[i]+1}
+ }
+ const seen=new Uint8Array(n)
+ for(let i=0;i<n;i++)if(z[i]<=0&&!seen[i]){
+  head=0;tail=1;fifo[0]=i;seen[i]=1
+  while(head<tail)for(const j of adj(fifo[head++]))if(z[j]<=0&&!seen[j]){fifo[tail++]=j;seen[j]=1}
+  if(tail<n*.15)for(let j=0;j<tail;j++)a.inland[fifo[j]]=tail>=15*res*res?1:2
+ }
+ climate(a,weather,weather2,gyre,oceanHeat,coast)
+ for(let j=order.length-1;j>=0;j--){let i=order[j];if(D[i]>=0)a.flow[D[i]]+=a.flow[i]}
+ for(let i=0;i<n;i++)a.biome[i]=classify(a,i)
+ a.ms=performance.now()-start
+ return a
+}
+
+function origin(a){
+ let best=-1e9,index=0
+ for(let i=0;i<a.height.length;i++)if(a.height[i]>0){
+  const score=Math.min(10,a.distance[i]*384/a.w)-Math.abs(a.temp[i]-16)/5-a.slope[i]/120-a.height[i]/500-Math.abs(i%a.w/a.w-.5)*5-Math.abs((i/a.w|0)/a.h-.5)*10-a.pool[i]/20
+  if(score>best){index=i;best=score}
+ }
+ return index
+}
+function atlas(a){
+ const data=new Uint8Array(28+a.w*a.h*12),view=new DataView(data.buffer),o=origin(a)
+ ;[0x57474133,a.w,a.h,a.c.seed,o%a.w,o/a.w|0].forEach((x,i)=>view.setUint32(i*4,x))
+ let cursor=24
+ for(let i=0;i<a.height.length;i++){
+  for(let v of [a.height[i]>0?Math.max(1,a.height[i]):Math.min(-1,a.height[i]),a.temp[i]*100,a.rain[i],a.currentX[i]*100,a.currentY[i]*100,a.anomaly[i]*100]){
+   if(!Number.isFinite(v))throw Error('Campo inválido')
+   view.setInt16(cursor,Math.max(-32768,Math.min(32767,Math.round(v))));cursor+=2
+  }
+ }
+ const table=Uint32Array.from({length:256},(_,x)=>{for(let i=0;i<8;i++)x=x&1?0xedb88320^(x>>>1):x>>>1;return x})
+ let crc=-1
+ for(let i=0;i<cursor;i++)crc=(crc>>>8)^table[(crc^data[i])&255]
+ view.setUint32(cursor,~crc)
+ return data
+}
+
+const $=id=>document.getElementById(id),canvas=$('map')
+const layers=['Geografia','Biomas','Altitude','Temperatura','Chuva','Rios','Ventos','Correntes','Gelo','Placas']
+const sets=[{}, {count:1,sea:64},{count:18,sea:82},{heat:-14},{wet:23,heat:6},{sea:89,count:9},{heat:12,wet:155}]
+const controls=[['sea','Oceano (%)',45,91],['count','Continentes',1,20],['heat','Ajuste térmico (°C)',-20,20],['wet','Chuva (%)',10,200],['relief','Relevo (%)',30,180]]
+let current,ref,layer=0,zoom=1,tx=0,ty=0,drag,tests,batch=[]
+const ignored=['173e60','b5e3ed','f0f9fc','aab2a0','386961','b6ae60','80ab61','397951','e7bd76','cc9f48','125844','927e70']
+const ramps={2:['092741','20638a','73b7b2','628351','b5a36a','997559','fffafa'],3:['454484','75badf','eff2df','efbd64','bd4635'],4:['d9945c','e6d59f','94c8ac','348c99','223d71']}
+function rgb(s){return [0,2,4].map(i=>parseInt(s.slice(i,i+2),16))}
+const colors=palette.map(rgb),oldColors=colors
+let highlight=-1
+function scale(arr,v){v=Math.min(.99999,Math.max(0,v))*(arr.length-1);let i=v|0;return arr[i].map((x,k)=>x+(arr[i+1][k]-x)*(v-i))}
+const scales={
+ 3:[[-40,-25,-15,-5,0,5,10,15,20,25,30,35,40],['422766','5951ab','357ac7','52c0de','d0f4f8','99d6b0','60ba80','b7d568','f0e682','ffbb54','f4773d','c23837','751e40']],
+ 4:[[0,100,250,500,750,1000,1500,2000,3000,4500],['975630','d89952','f0cf8a','ede5b5','b4d989','6fc188','289d98','2178a5','354799','582679']],
+ 7:[[-6,-3,-1,-.5,0,.5,1,3,6],['64eeff','3aacf6','3563bc','254575','132539','6f3b42','b84c36','ff8741','ffe77c']]
+}
+function tint(l,t){
+ const limits=scales[l][0],values=heat[l];let k=1
+ while(k<limits.length-1&&t>limits[k])k++
+ const f=Math.max(0,Math.min(1,(t-limits[k-1])/(limits[k]-limits[k-1])))
+ const a=values[k-1],b=values[k]
+ return [a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f]
+}
+const heat=Object.fromEntries(Object.entries(scales).map(([k,v])=>[k,v[1].map(rgb)]))
+const ocean=['091f36','113551','1c536e','38899b','7bbcb5'].map(rgb)
+function render(a,l,target){
+ const {w,h,height:z}=a,buf=document.createElement('canvas');buf.width=w;buf.height=h
+ const ctx=buf.getContext('2d'),im=ctx.createImageData(w,h),ramp=ramps[l]?.map(rgb)
+ for(let i=0;i<w*h;i++){
+  const land=z[i]>0,x=i%w
+  let col=(a.version==='wg-0.2'?oldColors:colors)[a.biome[i]],shade=1
+  if(l===1&&highlight>=0&&a.version==='wg-0.3')col=a.biome[i]===highlight?[255,207,79]:land?[68,89,87]:[12,34,55]
+  if(l===0){
+   if(!land&&!a.ice[i])col=scale(ocean,1+z[i]/2400)
+   if(land&&z[i]<42&&!a.ice[i])col=[217,204,154]
+   if(land&&a.flow[i]>29000)col=[89,166,191]
+   const d=z[i]-z[x?i-1:i+w-1]+z[i]-z[i>=w?i-w:i]
+   shade=1+Math.max(-.36,Math.min(.24,d*w/(384*(land?1750:5200))))
+  }
+  if(l===2)col=scale(ramp,land?.5+z[i]/6800:.5+z[i]/6400)
+  if(l===3)col=tint(l,a.temp[i])
+  if(l===4)col=tint(l,a.rain[i])
+  if(l===5)col=!land?[15,42,62]:a.flow[i]>20000?[93,202,241]:a.flow[i]>4800?[54,126,154]:[90,110,87]
+  if(l===6||l===7||l===8)col=l===8&&a.ice[i]?[216,247,255]:land?[72,103,90]:[24,61,83]
+  if(l===7){
+   const speed=Math.hypot(a.currentX[i],a.currentY[i])
+   col=land?[48,67,68]:a.anomaly?tint(7,a.anomaly[i]):[21,44,67]
+   shade=land?1:.84+.16*speed
+  }
+  if([2,3,4,6,7,8,9].includes(l)){
+   const L=x?i-1:i+w-1,R=x===w-1?i-w+1:i+1
+   const up=i>=w?i-w:i,dn=i+w<w*h?i+w:i
+   if(land){
+    const dz=z[R]-z[L]+z[dn]-z[up]
+    shade*=1+Math.max(-.18,Math.min(.18,dz*w/3000000))
+    if(z[L]<=0||z[R]<=0||z[up]<=0||z[dn]<=0)col=l===7?[148,170,162]:[22,45,50]
+   }else if(l===4)shade=.81
+  }
+  if(l===9)col=[0,2,4].map(t=>(land?149:79)+53*Math.sin(a.plate[i]*2.4+t))
+  if(l===10)col=land===(ref.height[i]>0)?land?[108,130,113]:[18,48,69]:land?[115,238,184]:[252,144,92]
+  for(let k=0;k<3;k++)im.data[i*4+k]=col[k]*shade
+  im.data[i*4+3]=255
+ }
+ ctx.putImageData(im,0,0)
+ const g=target.getContext('2d');g.imageSmoothingEnabled=l!==1&&l!==9&&l!==10;g.drawImage(buf,0,0,target.width,target.height)
+ if(l===6||l===7){
+  const unit=target.width/1152,step=Math.max(5,Math.round(11*w/384));g.strokeStyle='#bcf6ed';g.lineWidth=1.5*unit
+  for(let y=step>>1;y<h;y+=step)for(let x=step>>1;x<w;x+=step){
+   const i=x+w*y,k=l===6?'wind':'current',u=a[k+'X'][i],v=a[k+'Y'][i]
+   if(Math.hypot(u,v)<.12)continue
+   g.strokeStyle=l===7&&a.anomaly?(a.anomaly[i]>.5?'#fff1bc':a.anomaly[i]<-.5?'#cbfaff':'#9fb5c7'):'#d5fff2' 
+   g.save();g.translate((x+.5)*target.width/w,(y+.5)*target.height/h);g.rotate(Math.atan2(v,u));g.scale(unit,unit)
+   g.beginPath();g.moveTo(-8,0);g.lineTo(8,0);g.lineTo(3,4);g.moveTo(8,0);g.lineTo(3,-4);g.stroke();g.restore()
+  }
+ }
+}
+function legend(){
+ let items=[
+ [['143651','Oceano'],['7bbcb5','Costa'],['387443','Floresta mista'],['f5ce85','Deserto arenoso'],['b8e0f0','Gelo marinho'],['c5e6f2','Geleira']],
+ names.map((v,i)=>[palette[i],v]),...[[2,['−3200','−2133','−1067','0','1133','2267','3400 m']],[3,['−35','−16','3','21','40 °C']],[4,['0','625','1250','1875','≥2500 mm']]].map(([n,t])=>t.map((v,i)=>[ramps[n][i],v])),
+ [['365e67','Terra'],['367e9a','Afluente'],['5dcaf1','Fluxo alto']], [['bcf6ed','Vento predominante']], [['bcf6ed','Giros costeiros estimados']], [['d8f7ff','Gelo estimado']], [['889892','Uma cor por placa · oceano em tom escuro']], [['73eeb8','Terra nova'],['fc905c','Terra perdida'],['6c8271','Terra comum']]
+ ][layer]
+ if(scales[layer]){
+  const [stops,cols]=scales[layer]
+  items=stops.map((v,i)=>[cols[i],(layer===7&&v>0?'+':'')+v+(layer===4?' mm':' °C')])
+ }
+ $('note').textContent=({3:'Temperatura média anual estimada · em terra, inclui altitude. No mar, temperatura superficial.',4:'Chuva anual em escala não linear · o mar aparece em tom mais escuro. Linhas escuras delimitam a costa.',7:'Vermelho indica transporte de calor e azul indica resfriamento, em relação ao mar local sem advecção. Setas mostram a direção. |ΔT| ≤ 0,5 °C é neutro.'})[layer]||''
+ if(layer===1)items=highlight<0?palette.map((k,i)=>[k,names[i]]).filter((_,i)=>totals[i]>0):[['ffcf4f',names[highlight]+' · '+totals[highlight]+' células']]
+ $('legend').innerHTML=items.map(([k,v])=>'<span><i style="background:#'+k+'"></i>'+v+'</span>').join('')
+}
+let totals=[],cached=null,previousMap,checks
+function update(){
+ const a=current
+ totals=Array(names.length).fill(0);for(const v of a.biome)totals[v]++
+ if(canvas.width!==a.w||canvas.height!==a.h){canvas.width=a.w;canvas.height=a.h}
+ render(a,layer,canvas);legend()
+ if(cached!==a){previousMap=legacy(a.c);checks=check(a).concat(audit(a),thermalTests(a));cached=a}
+ const old=previousMap,view=layer===10?0:layer
+ render(old,view,$('oldMap'))
+ const keep=highlight;highlight=-1;render(a,view,$('newMap'));highlight=keep
+ const v=metrics(a),u=metrics(old)
+ $('vers').textContent=(view===7?'A 0.2 só mostra direção. ':'')+'Mesma seed '+a.c.seed+' · '+layers[view]+' · '+u.masses+' → '+v.masses+' massas · gelo no mar '+u.ice.toFixed(1)+'% → '+v.ice.toFixed(1)+'% do planeta'
+ $('inventory').innerHTML=catalog.map(([group,list])=>'<tr><td colspan="3" class="tag">'+group+'</td></tr>'+list.split('|').map(name=>{
+  const i=names.indexOf(name)
+  return '<tr><td><i style="background:#'+palette[i]+'"></i>'+name+'</td><td>'+totals[i]+' células</td><td>'+(100*totals[i]/a.height.length).toFixed(3)+'%</td></tr>'
+ }).join('')).join('')
+ $('classes').textContent='Classes presentes · '+v.classes+' de 51 · áreas em relação ao mapa inteiro'
+ $('filter').value=highlight
+ 
+ $('title').textContent=layers[layer]||'Diferenças'
+ $('subtitle').textContent=' · Seed '+a.c.seed+' · '+a.w+' × '+a.h
+ ;[...$('layers').children].forEach((b,i)=>b.classList.toggle('active',i===layer))
+ $('info').textContent='Passe o cursor sobre o mapa para inspecionar uma célula.'
+ tests=checks
+ const ok=tests.filter(t=>t.ok).length
+ $('stats').innerHTML=[['Oceano',tests[1].value],['Massas / meta',tests[2].value],['Gelo polar',tests[4].value],['Geração',tests[10].value],['Testes locais',ok+' / '+tests.length]].map(([t,v])=>'<div><small>'+t+'</small><strong>'+v+'</strong></div>').join('')
+ $('summary').textContent='Validação do atlas · '+ok+' de '+tests.length+' critérios atendidos'
+ $('results').innerHTML=tests.map(t=>'<tr><td>'+t.id+'</td><td>'+t.label+'</td><td>'+t.value+'</td><td class="'+(t.ok?'ok':'bad')+'">'+(t.ok?'Passou':'Falhou')+'</td></tr>').join('')
+ if(ref)$('comparison').textContent='Referência '+ref.c.seed+' · '+(100*compare(a,ref).change).toFixed(1)+'% de terra divergente'
+}
+$('todo').innerHTML=pending.map(([id,t])=>'<tr><td>'+id+'</td><td>'+t+'</td></tr>').join('')
+layers.forEach((l,i)=>{const b=document.createElement('button');b.textContent=l;b.onclick=()=>{layer=i;highlight=-1;update()};$('layers').append(b)})
+for(const [k,label,min,max] of controls){
+ $('params').insertAdjacentHTML('beforeend','<div><label for="'+k+'">'+label+'<output id="'+k+'V"></output></label><input type="range" min="'+min+'" max="'+max+'" id="'+k+'"></div>')
+ $(k).oninput=()=>{$(k+'V').textContent=$(k).value;$('preset').selectedIndex=7;$('msg').textContent='Clique em Gerar planeta para aplicar.'}
+}
+function config(c){$('seed').value=c.seed;for(const [k] of controls)$(k+'V').textContent=$(k).value=c[k]}
+function read(){return Object.fromEntries(Object.keys(defaults).map(k=>[k,+$(k).value]))}
+function run(){
+ if(!$('seed').value||!$('seed').checkValidity())return $('msg').textContent='Use uma seed inteira entre 0 e 4294967295.'
+ const w=Number($('resolution').value)
+ if(ref&&ref.w!==w){ref=null;$('diff').disabled=true;$('comparison').textContent='Referência removida por mudança de resolução.';if(layer===10)layer=0}
+ current=generate(read(),w);$('msg').textContent='';update()
+}
+$('preset').onchange=()=>{let p=sets[$('preset').selectedIndex];if(p){config({...defaults,...p,seed:+$('seed').value});run()}}
+$('random').onclick=()=>{$('seed').value=Math.floor(Math.random()*4294967296);run()}
+$('draw').onclick=run
+$('pin').onclick=()=>{ref=current;$('diff').disabled=false;update()}
+$('diff').onclick=()=>{layer=10;update()}
+function save(url,name){let b=document.createElement('a');b.href=url;b.download='WG-'+current.c.seed+'-'+name;b.click()}
+function exportData(obj,name){const url=URL.createObjectURL(new Blob([JSON.stringify(obj,(_,v)=>ArrayBuffer.isView(v)?Array.from(v):v)],{type:'application/json'}));save(url,name+'.json');setTimeout(()=>URL.revokeObjectURL(url),5000)}
+$('png').onclick=()=>save(canvas.toDataURL(),$('title').textContent+'.png')
+$('json').onclick=()=>{
+ if(current.w===1536){$('msg').textContent='Para alta resolução use o formato WGA. O JSON é limitado a 768 × 384.';return}
+ exportData(current,'atlas')
+}
+$('mod').onclick=()=>{const url=URL.createObjectURL(new Blob([atlas(current)],{type:'application/octet-stream'}));save(url,'active.wga');setTimeout(()=>URL.revokeObjectURL(url),5000)}
+$('report').onclick=()=>exportData({version:current.version,config:current.c,tests,pending,batch},'relatorio')
+$('load').onclick=()=>$('file').click()
+$('file').onchange=async()=>{
+ try{
+  let f=$('file').files[0];if(f.size>142000000)throw Error()
+  let a=JSON.parse(await f.text())
+  if(a.version!=='wg-0.3'||![384,768].includes(a.w)||a.h!==a.w/2||!fields.every(k=>Array.isArray(a[k]))||!Object.keys(defaults).every(k=>Number.isInteger(a.c[k]))||controls.some(([k,l,min,max])=>a.c[k]<min||a.c[k]>max)||a.c.seed<0||a.c.seed>4294967295||!Number.isFinite(a.ms)||!check(a)[0].ok||!check(a)[8].ok)throw Error()
+  ref=null;$('diff').disabled=true;layer=0;$('resolution').value=a.w;current=a;config(a.c);$('preset').selectedIndex=7;update();$('msg').textContent='Atlas importado. Tempo registrado na origem.'
+ }catch{$('msg').textContent='Arquivo inválido ou versão incompatível.'}
+ $('file').value=''
+}
+function transform(){
+ const r=$('box').getBoundingClientRect()
+ tx=Math.min(0,Math.max(r.width*(1-zoom),tx));ty=Math.min(0,Math.max(r.height*(1-zoom),ty))
+ canvas.style.transform='translate('+tx+'px,'+ty+'px) scale('+zoom+')';$('reset').textContent=zoom+'×'
+}
+function scaleMap(z){let r=$('box').getBoundingClientRect();tx=(tx-r.width/2)*z/zoom+r.width/2;ty=(ty-r.height/2)*z/zoom+r.height/2;zoom=z;transform()}
+$('plus').onclick=()=>scaleMap(Math.min(8,zoom*2));$('minus').onclick=()=>scaleMap(Math.max(1,zoom/2));$('reset').onclick=()=>scaleMap(1)
+canvas.onpointerdown=e=>{drag=[e.clientX-tx,e.clientY-ty];canvas.setPointerCapture(e.pointerId)}
+canvas.onlostpointercapture=()=>drag=null
+canvas.onpointermove=e=>{
+ if(drag){tx=e.clientX-drag[0];ty=e.clientY-drag[1];transform()}
+ const r=canvas.getBoundingClientRect(),x=Math.floor((e.clientX-r.left)/r.width*current.w),y=Math.floor((e.clientY-r.top)/r.height*current.h),i=y*current.w+x,a=current
+ if(x>=0&&x<a.w&&y>=0&&y<a.h)$('info').textContent=[x+', '+y,names[a.biome[i]],Math.round(a.height[i])+' m',a.temp[i].toFixed(1)+' °C',Math.round(a.rain[i])+' mm/ano',a.height[i]>0?'Placa '+a.plate[i]:((a.anomaly[i]>.5?'Quente':a.anomaly[i]<-.5?'Fria':'Neutra')+' Δ '+a.anomaly[i].toFixed(1)+' °C')].join(' · ')
+}
+$('batch').onclick=()=>many(20)
+$('hundred').onclick=()=>many(100)
+async function many(amount){
+ $('hundred').disabled=true;
+ const cfg={...current.c};$('batch').disabled=true;$('grid').replaceChildren();batch=[]
+ let previous
+ try{for(let j=0;j<amount;j++){
+  const a=generate({...cfg,seed:(cfg.seed+j)>>>0}),b=document.createElement('button'),img=document.createElement('canvas')
+  img.width=384;img.height=192;render(a,0,img)
+  const t=check(a).concat(audit(a),thermalTests(a)),c=a.c;batch.push({config:c,tests:t,metrics:metrics(a),change:previous?compare(previous,a).change:null});previous=a
+  b.innerHTML='<img alt="Planeta" src="'+img.toDataURL()+'">Seed '+c.seed+' · '+t[2].value+' massas · '+t.filter(r=>r.ok).length+'/'+t.length
+  b.onclick=()=>{$('resolution').value=384;config(c);$('preset').selectedIndex=7;layer=0;highlight=-1;run();scaleMap(1);scrollTo(0,0)}
+  $('grid').append(b);$('msg').textContent=(j+1)+' / '+amount+' · clique em uma miniatura para explorar.'
+  await new Promise(r=>setTimeout(r,10))
+ }}finally{$('batch').disabled=false;$('hundred').disabled=false}
+}
+$('filter').innerHTML='<option value="-1">Todos os biomas</option>'+catalog.map(([g,l])=>'<optgroup label="'+g+'">'+l.split('|').map(t=>'<option value="'+names.indexOf(t)+'">'+t+'</option>').join('')+'</optgroup>').join('')
+$('filter').onchange=()=>{highlight=+$('filter').value;layer=1;update()}
+$('resolution').onchange=()=>{scaleMap(1);run()}
+config(defaults);run()
+
+</script></html>

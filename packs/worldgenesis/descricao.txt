@@ -1,0 +1,1 @@
+WorldGenesis 0.3.1, atlas de controle da seed "11", busca de nascimento na origem

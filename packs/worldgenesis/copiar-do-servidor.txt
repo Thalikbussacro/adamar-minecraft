@@ -1,0 +1,4 @@
+# Caminhos, a partir da pasta do servidor, que o teste copia para o relatório.
+config/ultraterraforged
+# A pasta config inteira, só arquivos de texto pequenos, para ler o que cada mod grava de fábrica.
+config
