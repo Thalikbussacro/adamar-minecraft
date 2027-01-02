@@ -1,1 +1,0 @@
-Planeta de teste n1: mundo em toro de 3.072 blocos com 3 por 3 células de continente, 25% puladas, tamanhos bem variados. Só para ver o arranjo das massas de terra.

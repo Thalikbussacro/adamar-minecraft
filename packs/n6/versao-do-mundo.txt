@@ -1,0 +1,1 @@
+1: planeta de teste n6, o arranjo do n5 com mais terra em cada célula (limiares de oceano e costa a 40% do valor)

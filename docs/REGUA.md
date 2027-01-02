@@ -70,6 +70,7 @@ São escolhas de medição, ajustáveis em `ferramentas/mapa.py`. Mudar uma dela
 | 01/01/2027 | `dc2bbaa` | Régua 6. Validação do preset do projeto no pack a, com dez seeds novas | Rio longo em 9 de 10, campo longo em 9 de 10, travessia em 5 de 10. 48 pontos de 60. Nenhum nascimento no mar. Resumo abaixo |
 | 01/01/2027 | `3f25fa4` | Régua 7. Pack a contra o pack a8 (pack a com o Streams Reflowing), seeds 11 a 20 | O mod roda sem erro e não mexe no relevo nem nos rios grandes. Água doce sobe de 4,1% para 5,6% da área. 50 pontos de 60, contra 48. Criação do mundo bem mais lenta. Resumo abaixo |
 | 01/01/2027 | `229e3a9` | Régua 8. Uma seed (11). Pack a contra o pack k (lista de corte de biomas) e o pack m (mundo em toro de 3.072 blocos, medido inteiro) | O corte de biomas funciona e não mexe no relevo. O mundo em toro fecha na emenda. A medição ganhou calor por latitude, emenda e lista inteira de biomas |
+| 01/01/2027 | `3b1edd4` | Régua 9. Seeds 11 a 13. Pack a contra o pack g (pack a com o Geophilic 3.8) | Rio, campo, travessia, vilas e relevo idênticos: 47 pontos nos dois. A vegetação muda em cerca de um terço do mapa. Pré-geração de 16,7 para 15,2 chunks por segundo |
 
 ## Resultado da régua 8: corte de biomas e mundo em toro
 

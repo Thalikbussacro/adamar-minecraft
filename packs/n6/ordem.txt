@@ -1,0 +1,3 @@
+# Planeta de teste n6: o pack m com outro arranjo de continentes (o arranjo do n5 com mais terra em cada célula (limiares de oceano e costa a 40% do valor)).
+@a
+c14-mundo-redondo

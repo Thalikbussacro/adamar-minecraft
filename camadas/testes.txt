@@ -5,8 +5,11 @@
 # A comparação completa de geradores não fica aqui: é a régua, pedida em regua/pedido.txt.
 # Com o Streams Reflowing, cada teste do pack a leva de 6 a 11 minutos. Cenas disponíveis: noite, chuva, neve, bichos, corpo, folhas.
 a servidor
-# Arranjo de continentes num mundo que dá a volta: quatro planetas de 3.072 blocos, mesma seed, parâmetros diferentes.
-n1 mundo-11
-n2 mundo-11
-n3 mundo-11
-n4 mundo-11
+# Arranjo de continentes num mundo que dá a volta, segunda leva: planetas de 3.072 blocos.
+# n5 em três seeds, para ver quanto o arranjo muda de uma seed para outra. n6 com mais terra por célula.
+n5 mundo-11
+n5 mundo-12
+n5 mundo-13
+n6 mundo-11
+# Referência: o terreno reserva (Tectonic), em que o continente sai de ruído e não de células.
+bt mundo-11

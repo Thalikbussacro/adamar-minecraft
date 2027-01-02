@@ -1,0 +1,13 @@
+name = "Ruínas de Adamar, planeta de referência com o terreno reserva"
+author = "Thalik"
+version = "0.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "aeae0e1e87c39a66dc0dc4c21cafc76ff415e31987a99ff27b8e31f63a6aff00"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"

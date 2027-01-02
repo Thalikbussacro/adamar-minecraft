@@ -109,7 +109,31 @@ O dono viu o mapa do planeta de teste e apontou o defeito: várias ilhas quase i
 - **Conta para sete continentes**: três células por eixo dão nove. Pulando perto de um quarto, sobram cerca de sete. Com a variação de tamanho alta, eles saem de tamanhos diferentes. Outra saída é quatro células por eixo, dezesseis, pulando um pouco mais da metade: mais oceano e menos cara de grade.
 - O número exato depende do sorteio de cada seed. O parâmetro dá a média, e a seed é escolhida olhando o mapa. A medição passou a contar as massas de terra e o tamanho de cada uma (`massas_de_terra` em `metricas.json`).
 - **Consequência para o tamanho do mundo**: com três células por eixo, o lado do mundo é doze vezes o `continentScale`. Mantendo o valor de hoje, em que os rios foram afinados, o mundo teria cerca de 36.000 blocos de lado. Num mundo de 16.384, o valor cai para perto de 1.365 e os continentes ficam com menos da metade do tamanho. É troca entre tamanho de continente e tempo de viagem, e a decisão é do dono.
-- **Rodada 34**: quatro planetas de 3.072 blocos, da mesma seed, com três por três e quatro por quatro células, para ver a disposição. Em planeta pequeno o relevo fica grosseiro. O que se olha é quantas massas, de que tamanho e como se espalham.
+- **Rodada 34**: planetas de 3.072 blocos, da mesma seed, com três por três e quatro por quatro células, para ver a disposição. Em planeta pequeno o relevo fica grosseiro. O que se olha é quantas massas, de que tamanho e como se espalham.
+
+#### O que os planetas de teste mostraram (rodada 34, seed 11)
+
+Massa de terra é a mancha ligada de terra que ocupa 1% do planeta ou mais. As bordas opostas contam como vizinhas.
+
+| Planeta | Células | Puladas | Variação de tamanho | Massas de terra | Tamanho de cada uma, em % do planeta | Maior sobre menor | Mar |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| m, o primeiro | 2 por 2 | 0 | 0,25 | 4 (contadas no mapa) | parecidos | | 42% |
+| n1 | 3 por 3 | 25% | 0,75 | 7 | 6,0, 5,9, 5,9, 5,4, 4,3, 4,2, 2,7 | 2,2 | 63% |
+| n2 | 4 por 4 | 55% | 0,75 | 8 | 3,2, 3,1, 2,5, 2,4, 2,2, 1,9, 1,5, 1,4 | 2,3 | 79% |
+| n4 | 4 por 4 | 55% | 1,0, com desvio 1,0 | 6 | 3,6, 3,4, 2,3, 2,0, 1,8, 1,4 | 2,6 | 80% |
+
+- O n3 (três por três, variação de fábrica) não fechou antes da rodada seguinte.
+- **A contagem obedece ao parâmetro.** Três por três com um quarto pulado deu sete. MEDIDO.
+- **O tamanho varia pouco.** O maior continente tem de 2,2 a 2,6 vezes o menor. Na Terra a razão entre o maior e o menor continente passa de cinco. MEDIDO.
+- **Motivo, lido no código**: cada célula dá um continente, e a variação só encolhe. Nenhum continente passa do tamanho de uma célula, e dois vizinhos nunca se juntam: sobra sempre uma faixa de mar de pelo menos um décimo da célula entre eles. Por isso o desenho é de manchas arredondadas e separadas.
+- **Quatro por quatro com mais da metade pulada** dá continentes pequenos num mar de 80%. Tem mais cara de arquipélago, que é o defeito apontado.
+- **Leitura**: por parâmetro dá para acertar a quantidade e espalhar os continentes. Continente grande ao lado de continente pequeno, com desenho de mapa de verdade, este gerador não faz sozinho.
+
+#### Caminhos para o desenho natural
+
+1. **Só parâmetro.** Três por três, um quarto pulado, variação e desvio no máximo, e escolher a seed pelo mapa. Entrega cerca de sete continentes de tamanhos um pouco diferentes. Em teste na rodada 35 (planeta n5, três seeds) e com mais terra por célula (n6).
+2. **Código próprio para o desenho dos continentes.** Um mod pequeno que troca só a etapa em que o gerador decide onde é terra: continentes formados por várias células juntas, ou lidos de um mapa desenhado. O relevo, os rios e o clima continuam do gerador do pack, que tem licença MIT. É trabalho da etapa de código próprio.
+3. **Outro gerador.** O terreno reserva do projeto, o Tectonic, tira os continentes de ruído e não de células. O dono escolheu o UltraTerraForged pelos rios, e essa escolha continua valendo. A rodada 35 gera um planeta de referência com o Tectonic só para comparar o desenho.
 
 ### Correntes marítimas
 
@@ -283,7 +307,7 @@ Gerado e medido inteiro duas vezes: na rodada 31 e na régua 8. Os dois resultad
 | LocalizedWeather (pack c) | Servidor, cena de chuva e cena de noite passaram na rodada 31. Na rodada 32, dentro do pack a, servidor, cliente e cena de noite passaram, e a cena de chuva travou ao fechar o mundo. Uma falha em cinco entradas. Voltou para o pack c |
 | Windy (pack w) | O cliente abriu e entrou no mundo |
 | Turbo for Distant Horizons (pack t) | O cliente abriu e entrou no mundo com o Distant Horizons 3.5.0 e o terreno do pack. A parte do chat que a foto mostra não tem o aviso de terreno ilegível. Se o horizonte saiu certo, NÃO TESTEI |
-| Geophilic 3.8 (pack g) | O servidor abriu. A medição da mesma área da régua está rodando |
+| Geophilic 3.8 (pack g) | Régua 9, três seeds contra o pack a: rio, campo, travessia, vilas e relevo idênticos. A vegetação muda de fato: cerca de um terço do mapa visto de cima fica diferente. A pré-geração cai de 16,7 para 15,2 chunks por segundo e a pasta de regiões cresce 10% |
 
 ### O que o computador do dono ainda precisa mostrar
 

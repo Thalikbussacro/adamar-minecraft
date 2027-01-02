@@ -2,6 +2,15 @@
 
 Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no relatório e o que foi corrigido.
 
+## Rodada 35. 01/01/2027 21:50
+
+- **Segunda leva de planetas de teste**, para o arranjo de continentes:
+  - n5: três por três células, um quarto pulado, variação de tamanho e desvio no máximo. Em três seeds, para ver quanto o arranjo muda de uma seed para outra.
+  - n6: o n5 com mais terra em cada célula (limiares de oceano e costa a 40% do valor).
+  - bt: planeta de referência com o terreno reserva (Tectonic), em que o continente sai de ruído. É só comparação de desenho. A escolha do gerador não muda.
+- **Saíram**: os packs n1 a n4. Os mapas e as medidas ficam no ramo de relatórios.
+- **Resultado**: aguardando.
+
 ## Rodada 34. 01/01/2027 20:30
 
 - **Retorno do dono** (20h20): todos os biomas do jogo ficam. O mundo deve ter cerca de sete continentes de tamanhos diferentes, sem cara de arquipélago. Mundo grande não é para gerar agora.
@@ -9,7 +18,12 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
 - **Entrou**: quatro planetas de teste (packs n1 a n4), 3.072 blocos de lado, seed 11, com três por três e quatro por quatro células de continente, parte delas pulada e variação de tamanho diferente.
 - **Medição**: conta as massas de terra e o tamanho de cada uma, ligando as bordas opostas quando o mundo dá a volta.
 - **Saiu**: o pack k. A prova do corte de biomas está na régua 8.
-- **Resultado**: aguardando.
+- **Resultado**: três dos quatro planetas fecharam. O n3 foi interrompido pela rodada 35.
+  - n1 (três por três, um quarto pulado): sete massas de terra, a maior com 2,2 vezes a menor, 63% de mar.
+  - n2 (quatro por quatro, 55% pulado): oito massas pequenas, 79% de mar.
+  - n4 (o mesmo, com variação e desvio no máximo): seis massas, a maior com 2,6 vezes a menor, 80% de mar.
+  - A quantidade de continentes obedece ao parâmetro. O tamanho varia pouco, porque o gerador faz um continente por célula e nunca junta dois. Leitura em `docs/MUNDO_VIVO.md`, seção "Continentes".
+- **Régua 9** (pack a contra pack g, Geophilic, seeds 11 a 13): medidas de terreno idênticas nos dois. A vegetação muda em cerca de um terço do mapa. A pré-geração cai de 16,7 para 15,2 chunks por segundo.
 
 ## Rodada 33. 01/01/2027 20:10
 

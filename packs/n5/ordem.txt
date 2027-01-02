@@ -1,0 +1,3 @@
+# Planeta de teste n5: o pack m com outro arranjo de continentes (3 por 3 células de continente, 25% puladas, variação de tamanho e desvio no máximo).
+@a
+c14-mundo-redondo

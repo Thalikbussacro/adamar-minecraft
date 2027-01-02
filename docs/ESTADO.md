@@ -1,6 +1,6 @@
 # Painel do projeto
 
-Atualizado em 01/01/2027 20:25, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
+Atualizado em 01/01/2027 21:40, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
 
 ## Onde estamos
 
@@ -28,23 +28,23 @@ Atualizado em 01/01/2027 20:25, horário de Brasília. Gerado por `ferramentas/p
 | c14-mundo-redondo | Exotic Worlds 1.7.9, toro de 3.072 blocos | m (experiência) | Passou: planeta inteiro gerado e medido duas vezes (rodada 31 e régua 8). O chão fecha na emenda. Decisão de forma e tamanho com o dono |
 | c15-clima-vivo | LocalizedWeather 1.4.3 | c (experiência) | Um travamento ao fechar o mundo em oito entradas com o mod (problema 35). Fica no pack c até repetir mais testes |
 | c15b-vento | Windy 1.1.1, só no cliente | w (experiência) | Cliente abriu na rodada 32. Entra na base na próxima rodada |
-| c16-vegetacao | Geophilic 3.8 | g (experiência) | Servidor abriu na rodada 32. Medição do mundo em andamento |
+| c16-vegetacao | Geophilic 3.8 | g (experiência) | Régua 9: terreno idêntico ao do pack a, vegetação diferente em um terço do mapa, pré-geração 9% mais lenta. Falta o dono ver no jogo |
 | c2c-terreno-reterraforged | Reserva de terreno | a criar | Sem identificador no Modrinth |
 | c3b-turbo | Turbo for Distant Horizons 1.8.0, só no cliente | t (experiência) | Cliente abriu na rodada 32. Falta ver no jogo se ele lê o terreno do pack |
 | corte de biomas | `ferramentas/biomas.py`, provado na régua 8 | guardado | O dono decidiu manter todos os biomas do jogo. Serve para bioma fantasioso de mod |
-| arranjo de continentes | Quatro planetas de teste com parâmetros de continente diferentes | n1 a n4 (experiência) | Em teste na rodada 34 |
+| arranjo de continentes | Planetas de teste com parâmetros de continente diferentes | n5, n6 e bt (experiência) | Rodada 34: a quantidade obedece ao parâmetro (7 continentes), o tamanho varia pouco. Rodada 35 em andamento |
 
 Situações possíveis: A fazer, Na rodada N, OK (abriu em servidor e em cliente de teste), FALHA, Aceito em jogo (o dono jogou e aprovou).
 
 ## Última rodada
 
-Rodada 34, em andamento: quatro planetas de teste para achar o arranjo de cerca de sete continentes de tamanhos diferentes que o dono pediu. Rodada 33 fechada: o pack a, de volta ao conteúdo de antes, passou em tudo. Régua 9 em andamento: vegetação refeita.
+Rodada 35, em andamento: segunda leva de planetas de teste para o arranjo de continentes, e um planeta de referência com o terreno reserva. Rodada 34 fechada: sete continentes saem por parâmetro, mas de tamanhos parecidos. Régua 9 fechada: a vegetação refeita não mexe no terreno.
 
 ## Próximos passos
 
-1. Ler a rodada 34 e levar ao dono os mapas dos quatro arranjos de continentes.
-2. Ler a régua 9 (vegetação refeita contra o pack a).
-3. Decidir com o dono o tamanho do mundo a partir do arranjo de continentes. Mundo grande só depois disso.
+1. Ler a rodada 35 e levar ao dono os mapas: n5 em três seeds, n6 e o planeta de referência.
+2. Decidir com o dono o caminho do desenho dos continentes: só parâmetro, código próprio para o desenho, ou rever o gerador.
+3. Decidir com o dono o tamanho do mundo depois disso. Mundo grande só então.
 4. Pôr de pé o mod de dados do pack, com o tipo de mundo (forma, tamanho e continentes) como primeiro uso.
 5. Receber o retorno do dono sobre o pack a dentro do jogo, pelo roteiro de 15 minutos do `docs/JOGAR.md`.
 6. Criaturas, armas, ofícios e estruturas ficam para depois, por pedido do dono.
@@ -54,7 +54,7 @@ Rodada 34, em andamento: quatro planetas de teste para achar o arranjo de cerca 
 - Abrir o pack a pelo Prism Launcher, seguindo `docs/JOGAR.md`. É o primeiro teste dentro do jogo.
 - Seguir o roteiro de 15 minutos do `docs/JOGAR.md` e mandar as notas.
 - Se quiser ver o clima vivo: abrir o pack c numa segunda instância, num mundo de teste (`docs/JOGAR.md`, seção "Pack c").
-- Escolher o arranjo de continentes quando os mapas da rodada 34 chegarem, e com ele o tamanho do mundo: `docs/MUNDO_VIVO.md`, seção "Continentes".
+- Escolher o caminho do desenho dos continentes: `docs/MUNDO_VIVO.md`, seção "Caminhos para o desenho natural".
 - Decidir dimensões, estruturas do próprio jogo, aldeões e ruínas: `docs/ADAPTACAO.md`, seção 9.
 - Responder as cinco perguntas do fim do `docs/AMBIENTACAO.md`: riachos, noite escura, shader, música e regras pequenas de mundo.
 

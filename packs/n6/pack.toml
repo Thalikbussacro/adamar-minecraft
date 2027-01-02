@@ -1,0 +1,13 @@
+name = "Ruínas de Adamar, planeta de teste n6"
+author = "Thalik"
+version = "0.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "6489285240f5b4c58b36ed9f6ffa42e964684bc171592d01f15504bad1698b1a"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"

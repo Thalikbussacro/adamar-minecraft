@@ -18,3 +18,6 @@ Resultado das conferências, por versão do pack. Seed sempre como texto, entre 
 | 01/01/2027 | 0c16dab | instalação do pack a inteiro num Windows limpo | | 51 mods, 161 MB, 8 segundos na primeira instalação, 2 na abertura seguinte | Teste de instalação em Windows |
 | 01/01/2027 | 229e3a9 | régua 8: a, k (corte de biomas), m (toro), seed 11 | três mundos de 3.072 blocos medidos | | Emenda do toro: 0,8 bloco de altura. Corte de biomas: 2 biomas a menos, relevo igual |
 | 01/01/2027 | 64c19e7 | a e base com o clima vivo. Packs de teste w, t, g | a, base e g: OK | base, t e w: OK. Clientes do pack a em andamento | Rodada 32, parcial |
+| 01/01/2027 | 05fe2fd | pack a sem o clima vivo, pack c com ele | a e base: OK | a: cliente, chuva e noite OK. c: cliente, chuva e neve OK | Rodada 33. O travamento ao fechar o mundo não se repetiu |
+| 01/01/2027 | 3b1edd4 | régua 9: a contra g (Geophilic), seeds 11 a 13 | seis mundos medidos | | Terreno idêntico. Pré-geração 16,7 contra 15,2 chunks por segundo |
+| 01/01/2027 | f5c9e51 | planetas de teste n1, n2 e n4 (arranjo de continentes), seed 11 | três planetas de 3.072 blocos medidos inteiros | | Rodada 34. 7, 8 e 6 massas de terra. Maior sobre menor: 2,2, 2,3 e 2,6 |

@@ -1,0 +1,3 @@
+# Planeta de referência: o pack b (Tectonic) num mundo em toro. Só para comparar o desenho dos continentes.
+@b
+c14-mundo-redondo

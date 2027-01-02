@@ -1,0 +1,1 @@
+Planeta de teste n6: mundo em toro de 3.072 blocos com o arranjo do n5 com mais terra em cada célula (limiares de oceano e costa a 40% do valor). Só para ver o arranjo das massas de terra.

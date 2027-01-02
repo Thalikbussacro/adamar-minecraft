@@ -113,7 +113,7 @@
       "c16-vegetacao",
       "Geophilic 3.8",
       "g (experiência)",
-      "Servidor abriu na rodada 32. Medição do mundo em andamento"
+      "Régua 9: terreno idêntico ao do pack a, vegetação diferente em um terço do mapa, pré-geração 9% mais lenta. Falta o dono ver no jogo"
     ],
     [
       "c2c-terreno-reterraforged",
@@ -135,16 +135,16 @@
     ],
     [
       "arranjo de continentes",
-      "Quatro planetas de teste com parâmetros de continente diferentes",
-      "n1 a n4 (experiência)",
-      "Em teste na rodada 34"
+      "Planetas de teste com parâmetros de continente diferentes",
+      "n5, n6 e bt (experiência)",
+      "Rodada 34: a quantidade obedece ao parâmetro (7 continentes), o tamanho varia pouco. Rodada 35 em andamento"
     ]
   ],
-  "ultima": "Rodada 34, em andamento: quatro planetas de teste para achar o arranjo de cerca de sete continentes de tamanhos diferentes que o dono pediu. Rodada 33 fechada: o pack a, de volta ao conteúdo de antes, passou em tudo. Régua 9 em andamento: vegetação refeita.",
+  "ultima": "Rodada 35, em andamento: segunda leva de planetas de teste para o arranjo de continentes, e um planeta de referência com o terreno reserva. Rodada 34 fechada: sete continentes saem por parâmetro, mas de tamanhos parecidos. Régua 9 fechada: a vegetação refeita não mexe no terreno.",
   "proximos": [
-    "Ler a rodada 34 e levar ao dono os mapas dos quatro arranjos de continentes.",
-    "Ler a régua 9 (vegetação refeita contra o pack a).",
-    "Decidir com o dono o tamanho do mundo a partir do arranjo de continentes. Mundo grande só depois disso.",
+    "Ler a rodada 35 e levar ao dono os mapas: n5 em três seeds, n6 e o planeta de referência.",
+    "Decidir com o dono o caminho do desenho dos continentes: só parâmetro, código próprio para o desenho, ou rever o gerador.",
+    "Decidir com o dono o tamanho do mundo depois disso. Mundo grande só então.",
     "Pôr de pé o mod de dados do pack, com o tipo de mundo (forma, tamanho e continentes) como primeiro uso.",
     "Receber o retorno do dono sobre o pack a dentro do jogo, pelo roteiro de 15 minutos do `docs/JOGAR.md`.",
     "Criaturas, armas, ofícios e estruturas ficam para depois, por pedido do dono."
@@ -153,7 +153,7 @@
     "Abrir o pack a pelo Prism Launcher, seguindo `docs/JOGAR.md`. É o primeiro teste dentro do jogo.",
     "Seguir o roteiro de 15 minutos do `docs/JOGAR.md` e mandar as notas.",
     "Se quiser ver o clima vivo: abrir o pack c numa segunda instância, num mundo de teste (`docs/JOGAR.md`, seção \"Pack c\").",
-    "Escolher o arranjo de continentes quando os mapas da rodada 34 chegarem, e com ele o tamanho do mundo: `docs/MUNDO_VIVO.md`, seção \"Continentes\".",
+    "Escolher o caminho do desenho dos continentes: `docs/MUNDO_VIVO.md`, seção \"Caminhos para o desenho natural\".",
     "Decidir dimensões, estruturas do próprio jogo, aldeões e ruínas: `docs/ADAPTACAO.md`, seção 9.",
     "Responder as cinco perguntas do fim do `docs/AMBIENTACAO.md`: riachos, noite escura, shader, música e regras pequenas de mundo."
   ]

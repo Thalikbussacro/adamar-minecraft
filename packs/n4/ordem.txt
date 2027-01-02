@@ -1,3 +1,0 @@
-# Planeta de teste n4: o pack m com outro arranjo de continentes (4 por 4 células de continente, 55% puladas, variação e deslocamento no máximo).
-@a
-c14-mundo-redondo
