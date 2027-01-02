@@ -1,0 +1,2 @@
+# Seed exclusiva do ensaio com o atlas WGA3. Não modifica seeds das réguas existentes.
+1001 "11"
