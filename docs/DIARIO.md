@@ -9,7 +9,7 @@ Da mais nova para a mais antiga. Cada entrada diz o que entrou, o que saiu no re
   - n6: o n5 com mais terra em cada célula (limiares de oceano e costa a 40% do valor).
   - bt: planeta de referência com o terreno reserva (Tectonic), em que o continente sai de ruído. É só comparação de desenho. A escolha do gerador não muda.
 - **Saíram**: os packs n1 a n4. Os mapas e as medidas ficam no ramo de relatórios.
-- **Resultado**: aguardando.
+- **Resultado**: não lido. O dono escolheu o caminho só por parâmetro e pediu pausa às 21h45. Os relatórios ficam em `ci-relatorios`, na pasta do commit `8a6d27a`, para a retomada.
 
 ## Rodada 34. 01/01/2027 20:30
 

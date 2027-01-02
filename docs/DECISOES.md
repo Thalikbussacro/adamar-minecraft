@@ -2,6 +2,13 @@
 
 Uma entrada por decisão, da mais nova para a mais antiga.
 
+## 01/01/2027. Continentes: só parâmetro por agora, e pausa
+
+- **Decisão do dono** (21h45): seguir o caminho 1 do `docs/MUNDO_VIVO.md`, seção "Caminhos para o desenho natural". O arranjo dos continentes sai só de parâmetro do preset: três por três células, um quarto pulado, variação de tamanho e desvio no máximo, com a seed escolhida pelo mapa.
+- **Pausa**: o trabalho de mundo para aqui. O dono vai rodar o pack a no computador dele.
+- **O que ficou rodando e não foi lido**: a rodada 35 (commit `8a6d27a`), com o planeta n5 em três seeds, o n6 e o planeta de referência com o Tectonic. Os relatórios ficam no ramo `ci-relatorios`, na pasta desse commit.
+- **Ao retomar**: ler a rodada 35, escolher arranjo e seed com o dono, e só então falar de tamanho de mundo. O caminho 2 (código próprio para o desenho dos continentes) fica anotado para a etapa de código.
+
 ## 01/01/2027. Decisões do dono: biomas, continentes e mundo grande
 
 - **Biomas**: ficam todos os do jogo, cerejeiras incluídas. São biomas que existem na vida real. Corte só para bioma fantasioso, se algum mod trouxer. Decisão do dono às 20h20.

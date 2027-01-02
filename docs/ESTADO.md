@@ -1,10 +1,10 @@
 # Painel do projeto
 
-Atualizado em 01/01/2027 21:40, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
+Atualizado em 01/01/2027 22:02, horário de Brasília. Gerado por `ferramentas/painel.py` a partir de `docs/painel.json`.
 
 ## Onde estamos
 
-**O pack a está pronto para o primeiro teste do dono dentro do jogo. O trabalho seguinte é o mundo: forma, tamanho, clima e biomas.** Em 01/01/2027 o dono pediu mundo finito que dá a volta, polos frios, clima que se vê chegar, biomas realistas com lista de corte e horizonte desde o início. Três coisas já estão medidas: o mundo em toro fecha na emenda com o terreno do pack, a lista de corte de biomas funciona sem mod, e o clima do pack já segue a latitude. O tempo por região (LocalizedWeather) abre e roda, mas travou uma vez ao fechar o mundo na chuva, e por isso ficou no pack c, de teste. Vento visível, horizonte em segundos e vegetação refeita também estão em packs de teste à parte. Criaturas, armas e estruturas ficam para depois, com o caminho de adaptação ao cenário já proposto. Pesquisa e resultados em `docs/MUNDO_VIVO.md`. Adaptação em `docs/ADAPTACAO.md`. Nada foi jogado ainda.
+**Em pausa, a pedido do dono, desde 01/01/2027 às 21h45. O pack a está pronto e o dono vai rodá-lo no computador dele.** O que ficou provado da direção nova: o mundo em toro fecha na emenda com o terreno do pack, a lista de corte de biomas funciona sem mod, o clima do pack segue a latitude, e a quantidade de continentes sai por parâmetro. Decisões do dono: todos os biomas do jogo ficam, cerca de sete continentes, arranjo só por parâmetro por agora, mundo grande depois. O tempo por região (LocalizedWeather) está no pack c, de teste, por um travamento ao fechar o mundo em oito entradas. Vento visível, horizonte em segundos e vegetação refeita também estão em packs de teste. Pesquisa e resultados em `docs/MUNDO_VIVO.md`. Adaptação ao cenário em `docs/ADAPTACAO.md`. Nada foi jogado ainda.
 
 ## Situação das camadas
 
@@ -38,23 +38,22 @@ Situações possíveis: A fazer, Na rodada N, OK (abriu em servidor e em cliente
 
 ## Última rodada
 
-Rodada 35, em andamento: segunda leva de planetas de teste para o arranjo de continentes, e um planeta de referência com o terreno reserva. Rodada 34 fechada: sete continentes saem por parâmetro, mas de tamanhos parecidos. Régua 9 fechada: a vegetação refeita não mexe no terreno.
+Rodada 35 enviada e não lida: planeta n5 em três seeds, n6 e um planeta de referência com o terreno reserva. Os relatórios ficam no ramo `ci-relatorios`, pasta do commit `8a6d27a`. Rodada 34: sete continentes saem por parâmetro, de tamanhos parecidos. Rodada 33: o pack a passou em servidor, cliente, chuva e noite.
 
 ## Próximos passos
 
-1. Ler a rodada 35 e levar ao dono os mapas: n5 em três seeds, n6 e o planeta de referência.
-2. Decidir com o dono o caminho do desenho dos continentes: só parâmetro, código próprio para o desenho, ou rever o gerador.
-3. Decidir com o dono o tamanho do mundo depois disso. Mundo grande só então.
-4. Pôr de pé o mod de dados do pack, com o tipo de mundo (forma, tamanho e continentes) como primeiro uso.
-5. Receber o retorno do dono sobre o pack a dentro do jogo, pelo roteiro de 15 minutos do `docs/JOGAR.md`.
+1. Receber o retorno do dono sobre o pack a dentro do jogo, pelo roteiro de 15 minutos do `docs/JOGAR.md`.
+2. Ao retomar o mundo: ler a rodada 35, escolher arranjo de continentes e seed com o dono, depois o tamanho do mundo.
+3. Pôr de pé o mod de dados do pack, com o tipo de mundo (forma, tamanho e continentes) como primeiro uso.
+4. Levar o vento (Windy) para a base e decidir sobre o horizonte pelo ruído e a vegetação refeita depois de o dono ver no jogo.
+5. Repetir o teste do clima vivo antes de voltar a pôr no pack a (problema 35).
 6. Criaturas, armas, ofícios e estruturas ficam para depois, por pedido do dono.
 
 ## Depende do dono
 
 - Abrir o pack a pelo Prism Launcher, seguindo `docs/JOGAR.md`. É o primeiro teste dentro do jogo.
-- Seguir o roteiro de 15 minutos do `docs/JOGAR.md` e mandar as notas.
+- Seguir o roteiro de 15 minutos do `docs/JOGAR.md` e mandar as notas, com o tempo da primeira entrada no mundo.
 - Se quiser ver o clima vivo: abrir o pack c numa segunda instância, num mundo de teste (`docs/JOGAR.md`, seção "Pack c").
-- Escolher o caminho do desenho dos continentes: `docs/MUNDO_VIVO.md`, seção "Caminhos para o desenho natural".
 - Decidir dimensões, estruturas do próprio jogo, aldeões e ruínas: `docs/ADAPTACAO.md`, seção 9.
 - Responder as cinco perguntas do fim do `docs/AMBIENTACAO.md`: riachos, noite escura, shader, música e regras pequenas de mundo.
 

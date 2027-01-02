@@ -131,6 +131,8 @@ Massa de terra é a mancha ligada de terra que ocupa 1% do planeta ou mais. As b
 
 #### Caminhos para o desenho natural
 
+DECIDIDO pelo dono em 01/01/2027: caminho 1 por agora. O caminho 2 fica para a etapa de código.
+
 1. **Só parâmetro.** Três por três, um quarto pulado, variação e desvio no máximo, e escolher a seed pelo mapa. Entrega cerca de sete continentes de tamanhos um pouco diferentes. Em teste na rodada 35 (planeta n5, três seeds) e com mais terra por célula (n6).
 2. **Código próprio para o desenho dos continentes.** Um mod pequeno que troca só a etapa em que o gerador decide onde é terra: continentes formados por várias células juntas, ou lidos de um mapa desenhado. O relevo, os rios e o clima continuam do gerador do pack, que tem licença MIT. É trabalho da etapa de código próprio.
 3. **Outro gerador.** O terreno reserva do projeto, o Tectonic, tira os continentes de ruído e não de células. O dono escolheu o UltraTerraForged pelos rios, e essa escolha continua valendo. A rodada 35 gera um planeta de referência com o Tectonic só para comparar o desenho.
