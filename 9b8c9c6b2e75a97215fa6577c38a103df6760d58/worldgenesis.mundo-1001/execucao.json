@@ -1,0 +1,22 @@
+{
+  "pack": "worldgenesis",
+  "teste": "worldgenesis.mundo-1001",
+  "seed_n": "1001",
+  "seed": "11",
+  "raio": 768,
+  "centro": [
+    0,
+    0
+  ],
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.269",
+  "pregeracao": "ok",
+  "espera_s": 528,
+  "regiao_mb": 99,
+  "carga_s": 266.554,
+  "chunks": 9409,
+  "chunks_novos": 9360,
+  "tarefa_s": 523,
+  "chunks_por_segundo": 17.9,
+  "erros_no_log": 1
+}
