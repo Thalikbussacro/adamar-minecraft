@@ -1,0 +1,41 @@
+{
+  "atlas_seed": "11",
+  "atlas_sha256": "51e4f6b279c74c6f9791f4bb5d675a33954b9fdeb0c86fb892f833d19a4ba3f7",
+  "passo_blocos": 1,
+  "x0": -768,
+  "z0": -768,
+  "amostras_disponiveis": 2359296,
+  "amostras_ambiguas": 40132,
+  "costa_fisica": {
+    "amostras": 2319164,
+    "terra_correta": 2273836,
+    "mar_correto": 35163,
+    "terra_prevista_mar_real": 5,
+    "mar_previsto_terra_real": 10160,
+    "acerto_pct": 99.56,
+    "acerto_balanceado_pct": 99.77
+  },
+  "biomas_oceanicos": {
+    "amostras": 2359296,
+    "terra_correta": 2307063,
+    "mar_correto": 35371,
+    "terra_prevista_mar_real": 5,
+    "mar_previsto_terra_real": 16857,
+    "acerto_pct": 99.29,
+    "acerto_balanceado_pct": 99.63
+  },
+  "nota": "Elevação WGA em metros e Y de Minecraft são escalas distintas. Acerto físico exclui colunas ambíguas.",
+  "spawn": {
+    "x": 0,
+    "z": 0,
+    "elevacao_prevista_m": 120.0,
+    "terra_prevista": true,
+    "coluna_real": {
+      "topo_y": 73,
+      "chao_y": 72,
+      "solo_y": 72,
+      "bloco": "minecraft:grass_block",
+      "bioma": "minecraft:plains"
+    }
+  }
+}
