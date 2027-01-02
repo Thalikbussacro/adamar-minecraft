@@ -24,4 +24,14 @@ Usar seed "11" e preset Adamar. Atlas incluído e carregado automaticamente. Nun
 
 Atlas fixo por instância. O adaptador altera a borda continental e os campos climáticos usados pelo UltraTerraForged. A extensão polar artificial foi tratada no amostrador, mas a continuidade física dos polos e a travessia da emenda não foram testadas dentro do jogo. A visão em primeira pessoa não comprova correspondência global da costa, rios ou biomas. Menu próprio, parâmetros internos, atlas por mundo e integração com Exotic Worlds continuam pendentes.
 
-A próxima rodada deve usar a régua existente para gerar e ler chunks em torno do spawn com a seed "11", medir a correspondência entre atlas e blocos e registrar a distribuição dos erros. O protótipo local de comparação do resumo NPZ já passou por ensaio sintético. A publicação e execução desse comparador aguardam o encerramento da rodada atual para evitar cancelamento automático dos testes em curso. Não promover à main antes das verificações.
+Não promover à main antes das verificações restantes.
+
+## Medição real da seed 11 — segunda rodada, 02/01/2027
+
+- [CI de mundo](https://github.com/Thalikbussacro/adamar-minecraft/actions/runs/53312403259), sucesso. [Relatório de execução](https://github.com/Thalikbussacro/adamar-minecraft/blob/ci-relatorios/9b8c9c6b2e75a97215fa6577c38a103df6760d58/worldgenesis.mundo-1001.md). Seed 11, raio 768 blocos a partir do spawn (0,0); 9.360 chunks novos em 523 s (17,9 chunks/s), total 9.409; aproximadamente 99 MB de regiões.
+- [CI do núcleo](https://github.com/Thalikbussacro/adamar-minecraft/actions/runs/53312403293), sucesso de execução; 67/100 seeds satisfazem todos os critérios.
+- O comparador offline lê o NPZ produzido pela ferramenta de leitura de chunks reais. Testes sintéticos de concordância e divergência foram executados antes da medição real.
+- Amostragem densa de todas as 2.359.296 colunas (1536 × 1536 blocos); 40.132 ambíguas excluídas da classificação física. Das 2.319.164 restantes, 99,56% concordam quanto a terra/mar (99,77% de acerto balanceado). O atlas prevê mar em 10.160 colunas classificadas como terra, e terra em 5 colunas classificadas como mar. A classificação de biomas oceânicos versus não oceânicos coincide em 99,29% das colunas.
+- Spawn (0,0), superfície sólida de grama Y72 no bioma plains. Confirmação local, não global. A área medida é majoritariamente terrestre. Elevação do atlas em metros não equivale a Y do jogo.
+- [Dados completos (JSON)](apoio/worldgenesis/medicao-seed-11.json). A imagem de comparação foi gerada localmente; o mapa de mundo original está disponível no artefato 18472166280 da CI.
+- Próximos testes obrigatórios: ampliar cobertura a outras costas e latitudes, medir continuidade de rios, clima, polos e emenda; implementar atlas por mundo com parâmetros persistentes e visualização própria; aumentar aprovação dos critérios das 100 seeds sem mascarar falhas. Não há liberação para uso em saves existentes.
